@@ -82,7 +82,7 @@ class ConceptGraph:
         paths: list[tuple[float, tuple]] = []
         na, nb = self.adj[a], self.adj[b]
         # 2-hop: a - m - b
-        for m in set(na) & set(nb):
+        for m in sorted(set(na) & set(nb)):  # sorted: set order depends on PYTHONHASHSEED
             s = self.edge_weight(a, m) * self.edge_weight(m, b)
             paths.append((s, (a, m, b)))
         # 3-hop: a - m1 - m2 - b (restricted to strongest neighbours for tractability)
@@ -92,12 +92,12 @@ class ConceptGraph:
             if m1 == b:
                 continue
             w1 = self.edge_weight(a, m1)
-            for m2 in set(self.adj[m1]) & top_b:
+            for m2 in sorted(set(self.adj[m1]) & top_b):
                 if m2 in (a, m1):
                     continue
                 s = 0.5 * w1 * self.edge_weight(m1, m2) * self.edge_weight(m2, b)
                 paths.append((s, (a, m1, m2, b)))
-        paths.sort(key=lambda t: -t[0])
+        paths.sort(key=lambda t: (-t[0], t[1]))  # ties broken by concept names, not by set order
         return sum(s for s, _ in paths), [p for _, p in paths[:3]]
 
     def support_papers(self, path: tuple, per_edge: int = 1) -> list[str]:

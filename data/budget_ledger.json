@@ -3696,5 +3696,675 @@
   "seconds": 0.0,
   "qid": "tran11",
   "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3859,
+  "seconds": 0.0,
+  "qid": "econ18",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6060,
+  "seconds": 0.0,
+  "qid": "econ18",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3257,
+  "seconds": 0.0,
+  "qid": "econ19",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6032,
+  "seconds": 0.0,
+  "qid": "econ19",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3326,
+  "seconds": 0.0,
+  "qid": "econ20",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2846,
+  "seconds": 0.0,
+  "qid": "econ20",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5483,
+  "seconds": 0.0,
+  "qid": "econ20",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5668,
+  "seconds": 0.0,
+  "qid": "tran02",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5531,
+  "seconds": 0.0,
+  "qid": "tran03",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5648,
+  "seconds": 0.0,
+  "qid": "tran04",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3747,
+  "seconds": 0.0,
+  "qid": "tran05",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3937,
+  "seconds": 0.0,
+  "qid": "tran05",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6095,
+  "seconds": 0.0,
+  "qid": "tran05",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3679,
+  "seconds": 0.0,
+  "qid": "tran06",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4990,
+  "seconds": 0.0,
+  "qid": "tran06",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3221,
+  "seconds": 0.0,
+  "qid": "tran07",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2576,
+  "seconds": 0.0,
+  "qid": "tran07",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4408,
+  "seconds": 0.0,
+  "qid": "tran07",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3178,
+  "seconds": 0.0,
+  "qid": "tran08",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2731,
+  "seconds": 0.0,
+  "qid": "tran08",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3228,
+  "seconds": 0.0,
+  "qid": "tran08",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2966,
+  "seconds": 0.0,
+  "qid": "tran09",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4462,
+  "seconds": 0.0,
+  "qid": "tran09",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3329,
+  "seconds": 0.0,
+  "qid": "tran09",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6391,
+  "seconds": 0.0,
+  "qid": "tran09",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3614,
+  "seconds": 0.0,
+  "qid": "tran10",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3026,
+  "seconds": 0.0,
+  "qid": "tran10",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5270,
+  "seconds": 0.0,
+  "qid": "tran10",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3207,
+  "seconds": 0.0,
+  "qid": "tran11",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3068,
+  "seconds": 0.0,
+  "qid": "tran11",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4968,
+  "seconds": 0.0,
+  "qid": "tran11",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2866,
+  "seconds": 0.0,
+  "qid": "tran12",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2849,
+  "seconds": 0.0,
+  "qid": "tran12",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2931,
+  "seconds": 0.0,
+  "qid": "tran12",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4789,
+  "seconds": 0.0,
+  "qid": "tran12",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2907,
+  "seconds": 0.0,
+  "qid": "tran13",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3567,
+  "seconds": 0.0,
+  "qid": "tran13",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2962,
+  "seconds": 0.0,
+  "qid": "tran13",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3997,
+  "seconds": 0.0,
+  "qid": "tran13",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2827,
+  "seconds": 0.0,
+  "qid": "tran14",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2889,
+  "seconds": 0.0,
+  "qid": "tran14",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2487,
+  "seconds": 0.0,
+  "qid": "tran14",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5653,
+  "seconds": 0.0,
+  "qid": "tran14",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2648,
+  "seconds": 0.0,
+  "qid": "tran15",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2912,
+  "seconds": 0.0,
+  "qid": "tran15",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2150,
+  "seconds": 0.0,
+  "qid": "tran15",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4787,
+  "seconds": 0.0,
+  "qid": "tran15",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2351,
+  "seconds": 0.0,
+  "qid": "tran16",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2771,
+  "seconds": 0.0,
+  "qid": "tran16",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 1998,
+  "seconds": 0.0,
+  "qid": "tran16",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4261,
+  "seconds": 0.0,
+  "qid": "tran16",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2375,
+  "seconds": 0.0,
+  "qid": "tran17",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3516,
+  "seconds": 0.0,
+  "qid": "tran17",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 1853,
+  "seconds": 0.0,
+  "qid": "tran17",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4011,
+  "seconds": 0.0,
+  "qid": "tran17",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3752,
+  "seconds": 0.0,
+  "qid": "tran18",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3054,
+  "seconds": 0.0,
+  "qid": "tran18",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2940,
+  "seconds": 0.0,
+  "qid": "tran18",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6057,
+  "seconds": 0.0,
+  "qid": "tran18",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3283,
+  "seconds": 0.0,
+  "qid": "tran19",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2966,
+  "seconds": 0.0,
+  "qid": "tran19",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2666,
+  "seconds": 0.0,
+  "qid": "tran19",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4848,
+  "seconds": 0.0,
+  "qid": "tran19",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3208,
+  "seconds": 0.0,
+  "qid": "tran20",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2906,
+  "seconds": 0.0,
+  "qid": "tran20",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2527,
+  "seconds": 0.0,
+  "qid": "tran20",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4317,
+  "seconds": 0.0,
+  "qid": "tran20",
+  "qset": "main"
  }
 ]
