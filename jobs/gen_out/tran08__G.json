@@ -1,0 +1,122 @@
+{"ideas": [
+  {
+    "a": "systems thinking",
+    "b": "transportation planning software",
+    "hypothesis": "Benefit estimates for ITS deployments made with corridor-level sketch planning tools are systematically higher than those from planning software that models the whole intermodal network (capturing rerouting, induced demand and spillovers), and the network-wide estimates are closer to observed before/after benefits.",
+    "sources": [
+      {"paper_id": "W626632772", "role": "mechanism"},
+      {"paper_id": "W604223630", "role": "method"}
+    ],
+    "test": "Select 5-10 deployed ITS projects (ramp metering, signal coordination, incident management) with published before/after evaluations. Using pre-deployment inputs, estimate delay and travel-time benefits with a corridor-level sketch tool and with a network-wide multimodal model of the same region; compare both predictions with observed benefits using mean signed and absolute percentage error.",
+    "disconfirming": "Corridor-level estimates are not systematically higher than network-wide estimates, or network-wide estimates are no closer to the observed benefits."
+  },
+  {
+    "a": "infrastructure impacts",
+    "b": "reproducibility",
+    "hypothesis": "At the convergence levels commonly accepted in practice (relative gap of 10^-3 to 10^-4 with linear-approximation assignment), the link-flow differences between 'with project' and 'without project' runs are not reproducible across algorithms or runs for small projects, because assignment noise is of the same order as the project effect.",
+    "sources": [
+      {"paper_id": "W2003493605", "role": "method"},
+      {"paper_id": "W604223630", "role": "mechanism"}
+    ],
+    "test": "Take one regional network model and a small infrastructure change (e.g., one added lane or an ITS-based capacity gain on one link). Run equilibrium assignment with and without the change using the linear-approximation (Frank-Wolfe) algorithm at relative gaps of 10^-2, 10^-3 and 10^-4, and with a higher-convergence algorithm at 10^-6. For each setting, compute the project-induced link-flow and vehicle-hours changes and compare them with the noise between settings and between solvers.",
+    "disconfirming": "Project-induced changes are stable across convergence levels and algorithms, with differences well below the size of the project effect even at 10^-3."
+  },
+  {
+    "a": "in-vehicle information",
+    "b": "intelligent transportation systems",
+    "hypothesis": "Driver compliance with in-vehicle travel-time and route advice falls as the error of earlier predictions grows; screening and reconstructing real-time detector data (e.g., with Kalman filtering) raises compliance by reducing that error, and the effect is weaker where alternative routes overlap heavily.",
+    "sources": [
+      {"paper_id": "W2148796839", "role": "finding"},
+      {"paper_id": "W1037055687", "role": "method"},
+      {"paper_id": "W580513333", "role": "method"},
+      {"paper_id": "W2011647776", "role": "method"}
+    ],
+    "test": "Run a repeated-trip route choice experiment (driving simulator or interactive web) with about 60 participants. Provide in-vehicle travel-time predictions whose error is set by condition: raw detector-based, Kalman-screened, or perfect. Vary route overlap between scenarios. Record compliance on each trip and estimate a paired combinatorial logit with prediction error from past trips and route overlap as covariates.",
+    "disconfirming": "Compliance does not decline with past prediction error, or the screened-data condition gives no higher compliance than raw data."
+  },
+  {
+    "a": "infrastructure impacts",
+    "b": "performance measurement framework",
+    "hypothesis": "Performance measurement frameworks that combine mode-specific efficiency measures with system-wide indirect-impact measures (environmental, social, intermodal) and regularly updated survey data detect adverse unintended impacts of infrastructure and ITS projects more often and sooner than efficiency-only frameworks.",
+    "sources": [
+      {"paper_id": "W626632772", "role": "finding"},
+      {"paper_id": "W621661580", "role": "measure"},
+      {"paper_id": "W1894111830", "role": "method"},
+      {"paper_id": "W604223630", "role": "method"}
+    ],
+    "test": "Assemble about 15 completed projects that had documented unintended consequences. Using archived monitoring data, apply (a) an efficiency-only measure set and (b) a multimodal systems-based measure set such as a statewide multimodal framework. Record whether each framework flags the adverse impact and how many reporting cycles after opening it does so.",
+    "disconfirming": "The systems-based framework flags no more adverse impacts, and flags them no sooner, than the efficiency-only framework."
+  },
+  {
+    "a": "intelligent transportation systems",
+    "b": "state departments of transportation",
+    "hypothesis": "State DOTs that run ITS and real-time traveler information through formal regional ITS architectures in which MPOs share governance provide traveler information covering more corridor-miles, and travel times that agree more closely with what motor carriers observe, than state DOTs that deploy ITS alone.",
+    "sources": [
+      {"paper_id": "W2246362021", "role": "mechanism"},
+      {"paper_id": "W1972083467", "role": "mechanism"},
+      {"paper_id": "W624867461", "role": "measure"},
+      {"paper_id": "W1541888452", "role": "method"}
+    ],
+    "test": "For all 50 state DOTs, code ITS governance (shared MPO-DOT regional architecture versus DOT-only) from architecture documents, and measure real-time travel-time coverage in corridor-miles from ITS deployment tracking data. In a subset of 6-10 corridors, compare published DOT travel times with commercial-vehicle GPS travel times using the nonparametric mean and variance method. Regress coverage and error on governance type.",
+    "disconfirming": "Coverage and accuracy do not differ by governance type, or DOT-only deployments do better."
+  },
+  {
+    "a": "visitor experience",
+    "b": "water transportation",
+    "hypothesis": "At national park units reached by water, visitor experience ratings depend more on ferry wait time and onboard crowding than on crossing time, and real-time departure and capacity information lowers perceived wait and raises satisfaction.",
+    "sources": [
+      {"paper_id": "W2887857596", "role": "setting"},
+      {"paper_id": "W1975827560", "role": "setting"},
+      {"paper_id": "W583829339", "role": "mechanism"},
+      {"paper_id": "W2886846043", "role": "finding"}
+    ],
+    "test": "At one or two harbor park ferry services, run intercept surveys (about 400 visitors) on satisfaction and perceived wait, matched to observed queue wait, load factor and crossing time for the visitor's sailing. Display real-time departure and capacity information on alternate days at the terminal. Regress satisfaction on wait, crowding, crossing time and the information-day indicator.",
+    "disconfirming": "Crossing time explains satisfaction as well as or better than wait and crowding, or information days show no change in perceived wait or satisfaction."
+  },
+  {
+    "a": "transportation professionals",
+    "b": "visitor experience",
+    "hypothesis": "National park units that hosted a transportation professional or scholar through the Transportation Scholars Program show larger later gains in visitor-reported transportation satisfaction and smaller peak-season congestion problems than comparable units that did not host one.",
+    "sources": [
+      {"paper_id": "W580323714", "role": "setting"},
+      {"paper_id": "W2886846043", "role": "measure"}
+    ],
+    "test": "List park units that hosted Scholars in the program's first six years and match each to non-host units by visitation, park type and road network. Use park visitor surveys (transportation and crowding satisfaction items) and peak-season road counts or congestion reports before and after the placement, and estimate a difference-in-differences model.",
+    "disconfirming": "Host parks show no larger improvement in transportation satisfaction or congestion indicators than matched non-host parks."
+  },
+  {
+    "a": "automated guideway transit",
+    "b": "systems theory",
+    "hypothesis": "System-level reliability models (reliability block diagrams with redundancy and switching nodes) predict the observed service availability of automated guideway, people-mover and driverless metro systems better than vehicle-level failure rates, and availability falls with the number of merge and diverge nodes unless redundancy is added.",
+    "sources": [
+      {"paper_id": "W2043885739", "role": "mechanism"},
+      {"paper_id": "W2004232239", "role": "method"},
+      {"paper_id": "W282142077", "role": "setting"}
+    ],
+    "test": "Collect availability statistics and network layouts for 10-15 operating AGT, APM and driverless metro systems (airport APMs, PRT pilots, converted and greenfield driverless lines). Build a block diagram for each from its component structure, predict availability, and compare the error of that prediction with a model based only on vehicle failure rates; regress observed availability on node count and redundancy.",
+    "disconfirming": "Vehicle-level models predict availability as well as system-level models, and node count has no relation to availability."
+  },
+  {
+    "a": "automated guideway transit",
+    "b": "research needs",
+    "hypothesis": "The research needs ranked highest for driverless and automated guideway transit match the system components with the greatest cost uncertainty (especially command, control and communications, and guideways), so cost-estimate dispersion by component can be used to rank research needs.",
+    "sources": [
+      {"paper_id": "W2004232239", "role": "method"},
+      {"paper_id": "W2043885739", "role": "finding"},
+      {"paper_id": "W282142077", "role": "setting"}
+    ],
+    "test": "Collect component-level capital costs (guideways, stations, maintenance facilities, power, vehicles, control and communications, engineering) for about 20 AGT, APM and driverless metro projects, including line conversions, and compute the coefficient of variation for each component. Code the research-need topics in automated people mover conference papers by component and correlate topic frequency with cost dispersion.",
+    "disconfirming": "Research-need emphasis by component is uncorrelated or negatively correlated with cost dispersion."
+  },
+  {
+    "a": "sicily",
+    "b": "transportation planning software",
+    "hypothesis": "An intermodal network model of Sicily-mainland travel (ferry, rail, road and air) will show that the time savings of a fixed Strait of Messina crossing fall on a small share of origin-destination flows, and that the project's fiscal result depends strongly on whether ferry services stay in competition.",
+    "sources": [
+      {"paper_id": "W615212721", "role": "setting"},
+      {"paper_id": "W604223630", "role": "method"}
+    ],
+    "test": "Build a simple intermodal network for the Sicily-Calabria corridor with ferry crossing counts, rail and air passenger volumes, freight tonnages and generalized costs. Simulate the bridge under two scenarios (ferries retained versus withdrawn); compute the distribution of time savings across origin-destination pairs (e.g., share of savings going to the top 10 percent of flows) and toll revenue relative to cost.",
+    "disconfirming": "Time savings are spread widely across origin-destination pairs and revenue is not sensitive to the ferry scenario."
+  }
+]}

@@ -1,0 +1,107 @@
+{"ideas": [
+{"a": "listed companies", "b": "neglected tropical diseases",
+ "hypothesis": "Award of an FDA tropical-disease priority review voucher to a listed company produces positive abnormal stock returns that scale with the voucher's expected resale value relative to market capitalization, showing that this intellectual-property-linked incentive is priced as a tradable asset by investors.",
+ "sources": [
+  {"paper_id": "W2901590062", "role": "mechanism and setting: priority review voucher used to deliver the first new river blindness treatment in 20 years"},
+  {"paper_id": "W2154846026", "role": "mechanism: NTD R&D lacks return on investment and needs incentive mechanisms"},
+  {"paper_id": "W2308245576", "role": "method: measuring shareholder value creation for listed companies"},
+  {"paper_id": "W100134291", "role": "method: listed-company performance around a regulatory change across countries"},
+  {"paper_id": "W2591901894", "role": "mechanism: intangible competences raising firm performance"}
+ ],
+ "test": "Event study of all tropical-disease voucher awards and voucher sales involving listed firms, 2009-2019 (roughly 10-20 events). Compute market-model CARs over [-1,+1] and [-5,+5] and regress them on voucher value divided by market capitalization, using reported sale prices.",
+ "disconfirming": "CARs are zero, or they do not rise with voucher value relative to firm size."},
+{"a": "post-merger performance", "b": "stock financing",
+ "hypothesis": "Among Chinese listed acquirers, deals financed by new equity issues show a sharper rise-then-decline in post-merger operating performance than deals financed internally or by debt, because the equity-first financing preference reflects a low perceived cost of equity and weak discipline.",
+ "sources": [
+  {"paper_id": "W2353792758", "role": "finding and method: post-M&A financial ratios rise then decline; buyouts beat share transfers and asset exchanges"},
+  {"paper_id": "W2347502285", "role": "finding: Chinese listed firms prefer stock to bank loans and bonds"},
+  {"paper_id": "W2348445357", "role": "mechanism: paradox of financing preference explained by cost and efficiency"},
+  {"paper_id": "W2591886780", "role": "setting: horizontal M&A of Chinese listed firms around the 2008 crisis"}
+ ],
+ "test": "Chinese listed-company M&A and equity issuance records 2000-2015; flag acquirers that issued equity within 12 months of the deal; compare industry-adjusted ROA from t-1 to t+3 with propensity-score-matched acquirers that used internal funds or debt.",
+ "disconfirming": "Equity-financed acquirers perform the same as or better than matched acquirers."},
+{"a": "board effectiveness", "b": "stock financing",
+ "hypothesis": "More effective boards restrain listed firms' preference for equity financing and move financing toward the pecking order; after China's 2001 rule requiring one-third independent directors, firms that had to add the most independent directors reduced equity issuance the most.",
+ "sources": [
+  {"paper_id": "W2347502285", "role": "finding: Chinese listed firms finance with stock first"},
+  {"paper_id": "W1991997554", "role": "mechanism: appearance vs substance of governance and conflicting shareholder interests"},
+  {"paper_id": "W1489833484", "role": "measure: governance characteristics, including independent directors, predicting financial distress"},
+  {"paper_id": "W2366294703", "role": "mechanism: capital structure as a governance arrangement tied to innovation strategy"}
+ ],
+ "test": "Chinese listed firms 1999-2006; treatment intensity is the number of independent directors each firm needed to add to meet the rule; difference-in-differences on the annual probability of rights issues or seasoned offerings and on the debt share of new financing, with director attendance as a robustness measure.",
+ "disconfirming": "Firms forced to add more independent directors show no change or an increase in equity issuance."},
+{"a": "pharmaceutical companies", "b": "state-owned shares",
+ "hypothesis": "Chinese listed pharmaceutical firms with larger pre-reform non-tradable state-owned shares gained more in Tobin's Q and ROA after the 2005-2006 split-share reform, and the gain was larger in strategic groups protected by high mobility barriers (innovative or branded drugs).",
+ "sources": [
+  {"paper_id": "W2364724216", "role": "finding: non-tradable shares hurt performance and state shares have a nonlinear effect"},
+  {"paper_id": "W2354427762", "role": "mechanism: unsuitable ownership structure and the case for reducing state-owned shares"},
+  {"paper_id": "W1952580987", "role": "mechanism: mobility barriers and multimarket competition shape pharma firm performance"},
+  {"paper_id": "W1580640695", "role": "measure: ROA, ROE and net margin for pharmaceutical firms"},
+  {"paper_id": "W2357336620", "role": "mechanism: an imperfect capital market obscures the link between capital structure and profit"}
+ ],
+ "test": "Listed pharmaceutical firms 2002-2010; difference-in-differences with continuous treatment equal to the pre-reform state non-tradable share; strategic groups classified by R&D intensity and product portfolio; outcomes Tobin's Q and ROA.",
+ "disconfirming": "No differential improvement for high state-share firms, or larger gains in low-barrier groups."},
+{"a": "chinese listed companies", "b": "research funding allocation",
+ "hypothesis": "Chinese listed biotech and pharmaceutical firms with higher mutual-fund ownership allocate a larger share of private-placement proceeds to R&D rather than capacity expansion, and R&D-earmarked placements earn higher long-run abnormal returns.",
+ "sources": [
+  {"paper_id": "W2366367905", "role": "finding: mutual-fund ownership improves firm performance, consistent with shareholder activism"},
+  {"paper_id": "W2182006816", "role": "method and finding: long-run CAR to measure the shareholder wealth effects of private placements"},
+  {"paper_id": "W3125487025", "role": "method and mechanism: propensity-score correction for selection; pipeline gaps drive pharma strategy"},
+  {"paper_id": "W81283528", "role": "mechanism: criteria for allocating research funding across priorities"},
+  {"paper_id": "W2393242768", "role": "method: event-study evidence that innovation activity is valued by the market"}
+ ],
+ "test": "Private placements of listed pharma and biotech firms 2006-2018; code use-of-proceeds into R&D vs capacity or other; regress R&D share on pre-placement mutual-fund ownership with size and Q controls; compare 24-month buy-and-hold abnormal returns by R&D earmark.",
+ "disconfirming": "Mutual-fund ownership is unrelated to allocation, or R&D-earmarked placements earn no higher long-run returns."},
+{"a": "listed companies", "b": "research ethics",
+ "hypothesis": "Innovation announcements by listed IT and biotech firms that lack verifiable details (patent numbers, trial registry IDs, regulatory filings) produce initial abnormal returns that reverse within 60 trading days, whereas verifiable announcements do not reverse.",
+ "sources": [
+  {"paper_id": "W2393242768", "role": "method and finding: innovation news yields abnormal returns in 2-, 3- and 5-day windows"},
+  {"paper_id": "W81283528", "role": "mechanism: ethical standards for biomedical research claims and priorities"},
+  {"paper_id": "W2280769392", "role": "setting and measure: innovative vs non-innovative listed firms during recession"},
+  {"paper_id": "W2753967184", "role": "mechanism: hype around disruptive-technology concepts"}
+ ],
+ "test": "Hand-code 300-500 innovation announcements of listed IT and biotech firms (2005-2019) for verifiability; compute CARs over [0,+3] and [+4,+60]; regress the later window on verifiability, controlling for size and announcement type.",
+ "disconfirming": "Reversal is the same for verifiable and unverifiable announcements, or neither reverses."},
+{"a": "chinese listed companies", "b": "tramway construction",
+ "hypothesis": "Chinese listed infrastructure and transport firms controlled by local-government SOEs are more likely to win tramway or light-rail construction and operation contracts in their home city, and winning such contracts lowers dividend payout over the next two years as controlling shareholders prioritize capital spending.",
+ "sources": [
+  {"paper_id": "W991458666", "role": "mechanism: arrangements of corporate control rights in listed companies"},
+  {"paper_id": "W2360037951", "role": "mechanism: ownership structure shapes dividend policy after the share reform"},
+  {"paper_id": "W641466220", "role": "mechanism: ownership change under competitive tendering alters transport company behavior"},
+  {"paper_id": "W610448315", "role": "setting: a metropolitan authority planning and financing new tram lines"},
+  {"paper_id": "W2053695208", "role": "mechanism: contracts govern incentives between public and private actors"}
+ ],
+ "test": "Exchange announcements of tram and light-rail contract awards 2010-2019 linked to ownership data; logit of winning home-city vs other-city contracts on local-SOE control; difference-in-differences on dividend payout for winners vs bidders that lost.",
+ "disconfirming": "No home-city advantage for local-SOE-controlled firms, or no change in payout after winning."},
+{"a": "largest shareholder", "b": "pharmaceutical companies",
+ "hypothesis": "In listed pharmaceutical companies, a larger stake held by the largest shareholder dampens the ROE decline caused by crude-oil price increases, because concentrated owners push faster cost pass-through and procurement adjustment.",
+ "sources": [
+  {"paper_id": "W1580640695", "role": "finding and setting: crude oil price increases affect pharma ROA, ROE and net margin in Jordan"},
+  {"paper_id": "W2371392153", "role": "finding: the biggest stockholder is the main governance factor affecting firm value"},
+  {"paper_id": "W3186263722", "role": "method: panel of government, largest and foreign shareholder stakes against profitability"}
+ ],
+ "test": "Panel of listed pharmaceutical firms in Jordan, other MENA markets and China, 2002-2019; regress ROE on oil price change x largest-shareholder stake with firm fixed effects; also test an inverted-U in the stake.",
+ "disconfirming": "The interaction is zero or positive, meaning concentration does not buffer or even amplifies the oil shock."},
+{"a": "largest shareholder", "b": "neglected tropical diseases",
+ "hypothesis": "Listed pharmaceutical firms whose largest shareholder is a state entity are more likely to run NTD R&D projects than firms whose largest shareholder is a private institution, and the market discounts their NTD announcements less, because state owners value non-financial goals.",
+ "sources": [
+  {"paper_id": "W2370813266", "role": "finding: firm value differs by largest-shareholder type, undervalued under state and overvalued under institutions"},
+  {"paper_id": "W2154846026", "role": "mechanism: NTD R&D is underfunded because returns are low"},
+  {"paper_id": "W1970722589", "role": "mechanism: intangibles and intellectual property drive market value"},
+  {"paper_id": "W2371607605", "role": "method: event study of announcements and geographic proximity effects"},
+  {"paper_id": "W2999206854", "role": "mechanism: government policy and geographic proximity clusters support product innovation"}
+ ],
+ "test": "Listed pharmaceutical firms in middle-income markets 2005-2019; NTD pipeline entries from public product-development databases; logit of NTD participation on largest-shareholder type with size and R&D controls; event study of NTD project announcements by owner type.",
+ "disconfirming": "State-controlled firms are no more likely to pursue NTD R&D, or market reactions do not differ by owner type."},
+{"a": "research ethics", "b": "state-owned shares",
+ "hypothesis": "When a regulator audits clinical-trial data integrity, listed biotech and pharmaceutical firms with higher state-owned share proportions suffer smaller negative abnormal returns; if fewer of their applications are withdrawn this points to stronger integrity controls, and if withdrawals are equal it points to perceived regulatory protection.",
+ "sources": [
+  {"paper_id": "W81283528", "role": "mechanism: ethics in biomedical research"},
+  {"paper_id": "W2354427762", "role": "finding: false statements and market manipulation by listed companies"},
+  {"paper_id": "W2393242768", "role": "method: event study for biotech listed firms"},
+  {"paper_id": "W3125487025", "role": "method: propensity score to address selection"},
+  {"paper_id": "W307011120", "role": "measure: state share proportion and Tobin's Q in Chinese listed firms"}
+ ],
+ "test": "Event study around a clinical-trial data integrity audit announcement (for example China's 2015 self-inspection campaign) for listed pharma and biotech firms; regress CARs on state-owned share proportion; count withdrawn drug applications per firm.",
+ "disconfirming": "State-owned share proportion is unrelated to CARs and withdrawals, or is linked to larger losses."}
+]}

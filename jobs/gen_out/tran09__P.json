@@ -1,0 +1,135 @@
+{"ideas": [
+  {
+    "a": "link travel time",
+    "b": "transportation research",
+    "hypothesis": "Path travel time variance estimated by summing link travel time variances (independence assumption) underestimates observed path variance, and the size of this underestimate grows with congestion level because correlations between adjacent link travel times rise as queues spill back. A congestion-state-specific link covariance model will cut path-variance error by a larger margin in congested 15-minute intervals than in free-flow intervals.",
+    "sources": [
+      {"paper_id": "W1984940679", "role": "finding and data: Beijing ANPR data show best-fitting link travel time distributions differ by congestion level, and give methods for link and path mean and variance estimation"},
+      {"paper_id": "W2375738127", "role": "mechanism: link travel times are time-dependent random variables whose joint behaviour matters for path-level outcomes and routing"},
+      {"paper_id": "W7210009291", "role": "setting: research effort to improve calculation of travel times reported to users"},
+      {"paper_id": "W815590879", "role": "setting: journey planners that report path travel times to the public and would use better path variance estimates"},
+      {"paper_id": "W2597105336", "role": "method: standardized collection and processing of transport data, needed to align link and path records"}
+    ],
+    "test": "Take one month of ANPR (or Bluetooth) matched-plate data from a corridor where readers exist at each link boundary and at path end points. For each 15-minute interval, classify congestion level by mean speed, compute observed path variance from vehicles traversing the full path, and compare it with (i) the sum of link variances and (ii) the sum of link variances plus estimated adjacent-link covariances by congestion state. Report the relative error of each estimator by congestion level.",
+    "disconfirming": "The independence-based estimator's error is no larger in congested than free-flow intervals, or adding congestion-specific covariances does not reduce path-variance error."
+  },
+  {
+    "a": "analytical framework",
+    "b": "travel time prediction",
+    "hypothesis": "Drivers' diversion from an urban freeway to local streets in response to a variable message sign showing travel times for both routes depends on the ratio of the predicted time saving to the width of its prediction interval, not on the point saving alone. When an interval is displayed, the implied value of a predicted minute saved is discounted in proportion to the stated uncertainty.",
+    "sources": [
+      {"paper_id": "W1974678997", "role": "method and setting: stated-preference survey and binary probit of freeway users' diversion in response to dual-route travel time VMS in China"},
+      {"paper_id": "W1573101357", "role": "method: non-parametric prediction intervals for travel time forecasts that can be shown to drivers"},
+      {"paper_id": "W2613813658", "role": "mechanism: route choice behaviour differs by the type and level of ATIS information provided"},
+      {"paper_id": "W600390454", "role": "measure: value of travel time savings framework used to convert diversion responses into an implied value per minute"},
+      {"paper_id": "W2024881463", "role": "mechanism: travel time varies with daily, weekly, weather and incident patterns, which sets how wide realistic prediction intervals are"}
+    ],
+    "test": "On-site stated-preference survey of 400 to 600 freeway users at a VMS location. Use an orthogonal design varying predicted freeway and local-street times, the displayed difference, and whether a prediction interval is shown along with its width (narrow or wide). Estimate a binary probit of diversion with the point saving, interval width, and their interaction; compute the implied value of a predicted minute under each display.",
+    "disconfirming": "Interval width has no significant effect on diversion, or wider intervals increase diversion, so the point saving alone explains the response."
+  },
+  {
+    "a": "future research directions",
+    "b": "travel time variance",
+    "hypothesis": "Travellers who use travel time productively or enjoyably (time-use activities on board) attach a lower cost to travel time variance, because the gap between the marginal utility of time spent travelling and time at the origin or destination is smaller. In a mean-standard deviation route or mode choice model, the reliability ratio will be significantly lower for travellers who report in-vehicle activities than for those who do not.",
+    "sources": [
+      {"paper_id": "W2123971510", "role": "mechanism: the expected cost of uncertain travel time depends on marginal utility of time at origin and destination, which justifies the mean-standard deviation form"},
+      {"paper_id": "W768255412", "role": "method: time-use data and surveys used to bring activity during travel into travel behaviour analysis"},
+      {"paper_id": "W2336350185", "role": "mechanism and setting: Becker-based consumption versus production view of travel time, tested in Mumbai"},
+      {"paper_id": "W1994843500", "role": "setting: agenda calling for travel demand models to draw on behavioural and social science"}
+    ],
+    "test": "Survey 500 commuters across modes (suburban rail, bus, car) in one city. Collect a one-day time-use diary noting in-vehicle activities, plus a stated-choice experiment with alternatives that vary mean travel time, travel time standard deviation and cost. Estimate a mean-standard deviation logit with the standard deviation coefficient interacted with an in-vehicle activity indicator and compare reliability ratios.",
+    "disconfirming": "The reliability ratio is the same or higher for travellers who report productive in-vehicle activities."
+  },
+  {
+    "a": "research methodology",
+    "b": "travel time reliability",
+    "hypothesis": "The very high revealed-preference values of time on HOT lanes partly capture unpriced reliability: adding a lane-specific travel time variability term (90th minus 50th percentile travel time) to the lane-choice model will reduce the estimated value of time by at least one third, with a larger reduction in the PM peak where variability is higher. Commercial delivery vehicles will show a higher reliability ratio than commuters.",
+    "sources": [
+      {"paper_id": "W1618218362", "role": "finding and setting: revealed-preference values of time on I-394 and I-15 HOT lanes ($73/h AM, $116/h PM) estimated from mean time savings"},
+      {"paper_id": "W1991659479", "role": "method: meta-regression showing that study design features drive valuation estimates, which motivates checking for omitted attributes"},
+      {"paper_id": "W1594381517", "role": "mechanism: stochastic network travel times with dependencies, making variability a distinct attribute of lane choice"},
+      {"paper_id": "W1598384955", "role": "setting: city logistics operations where delivery-window reliability matters"},
+      {"paper_id": "W2385245412", "role": "method: perception-based elicitation of logistics users' service needs, used to define the commercial segment"}
+    ],
+    "test": "Use toll transponder records for HOT lane trips and loop-detector travel times for the parallel general-purpose lanes on one facility over 6 to 12 months. Build each trip's choice set with time-of-day-specific mean and percentile travel times for both lanes. Estimate a mixed logit of lane choice with and without the variability term, separately by peak and by vehicle class where available, and compare the implied values of time.",
+    "disconfirming": "The value of time is essentially unchanged when variability is added, or the variability coefficient is insignificant in both peaks."
+  },
+  {
+    "a": "research methodology",
+    "b": "travel time budget",
+    "hypothesis": "Travellers' travel time budgets (mean plus a safety buffer) are reference-dependent: willingness to accept a one-minute increase in the budget exceeds willingness to pay for an equal decrease. This loss aversion is stronger for people whose observed daily travel time expenditure is close to their estimated travel time frontier.",
+    "sources": [
+      {"paper_id": "W158974608", "role": "mechanism: reference-dependent route choice with loss aversion, with willingness to pay and willingness to accept defined"},
+      {"paper_id": "W2908302515", "role": "measure: travel time budget model with a truncated travel time distribution and risk-averse travellers"},
+      {"paper_id": "W2096973877", "role": "measure: stochastic frontier of the maximum daily travel time people will spend, as distinct from what they actually spend"},
+      {"paper_id": "W2004495353", "role": "method: discrete choice experiment design for eliciting willingness to pay over access attributes"},
+      {"paper_id": "W1991659479", "role": "method: pooling estimates to see how sample and design features shift valuation"}
+    ],
+    "test": "Recruit 400 commuters. Collect a 2-day travel diary to estimate each person's travel time frontier with a stochastic frontier model. Then run a pivoted discrete choice experiment around each respondent's usual trip, varying mean time, buffer time (gain or loss relative to reference) and cost. Estimate a reference-dependent logit with separate gain and loss coefficients, and interact the loss coefficient with the gap between frontier and actual expenditure.",
+    "disconfirming": "The ratio of willingness to accept to willingness to pay for buffer time is close to 1, or loss aversion does not vary with proximity to the travel time frontier."
+  },
+  {
+    "a": "future research directions",
+    "b": "travel time reliability",
+    "hypothesis": "Adaptive routing that uses real-time information and spatial correlations between link travel times improves commuter travel time reliability (lower 95th percentile and planning time index) more than adaptive routing that assumes independent links. The gain increases with incident duration on links in the commute shed.",
+    "sources": [
+      {"paper_id": "W1594381517", "role": "method: optimal adaptive routing in stochastic networks that uses real-time information and link correlations"},
+      {"paper_id": "W2385157979", "role": "method and measure: travel time reliability during incidents with stochastic incident duration, computed by Monte Carlo simulation"},
+      {"paper_id": "W1863098671", "role": "setting: congested urban commuting and its spatial structure as the main research target"}
+    ],
+    "test": "Use one year of probe-vehicle link speeds and an incident log for one metropolitan subnetwork. For 50 sampled commute origin-destination pairs, replay historical days under three policies: static shortest path, adaptive routing with independent links, and adaptive routing with an empirical correlation structure. Compute the 95th percentile travel time and planning time index for each policy, stratified by incident duration.",
+    "disconfirming": "Correlation-aware adaptive routing gives no reliability improvement over independent adaptive routing, or the gain does not grow with incident duration."
+  },
+  {
+    "a": "transportation research",
+    "b": "travel time distribution",
+    "hypothesis": "Differences between cities in daily travel time expenditure are associated with destination accessibility: cities with more opportunities reachable within 20 minutes show a lower median and a thinner upper tail of daily vehicle travel time. This association holds after trip segmentation is corrected for en-route stops, which otherwise inflate trip durations.",
+    "sources": [
+      {"paper_id": "W2130999090", "role": "finding and data: GPS trajectories show daily travel time expenditure varies across 24 Italian cities, against the constant one-hour budget assumption"},
+      {"paper_id": "W122062600", "role": "method: handling noise from vehicles that stop en route when estimating travel time distributions from plate-matching data"},
+      {"paper_id": "W7210009291", "role": "measure: access-to-destinations research and better travel time calculations for accessibility measures"}
+    ],
+    "test": "Take GPS vehicle traces for at least 10 cities. Segment trips with three stop-dwell thresholds (for example 2, 5 and 10 minutes) and compute per-vehicle daily travel time distributions. Compute cumulative-opportunity accessibility to jobs within 20 minutes by car from network and employment data. Regress city-level median and 90th percentile daily travel time on accessibility, controlling for city size, under each segmentation rule.",
+    "disconfirming": "No association between accessibility and the travel time distribution, or the sign of the association flips depending on the segmentation threshold."
+  },
+  {
+    "a": "link travel time",
+    "b": "research priorities",
+    "hypothesis": "Link travel time savings from shifting truck deliveries to off-hours fall mostly on a small set of bottleneck links. A static macroscopic assignment therefore underestimates total delay savings, and the economic impacts derived from them, compared with a mesoscopic model, and the gap grows nonlinearly with the participation rate.",
+    "sources": [
+      {"paper_id": "W796006540", "role": "method and setting: regional demand model combined with mesoscopic sub-simulation to assess off-hour delivery impacts in New York"},
+      {"paper_id": "W4293262768", "role": "method: input-output model that turns transport cost changes into sector-level economic impacts"},
+      {"paper_id": "W2352145320", "role": "mechanism: flow-dependent link travel times in path choice, solved as a variational inequality"},
+      {"paper_id": "W2133364871", "role": "mechanism: repeated route choices self-organize to equilibrium, which affects how changes in demand spread across links"},
+      {"paper_id": "W2529620050", "role": "setting: policy push to widen economic impact guidance and set research priorities for appraisal"}
+    ],
+    "test": "In one existing regional model with a mesoscopic subarea, run off-hour delivery participation scenarios of 0, 5, 10 and 20 percent of peak truck trips. Compare link-level travel time savings and total vehicle-hours saved between static assignment and the mesoscopic model, then feed both sets of savings into an input-output model to compare the estimated economic impacts.",
+    "disconfirming": "Static and mesoscopic savings agree within about 10 percent at all participation rates, or the gap does not grow with participation."
+  },
+  {
+    "a": "analytical framework",
+    "b": "travel time variance",
+    "hypothesis": "When link travel time variance under stochastic capacity is valued in project appraisal, the reliability share of capacity-expansion benefits rises steeply with the link's baseline volume-to-capacity ratio. Including it changes the benefit-cost ranking of projects on near-capacity links more than it changes the ranking of projects on uncongested links.",
+    "sources": [
+      {"paper_id": "W2379991915", "role": "mechanism: link capacity-travel time relation and chance-constrained modelling of travel time mean and variance under contingent events"},
+      {"paper_id": "W2188151827", "role": "method: Monte Carlo sensitivity of benefit-cost ratios across random parameter sets for highway projects in Austin"},
+      {"paper_id": "W600390454", "role": "measure: framework for valuing travel time savings that reliability benefits would be added to"}
+    ],
+    "test": "For 6 to 10 candidate capacity or tolling projects in one regional model, compute link travel time variance by drawing capacity from an empirical distribution. Value variance with a reliability ratio (for example 0.8) alongside mean time savings. Run 200 or more parameter draws and compare benefit-cost ratios and project ranks with and without reliability, by baseline volume-to-capacity ratio.",
+    "disconfirming": "The reliability share of benefits does not increase with baseline volume-to-capacity ratio, or project rankings are the same with and without reliability benefits."
+  },
+  {
+    "a": "research priorities",
+    "b": "travel time distribution",
+    "hypothesis": "Appraisals that value only mean travel time savings understate the benefits of new segregated light rail, because such schemes shrink the upper tail of corridor travel time distributions (90th minus 50th percentile) proportionally more than the mean. These tail gains accrue more to lower-income riders who have fewer alternative routes.",
+    "sources": [
+      {"paper_id": "W326569949", "role": "setting: impact study of Croydon Tramlink, a fast, frequent and reliable new light rail corridor"},
+      {"paper_id": "W1508025857", "role": "measure: user-based dynamic travel time reliability from the travel time distribution against a threshold"},
+      {"paper_id": "W560429726", "role": "method: assessing how transport changes are distributed across population subgroups for social equity"},
+      {"paper_id": "W2529620050", "role": "setting: consultation to widen impact assessment guidance and set research priorities"},
+      {"paper_id": "W1994039222", "role": "method: key-informant agenda setting that could be used to check whether practitioners rank distributional reliability as a priority"}
+    ],
+    "test": "Before-after study around a new tram or segregated busway opening, with one treated corridor and one comparable control corridor. Use smart card tap times or GPS-based door-to-door travel times for 12 months before and after. Compute changes in mean, 50th and 90th percentile travel time, and split by origin-zone income quintile.",
+    "disconfirming": "The reduction in the 90th-50th percentile spread is no larger than the reduction in the mean, or tail gains are spread evenly across income groups."
+  }
+]}

@@ -1,0 +1,110 @@
+{"ideas": [
+{"a": "business conditions", "b": "research methodology",
+ "hypothesis": "Adding perception-based measures (survey business expectations) to hard indicators such as building permits and the employment-to-construction-permits ratio improves six-month-ahead forecasts of state business conditions, and the gain is concentrated around cyclical turning points.",
+ "sources": [
+  {"paper_id": "W2917824600", "role": "measure: state leading indicator whose components include business expectations, initial unemployment claims and the dollar"},
+  {"paper_id": "W1603486511", "role": "measure and method: structural demand model in which lagged interest rates and the ratio of non-farm employment to construction permits explain most variation"},
+  {"paper_id": "W2385245412", "role": "method: perception-based (object perception) approach to improve demand forecasting over traditional methods"},
+  {"paper_id": "W2589119442", "role": "measure: long-running regional business review series on building permits and retail trade"},
+  {"paper_id": "W7210097746", "role": "setting: periodic state business-conditions reporting for Nebraska"}
+ ],
+ "test": "Monthly Nebraska data 2000-2019: non-farm employment, building permits, initial UI claims, a dollar index and the survey business-expectations series. Produce rolling out-of-sample forecasts of employment growth six months ahead from models with and without the expectations series (and with and without the employment-to-permits ratio); compare RMSE with Diebold-Mariano tests and turning-point hit rates around the 2001, 2008-09 and 2015-16 slowdowns.",
+ "disconfirming": "The expectations series adds no significant forecast gain, or its gain appears only during steady expansions and not near turning points."},
+{"a": "business cycle dynamics", "b": "texas economy",
+ "hypothesis": "The Texas economy responds more strongly and more persistently than the U.S. aggregate to financial-condition shocks (investment risk premia), and the response is nonlinear, larger when oil prices are low, because energy-sector investment is credit-dependent.",
+ "sources": [
+  {"paper_id": "W2726897234", "role": "finding: investment risk premia drove the post-2008 slump and financial conditions were amplified through innovation dynamics"},
+  {"paper_id": "W2181955402", "role": "mechanism: credit frictions as a source of business-cycle propagation in an estimated DSGE model"},
+  {"paper_id": "W1558974728", "role": "method: logistic smooth transition VAR to detect nonlinear real responses to shocks"},
+  {"paper_id": "W2134689202", "role": "mechanism: rational inattention as an alternative source of slow adjustment to be distinguished from credit channels"},
+  {"paper_id": "W2614115250", "role": "setting: Texas business review linking financial conditions, commodities and state outlook"}
+ ],
+ "test": "Monthly 1985-2019 data: a Texas coincident index, U.S. industrial production or coincident index, a corporate credit spread or excess bond premium, and the real oil price. Estimate a smooth transition VAR using the oil price as the transition variable and compare impulse responses of Texas vs U.S. activity to a one-standard-deviation spread shock across regimes.",
+ "disconfirming": "The Texas response to spread shocks is no larger or less persistent than the U.S. response, or linearity cannot be rejected against the oil-price regime model."},
+{"a": "real business cycle theory", "b": "texas economy",
+ "hypothesis": "Oil supply disruptions caused by foreign-policy and geopolitical events act as positive terms-of-trade shocks for Texas, raising output and hours, while acting as negative supply shocks for the U.S. aggregate; a two-sector RBC model with an oil-producing sector reproduces Texas comovement where a one-sector model fails.",
+ "sources": [
+  {"paper_id": "W1542805340", "role": "mechanism: oil price supply shocks explain stagflation, and models that ignore oil misread the cycle"},
+  {"paper_id": "W2031256479", "role": "setting: oil-centred economies whose cycles are shaped by oil revenue"},
+  {"paper_id": "W2587097477", "role": "setting: Texas business situation reporting alongside foreign-policy-driven financial developments and manufacturing"},
+  {"paper_id": "W2166407700", "role": "mechanism: expectational (sunspot) shocks as an alternative non-fundamental driver to be ruled out"},
+  {"paper_id": "W2726897234", "role": "method: Bayesian estimation of a medium-scale DSGE model for comparing model fit"}
+ ],
+ "test": "Quarterly data 1975-2019 for Texas and the U.S. (output or coincident index, employment or hours) and an oil supply shock series built from geopolitically driven production disruptions. Estimate local projections of Texas and U.S. output and hours on the shock; calibrate a two-sector RBC model with Texas's oil-sector share and compare simulated responses to the empirical ones against a one-sector benchmark.",
+ "disconfirming": "Texas output and hours fall, or do not respond, after supply-driven oil price increases, or the two-sector model fits Texas no better than the one-sector model."},
+{"a": "business conditions", "b": "new orleans",
+ "hypothesis": "After a large disaster, building permits lose their leading-indicator content for local business conditions because they reflect damage reconstruction rather than expectations; in New Orleans after Katrina, the predictive power of permits for employment and retail sales falls relative to the pre-2005 period and to comparable metros.",
+ "sources": [
+  {"paper_id": "W2079326036", "role": "finding and setting: post-Katrina permit frequency driven by damage and distance to streetcar stops"},
+  {"paper_id": "W2589119442", "role": "measure: permits and retail sales as standard business-condition indicators"},
+  {"paper_id": "W2917789735", "role": "method: leading-indicator construction that uses components to predict growth six months ahead"},
+  {"paper_id": "W7210097746", "role": "setting: routine monthly reporting of regional business conditions"}
+ ],
+ "test": "Monthly residential and commercial permits, employment and retail sales for the New Orleans MSA and 5-10 comparison Southern MSAs, 1995-2015. Run rolling predictive regressions and Granger tests of employment growth on lagged permits with a post-Katrina interaction; as a variant, use damage-adjusted permits that subtract repair permits.",
+ "disconfirming": "The predictive content of permits for New Orleans is unchanged after 2005 relative to control metros."},
+{"a": "angel investment", "b": "business cycle synchronization",
+ "hypothesis": "State pairs with denser cross-state angel and seed investment links show more synchronized high-tech employment cycles, beyond what geographic proximity and input-output linkages explain, because investors transmit their local funding conditions to the start-ups they back elsewhere.",
+ "sources": [
+  {"paper_id": "W2185681073", "role": "method: testing cross-state spillovers with alternative neighbor definitions (geographic proximity, input-output links)"},
+  {"paper_id": "W1972230637", "role": "mechanism: geographic proximity still matters for high-tech collaboration despite communication technology"},
+  {"paper_id": "W2745249275", "role": "mechanism: business angels' pre-investment criteria rely on personal assessment, favoring nearby or networked deals"},
+  {"paper_id": "W2356228075", "role": "mechanism: angel and private finance dominate early life-cycle stages of high-tech firms"},
+  {"paper_id": "W2944829420", "role": "setting: spatial features of doing business for small and medium firms"}
+ ],
+ "test": "Angel and seed deal data with investor and company locations, 2005-2019, aggregated into a state-pair link intensity; quarterly high-tech employment by state from administrative employment data. Regress pairwise correlations of detrended high-tech employment on link intensity, distance and input-output similarity with state fixed effects; instrument link intensity with pre-period airline connectivity or university alumni ties.",
+ "disconfirming": "Angel-link intensity has no association with synchronization once distance and input-output linkages are controlled."},
+{"a": "building construction", "b": "business cycle dynamics",
+ "hypothesis": "Residential construction responds to monetary policy shocks faster, more strongly and more asymmetrically (larger in contractions) than private nonresidential and public infrastructure construction, so the construction mix leads the cycle; the slow, smooth nonresidential response is consistent with rational inattention rather than nominal rigidity.",
+ "sources": [
+  {"paper_id": "W1558974728", "role": "method and finding: nonlinear real effects of monetary shocks estimated with smooth transition VARs"},
+  {"paper_id": "W2134689202", "role": "mechanism: rational inattention generates slow adjustment matching empirical impulse responses"},
+  {"paper_id": "W2587097477", "role": "finding: residential construction dropping while nonresidential rose in the same period, i.e. divergent sub-cycles"},
+  {"paper_id": "W2322751269", "role": "mechanism: real estate and construction as a driver of national growth"},
+  {"paper_id": "W331580929", "role": "setting: transport infrastructure policy as a driver of public construction"}
+ ],
+ "test": "Monthly U.S. construction spending by type (residential, private nonresidential, public) 1965-2019 and a narrative monetary shock series. Estimate state-dependent local projections or an LSTVAR with a recession indicator, and compare response timing, peak magnitude and expansion-recession asymmetry across construction types.",
+ "disconfirming": "Nonresidential and public construction respond as fast and as asymmetrically as residential, or residential shows no asymmetry."},
+{"a": "nebraska economy", "b": "research agenda",
+ "hypothesis": "Following the institutionalist many-indicator approach to business cycles, a principal-component and cluster-based set of sub-state indices reveals distinct cycle regimes within Nebraska (urban services counties vs agricultural counties), and these cluster indices forecast county employment better than the single statewide leading indicator.",
+ "sources": [
+  {"paper_id": "W2100148837", "role": "mechanism and method: American institutionalism's empirical, many-indicator approach to economic fluctuations"},
+  {"paper_id": "W2592408472", "role": "mechanism: institution-dependent view of capital and labor markets implying heterogeneous local cycles"},
+  {"paper_id": "W1564687282", "role": "method: taxonomy and principal component analysis to cluster regions on many indicators"},
+  {"paper_id": "W2917789735", "role": "measure: statewide leading indicator and its components as the benchmark"},
+  {"paper_id": "W7210097746", "role": "setting: Nebraska regional business reporting"}
+ ],
+ "test": "Quarterly data for Nebraska's counties 2001-2019 (employment, UI claims, permits, farm income, taxable retail sales). Apply PCA and k-means clustering, build cluster-specific indices, and compare two-quarter-ahead county employment forecast errors using cluster indices vs the statewide index.",
+ "disconfirming": "Clusters are unstable over time, or cluster indices do not reduce forecast errors relative to the statewide indicator."},
+{"a": "business outlook", "b": "research design",
+ "hypothesis": "In transport-dependent trade corridors, managers' reported severity of specific infrastructure bottlenecks predicts later shifts in route volumes better than their general business-outlook score, so outlook survey designs should include itemized bottleneck questions.",
+ "sources": [
+  {"paper_id": "W2161270398", "role": "method and setting: interviews with Finnish-Russian transport managers on expectations and bottlenecks, combined with statistics"},
+  {"paper_id": "W617681288", "role": "method: identifying quality and capacity bottlenecks in a regional transport system"},
+  {"paper_id": "W2901655937", "role": "setting: transnational corridor cooperation with many stakeholders"},
+  {"paper_id": "W1981425643", "role": "method: design principles for evaluation studies, such as pre-specified outcomes and comparators"},
+  {"paper_id": "W7211108185", "role": "measure: regular business outlook reporting"}
+ ],
+ "test": "A semiannual survey of 50-100 freight forwarders and carriers on one corridor, with a general outlook item and itemized bottleneck severity (border waiting, port capacity, rail interoperability). Link responses to border-crossing and port throughput statistics 6-18 months later and compare the predictive power of the two measures, with outcomes pre-registered.",
+ "disconfirming": "Bottleneck items add no predictive power beyond the general outlook score."},
+{"a": "nebraska economy", "b": "new orleans",
+ "hypothesis": "The lead of building permits over metropolitan employment is shorter where exogenous disaster shocks are frequent: permits lead employment by several months in Nebraska metros but much less in New Orleans, and across metros the lead shrinks with the number of declared disasters, with commercial permits keeping more lead than residential ones.",
+ "sources": [
+  {"paper_id": "W2917789735", "role": "measure: leading indicator designed to predict growth six months ahead"},
+  {"paper_id": "W2079326036", "role": "finding: residential and commercial permits respond differently after a disaster"},
+  {"paper_id": "W7210097746", "role": "setting: Nebraska business data"},
+  {"paper_id": "W2589119442", "role": "measure: permits split into residential and nonresidential categories"}
+ ],
+ "test": "Monthly permits by type and non-farm employment for about 50 MSAs, 1990-2019, plus counts of federal disaster declarations. Estimate MSA-specific lead lengths with cross-correlations or predictive regressions and regress them on disaster frequency, separately for residential and commercial permits.",
+ "disconfirming": "Lead length is unrelated to disaster frequency, or Nebraska metros do not show longer leads than New Orleans."},
+{"a": "business outlook", "b": "research ethics",
+ "hypothesis": "Business-outlook reports issued by organizations with commercial or sponsor interests show larger optimism bias near cyclical peaks than independent academic or public indicators, and disclosure of funding sources is associated with smaller bias.",
+ "sources": [
+  {"paper_id": "W2994360366", "role": "finding: a 2006 global outlook judged growth broad-based and sustainable shortly before the downturn"},
+  {"paper_id": "W2917789735", "role": "measure: university-produced leading indicator as an independent benchmark"},
+  {"paper_id": "W2611959675", "role": "measure and setting: representative firm survey of business expectations about trade with Sub-Saharan Africa"},
+  {"paper_id": "W3096721468", "role": "setting: resource-sector stakeholders with interests in revenue outlooks"},
+  {"paper_id": "W2753967184", "role": "mechanism: concepts used to mobilize support for policy, a source of promotion-driven optimism"}
+ ],
+ "test": "Collect 2000-2019 published growth or employment forecasts from 30-50 outlook publishers, code their funding source and whether it is disclosed, compute forecast errors against realized values, and regress errors on sponsor type x pre-recession window.",
+ "disconfirming": "Optimism bias does not differ between sponsored and independent publishers, or disclosure is unrelated to bias."}
+]}

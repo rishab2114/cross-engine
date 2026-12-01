@@ -1,0 +1,130 @@
+{"ideas": [
+{
+"a": "green line",
+"b": "massachusetts bay transportation authority",
+"hypothesis": "On the MBTA Green Line, the reduction in trunk headway irregularity achieved by headway-based terminal dispatching grows with the number of merging branches, so the Green Line Extension's added branch terminals will raise trunk headway variability unless headway-based dispatching is applied at the new terminals too.",
+"sources": [
+{"paper_id": "W2792112531", "role": "method and finding: real-time headway-based dispatching at a terminal on the four-branch Green Line improved headway regularity"},
+{"paper_id": "W585123178", "role": "setting: MBTA Green Line extension to northwest communities adds branches and terminals"},
+{"paper_id": "W594879991", "role": "setting: MBTA's broader network expansion plans that increase the operational complexity of the system"},
+{"paper_id": "W769312572", "role": "setting: San Diego's multi-line (Blue/Orange/Green) light rail system offers a comparison case of interlined branches sharing a downtown trunk"}
+],
+"test": "Use MBTA automatic vehicle location (AVL) or train-tracking data for the Green Line central subway for matched weekday periods before and after the extension opened. Classify departures from each branch terminal by dispatching rule (schedule-based or headway-based). Regress the coefficient of variation of headways at central trunk stations on the number of active branches and the dispatching rule, including their interaction, and control for demand and disruptions.",
+"disconfirming": "Trunk headway variability does not rise after the extension when schedule-based dispatching is kept at the new terminals, or the benefit of headway-based dispatching is no larger with more branches than with fewer."
+},
+{
+"a": "low-floor vehicles",
+"b": "new starts program",
+"hypothesis": "New Starts light rail projects that opened with 100% low-floor vehicles and level boarding show smaller gaps between forecast and actual end-to-end running times in their FTA Before-and-After studies than projects with high-floor vehicles or lift-based boarding, because level boarding reduces dwell-time variability.",
+"sources": [
+{"paper_id": "W2529205308", "role": "method and measure: FTA Before-and-After studies compare predicted and actual operating outcomes for New Starts projects (Portland region)"},
+{"paper_id": "W596571685", "role": "setting: Charlotte New Starts LRT built with low-floor vehicles, with a stated running time and budget"},
+{"paper_id": "W769312572", "role": "finding: San Diego had to refurbish its older high-floor trolley system, which suggests that the original vehicle and platform choices carry later costs"},
+{"paper_id": "W2039369792", "role": "mechanism: federal funding criteria shape which vehicle and service designs sponsors put forward"}
+],
+"test": "Assemble all available FTA Before-and-After study reports for light rail New Starts (about 15–25 projects). For each, code the vehicle floor height and boarding type, the forecast and actual end-to-end running times, and the forecast and actual operating costs. Compare running-time forecast errors between low-floor and high-floor projects, controlling for share of street running and number of stations.",
+"disconfirming": "Running-time forecast errors are no smaller, or are larger, for low-floor projects once alignment type is controlled for."
+},
+{
+"a": "new starts program",
+"b": "streetcars",
+"hypothesis": "Modern US streetcars funded outside the New Starts/Small Starts pipeline (through TIGER grants, special assessment districts or local creative financing) show larger shortfalls of actual ridership relative to opening forecasts than streetcars and LRT segments that passed New Starts cost-effectiveness review.",
+"sources": [
+{"paper_id": "W2910291064", "role": "finding: streetcars in Atlanta, Cincinnati, Kansas City and Tucson used creative funding strategies to bypass critics and regional votes"},
+{"paper_id": "W2039369792", "role": "mechanism: federal funding rules for lower-cost modes affect what screening projects undergo"},
+{"paper_id": "W172710311", "role": "mechanism: New Starts evaluation criteria (including land use and TOD) shape project design and justification"},
+{"paper_id": "W1536616533", "role": "setting: heritage streetcar built through a small infrastructure grant and public consultation, an example of non-New Starts funding"}
+],
+"test": "Compile 15–20 modern streetcar and small LRT projects opened 2000–2019 with their funding source (New Starts/Small Starts or other), forecast opening-year ridership from planning documents, and actual ridership from NTD. Compare actual-to-forecast ratios between the two funding groups, adjusting for system length and service frequency.",
+"disconfirming": "Actual-to-forecast ridership ratios are similar or better for streetcars funded outside the New Starts route."
+},
+{
+"a": "light rail vehicles",
+"b": "rail transit",
+"hypothesis": "Among US rail transit systems, the share of a light rail system's route length on exclusive right-of-way (rather than street running shared with road users) positively predicts its benefit-cost ratio, because it raises commercial speed and ridership per route-km.",
+"sources": [
+{"paper_id": "W1979782222", "role": "method and finding: cost-benefit analysis of 34 US rail systems, including 20 light rail, finds negative results even with non-user benefits"},
+{"paper_id": "W1486656280", "role": "mechanism: light rail vehicles share road surfaces and run on line-of-sight, which limits speeds"},
+{"paper_id": "W2754424761", "role": "mechanism: rail's advantage comes largely from corridors segregated from road traffic"},
+{"paper_id": "W2242217580", "role": "measure: vehicle design choices (low-floor sections, capacity) that interact with platform and alignment constraints"}
+],
+"test": "For the 20 US light rail systems, code the exclusive right-of-way share from system maps or design documents and average commercial speed from NTD. Recompute benefit-cost ratios with the published cost-benefit framework and regress them on the exclusive right-of-way share, controlling for metro population and system age.",
+"disconfirming": "No positive association, or a negative one, between exclusive right-of-way share and benefit-cost ratio or ridership per route-km."
+},
+{
+"a": "federal transit grants",
+"b": "light rail transit",
+"hypothesis": "Light rail systems whose capital programs relied more heavily on federal grants built longer outlying extensions with lower ridership per route-km, and so have higher operating cost per passenger than systems funded mainly from local dedicated sources.",
+"sources": [
+{"paper_id": "W1564660358", "role": "measure: national aggregate data on federal grants, finances and operating statistics by mode"},
+{"paper_id": "W2023213607", "role": "mechanism: historical dependence on federal capital funding and its changing future"},
+{"paper_id": "W2248784665", "role": "mechanism: outlying LRT extensions are disproportionately expensive to serve and lengthen trip times"},
+{"paper_id": "W1829680846", "role": "setting: Nottingham's local funding methods for tram expansion as a contrasting, locally funded case"}
+],
+"test": "Build a panel of US light rail systems from NTD and APTA Fact Book data (2000–2019) with the federal share of capital funding, route-km added beyond 15 km from the CBD, ridership per route-km, and operating cost per passenger trip. Estimate fixed-effects regressions of ridership per route-km and cost per trip on the lagged federal capital share.",
+"disconfirming": "A higher federal capital share is unrelated to, or associated with higher, ridership per route-km and lower operating cost per trip."
+},
+{
+"a": "federal transit administration",
+"b": "streetcars",
+"hypothesis": "Development within 400 m of new US streetcar lines depends mainly on complementary development that was publicly committed before opening (rezonings, anchor projects). Streetcars without such commitments yield no significant development increase over matched control corridors, and stay transit-adjacent rather than transit-oriented.",
+"sources": [
+{"paper_id": "W2245575551", "role": "mechanism: FTA's land-use criterion, and the distinction between transit-adjacent and transit-oriented development"},
+{"paper_id": "W575236097", "role": "method: FTA Before-and-After study framework to compare predicted and actual outcomes"},
+{"paper_id": "W2053269315", "role": "finding: the case for a tramway is stronger when complementary urban developments are in hand (Montpellier)"},
+{"paper_id": "W1536616533", "role": "setting: streetcar corridor integrated with trails and land use in downtown Edmonton"}
+],
+"test": "For 8–10 modern US streetcar corridors, collect building permit values within 400 m for five years before and after opening, and code whether rezonings or anchor projects were committed before opening. Use difference-in-differences against matched non-streetcar corridors in the same cities, interacted with the pre-commitment indicator.",
+"disconfirming": "Corridors without prior development commitments still show a significant permit increase relative to controls that is comparable to corridors with commitments."
+},
+{
+"a": "budget shortfall",
+"b": "massachusetts bay transportation authority",
+"hypothesis": "Recurring budget shortfalls at the MBTA and at Pittsburgh's Port Authority are driven mainly by growth in fixed non-service costs (debt service, health care and pensions) rather than by falling fare or dedicated revenues. As a result, the fare increases and service cuts used to close gaps recover less than projected, because they also reduce ridership.",
+"sources": [
+{"paper_id": "W596025665", "role": "setting and finding: MBTA service cutbacks and fare hikes to close its funding gap"},
+{"paper_id": "W644458804", "role": "mechanism: rising health care and operating costs against flat state contributions drive Port Authority deficits"},
+{"paper_id": "W618184386", "role": "measure: catalog of budget-balancing measures (fare increases, job cuts, service reductions) used by transit agencies"}
+],
+"test": "Decompose annual operating budgets for the MBTA and Port Authority of Allegheny County (2000–2015, from NTD and agency budget books) into service-related costs, benefits and pensions, and debt service, and into fare and dedicated revenues. Attribute each year's gap to these components, then compare projected and realized fare revenue after the 2012 MBTA fare increase using monthly ridership by mode.",
+"disconfirming": "Shortfalls are explained mainly by revenue declines rather than by fixed-cost growth, or realized fare revenue after the increase meets or exceeds projections."
+},
+{
+"a": "light rail vehicles",
+"b": "washington metropolitan area transit authority",
+"hypothesis": "Rail fleet capacity upgrades (such as WMATA's 7000-series railcars, or adding low-floor center sections to LRVs) raise station-level ridership only on lines where peak load factors exceeded a crowding threshold before the upgrade. On other lines, ridership growth follows station-area development instead.",
+"sources": [
+{"paper_id": "W753237501", "role": "setting: WMATA's $1 billion 7000-series fleet and system upgrade program"},
+{"paper_id": "W187801135", "role": "finding: Metrorail ridership growth is concentrated at downtown and revitalizing stations"},
+{"paper_id": "W2242217580", "role": "mechanism: adding vehicle sections increases capacity without replacing the fleet, subject to platform length"},
+{"paper_id": "W564748727", "role": "setting: new street-median light rail serving activity centers, illustrating demand tied to land use"}
+],
+"test": "Use WMATA station-entry data (2010–2019), the timing of 7000-series deployment by line, pre-deployment peak load factors by line segment, and station-area development (new floor space within 800 m). Estimate an event-study of station ridership around fleet deployment, interacted with pre-deployment crowding, controlling for development.",
+"disconfirming": "Fleet deployment raises ridership equally on crowded and uncrowded lines, or station-area development does not predict ridership growth once fleet changes are controlled for."
+},
+{
+"a": "light rail transit",
+"b": "marta",
+"hypothesis": "Rail agencies that depend mainly on a dedicated local sales tax (MARTA, LA Metro, DART) close recession-driven budget gaps more through frequency cuts than through fare increases, and their rail ridership falls more after headway increases than after fare increases of equal revenue value.",
+"sources": [
+{"paper_id": "W577432217", "role": "setting: MARTA's dependence on a sales tax that leverages bonds and federal grants, plus revenue-raising partnerships"},
+{"paper_id": "W618184386", "role": "finding: LA MTA restructured fares and cut staff; DART increased off-peak headways to balance budgets"},
+{"paper_id": "W2028700805", "role": "method: corridor-level ridership and cost-effectiveness comparison used in LA mode decisions"},
+{"paper_id": "W1829680846", "role": "setting: alternative local funding model for light rail (Nottingham) as a contrast"}
+],
+"test": "Build an NTD panel (2000–2014) of sales-tax-dependent and diversified-funding rail agencies, with monthly or annual rail ridership, revenue-hours, average fare and dedicated tax receipts. Identify budget-driven changes in service and fares, and estimate ridership elasticities to service and fare changes separately by funding type.",
+"disconfirming": "Sales-tax-dependent agencies do not cut service more than they raise fares, or rail ridership elasticities to service cuts are no larger than to fare increases."
+},
+{
+"a": "rail transit planning",
+"b": "transit system design",
+"hypothesis": "Rail networks whose early planning reserved land along future corridors and whose design criteria pre-provisioned extension interfaces (turnouts, shared depots and control centers) build later extensions at a lower capital cost per km than networks planned line by line.",
+"sources": [
+{"paper_id": "W2384585046", "role": "mechanism and setting: Shenzhen Metro's pre-planning, land control and network resource sharing across construction phases"},
+{"paper_id": "W3019347117", "role": "measure: LRT design criteria manual specifying standards for new corridors and extensions of existing ones"},
+{"paper_id": "W2248784665", "role": "mechanism: stovepipe design across engineering disciplines limits flexibility for later operational improvements"}
+],
+"test": "For 10–15 rail and LRT systems with at least two construction phases, code whether design criteria and early plans included land reservation and extension pre-provisions, from planning documents and design manuals. Compare inflation-adjusted capital cost per km of later phases between the two groups, controlling for share of tunnel or elevated alignment.",
+"disconfirming": "Later-phase cost per km is no lower, or is higher, for networks with pre-provisioned design and land reservation."
+}
+]}

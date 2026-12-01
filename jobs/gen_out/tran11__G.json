@@ -1,0 +1,122 @@
+{"ideas": [
+{
+"a": "urban built environment",
+"b": "walkability",
+"hypothesis": "Audited street-segment urban design qualities (imageability, enclosure, transparency, human scale) around the home predict weekday late-afternoon and early-evening moderate physical activity beyond what a GIS walkability index (density, connectivity, land-use mix) predicts, because discretionary after-work walking depends on streetscape quality more than on destination access.",
+"sources": [
+{"paper_id": "W2121626621", "role": "measure"},
+{"paper_id": "W2142977635", "role": "method"},
+{"paper_id": "W2044536853", "role": "finding"},
+{"paper_id": "W1584131595", "role": "method"}
+],
+"test": "About 300 adults with 7-day accelerometry. Compute a GIS walkability index in 1000 m network buffers and audit the street segments in each buffer with a CUBEST-style tool plus the urban design quality protocol (from street imagery or field audit). Fit hour-specific multilevel models of MPA minutes and compare model fit with and without the design-quality scores for the 16:00-20:00 weekday window versus other hours.",
+"disconfirming": "Design-quality scores add no explained variance in afternoon/evening MPA beyond the GIS index, or they add the same amount in all hours (no time-of-day specificity)."
+},
+{
+"a": "built environment",
+"b": "hypertension",
+"hypothesis": "Among older adults with diagnosed hypertension, those living in metropolitan areas with more connected street networks use fewer antihypertensive drug classes and spend less on them, and the association is partly mediated by self-reported physical activity and BMI.",
+"sources": [
+{"paper_id": "W2033713336", "role": "finding"},
+{"paper_id": "W2001156404", "role": "measure"},
+{"paper_id": "W1010062377", "role": "method"},
+{"paper_id": "W1535514616", "role": "mechanism"}
+],
+"test": "Cross-sectional multilevel analysis of Medicare Current Beneficiary Survey (or MEPS) respondents with hypertension, linked to metropolitan-level street connectivity and land-use mix (Ewing sprawl indices or connectivity derived from satellite or ISS imagery). Outcomes are the number of antihypertensive classes and annual antihypertensive spending. Adjust for age, sex, income, coverage and comorbidities, then test mediation through physical activity and BMI.",
+"disconfirming": "Street connectivity is unrelated to antihypertensive use or spending once individual covariates are controlled, or the association does not attenuate when physical activity and BMI are added."
+},
+{
+"a": "inter-rater reliability",
+"b": "walking",
+"hypothesis": "Audit items with high inter-rater reliability show stronger associations with observed walking on a route than low-reliability items. Correcting for item reliability will increase the estimated environment-walking associations, so part of the weak or mixed findings in this literature reflects measurement error in audits.",
+"sources": [
+{"paper_id": "W2055264611", "role": "measure"},
+{"paper_id": "W2121626621", "role": "method"},
+{"paper_id": "W1178991212", "role": "mechanism"}
+],
+"test": "Two independent raters audit about 60 walking routes with WRATS. On each route, conduct standardized pedestrian counts (including counts of older walkers) at fixed times. Compute kappa or ICC per item, group items by reliability tier, compare item-walking correlations across tiers, and re-estimate scale-walking associations with disattenuation (or latent-variable models).",
+"disconfirming": "Associations with pedestrian counts are as strong for low-reliability items as for high-reliability items, or disattenuated estimates do not differ meaningfully from raw estimates."
+},
+{
+"a": "obesity",
+"b": "walkability index",
+"hypothesis": "The inverse association between a GIS walkability index and BMI is mediated by daily step counts and weakens or reverses where walkable neighborhoods have a high density of fast-food outlets and convenience stores.",
+"sources": [
+{"paper_id": "W2016096058", "role": "finding"},
+{"paper_id": "W1969657591", "role": "measure"},
+{"paper_id": "W1535514616", "role": "method"}
+],
+"test": "Cross-sectional sample of about 400 adults with a 7-day pedometer, measured height and weight, a GIS walkability index (residential density, intersection density, land-use mix) and a field- or database-coded count of food outlets by type within 800 m. Estimate a mediation model (walkability to steps to BMI) with a walkability x fast-food density interaction.",
+"disconfirming": "Step counts do not mediate the walkability-BMI association, or the association is equally negative regardless of fast-food outlet density."
+},
+{
+"a": "mixed land use",
+"b": "perceived walkability",
+"hypothesis": "Land-use mix measured along the likely walking route to everyday destinations correlates more strongly with perceived walkability, and predicts active travel better, than land-use mix measured in a circular buffer around the home. The gap between objective and perceived walkability narrows when route-based measures are used.",
+"sources": [
+{"paper_id": "W2024392836", "role": "method"},
+{"paper_id": "W2965974727", "role": "finding"},
+{"paper_id": "W1499008888", "role": "method"}
+],
+"test": "Survey about 300 older adults (or schoolchildren) with NEWS-A and a travel diary. Compute land-use mix (entropy) both in an 800 m buffer and along shortest-path routes to the nearest grocery, clinic and transit stop using GIS. Compare correlations with perceived walkability scales and model fit for active trips (logistic or count models).",
+"disconfirming": "Route-based land-use mix correlates no better with perceived walkability, and predicts active travel no better, than buffer-based mix."
+},
+{
+"a": "built environment and health",
+"b": "mixed land use",
+"hypothesis": "Land-use mix around the workplace contributes to adults' total daily physical activity independently of home-neighborhood mix, and a combined home-plus-work exposure measure explains more variance in physical activity than home-only measures.",
+"sources": [
+{"paper_id": "W1237613693", "role": "measure"},
+{"paper_id": "W1010062377", "role": "method"},
+{"paper_id": "W106471835", "role": "mechanism"}
+],
+"test": "Employed adults (n about 250) wear an accelerometer plus GPS for 7 days. Geocode home and work, and compute land-use entropy, intersection density and objective walkability within 1 km of each, along with perceived home and workplace walkability. Regress weekday MVPA on home and work measures jointly and compare R-squared for home-only versus home-plus-work models.",
+"disconfirming": "Workplace land-use mix has no association with weekday MVPA after home mix is controlled, or adding work exposure does not improve model fit."
+},
+{
+"a": "built environment interventions",
+"b": "street connectivity",
+"hypothesis": "Built environment interventions that raise pedestrian street connectivity, such as new cut-throughs linking cul-de-sacs, increase residents' GPS-measured walking and cycling trips under 1.6 km, with little effect on longer trips.",
+"sources": [
+{"paper_id": "W1983199577", "role": "finding"},
+{"paper_id": "W1178991212", "role": "method"}
+],
+"test": "Natural-experiment pre/post study: recruit residents of cul-de-sac neighborhoods where pedestrian connectors are scheduled to open and of matched neighborhoods without connectors. Collect 7 days of GPS plus accelerometer data before and 6 to 12 months after opening, compute pedestrian-network intersection density, and estimate a difference-in-differences model on short active trips.",
+"disconfirming": "Short active trips do not increase more in connector neighborhoods than in control neighborhoods, or increases are equal across trip lengths."
+},
+{
+"a": "built environment",
+"b": "environmental barriers",
+"hypothesis": "Among older adults, the positive association between park area within 400 to 800 m of home and weekly walking holds only where perceived environmental barriers (curbs, uneven pavement, lack of benches) are few, and the moderating effect of barriers is stronger for people with functional limitations.",
+"sources": [
+{"paper_id": "W2097205186", "role": "method"},
+{"paper_id": "W2555004487", "role": "finding"},
+{"paper_id": "W2157984137", "role": "mechanism"},
+{"paper_id": "W1010062377", "role": "setting"}
+],
+"test": "Cross-sectional survey of about 500 adults aged 65+ covering walking frequency, functional limitations and a validated environmental-barrier checklist, linked to GIS park area in 400, 800 and 1200 m Euclidean buffers. Fit logistic models of at-least-weekly walking with park area x barrier score and three-way interactions with functional limitation.",
+"disconfirming": "Park area relates to walking equally across barrier levels, or barriers moderate the association no more strongly for people with functional limitations."
+},
+{
+"a": "internal consistency",
+"b": "urban built environment",
+"hypothesis": "A short form of the 41-item CUBEST urban built environment audit, with items chosen by factor loadings, will reproduce the full-tool domain scores (r of at least 0.85) with acceptable internal consistency for reflective domains such as pedestrian facilities and aesthetics, but not for formative domains such as land-use mix, where internal consistency is an inappropriate criterion.",
+"sources": [
+{"paper_id": "W101528533", "role": "method"},
+{"paper_id": "W2142977635", "role": "measure"}
+],
+"test": "Reanalyze CUBEST audit data for about 200 street segments. Randomly split the segments, derive a short form on one half (by loadings and item-total correlations), validate on the other half (correlation with full domain scores, Cronbach's alpha, inter-rater ICC), and record audit time saved.",
+"disconfirming": "Short-form domain scores correlate below 0.85 with the full tool, or alpha is equally high for formative and reflective domains."
+},
+{
+"a": "built environment interventions",
+"b": "obesity",
+"hypothesis": "College students who move between on-campus and off-campus housing change their active-transport physical activity in the direction of the land-use mix of the new environment, and these changes predict BMI change over one academic year.",
+"sources": [
+{"paper_id": "W1983199577", "role": "setting"},
+{"paper_id": "W1535514616", "role": "method"}
+],
+"test": "Longitudinal cohort of about 400 undergraduates measured in spring and the following spring with NEWS-A, IPAQ (or accelerometer), and measured height and weight. Compare movers (on-campus to off-campus and the reverse) with stayers using change-score regression, controlling for diet and baseline BMI.",
+"disconfirming": "Moving off campus is not associated with a decline in active-transport PA, or PA changes are unrelated to BMI change."
+}
+]}

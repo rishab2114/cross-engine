@@ -3416,5 +3416,285 @@
   "seconds": 0.0,
   "qid": "tran01",
   "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4489,
+  "seconds": 0.0,
+  "qid": "econ04",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3802,
+  "seconds": 0.0,
+  "qid": "econ08",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4742,
+  "seconds": 0.0,
+  "qid": "econ08",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4999,
+  "seconds": 0.0,
+  "qid": "econ16",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4230,
+  "seconds": 0.0,
+  "qid": "econ17",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3250,
+  "seconds": 0.0,
+  "qid": "econ17",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6227,
+  "seconds": 0.0,
+  "qid": "econ17",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2889,
+  "seconds": 0.0,
+  "qid": "econ18",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2969,
+  "seconds": 0.0,
+  "qid": "econ19",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3145,
+  "seconds": 0.0,
+  "qid": "tran01",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2954,
+  "seconds": 0.0,
+  "qid": "tran01",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6371,
+  "seconds": 0.0,
+  "qid": "tran01",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4005,
+  "seconds": 0.0,
+  "qid": "tran02",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2672,
+  "seconds": 0.0,
+  "qid": "tran02",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2820,
+  "seconds": 0.0,
+  "qid": "tran02",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3753,
+  "seconds": 0.0,
+  "qid": "tran03",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2775,
+  "seconds": 0.0,
+  "qid": "tran03",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2687,
+  "seconds": 0.0,
+  "qid": "tran03",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3673,
+  "seconds": 0.0,
+  "qid": "tran04",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2561,
+  "seconds": 0.0,
+  "qid": "tran04",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2780,
+  "seconds": 0.0,
+  "qid": "tran04",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2859,
+  "seconds": 0.0,
+  "qid": "tran05",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2995,
+  "seconds": 0.0,
+  "qid": "tran06",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2759,
+  "seconds": 0.0,
+  "qid": "tran06",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2859,
+  "seconds": 0.0,
+  "qid": "tran07",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2902,
+  "seconds": 0.0,
+  "qid": "tran08",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2781,
+  "seconds": 0.0,
+  "qid": "tran10",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2681,
+  "seconds": 0.0,
+  "qid": "tran11",
+  "qset": "main"
  }
 ]

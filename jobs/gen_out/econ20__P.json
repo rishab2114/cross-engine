@@ -1,0 +1,110 @@
+{"ideas": [
+{"a": "green trade barriers", "b": "research methodology",
+ "hypothesis": "Estimates of how green trade barriers (such as tightened pesticide-residue limits) reduce Chinese agricultural exports are biased toward zero when they use direct bilateral export data that ignore Hong Kong re-exports and processing trade; re-export-adjusted mirror data give significantly larger trade-reducing effects.",
+ "sources": [
+  {"paper_id": "W2003692138", "role": "measure: re-export and processing-trade anomalies that distort bilateral trade data"},
+  {"paper_id": "W2353542412", "role": "mechanism: green barriers as protection, overcome by technology and internalized environmental costs"},
+  {"paper_id": "W2366543184", "role": "setting: provincial agricultural exports facing green barriers"},
+  {"paper_id": "W2253097793", "role": "method: Coase's realism, testing theories against well-measured facts"},
+  {"paper_id": "W1550556956", "role": "mechanism: changing empirical practices in the economics profession"}
+ ],
+ "test": "HS6 agricultural exports from China to Japan, the EU, Canada and the US, 2000-2012, around a major residue-standard tightening (for example Japan's 2006 positive list system). Difference-in-differences of affected vs unaffected products estimated twice: with China-reported direct exports, and with importer-reported imports from China including Hong Kong re-exports; compare the coefficients.",
+ "disconfirming": "The two data sources give statistically similar estimates."},
+{"a": "international trade theory", "b": "new zealand",
+ "hypothesis": "In a specific-factors model with land specific to agriculture, rising agricultural export prices driven by Asian emerging-economy demand raise New Zealand farmland rents more than proportionally while real wages change less (magnification), and the reverse pattern follows the loss of preferential British markets.",
+ "sources": [
+  {"paper_id": "W2025581102", "role": "mechanism: specific-factors model with land specific to agriculture and no factor price equalization"},
+  {"paper_id": "W2239123445", "role": "mechanism and finding: emerging-economy growth raises import demand for primary products from resource-rich economies"},
+  {"paper_id": "W2052088424", "role": "setting: New Zealand's loss of British preferences and its position in the Kennedy Round"},
+  {"paper_id": "W2980720536", "role": "method: comparing trade theories against countries' actual trajectories"}
+ ],
+ "test": "New Zealand annual series 1960-2019: farmland price or rent index, agricultural export price index, CPI and average wage. Estimate ADL or cointegration models and test whether the land-rent elasticity exceeds one and exceeds the wage elasticity, with a structural break test at 1973.",
+ "disconfirming": "Land rents rise less than proportionally with agricultural prices, or wages move as much as land rents."},
+{"a": "border effects", "b": "trade strategy",
+ "hypothesis": "Once multilateral resistance is controlled with fixed effects, the remaining Canada-US agricultural border effect is larger for commodities with more sanitary, phytosanitary and environmental measures, and it shrinks for commodities where exporters adopt certification strategies.",
+ "sources": [
+  {"paper_id": "W2162696690", "role": "method: consistent gravity estimation with country fixed effects for price indexes"},
+  {"paper_id": "W2038230903", "role": "finding: agricultural border effects persist after tariffs were removed"},
+  {"paper_id": "W2366543184", "role": "mechanism: green barriers as the main nontariff barrier for agricultural exports"},
+  {"paper_id": "W2390630487", "role": "mechanism: green barriers holding back commodity exports"},
+  {"paper_id": "W2368770849", "role": "mechanism: firms adapt their behavior to new trade barriers"}
+ ],
+ "test": "Province-state and interprovincial agricultural trade by commodity 1990-2015, SPS and TBT notification counts by HS4, and certification shares. Gravity with exporter and importer fixed effects, with a border dummy interacted with SPS intensity and with certification share.",
+ "disconfirming": "The border effect does not vary with SPS intensity or certification."},
+{"a": "global economic governance", "b": "green trade barriers",
+ "hypothesis": "After the 2008 crisis weakened the international order while WTO rules constrained traditional remedies, countries substituted environmental and technical measures for antidumping, so environment-related SPS and TBT notifications rose most in countries whose antidumping actions faced the most WTO challenges; the substitution is weaker where institutional quality is higher.",
+ "sources": [
+  {"paper_id": "W2219706388", "role": "mechanism: the crisis tested the IMF, WTO, G20 and other international institutions"},
+  {"paper_id": "W1023167651", "role": "measure: patterns of antidumping by country and product 1995-2006"},
+  {"paper_id": "W2353542412", "role": "mechanism: green barriers used as a protection weapon"},
+  {"paper_id": "W1900607747", "role": "method: GMM and IV estimation of the effect of institutions on trade"}
+ ],
+ "test": "Country-year panel 1995-2016 of antidumping initiations, WTO disputes over them, and environment-related TBT and SPS notifications; system GMM with a post-2008 x dispute exposure x institutional quality interaction.",
+ "disconfirming": "Environmental notifications do not rise with dispute exposure after 2008, or they move together with antidumping rather than substituting for it."},
+{"a": "research methodology", "b": "trade policy countermeasures",
+ "hypothesis": "Provincial countermeasures against technical trade barriers, such as export early-warning systems and certification subsidies, reduce export losses from new foreign TBT notifications, but quasi-experimental staggered-adoption estimates will be much smaller than the effects claimed in case studies.",
+ "sources": [
+  {"paper_id": "W2361312121", "role": "mechanism: recommended countermeasures to technical trade barriers"},
+  {"paper_id": "W2367039010", "role": "method: critique of case-study methods on trade, openness and growth"},
+  {"paper_id": "W2351439222", "role": "method: an extended Feder model as a structural alternative to case studies"},
+  {"paper_id": "W2003692138", "role": "measure: trade data measurement problems to correct for"},
+  {"paper_id": "W1550556956", "role": "mechanism: a shift toward stricter empirical standards"}
+ ],
+ "test": "Province x HS4 x destination exports from customs data 2002-2015, foreign TBT notifications, and adoption dates of provincial early-warning centers; event-study difference-in-differences of the export response to notifications before and after adoption.",
+ "disconfirming": "Adoption does not reduce the export loss from notifications."},
+{"a": "international trade theory", "b": "transportation research",
+ "hypothesis": "Rail infrastructure access charges are a measurable part of transaction efficiency: country pairs whose connecting rail routes have lower access charges trade more rail-intensive goods, controlling for distance, which gives the inframarginal division-of-labor theory a testable prediction.",
+ "sources": [
+  {"paper_id": "W1513733656", "role": "mechanism: transaction efficiency drives division of labor and trade in new classical theory"},
+  {"paper_id": "W1966466811", "role": "measure: divergent rail infrastructure pricing systems across EU countries"},
+  {"paper_id": "W592353596", "role": "measure: quality of European transport statistics"},
+  {"paper_id": "W2597105336", "role": "method: standardized transport data collection"},
+  {"paper_id": "W2359331111", "role": "mechanism: a dynamic international division of labor shaped by policy"}
+ ],
+ "test": "EU country-pair panel 2000-2018 of rail-intensive goods trade by mode, with average track access charges along connecting routes; PPML gravity with exporter-year and importer-year fixed effects using within-pair variation over time.",
+ "disconfirming": "Access charges have no effect on rail-intensive trade."},
+{"a": "global economic governance", "b": "trade policy countermeasures",
+ "hypothesis": "Unilateral countermeasures against surplus partners substitute for weak multilateral surveillance: the U.S. starts more trade-remedy cases against a partner with a large bilateral surplus in years when IMF surveillance does not flag that partner's exchange rate as undervalued.",
+ "sources": [
+  {"paper_id": "W1826194619", "role": "mechanism: the international monetary system and erosion of sovereignty"},
+  {"paper_id": "W1600035954", "role": "mechanism: the Keynes vs White debate on symmetric adjustment"},
+  {"paper_id": "W2360947199", "role": "setting: the China-US trade imbalance and how trade benefits are distributed"},
+  {"paper_id": "W2111390974", "role": "mechanism: competing interpretations of global economic governance"},
+  {"paper_id": "W2363871424", "role": "mechanism: the knowledge economy changing trade structure"}
+ ],
+ "test": "Partner-year panel 1995-2019 of U.S. antidumping, countervailing and safeguard initiations; bilateral balance; coded IMF exchange-rate assessments; negative binomial regression with the interaction of surplus size and IMF flag.",
+ "disconfirming": "Remedy initiations are unrelated to IMF flags, or are more frequent when the partner is flagged."},
+{"a": "trade strategy", "b": "transportation research",
+ "hypothesis": "If carbon border measures counted transport emissions, exporters to the EU would shift toward rail and sea; using past fuel-tax variation as a proxy for carbon cost, the rail share of imports rises with the road-rail carbon-cost gap, but less on corridors through countries with high rail access charges.",
+ "sources": [
+  {"paper_id": "W2368851279", "role": "mechanism: the legitimacy and export effects of carbon tariffs"},
+  {"paper_id": "W2553118286", "role": "setting: climate science and policy as a bipartisan investment"},
+  {"paper_id": "W2043276841", "role": "setting: EU transport policy and research programmes"},
+  {"paper_id": "W1966466811", "role": "measure: differences in rail infrastructure pricing"},
+  {"paper_id": "W2364716586", "role": "mechanism: trade strategy grounded in the division of labor"}
+ ],
+ "test": "EU imports by transport mode and product 2005-2019 by entry member state, with diesel tax variation and track access charges; regress the rail share on the cost gap interacted with access charges.",
+ "disconfirming": "The rail share does not respond to the cost gap, or the response does not depend on access charges."},
+{"a": "commodity structure", "b": "global welfare",
+ "hypothesis": "The environmental part of the welfare effect of trade liberalization depends on commodity structure: liberalizers whose exports shift toward knowledge-intensive goods lower the emissions embodied per dollar of trade, while those shifting toward pollution-intensive goods raise global emissions and offset part of the gains.",
+ "sources": [
+  {"paper_id": "W2354979227", "role": "mechanism: debate over environmental regulation and the environmental effects of trade liberalization"},
+  {"paper_id": "W2367987734", "role": "mechanism: the knowledge economy changes commodity structure and trade mode"},
+  {"paper_id": "W2260141897", "role": "mechanism: equilibrium vs efficient outcomes in strategic trade liberalization"},
+  {"paper_id": "W2391655001", "role": "measure: commodity and regional structure of trade"},
+  {"paper_id": "W2390630487", "role": "mechanism: green barriers"}
+ ],
+ "test": "Country panel 1995-2015 with emissions embodied in trade from a multiregional input-output database, tariff-liberalization episodes, and export shares of knowledge-intensive vs pollution-intensive goods; difference-in-differences with a mediation analysis.",
+ "disconfirming": "Changes in embodied emissions do not differ by commodity-structure shift."},
+{"a": "commodity structure", "b": "international cartels",
+ "hypothesis": "Business associations act as cartels when traded goods are homogeneous: in Song-dynasty guilds and post-1945 European industrial federations alike, cartel-like activity was concentrated in standardized bulk goods, and federations in sectors moving toward differentiated, knowledge-intensive goods switched from cartel coordination to lobbying earlier.",
+ "sources": [
+  {"paper_id": "W2371248329", "role": "measure: changes in commodity structure under the Song dynasty"},
+  {"paper_id": "W2385625591", "role": "mechanism: guilds formed when state control weakened and trades expanded"},
+  {"paper_id": "W2279914078", "role": "finding: the growth or decline of Eurofederations as international cartels became less acceptable"},
+  {"paper_id": "W2363871424", "role": "mechanism: the knowledge economy changes commodity structure"},
+  {"paper_id": "W2353861065", "role": "mechanism: links between knowledge and industry development"}
+ ],
+ "test": "A database of European industrial federations 1950-1990 (founding dates and activities from archives) linked to cartel registers and competition decisions; classify sector homogeneity with the Rauch classification; hazard model of each federation's shift from cartel coordination to lobbying.",
+ "disconfirming": "Cartel activity and the timing of the shift are unrelated to product homogeneity."}
+]}

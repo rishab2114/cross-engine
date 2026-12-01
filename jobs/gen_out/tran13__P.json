@@ -1,0 +1,137 @@
+{"ideas": [
+{
+"a": "environmental impact of freight transport",
+"b": "transportation research",
+"hypothesis": "How much a freight cost-internalization measure (for example a distance-based truck charge or tax) cuts truck-km and CO2 depends on how rigid shippers' business practices are. Where small-lot, high-frequency delivery is a commercial custom (books, general retail), a given cost increase produces a larger consolidation response, and so a larger cut in truck-km per tonne, than in time-critical chains such as newspapers.",
+"sources": [
+{"paper_id": "W1981303225", "role": "mechanism"},
+{"paper_id": "W13213941", "role": "setting"},
+{"paper_id": "W2102036393", "role": "finding"},
+{"paper_id": "W2043276841", "role": "setting"},
+{"paper_id": "W782967053", "role": "finding"}
+],
+"test": "Run a before/after comparison around one real change in road freight charges (for example, introduction of a national km-based HGV toll). Collect shipment-level records (shipment weight, delivery frequency per customer, vehicle load factor) from 6-10 carriers or shippers in two contrasting chains: custom-driven book/retail distribution and time-critical newspaper distribution. Estimate the elasticity of average shipment size and of truck-km per tonne delivered with respect to the cost change, separately for each chain type, and convert to CO2 with standard emission factors.",
+"disconfirming": "The cost increase produces equal (or no) changes in shipment size and truck-km per tonne in the two chain types. Or the time-critical chain consolidates as much as or more than the custom-driven chain."
+},
+{
+"a": "freight operators",
+"b": "transportation research",
+"hypothesis": "Before a road charging scheme starts, freight operators' stated acceptability of it predicts the kind of adaptation they make afterwards, independently of how much the charge costs them. Operators with low acceptability mostly pass the cost on to shippers, while those with high acceptability change operations (route, timing, load consolidation, fleet renewal). The operational response is stronger in markets with more operator competition.",
+"sources": [
+{"paper_id": "W1543533955", "role": "mechanism"},
+{"paper_id": "W598386960", "role": "setting"},
+{"paper_id": "W658666766", "role": "finding"},
+{"paper_id": "W2781822639", "role": "setting"}
+],
+"test": "Run a two-wave panel of about 150 road freight operators around the introduction or revision of a differentiated charge. Wave 1, before the change: acceptability scale, expected cost exposure, and the local market's competition intensity (number of competing operators per lane). Wave 2, 12 months after: self-reported and, where possible, telematics-verified changes in routes, departure times, load factors and fleet, plus the share of the charge passed through in contract rates. Use multinomial logit to model adaptation type on acceptability, controlling for cost exposure, with an acceptability x competition interaction.",
+"disconfirming": "Once cost exposure is controlled for, acceptability does not predict adaptation type. Or low-acceptability operators are as likely as high-acceptability operators to change operations rather than pass costs on."
+},
+{
+"a": "analytical framework",
+"b": "environmental impact of freight transport",
+"hypothesis": "In an analytical framework that pairs stakeholder analysis with a per-shipment cost and CO2 assessment, rail-based urban intermodal transport has a break-even train loading-space utilization. Below it, intermodal emits more CO2 per tonne delivered than direct high-capacity (60-t) trucks, because of transshipment and drayage emissions. Synchromodal (flexible, real-time) mode allocation raises average utilization above this threshold where fixed-schedule intermodal does not.",
+"sources": [
+{"paper_id": "W2275568625", "role": "finding"},
+{"paper_id": "W2277684075", "role": "method"},
+{"paper_id": "W627158066", "role": "setting"},
+{"paper_id": "W2386912548", "role": "method"}
+],
+"test": "Parameterize one urban corridor, such as a Stockholm-type terminal-to-city distribution case, with operator data on train capacity, transshipment energy use, drayage distances, and the emission factors of 40-t and 60-t trucks. Compute CO2 per tonne as a function of train utilization to locate the break-even point. Then simulate one year of daily demand under fixed-schedule intermodal and synchromodal allocation rules, and compare the resulting utilization distributions with the threshold. Interview the main stakeholders (shippers, rail operator, terminal, municipality) to check which allocation rules are feasible.",
+"disconfirming": "Over realistic utilization levels, the CO2 ranking of intermodal against 60-t trucks does not change. Or synchromodal allocation does not raise average utilization above that of fixed schedules."
+},
+{
+"a": "european union research funding",
+"b": "freight operators",
+"hypothesis": "EU-funded urban freight projects that include freight operators as consortium partners, and that define operator-level performance indicators (delivery punctuality, load factor, cost per drop), are more likely to see their measures kept running after funding ends than projects led only by public authorities or academia that use only city-level indicators.",
+"sources": [
+{"paper_id": "W2800925970", "role": "setting"},
+{"paper_id": "W1967993126", "role": "method"},
+{"paper_id": "W2283664555", "role": "measure"},
+{"paper_id": "W2186548956", "role": "mechanism"},
+{"paper_id": "W1991994426", "role": "finding"}
+],
+"test": "Build a sample of about 60 urban freight pilot measures from EU framework-programme and H2020 projects. For each, code from project records whether operators were partners and which type of performance indicators was used. Then survey or desk-check each pilot city 2-3 years after the project ended to see whether the measure is still running. Estimate a logistic regression of continuation on operator partnership and indicator type, controlling for measure type and city size.",
+"disconfirming": "Pilots with operators as partners and operator-level indicators are no more likely, or less likely, to continue than those without."
+},
+{
+"a": "freight market",
+"b": "research priorities",
+"hypothesis": "Economic impact assessments of freight policy instruments that hold the supply side fixed overestimate the modal shift to combined transport. An agent-based market model with carrier price formation and entry/exit (monopolistic competition) predicts a smaller shift, because road hauliers cut prices and rail-side entry is slow.",
+"sources": [
+{"paper_id": "W2276867166", "role": "method"},
+{"paper_id": "W2123140486", "role": "method"},
+{"paper_id": "W1562567574", "role": "setting"},
+{"paper_id": "W2529620050", "role": "mechanism"},
+{"paper_id": "W2247717410", "role": "finding"}
+],
+"test": "Build two versions of a simple national freight model for Poland calibrated on 1993-2009 combined transport and road freight data: one with fixed supply prices, and one agent-based version with price-setting carriers and entry/exit rules. Backcast the historical response to known cost shocks (fuel price changes, infrastructure charges) and compare each version's fit to the observed combined transport share. Then compare their forecasts of modal shift for a hypothetical road charge.",
+"disconfirming": "The fixed-supply model reproduces historical combined transport shares as well as or better than the agent-based model. Or the two versions' predicted shifts differ by under about 10%."
+},
+{
+"a": "european union research funding",
+"b": "freight transport modelling",
+"hypothesis": "Once EU funding programmes explicitly targeted urban freight (H2020 calls), freight modelling publications shifted, after a lag of 2-4 years, from aggregate four-step and commodity models towards agent-specific and behavioural models. Papers from transnationally co-funded projects (ERA-NET style) are more likely to release reusable model frameworks than single-country projects.",
+"sources": [
+{"paper_id": "W2800925970", "role": "setting"},
+{"paper_id": "W2137982774", "role": "measure"},
+{"paper_id": "W631271608", "role": "mechanism"},
+{"paper_id": "W1967993126", "role": "method"}
+],
+"test": "Run a bibliometric interrupted time-series. Collect freight modelling journal and conference papers from 2000 to 2019 and code each by model type (aggregate or agent-based/behavioural), funding acknowledgement (EU framework programme, ERA-NET, national, none) and whether code or a reusable framework was released. Test for a change in the agent-based share after the start of dedicated urban freight calls, and compare release rates by funding type.",
+"disconfirming": "The share of agent-based models shows no change in level or trend after targeted calls began. Or EU or transnational funding is unrelated to model type and to framework release."
+},
+{
+"a": "freight market",
+"b": "research gaps",
+"hypothesis": "Across European countries, combined transport's share of rail freight is better predicted by non-price service factors (terminal density, rail freight reliability) than by the road-rail price differential. Yet these non-price determinants are underrepresented in the literature on sustainability in multimodal transport, which is a measurable research gap.",
+"sources": [
+{"paper_id": "W1562567574", "role": "finding"},
+{"paper_id": "W825747911", "role": "mechanism"},
+{"paper_id": "W3001553805", "role": "finding"}
+],
+"test": "(1) Build a country-year panel for about 20 EU countries over 2000-2015 with combined transport share, number of intermodal terminals per 1000 km of rail, a rail freight punctuality or reliability indicator where available, and the road-to-rail price ratio. Estimate fixed-effects models and compare the standardized coefficients. (2) Code the multimodal sustainability papers in a review sample by which market determinants they study, and compare their coverage with the estimated importance.",
+"disconfirming": "The price differential has the largest and most robust effect on combined transport share. Or the literature already gives non-price service factors attention in proportion to their estimated importance."
+},
+{
+"a": "freight transport modelling",
+"b": "research priorities",
+"hypothesis": "Freight models that split commodity flow survey data by value density (value per tonne) forecast rail's response to infrastructure investment more accurately than tonnage-only commodity models. Tonnage-only models overpredict rail capture of high-value commodities, so value-density disaggregation should be a modelling priority.",
+"sources": [
+{"paper_id": "W7208944792", "role": "measure"},
+{"paper_id": "W1823907682", "role": "setting"},
+{"paper_id": "W2137982774", "role": "mechanism"},
+{"paper_id": "W202679092", "role": "finding"},
+{"paper_id": "W2388721298", "role": "finding"}
+],
+"test": "Use state-level Commodity Flow Survey origin-destination data from two survey years, with rail investment projects completed between them. Calibrate two mode choice models on the first year, one tonnage-only and one split by value-density class. Predict rail shares for the second year given the investments, and compare out-of-sample error (for example, mean absolute error in rail tonnage share by commodity group) between the two models.",
+"disconfirming": "The value-density model shows no reduction in out-of-sample error. Or the tonnage-only model does not systematically overpredict rail for high-value commodities."
+},
+{
+"a": "multimodal freight",
+"b": "transport flows",
+"hypothesis": "Electronic pre-clearance and freight information exchange at borders reduce the mean and variability of crossing times, and this raises multimodal (containerized, chained) transit flows on the corridor more than unimodal truck flows. Multimodal chains are more sensitive to reliability at hand-off points.",
+"sources": [
+{"paper_id": "W596844733", "role": "setting"},
+{"paper_id": "W632249389", "role": "mechanism"},
+{"paper_id": "W4245749023", "role": "finding"},
+{"paper_id": "W3121834251", "role": "finding"},
+{"paper_id": "W1984386556", "role": "method"}
+],
+"test": "Run a before/after study with a comparison border crossing around the deployment of an ITS/commercial-vehicle pre-clearance system at one crossing (for example, a Washington-British Columbia crossing). Data: monthly crossing-time distributions from detectors or transponders, and freight volumes split into multimodal (container, intermodal) and unimodal truck shipments from customs or trade statistics, for 2-3 years before and after. Use difference-in-differences on flow volumes by type, with crossing-time variability as the mediator.",
+"disconfirming": "Crossing-time variability does not fall after deployment. Or multimodal flows grow no faster than unimodal truck flows relative to the comparison crossing."
+},
+{
+"a": "multimodal freight",
+"b": "transport choice",
+"hypothesis": "Shippers' choice of rail-intermodal over door-to-door truck is driven more by reported reliability (on-time percentage, transit-time variance) and by transparent, cost-based pricing than by mean transit time. Like the critical consumer in passenger transport, shippers with many alternatives respond most to these service attributes.",
+"sources": [
+{"paper_id": "W630342123", "role": "mechanism"},
+{"paper_id": "W2572215108", "role": "measure"},
+{"paper_id": "W1864320886", "role": "mechanism"},
+{"paper_id": "W3121834251", "role": "setting"},
+{"paper_id": "W107914254", "role": "finding"}
+],
+"test": "Run a stated-choice experiment with about 200 logistics managers who ship over 500 km. Alternatives are truck and rail-intermodal, with attributes for price, mean transit time, on-time percentage, transit-time variance, and pricing basis (value-based or cost-based). Segment respondents by the number of feasible alternatives they report. Estimate mixed logit models and compare willingness to pay for reliability against willingness to pay for mean time, and the effect of pricing basis, across segments.",
+"disconfirming": "Mean transit time dominates reliability in willingness to pay. Or pricing basis has no significant effect on choosing intermodal. Or shippers with more alternatives are no more sensitive to these attributes."
+}
+]}

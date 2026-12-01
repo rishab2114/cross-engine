@@ -1,0 +1,126 @@
+{"ideas": [
+{
+"a": "freight mode choice",
+"b": "road freight transport",
+"hypothesis": "In shippers' rail-versus-road choice, transit-time reliability carries more weight than shipping cost for high-value and perishable commodities. A policy that improves rail reliability would therefore move more freight off road than a road charge that raises truck generalized cost by the same amount.",
+"sources": [
+{"paper_id": "W1826769799", "role": "method"},
+{"paper_id": "W1481715279", "role": "setting"},
+{"paper_id": "W2045769758", "role": "mechanism"},
+{"paper_id": "W2086486046", "role": "setting"}
+],
+"test": "Stated-preference survey of about 100 shippers and forwarders on one corridor (e.g., Jakarta-Surabaya), with several choice tasks each. Attributes are cost, mean transit time, on-time probability, and loss/damage risk, and commodity value and perishability are recorded. Estimate a mixed logit with commodity interactions, then simulate road share under an equivalent rail-reliability improvement versus a truck cost increase.",
+"disconfirming": "The reliability coefficient is no larger than cost in willingness-to-pay terms for high-value and perishable goods, or the simulated modal shift from the reliability improvement is no larger than from the equivalent truck charge."
+},
+{
+"a": "freight transport",
+"b": "vehicle weight limits",
+"hypothesis": "Raising the gross vehicle mass limit from 40 to 44 t lowers truck vehicle-km per tonne for dense commodities. Part of the emission saving is offset by rail-to-road shift on parallel corridors, and net social benefit is more sensitive to that cross-modal elasticity than to any other cost-benefit input.",
+"sources": [
+{"paper_id": "W2528323317", "role": "setting"},
+{"paper_id": "W2055448072", "role": "method"},
+{"paper_id": "W13213941", "role": "mechanism"}
+],
+"test": "Before-after analysis in a country or region that raised its weight limit, using road freight survey microdata (payload, vehicle-km by commodity) and rail tonnage on parallel corridors, compared against a jurisdiction that did not. Then run a sensitivity cost-benefit analysis with the estimated rail-road cross-elasticity, ranking inputs by their influence on net benefit (tornado analysis).",
+"disconfirming": "Vehicle-km per tonne does not fall for dense commodities, rail tonnage shows no relative decline, or net benefit is insensitive to the cross-modal elasticity compared with other inputs."
+},
+{
+"a": "freight transport modelling",
+"b": "transportation",
+"hypothesis": "The response of rail freight volumes to rail infrastructure investment differs by commodity group: low value-to-weight bulk commodities in commodity-flow data respond more strongly than high-value goods. A freight model that segments by commodity therefore forecasts post-investment rail flows more accurately than a model of aggregate tonnage.",
+"sources": [
+{"paper_id": "W1823907682", "role": "method"},
+{"paper_id": "W7208944792", "role": "measure"}
+],
+"test": "Build a state-by-commodity panel from Commodity Flow Survey years (1997, 2002, 2007, 2012) giving rail tonnage and value, and link it to state rail infrastructure investment (e.g., from state rail plans or Class I capital spending). Estimate commodity-specific investment elasticities, then compare out-of-sample forecast error for the segmented and aggregate models on a held-out survey year.",
+"disconfirming": "Investment elasticities do not differ by commodity value-to-weight, or the segmented model forecasts no better than the aggregate model."
+},
+{
+"a": "economic losses",
+"b": "freight transport efficiency",
+"hypothesis": "Longer access and egress distances between freight trip ends and expressway interchanges increase the share of freight vehicle-km on urban arterial roads. That raises economic losses per tonne-km (infrastructure damage, congestion delay, lower speeds), so cutting access length would improve freight efficiency and reduce losses together.",
+"sources": [
+{"paper_id": "W2317215542", "role": "method"},
+{"paper_id": "W3024799922", "role": "measure"},
+{"paper_id": "W2600641885", "role": "setting"}
+],
+"test": "Map-match probe-vehicle GPS data from a few hundred freight vehicles in one metropolitan area to the network, separating expressway, parallel and arterial links. For each trip, compute access and egress length, arterial share and average speed, and apply unit cost values for pavement damage and delay. Regress losses per tonne-km on access/egress length, controlling for trip length and time of day.",
+"disconfirming": "Access and egress length is unrelated to arterial share or losses per tonne-km after controlling for trip length."
+},
+{
+"a": "european freight transport",
+"b": "truck freight",
+"hypothesis": "Adding monetized external costs to private freight costs lowers the distance at which short-sea shipping or rail becomes cheaper than trucks on European routes. Routes above the new break-even distance that still move mainly by truck mark where shippers' non-cost factors (frequency, reliability, supply-chain structure) dominate.",
+"sources": [
+{"paper_id": "W2026245647", "role": "measure"},
+{"paper_id": "W2515919929", "role": "method"},
+{"paper_id": "W2045769758", "role": "mechanism"},
+{"paper_id": "W1826769799", "role": "method"}
+],
+"test": "For a sample of about 50 European origin-destination pairs, compute private cost per tonne from shipper cost-survey data and external costs from life-cycle emission inventories with standard unit values, for truck, rail and short-sea options. Estimate break-even distances with and without external costs, then compare them with observed mode shares from Eurostat or national statistics.",
+"disconfirming": "Including external costs does not materially shift break-even distances, or observed mode shares already track private-cost break-evens closely, leaving no gap for non-cost factors."
+},
+{
+"a": "passenger transport",
+"b": "road freight transport",
+"hypothesis": "Road freight tonne-km is less responsive to fuel prices than passenger car vehicle-km, because centralized, transport-intensive logistics structures lock in freight demand. As a result, freight's share of road transport energy use and CO2 rises in periods of high fuel prices.",
+"sources": [
+{"paper_id": "W107914254", "role": "measure"},
+{"paper_id": "W13213941", "role": "mechanism"},
+{"paper_id": "W2129624185", "role": "setting"},
+{"paper_id": "W1124611112", "role": "method"}
+],
+"test": "Country-year panel for Australia, Great Britain, France and Sweden (1970-2007) of road freight tonne-km, passenger car vehicle-km, real diesel and petrol prices, and GDP from national statistics. Estimate short- and long-run price elasticities for each series with error-correction models, and test whether freight elasticities are smaller in absolute value.",
+"disconfirming": "Freight price elasticities are equal to or larger than passenger car elasticities, or freight's share of road energy does not rise when fuel prices rise."
+},
+{
+"a": "environmental impact of freight transport",
+"b": "swap bodies",
+"hypothesis": "Synchromodal routing of swap bodies and containers lowers CO2 per unit compared with fixed intermodal plans, but only when rail or barge legs exceed a threshold distance. Below that threshold, the extra transshipment emissions and empty repositioning from flexible mode switching cancel the savings.",
+"sources": [
+{"paper_id": "W2277684075", "role": "method"},
+{"paper_id": "W1505340706", "role": "mechanism"},
+{"paper_id": "W620741558", "role": "setting"}
+],
+"test": "Extend an existing schedule-based hinterland freight assignment model (e.g., Rotterdam hinterland) with mode-specific emission factors per tonne-km and per-transshipment emissions for cranes and forklifts. Simulate intermodal and synchromodal operations over a range of main-leg distances and identify the distance at which net CO2 savings become positive.",
+"disconfirming": "Synchromodal operation reduces CO2 at all main-leg distances (no threshold), or increases CO2 at all distances."
+},
+{
+"a": "freight transport",
+"b": "semi-trailers",
+"hypothesis": "Shippers who load standard non-craneable semi-trailers are more likely to choose an intermodal alternative (short-sea shipping or rail) when a horizontal-loading rail or ro-ro service is available than shippers using swap bodies. The type of cargo transport unit therefore moderates the effect of intermodal supply on mode choice.",
+"sources": [
+{"paper_id": "W2114667912", "role": "method"},
+{"paper_id": "W2242235753", "role": "setting"},
+{"paper_id": "W2265631244", "role": "measure"},
+{"paper_id": "W581891820", "role": "finding"}
+],
+"test": "Extend a shipper-level binary logit mode choice dataset (road versus short-sea shipping or rail, e.g., Spanish exporters) with a variable for loading-unit type (semi-trailer, swap body, container) and the availability of horizontal-loading rail or ro-ro service on the shipper's route. Estimate the unit type x service availability interaction, controlling for cost, time, sector and distance.",
+"disconfirming": "The interaction is null or negative, meaning semi-trailer shippers are no more responsive to horizontal-loading service availability than swap-body shippers."
+},
+{
+"a": "freight transport efficiency",
+"b": "road traffic noise",
+"hypothesis": "Raising the share of freight vehicle-km on expressways rather than arterial roads through residential areas lowers population-weighted noise costs per tonne-km and raises average speed. Freight efficiency gains and noise reduction are therefore complementary, except for night deliveries on arterials, where the noise cost per vehicle-km is highest.",
+"sources": [
+{"paper_id": "W2317215542", "role": "measure"},
+{"paper_id": "W4304084396", "role": "method"},
+{"paper_id": "W599040816", "role": "mechanism"},
+{"paper_id": "W2600641885", "role": "setting"}
+],
+"test": "Combine map-matched freight probe data (link use by time of day) with link-level population exposure from census blocks, and compute noise external costs with standard unit values per vehicle-km by road type and period, using data already available in statistical sources. Compare noise cost per tonne-km and speed across trips grouped by expressway share, and simulate a scenario that shortens access distances.",
+"disconfirming": "Trips with higher expressway shares show no lower noise cost per tonne-km, or efficiency gains come with higher population-weighted noise exposure."
+},
+{
+"a": "freight market",
+"b": "swap bodies",
+"hypothesis": "The low domestic share of combined transport in markets like Poland is constrained by road hauliers' small stock of swap bodies and other standardized cargo units. Regions and periods in which domestic hauliers own more such units show higher domestic combined transport shares, independent of rail terminal supply.",
+"sources": [
+{"paper_id": "W1562567574", "role": "finding"},
+{"paper_id": "W1505340706", "role": "mechanism"},
+{"paper_id": "W2265631244", "role": "measure"}
+],
+"test": "Combine a survey of about 150 Polish road haulage firms (fleet composition including swap bodies and intermodal-ready trailers, and current use of combined transport) with regional terminal locations. Estimate a logit of combined-transport use on intermodal-unit fleet share, controlling for firm size, distance profile and distance to the nearest terminal; optionally add an EU country-year panel of domestic combined-transport share against intermodal-unit fleet indicators.",
+"disconfirming": "Intermodal-unit fleet share is unrelated to combined-transport use once terminal access and distance profile are controlled."
+}
+]}

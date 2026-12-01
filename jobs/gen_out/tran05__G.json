@@ -1,0 +1,126 @@
+{"ideas": [
+{
+"a": "mode choice",
+"b": "parking choice",
+"hypothesis": "For car commuters, a parking charge moves more people from car to public transport than a transit fare reduction of the same money value. The parking-cost coefficient in a mode choice model will be significantly larger in magnitude than the transit-fare coefficient, because parking is a salient out-of-pocket cost paid at the destination.",
+"sources": [
+{"paper_id": "W1481621074", "role": "finding: free parking gives cars a per-unit subsidy more than 15 times the public transit subsidy in Nanjing"},
+{"paper_id": "W2338513776", "role": "method/finding: stated-preference MNL showing parking price and egress time significantly affect parking choice and car use"},
+{"paper_id": "W130358516", "role": "method: SP design with MNL/NL to capture joint time-of-travel and mode shifts in response to price changes"}
+],
+"test": "Run a stated-preference survey of about 500 car commuters to a congested CBD (e.g., Nanjing). Choice tasks cross parking charges (free to cost-recovery level) with transit fares (current to 50% discount) and travel times, offering car, transit and park-and-ride. Estimate MNL and mixed logit models, test equality of the parking-cost and fare coefficients with a Wald test, and simulate mode shares for equal-value parking and fare changes.",
+"disconfirming": "The parking-cost and transit-fare coefficients are statistically equal, or the fare coefficient is larger. Equal-value changes then produce the same or a larger shift from the fare subsidy."
+},
+{
+"a": "multinomial logistic regression",
+"b": "travel distance",
+"hypothesis": "Using network (shortest-path) distance in place of straight-line distance in multinomial logit mode choice models will improve model fit and out-of-sample prediction for walking and cycling, and it will make the distance coefficient for active modes steeper and nonlinear. The gain will be largest in areas with low street connectivity or barriers such as ring roads and rail lines.",
+"sources": [
+{"paper_id": "W1583178913", "role": "mechanism: zonal or aggregate measures miss route-level built-environment detail that matters for active modes"},
+{"paper_id": "W117868644", "role": "mechanism: new infrastructure such as a ring road changes travel distance differently by mode (car, public transport, slow mode)"},
+{"paper_id": "W169608171", "role": "method: assignment-based estimation of network travel components feeding mode choice models"}
+],
+"test": "Use a household travel survey with geocoded trip origins and destinations (about 5,000 trips under 10 km). For each trip, compute straight-line distance and network distance on the walk/bike network, plus a detour ratio. Estimate MNL models with linear and piecewise (or log) distance terms under each distance measure. Compare rho-squared and holdout hit rates, and interact the walk/bike distance terms with a low-connectivity zone indicator.",
+"disconfirming": "Network distance gives no better fit or holdout prediction than straight-line distance. Or the improvement does not differ between low- and high-connectivity areas."
+},
+{
+"a": "freight shippers",
+"b": "revealed preference data",
+"hypothesis": "Shippers' value of transit time and the spread of their taste heterogeneity will be larger when estimated from stated-preference data than from revealed-preference records of the same firms' actual shipments. The SP–RP gap will be widest for low-value bulk commodities, where real choices depend on fixed contracts and access constraints that SP tasks leave out.",
+"sources": [
+{"paper_id": "W768446550", "role": "method/finding: mixed logit on shipper SP data in Java reveals significant random taste heterogeneity that varies by commodity"},
+{"paper_id": "W1583042111", "role": "mechanism: discrete choice models capture factors beyond generalised cost that drive real mode use"}
+],
+"test": "Recruit 60–100 shippers who complete an SP mode-choice experiment. Collect 6–12 months of their shipment records (mode, cost, transit time, reliability, commodity) as RP data. Estimate separate and joint RP–SP mixed logit models with a scale parameter, and compare mean value of time and its standard deviation by commodity group.",
+"disconfirming": "SP and RP give the same values of time and heterogeneity once scale differences are allowed for. Or the gap is no larger for bulk commodities than for high-value goods."
+},
+{
+"a": "airline passengers",
+"b": "discrete choice models",
+"hypothesis": "Adding a latent satisfaction/service-quality variable (a hybrid choice model) to a nested logit airport ground-access model will improve prediction of departing air passengers' mode shares. It will reduce over-forecasting of a premium rail link's share, compared with a nested logit that uses only time, cost and traveller characteristics.",
+"sources": [
+{"paper_id": "W2074960464", "role": "method/finding: an SEM-built satisfaction latent variable incorporated into the access mode choice model at Hong Kong International Airport"},
+{"paper_id": "W2101578529", "role": "setting/method: SEM of departing passengers' access mode choices at Hong Kong International Airport"},
+{"paper_id": "W643247936", "role": "method: SP-based nested logit for forecasting ridership on a proposed airport rail express"},
+{"paper_id": "W1539292066", "role": "method: comparing nested logit structures with MNL via likelihood ratio tests"}
+],
+"test": "Survey about 1,500 departing passengers on their chosen access mode, trip attributes and service-quality perceptions of each mode. Estimate (i) MNL, (ii) nested logit and (iii) a hybrid NL with a satisfaction latent variable on 80% of the sample. Compare log-likelihood and predicted vs observed shares on the 20% holdout, especially for the airport rail mode, and also check against a later observed share after a fare or frequency change if one is available.",
+"disconfirming": "The hybrid model predicts holdout shares no better than the nested logit, and the rail share forecast error is the same or larger."
+},
+{
+"a": "mode choice",
+"b": "route choice model",
+"hypothesis": "Adding attributes of the most likely walking/cycling route to a rail station (from a route choice model, e.g., share on low-traffic streets, crossings, slope) to the station-access mode choice model will significantly improve its fit. It will also lower the implied disutility of active-mode travel time compared with models that use zonal-average built-environment measures.",
+"sources": [
+{"paper_id": "W1583178913", "role": "finding/mechanism: corridor-level built environment and destination features matter for green and active access to rail stations"},
+{"paper_id": "W2089797364", "role": "method: cross-nested logit route choice that handles overlapping paths better than MNL"},
+{"paper_id": "W1948511962", "role": "measure: route preference attributes (comfort, crowding, facilities, safety) beyond shortest path"},
+{"paper_id": "W113157769", "role": "mechanism: value of travel time varies with travel time and individual characteristics in mode/route choice"}
+],
+"test": "Run an intercept survey at 5–10 rail stations (about 1,000 respondents) collecting home location and access mode. For each respondent, generate walk and bike route choice sets on a GIS network and use a path-size or CNL route model to compute expected route attributes. Estimate station-access mode choice MNL/NL with zonal-average attributes vs route-level attributes, and compare fit and the walk/bike time coefficients.",
+"disconfirming": "Route-level attributes add no significant explanatory power over zonal averages, and the active-mode time coefficients do not change."
+},
+{
+"a": "perceived security",
+"b": "revealed preference data",
+"hypothesis": "Stated-preference studies overstate how much travel time travellers will give up for extra security screening. In revealed-preference data, air's share of intercity trips on routes competing with high-speed rail will fall after airport screening time rises, by more than SP-based willingness-to-trade estimates imply.",
+"sources": [
+{"paper_id": "W4255072814", "role": "method/finding: SP panel rank-ordered mixed logit of trade-offs between security levels and travel time in intercity mode choice"},
+{"paper_id": "W2953760693", "role": "method/setting: RP data on Chinese high-speed rail passengers with NL, MNL and machine learning models"},
+{"paper_id": "W2766962704", "role": "mechanism: security perceptions vary with demographic factors (age, gender, income)"},
+{"paper_id": "W1583042111", "role": "mechanism: discrete choice models capture non-monetary factors that generalised-cost forecasts omit"}
+],
+"test": "Assemble route-level monthly air and high-speed rail passenger volumes for 20–40 intercity corridors over a period that includes a documented increase in airport security processing time (or time series of security checkpoint wait times by airport). Estimate an aggregate nested logit or a difference-in-differences of air share on screening time, and compare the implied value of screening time with values from a small SP survey of travellers on the same corridors, segmented by demographic group.",
+"disconfirming": "RP-implied responses to added screening time are equal to or larger than SP-implied responses. Or air share does not respond to screening time at all."
+},
+{
+"a": "multinomial logistic regression",
+"b": "student travel behavior",
+"hypothesis": "In cities dominated by motorcycles, the home–school distance at which students switch from walking or cycling to motorcycle (as passenger or rider) or paratransit will be shorter for girls than for boys and shorter for adolescents than for children. In an MNL, this will appear as significant gender x distance and age x distance interactions.",
+"sources": [
+{"paper_id": "W2076006784", "role": "finding/method: MNL showing distance is critical for active school commuting, with age and gender effects, in Yogyakarta"},
+{"paper_id": "W2140308846", "role": "finding: gender-specific MNL models of walk, bus, car and motorcycle choice"},
+{"paper_id": "W2567435859", "role": "setting: paratransit (Songtaew) as a dominant school-trip mode for students with limited choice"},
+{"paper_id": "W1583178913", "role": "mechanism: route-level built environment shapes active mode choice"}
+],
+"test": "Survey about 800 students aged 6–18 at 6–10 schools in one motorcycle-dominated city, recording school mode, geocoded home–school network distance, age, gender, household motorcycle ownership and paratransit availability. Estimate an MNL with alternatives walk, bicycle, motorcycle and paratransit, including gender x distance and age x distance terms. Compute the distance at which active and motorised modes are equally likely for each subgroup.",
+"disconfirming": "Interaction terms are insignificant, and switching distances are the same across gender and age groups."
+},
+{
+"a": "nested logit model",
+"b": "walking",
+"hypothesis": "In school travel in low-income cities, walking competes more closely with cheap informal shared transport (e.g., minibus) than with cycling. A nested logit grouping walking with informal transit will fit better, with a nest parameter significantly below 1, than a conventional motorised/non-motorised nesting.",
+"sources": [
+{"paper_id": "W108646409", "role": "setting: school travel mode preferences in Dar es Salaam, where walking and minibuses dominate"},
+{"paper_id": "W100511907", "role": "method: nested logit mode choice in a strategic multi-modal model"},
+{"paper_id": "W1511694936", "role": "method: two-level nested logit specification and the risk of weak predictive power"},
+{"paper_id": "W1253249876", "role": "mechanism: local built form (gated streets) changes pedestrian behaviour, so walking utility depends on context"}
+],
+"test": "Collect revealed school-trip mode choices for about 1,000 students in one city (walk, bicycle, minibus, school bus, private car), with distance, household income and mode availability. Estimate MNL and two competing NL structures (walk+bicycle nest vs walk+minibus nest), and compare log-likelihoods, nest parameters and cross-elasticities.",
+"disconfirming": "The walk+minibus nest parameter is not significantly below 1, or the structure fits worse than the motorised/non-motorised nesting."
+},
+{
+"a": "freight mode choice",
+"b": "responsiveness",
+"hypothesis": "In freight mode choice, carrier responsiveness (speed and willingness to handle requests and problems) will carry willingness to pay comparable to reliability for time-sensitive commodities. That explains part of road haulage's preference over rail in regions where rail operators score low on responsiveness.",
+"sources": [
+{"paper_id": "W2985283284", "role": "finding/setting: identification of decision-makers and ranked modal attributes in SADC inter-urban freight mode choice"},
+{"paper_id": "W2132953256", "role": "measure: SERVQUAL dimensions (reliability, assurance, tangibles, empathy, responsiveness) for assessing transport service quality"}
+],
+"test": "Run an SP choice experiment with about 100 shippers in the SADC region. Road vs rail alternatives vary in cost, transit time, reliability (on-time percentage) and responsiveness (hours to respond to a problem, flexibility in pickup). Estimate MNL and mixed logit with commodity-time-sensitivity interactions, and compute WTP for responsiveness vs reliability.",
+"disconfirming": "The responsiveness coefficient is insignificant or its WTP is far below reliability's, including for time-sensitive goods."
+},
+{
+"a": "cycling",
+"b": "nested logit model",
+"hypothesis": "How cycling is best nested in a mode choice model depends on urban form. In traditional dense, mixed-use neighbourhoods, cycling nests with walking (short non-motorised trips). In newer low-density developments with longer trips, cycling nests with bus or transit as a medium-distance alternative, so the best-fitting NL structure differs by neighbourhood type.",
+"sources": [
+{"paper_id": "W135012730", "role": "setting/finding: urban form differences across four Shanghai neighbourhoods affect travel behaviour, including bicycle use"},
+{"paper_id": "W108646409", "role": "setting: cycling as one option in a developing-city mode choice context"},
+{"paper_id": "W100511907", "role": "method: nested logit mode choice structure in a strategic model"},
+{"paper_id": "W1511694936", "role": "method: estimation of a multi-level nested logit"}
+],
+"test": "Use a household travel survey covering at least two traditional and two new-development neighbourhoods in one city (about 2,000 trips). Separately for each neighbourhood type, estimate MNL and NL with (a) a walk+bicycle nest and (b) a bicycle+bus nest. Compare fit, nest parameters and bicycle–bus cross-elasticities across neighbourhood types.",
+"disconfirming": "The same nesting structure fits best in both neighbourhood types, or nest parameters are near 1 everywhere, meaning no correlation structure involves cycling."
+}
+]}

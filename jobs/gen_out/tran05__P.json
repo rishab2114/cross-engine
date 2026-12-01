@@ -1,0 +1,109 @@
+{"ideas": [
+{"a": "hybrid choice model", "b": "operating modes",
+ "hypothesis": "In a hybrid choice model of urban commuting, the effect of the latent environmental-attitude variable on choosing public bicycles is larger for the dockless network-shared operating mode than for the docked traditional public-bicycle operating mode, because removing access and docking friction lets green attitudes turn into behaviour.",
+ "sources": [
+  {"paper_id": "W217083976", "role": "method: hybrid choice model with a latent environmental-attitude variable estimated on household commuting survey data"},
+  {"paper_id": "W2625920237", "role": "measure: Q-method typology of Chinese urban residents' green-travel attitudes, used to build psychometric indicators"},
+  {"paper_id": "W2631711157", "role": "setting: distinguishes regional, traditional docked and network shared (dockless) public-bicycle operating modes in China"},
+  {"paper_id": "W2075888533", "role": "method: hybrid choice model that adds built-environment and land-use variables as controls"}
+ ],
+ "test": "Survey of about 800 commuters in one Chinese city that runs both docked and dockless public-bicycle schemes. Collect revealed mode choice, a stated-preference block that varies the operating mode, Likert indicators of environmental concern and home or work land-use measures. Estimate a hybrid choice model where the latent attitude interacts with alternative-specific constants for each operating mode, then compare the size of the interaction terms.",
+ "disconfirming": "The attitude coefficient is the same for both operating modes, or it is larger for docked public bicycles, once land-use and trip-distance controls are included."},
+{"a": "multinomial logistic regression", "b": "operating modes",
+ "hypothesis": "Multinomial logit mode-choice models that give each operating mode its own fare structure (per-trip taxi fare, pre-booked shared taxi or demand-responsive fare, time-based public-bicycle fee, flat BRT fare) predict mode shares significantly better than models with one generic cost coefficient. The cost sensitivity is highest for per-use fare operating modes and lowest for subscription or flat-fare modes.",
+ "sources": [
+  {"paper_id": "W2028076340", "role": "method: advanced logit models with BRT as a hypothetical mode next to car and taxi in Port-Said"},
+  {"paper_id": "W585855243", "role": "setting: targeted bus and taxi operating modes such as service routes and pre-ordered transport"},
+  {"paper_id": "W2631711157", "role": "mechanism: public-bicycle operating modes differ in their charging methods"},
+  {"paper_id": "W1583178913", "role": "setting: green and active access to rail stations as competing low-cost modes"},
+  {"paper_id": "W2047974261", "role": "mechanism: green travel lowers user and city operating costs, which motivates fare-based policy levers"}
+ ],
+ "test": "Stated-preference experiment with about 500 respondents in one medium-sized city. Alternatives are regular taxi, pre-booked shared taxi, BRT and public bicycle, and the fare structure varies within each alternative. Estimate a pooled-cost MNL and an MNL with cost coefficients specific to each operating mode or fare structure. Compare them with a likelihood-ratio test and with holdout prediction accuracy.",
+ "disconfirming": "The likelihood-ratio test shows no significant gain, holdout prediction does not improve, and the cost coefficients are statistically the same across fare structures."},
+{"a": "mode choice model", "b": "tramway construction",
+ "hypothesis": "Mode choice models that are transferred and then updated with small local samples forecast ridership on a newly built tramway more accurately when they include interchange-quality attributes (integrated ticketing, real-time information, transfer walking time) than when they include only in-vehicle time and cost.",
+ "sources": [
+  {"paper_id": "W2117081257", "role": "method: transferring and updating a mode choice model between cities with samples of 200, 400 and 600"},
+  {"paper_id": "W597959792", "role": "mechanism: integrated ticketing, information and interchanges drive modal shift"},
+  {"paper_id": "W610448315", "role": "setting: Barcelona Plan 2010 with new tramway lines and an interchange programme"},
+  {"paper_id": "W2327072095", "role": "finding: lists the data and institutional requirements for building operational public-transport mode choice models"},
+  {"paper_id": "W2226819241", "role": "measure: service-quality dimensions of bus transport that affect willingness to use public transport"}
+ ],
+ "test": "Pick one city where a tramway opened recently. Use a pre-opening household or corridor survey to estimate two models, one with interchange attributes and one without, and update both with a 400-observation local sample. Forecast tram mode share in the corridor and compare with the observed post-opening share from a small follow-up survey or from ticketing data.",
+ "disconfirming": "The model with interchange attributes has the same or a larger error in forecasting post-opening tram share than the model with time and cost only."},
+{"a": "hybrid choice model", "b": "tramway construction",
+ "hypothesis": "At new tramway stops, adding secure bicycle parking raises the bike-and-ride share of access trips, and a hybrid choice model will show that this effect is concentrated among travellers with high latent pro-cycling attitudes and perceived cycling safety.",
+ "sources": [
+  {"paper_id": "W2099695674", "role": "method: latent-variable hybrid choice model of cycling to railway stations in Dutch transit-oriented developments"},
+  {"paper_id": "W2181738660", "role": "mechanism: station-specific bicycle parking location and device type affect use at interchanges"},
+  {"paper_id": "W610448315", "role": "setting: new tramway construction with interchange programmes"},
+  {"paper_id": "W2075888533", "role": "method: hybrid choice model with land-use variables"},
+  {"paper_id": "W1964156208", "role": "setting: historical link between streetcar or tram investment and suburban urban form, which motivates catchments that need non-walk access"}
+ ],
+ "test": "Before-and-after intercept surveys (about 300 respondents per wave) at 6 to 10 tram stops, half of which receive secure bicycle parking. Record access mode, distance from home, and psychometric items on cycling attitude and safety. Estimate a hybrid access-mode choice model with an interaction between parking presence and the latent attitude.",
+ "disconfirming": "Bike-and-ride share does not rise at treated stops compared with control stops, or the rise does not depend on the latent pro-cycling attitude."},
+{"a": "mode choice model", "b": "research methodology",
+ "hypothesis": "In stated-preference mode choice experiments, a cheap-talk script lowers the estimated willingness to pay for green or low-emission mode attributes by more than it lowers willingness to pay for travel-time reliability, because hypothetical and social-desirability bias are larger for environmental attributes.",
+ "sources": [
+  {"paper_id": "W1530771543", "role": "method: cheap-talk scripts and their mixed evidence for reducing hypothetical bias"},
+  {"paper_id": "W763906177", "role": "measure: value of travel time reliability from a stated-preference mode choice experiment"},
+  {"paper_id": "W1991659479", "role": "method: meta-analysis showing that valuation estimates vary systematically with study design"},
+  {"paper_id": "W121076768", "role": "setting: car-dependent commuting where cutting vehicle kilometres is the policy goal"}
+ ],
+ "test": "Split-sample stated-preference survey of about 600 car-dependent commuters, with and without a cheap-talk script. Choice tasks vary cost, mean time, time variability and an emissions label on car, bus and carpool alternatives. Estimate a mixed logit and compare the willingness-to-pay ratios between arms with Krinsky-Robb confidence intervals.",
+ "disconfirming": "The cheap-talk arm shows no reduction in willingness to pay for emissions, or it shows equal or larger reductions for the reliability valuation."},
+{"a": "nested logit model", "b": "research methodology",
+ "hypothesis": "Nested logit mode-choice models that nest alternatives by trip-chain complexity give different nesting (logsum) parameters and a higher estimated car share for complex chains when they are estimated from GPS-assisted multi-day diaries than when they are estimated from one-day recall surveys, because recall surveys under-report short intermediate stops.",
+ "sources": [
+  {"paper_id": "W1590597523", "role": "setting and finding: trip chaining in the Mumbai region from an activity-travel survey"},
+  {"paper_id": "W1606847135", "role": "finding: practitioners report a shortage of suitable trip generation and trip chaining data"},
+  {"paper_id": "W4242007296", "role": "method: combined MNL and NL models whose explanatory variables differ by behavioural data source"},
+  {"paper_id": "W2271507677", "role": "method: content analysis for judging how research methods shape findings"},
+  {"paper_id": "W2965855720", "role": "setting: soft-policy and infrastructure interventions whose evaluation depends on how travel data are collected"}
+ ],
+ "test": "Recruit about 250 adults who complete a one-day recall diary and also carry a GPS logger with prompted recall for the same week. Compare stops per tour, then estimate the same chain-complexity nested logit on each dataset and test whether the nesting parameters and the car elasticities differ.",
+ "disconfirming": "The two methods record similar stop counts, and the nesting parameters and car shares do not differ significantly."},
+{"a": "research trends", "b": "travel mode preference",
+ "hypothesis": "Perceived travel safety has a larger effect on mode preference for young people aged 12 to 24 than for adults, and random-forest models will rank safety-related built-environment features higher for youth. This addresses a gap that reviews of young people's mobility point out.",
+ "sources": [
+  {"paper_id": "W2985666805", "role": "finding: review that identifies gaps in research on young people's mobility needs"},
+  {"paper_id": "W574445289", "role": "measure: attitudinal MNL with safety, comfort and reliability ratings for modes in Delhi"},
+  {"paper_id": "W2478851384", "role": "method: random forests combined with discrete choice on built-environment data"},
+  {"paper_id": "W3213937839", "role": "method: review of machine learning applications in public transport"},
+  {"paper_id": "W2909794142", "role": "method: systematic review approach for tracking topic trends and gaps"}
+ ],
+ "test": "Survey of about 600 youth and 600 adults in one city. Collect mode used for the main trip, ratings of perceived safety for each mode, and GIS built-environment features around home. Estimate an attitudinal MNL with age-group by safety interactions, and fit random forests separately by age group to compare variable importance.",
+ "disconfirming": "The safety interaction for youth is not significant or is smaller than for adults, and the importance of safety features is similar across age groups."},
+{"a": "development mode", "b": "travel mode preference",
+ "hypothesis": "Residents of planned, car-oriented development zones prefer the car more strongly and accept congestion charging less than residents of the older mixed-use urban core, after controlling for income. As a result, mode preference models trained on core residents transfer poorly to development-zone residents.",
+ "sources": [
+  {"paper_id": "W2348024108", "role": "setting: the development mode of the Jiangning development zone in Nanjing and its core problems"},
+  {"paper_id": "W830363241", "role": "measure: psychological determinants of acceptability of congestion charging among Nanjing car users"},
+  {"paper_id": "W2523001887", "role": "method: random-forest multimodal choice modelling"},
+  {"paper_id": "W143307986", "role": "mechanism: land-use pattern and car ownership shape mobility in megacities such as Delhi"},
+  {"paper_id": "W2384960736", "role": "mechanism: the urban traffic development mode as a guiding factor in medium and large cities"}
+ ],
+ "test": "Household survey of about 1000 respondents split between Jiangning and central Nanjing. Collect mode choice, attitude and acceptability items, and controls. Estimate an MNL with a zone interaction and an acceptability model. Train a random forest on core residents and evaluate its accuracy on development-zone residents against a model trained within the zone.",
+ "disconfirming": "Car preference and charging acceptability do not differ by zone after controls, and the model trained on the core predicts development-zone choices as well as the model trained within the zone."},
+{"a": "nested logit model", "b": "new orleans",
+ "hypothesis": "For New Orleans streetcar stops, catchment areas weighted by probabilities from a nested logit access-mode model (walk, bicycle, feeder bus, car) explain stop-level boardings better than fixed 400 m walking buffers.",
+ "sources": [
+  {"paper_id": "W2084954346", "role": "method: MNL and NL access-mode models used to delineate catchment areas for water transport in Bangkok"},
+  {"paper_id": "W2259727631", "role": "method: combined RP/SP nested logit for public-transport choice"},
+  {"paper_id": "W1511825762", "role": "method and setting: GIS accessibility analysis with census-tract demand in New Orleans"},
+  {"paper_id": "W2526228831", "role": "setting: New Orleans streetcar lines and the question of whether ridership follows construction"}
+ ],
+ "test": "On-board intercept survey of about 800 streetcar riders that records access mode and origin location. Estimate the NL access model, apply it to census-tract populations to build catchments weighted by access probability, and regress stop-level boardings (from automatic passenger counts) on catchment population under the NL-based and buffer-based definitions. Compare R-squared and AIC.",
+ "disconfirming": "The NL-weighted catchments explain no more variation in boardings than simple 400 m buffers."},
+{"a": "freight mode choice", "b": "social choice",
+ "hypothesis": "Freight mode choices that several actors make jointly (shipper, carrier and receiver, or a committee) are better described by random regret minimisation than by utility maximisation, because aggregating several preferences favours compromise alternatives. The share of regret-minimising decision makers therefore rises with the number of actors in the decision.",
+ "sources": [
+  {"paper_id": "W2811192941", "role": "method: hybrid utility-regret freight mode choice model with shipper-level heterogeneity"},
+  {"paper_id": "W2034029427", "role": "mechanism: regret-based and other behavioural approaches that make travel demand models more realistic"},
+  {"paper_id": "W2123137402", "role": "mechanism: social choice theory on aggregating individual rankings into a group choice"},
+  {"paper_id": "W1605522566", "role": "mechanism: stable aggregation of preferences across coarse and fine decision models"},
+  {"paper_id": "W2166056879", "role": "method: estimating choice models from revealed data when alternatives share unobserved attributes"}
+ ],
+ "test": "Stated-preference survey of about 200 shipping firms, with truck, rail and intermodal alternatives that vary cost, time and reliability, plus questions on how many actors take part in the mode decision. Estimate a latent-class model with a utility-maximising class and a regret-minimising class, using decision-group size as a covariate of class membership.",
+ "disconfirming": "Membership in the regret class does not rise with decision-group size, or regret minimisation does not fit group-decided shipments better."}
+]}

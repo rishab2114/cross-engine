@@ -1,0 +1,126 @@
+{"ideas": [
+  {
+    "a": "buffer time",
+    "b": "planning time index",
+    "hypothesis": "In before/after evaluations of operational treatments such as ramp metering, the buffer index can show worsening reliability even when buffer time and the planning time index improve, because the mean travel time falls proportionally more than the 95th-percentile travel time; so the sign of the measured reliability benefit depends on which measure is used.",
+    "sources": [
+      {"paper_id": "W1984067789", "role": "setting"},
+      {"paper_id": "W2776771885", "role": "measure"},
+      {"paper_id": "W2045792557", "role": "measure"}
+    ],
+    "test": "Use archived detector or probe travel times for a ramp-metered motorway corridor, one year before and one year after activation. For each segment and time period, compute the change in buffer time, buffer index, planning time index and Gini coefficient; count the segment-periods where the measures disagree in sign and relate disagreement to the relative change in mean versus 95th-percentile travel time.",
+    "disconfirming": "All measures agree in sign for nearly all segment-periods (for example over 95 percent), and disagreements are unrelated to the relative changes in mean and 95th-percentile travel time."
+  },
+  {
+    "a": "dynamic toll pricing",
+    "b": "travel time variability",
+    "hypothesis": "On dynamically priced express lanes, the share of travelers who pay the toll responds to recent travel-time variability on the general-purpose lanes as well as to mean time savings; adding variability to the choice model brings the implied values of time (about $49-116 per hour) down to plausible levels.",
+    "sources": [
+      {"paper_id": "W1618218362", "role": "finding"},
+      {"paper_id": "W2763290597", "role": "mechanism"},
+      {"paper_id": "W2179099030", "role": "method"},
+      {"paper_id": "W1480817776", "role": "mechanism"}
+    ],
+    "test": "Merge toll transaction and posted-price data from an express lane facility with loop-detector travel times on the parallel general-purpose lanes. For each 5-minute interval, calculate the mean time saving and a variability measure (e.g., the 90th minus 50th percentile over the same interval in the previous 10 workdays). Estimate binary logit models of toll payment with and without the variability term, then compare model fit and implied values of time.",
+    "disconfirming": "The variability coefficient is not significant, model fit does not improve, and implied values of time stay essentially unchanged when variability is included."
+  },
+  {
+    "a": "buffer index",
+    "b": "travel time distribution",
+    "hypothesis": "Buffer index values derived from a fitted right-skewed distribution (log-logistic) have lower sampling variance and less sensitivity to outliers than empirical percentile-based values when samples are small (under about 50 trips), while estimates that assume a normal distribution are biased downward.",
+    "sources": [
+      {"paper_id": "W615694508", "role": "finding"},
+      {"paper_id": "W131202971", "role": "finding"},
+      {"paper_id": "W1508025857", "role": "method"},
+      {"paper_id": "W2045792557", "role": "measure"}
+    ],
+    "test": "Take a large set of GPS travel times for freight or transit trips on one corridor and time period and treat the full-sample buffer index as the benchmark. Bootstrap subsamples of 20, 50, 100 and 200 trips; for each, compute the buffer index empirically and from fitted normal, lognormal and log-logistic distributions; compare bias and root-mean-square error against the benchmark.",
+    "disconfirming": "Empirical buffer index estimates are equally or more stable than parametric ones at small sample sizes, or the normal-based estimates show no downward bias."
+  },
+  {
+    "a": "travel time prediction",
+    "b": "vehicle re-identification",
+    "hypothesis": "Travel-time predictions that use section travel times measured by re-identifying vehicles from single-loop inductance signatures (with signature deconvolution) are more accurate than predictions built from spot-speed extrapolation, and the gain is concentrated in congested and incident conditions.",
+    "sources": [
+      {"paper_id": "W1595488619", "role": "method"},
+      {"paper_id": "W748673506", "role": "method"},
+      {"paper_id": "W1572852657", "role": "method"},
+      {"paper_id": "W1984940679", "role": "measure"}
+    ],
+    "test": "On a corridor with single-loop detectors recording inductance signatures and with license-plate readers for ground truth, compute section travel times by signature re-identification and by spot-speed extrapolation. Feed each into the same short-term predictor (e.g., a Kalman filter), then compare prediction error by traffic state (free-flow, congested, incident) against the ground truth.",
+    "disconfirming": "Re-identification inputs give no lower prediction error than spot-speed inputs in congested or incident conditions."
+  },
+  {
+    "a": "real-time traffic information",
+    "b": "travel time distribution",
+    "hypothesis": "Real-time travel-time information on urban arterials is biased upward when it reports the raw mean of automatic vehicle identification or probe travel times, because vehicles that stop on the way inflate the mean; reporting the 'through-movement' component of a fitted mixture distribution reduces error, and the size of the bias grows with the share of stopping vehicles.",
+    "sources": [
+      {"paper_id": "W122062600", "role": "method"},
+      {"paper_id": "W1984940679", "role": "finding"},
+      {"paper_id": "W1991694886", "role": "method"},
+      {"paper_id": "W1576282668", "role": "method"}
+    ],
+    "test": "Collect license-plate recognition travel times on several urban arterial sections, along with floating-car runs as ground truth. Compute raw mean, median and mixture-model through-component mean for each 15-minute interval; compare errors against the floating-car times, and regress raw-mean error on the estimated share of stopping vehicles.",
+    "disconfirming": "The raw mean is no more biased than the mixture estimate, or its error does not increase with the estimated share of stopping vehicles."
+  },
+  {
+    "a": "traffic state estimation",
+    "b": "travel time prediction",
+    "hypothesis": "Adding model-based traffic state estimates (a localized extended Kalman filter fusing loop and probe data) as inputs to travel-time predictors lowers the number of probe vehicles needed to reach a target prediction accuracy, and narrows the accuracy advantage of online-learning neural predictors.",
+    "sources": [
+      {"paper_id": "W2038622450", "role": "method"},
+      {"paper_id": "W2156705969", "role": "method"},
+      {"paper_id": "W2014771716", "role": "measure"},
+      {"paper_id": "W2030746528", "role": "method"}
+    ],
+    "test": "On a freeway corridor with loop detectors and a large probe fleet, subsample probes at several penetration rates. For each rate, predict route travel time with (a) probe-only aggregated statistics, (b) probe data plus filtered state estimates, and (c) an online neural predictor with and without state inputs. Find the probe count needed to reach, for example, 10 percent mean absolute percentage error.",
+    "disconfirming": "Adding filtered state estimates does not lower the probe count needed for the target accuracy, and the neural predictor's advantage is unchanged."
+  },
+  {
+    "a": "buffer time",
+    "b": "congestion measurement",
+    "hypothesis": "Buffer time captures a dimension of congestion (mainly non-recurrent unpredictability) that correlates only weakly with average-based congestion measures, so ranking freeway segments by buffer time instead of by average delay or travel time index would substantially change regional congestion priorities.",
+    "sources": [
+      {"paper_id": "W2045792557", "role": "finding"},
+      {"paper_id": "W2776771885", "role": "measure"}
+    ],
+    "test": "Use one year of archived ITS detector data for about 50 freeway segments in one region. Compute buffer time, travel time index and average delay per segment for the peak period; calculate Spearman correlations between the rankings and the overlap of the top-10 segments under each measure.",
+    "disconfirming": "Rankings by buffer time and by average-based measures are highly correlated (above about 0.9) with nearly identical top-10 lists."
+  },
+  {
+    "a": "planning time index",
+    "b": "standard deviation",
+    "hypothesis": "Approximating the planning time index from the mean and standard deviation under a normal assumption underestimates the empirical planning time index, and the error grows with the right skew of the travel-time distribution, which is greatest on heavily congested days such as holiday peaks.",
+    "sources": [
+      {"paper_id": "W2776771885", "role": "setting"},
+      {"paper_id": "W2045792557", "role": "measure"}
+    ],
+    "test": "Use toll-system or probe travel times for several expressway sections on ordinary days and on holiday peak days. For each section and day type, compute the empirical 95th-percentile planning time index and the normal approximation (mean plus 1.645 standard deviations, divided by free-flow time); regress the approximation error on sample skewness.",
+    "disconfirming": "The normal approximation stays within about 5 percent of the empirical planning time index regardless of skewness or day type."
+  },
+  {
+    "a": "reliability index",
+    "b": "travel time variability",
+    "hypothesis": "Route reliability indices computed from speed-based mean travel times (day-to-day variation only) overstate reliability because they omit driver-to-driver variability; adding that component (estimated from lane-to-lane speed variance) lowers index values and changes route reliability rankings most on multi-lane urban freeways with heavy merging.",
+    "sources": [
+      {"paper_id": "W1587570623", "role": "method"},
+      {"paper_id": "W1508025857", "role": "measure"},
+      {"paper_id": "W1480817776", "role": "mechanism"}
+    ],
+    "test": "On 8-12 urban routes with lane-by-lane loop data and individual vehicle travel times from license-plate or Bluetooth readers, compute the reliability index from (a) speed-based mean travel times, (b) speed-based times plus estimated driver-to-driver variance, and (c) observed individual travel times. Compare index values and route rankings against (c), with the number of lanes and merges as moderators.",
+    "disconfirming": "The speed-based index is as close to the individual-based index as the augmented one, and route rankings do not change."
+  },
+  {
+    "a": "perceptual errors",
+    "b": "travel time reliability",
+    "hypothesis": "Travelers' perception errors about travel-time variability grow with actual variability (for example under ice and snow), so travelers underestimate unreliability on the most variable routes and choose reliable routes less often than mean-variance user equilibrium models without perception error predict.",
+    "sources": [
+      {"paper_id": "W243653250", "role": "method"},
+      {"paper_id": "W197206183", "role": "mechanism"},
+      {"paper_id": "W1480817776", "role": "mechanism"},
+      {"paper_id": "W2024616145", "role": "setting"}
+    ],
+    "test": "Recruit about 200 commuters with GPS-tracked commutes over a winter season and ask them each week for their expected and worst-case commute times on their usual and alternative routes. Compare perceived and observed variability by route and weather condition, then estimate route choice models using perceived versus observed variability and compare fit.",
+    "disconfirming": "Perception error does not increase with observed variability or bad weather, and models using observed variability explain route choice as well as or better than models using perceived variability."
+  }
+]}

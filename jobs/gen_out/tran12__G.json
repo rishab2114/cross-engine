@@ -1,0 +1,123 @@
+{"ideas": [
+{
+"a": "cycling",
+"b": "land use and transport",
+"hypothesis": "Land use and transport variables such as density, street connectivity and destination proximity affect cycling more strongly than driving: the elasticity of cycling trip frequency with respect to compactness is larger in absolute value than the elasticity of household vehicle-km. This would explain why compact-city effects look small when only driving is measured.",
+"sources": [
+{"paper_id": "W2568135178", "role": "finding"},
+{"paper_id": "W1178991212", "role": "mechanism"},
+{"paper_id": "W1544791582", "role": "setting"}
+],
+"test": "Use an existing regional household travel survey geocoded to home locations. Compute density, intersection density, land-use mix and distance to center around each home. Estimate a count model of cycling trips and a regression of household vehicle-km on the same built-environment variables and socio-demographics, then compare standardized elasticities with bootstrapped confidence intervals.",
+"disconfirming": "Cycling elasticities are no larger than, or smaller than, vehicle-km elasticities with respect to the same land-use and transport variables."
+},
+{
+"a": "urban typology",
+"b": "user pays principle",
+"hypothesis": "A uniform per-km road or carbon charge applied under the user pays principle places a higher income-share burden on households in low-density, high-social-vulnerability fringe typologies than on households in compact inner typologies. Acceptance of the charge is correspondingly lower in fringe typologies, even among households with equal income.",
+"sources": [
+{"paper_id": "W183556296", "role": "mechanism"},
+{"paper_id": "W1490817828", "role": "method"},
+{"paper_id": "W2591930899", "role": "measure"},
+{"paper_id": "W579024425", "role": "setting"}
+],
+"test": "Combine a household travel survey (vehicle-km and income) with a classification of neighborhoods by urban typology and a social vulnerability index. Simulate the charge burden as a share of income for a set of per-km rates. Add a short acceptability survey of about 600 residents stratified by typology, structured around the efficiency and spatial, horizontal and vertical equity framework, and regress acceptability on typology controlling for income.",
+"disconfirming": "Simulated burden shares do not differ by typology after income is controlled, or acceptability is no lower in fringe typologies."
+},
+{
+"a": "land use and transport",
+"b": "sustainable transport",
+"hypothesis": "In rapidly growing Chinese cities, households that move from traditional dense, mixed-use neighborhoods to new superblock developments increase their motorized trip share and travel distance, even after controlling for pre-move travel attitudes. The land use effect on travel is therefore partly causal rather than due to residential self-selection.",
+"sources": [
+{"paper_id": "W135012730", "role": "setting"},
+{"paper_id": "W130276645", "role": "mechanism"},
+{"paper_id": "W1137932433", "role": "setting"},
+{"paper_id": "W2011795417", "role": "finding"}
+],
+"test": "Retrospective panel survey of about 500 households in Shanghai or Wuhan: recent movers from traditional neighborhoods to superblock estates, plus stayers. Collect travel diaries for current and pre-move periods and attitude scales, and measure neighborhood density, block size and land-use mix by GIS. Estimate a difference-in-differences model of motorized share and travel distance with attitude controls.",
+"disconfirming": "Movers' motorized share does not rise relative to stayers once attitudes are controlled, or the change is fully explained by attitude and income changes."
+},
+{
+"a": "sustainable transport",
+"b": "urban passenger transport",
+"hypothesis": "Urban bus systems run under performance-based quality contracts achieve higher load factors and lower CO2 per passenger-km than systems with unregulated on-road competition or uncontracted public monopoly, because contracts tie operator revenue to service quality and ridership.",
+"sources": [
+{"paper_id": "W1537559579", "role": "mechanism"},
+{"paper_id": "W1602891390", "role": "setting"},
+{"paper_id": "W1992786981", "role": "setting"},
+{"paper_id": "W1137932433", "role": "setting"}
+],
+"test": "Cross-sectional comparison of about 30 cities (or corridors within cities) classified by regulatory regime. Collect data on fleet size and age, vehicle-km, passengers, and fuel use from operator or regulator reports. Regress passengers per vehicle-km and CO2 per passenger-km on regime, controlling for city size, density and income.",
+"disconfirming": "Contracted systems show no better load factors or emissions intensity than competitive or monopoly systems after controls."
+},
+{
+"a": "public transport",
+"b": "transport preferences",
+"hypothesis": "In small towns, adults over 65 who no longer drive value door-to-door access and booking flexibility more than fare or in-vehicle time. They would therefore choose demand-responsive public transport over a fixed-route bus with equal fare and frequency, and the preference is stronger among those with mobility limitations.",
+"sources": [
+{"paper_id": "W2918787148", "role": "setting"},
+{"paper_id": "W2121195445", "role": "method"},
+{"paper_id": "W1010795081", "role": "mechanism"}
+],
+"test": "Stated-choice experiment with about 200 residents aged 65+ in a small town such as Thames, NZ. Attributes are walk distance to pickup, booking lead time, fare, wait time and in-vehicle time, with alternatives of fixed-route bus, demand-responsive service and getting a lift. Estimate a mixed logit model with interactions for mobility limitation and driving status.",
+"disconfirming": "Access distance and booking flexibility carry smaller weights than fare and time, or no stronger preference for demand-responsive service appears among those with mobility limitations."
+},
+{
+"a": "transport and environment",
+"b": "urban governance",
+"hypothesis": "Where city authorities restrict cycle-rickshaws, short trips shift mainly to motorized auto-rickshaws and taxis rather than to walking or buses. This raises local emissions per short trip and cuts incomes for poor rickshaw pullers, so restrictive governance worsens both environmental and poverty outcomes.",
+"sources": [
+{"paper_id": "W2061246632", "role": "finding"},
+{"paper_id": "W652503122", "role": "mechanism"}
+],
+"test": "Compare Calcutta (Kolkata) wards or road segments where rickshaw restrictions apply with similar unrestricted wards. Collect intercept surveys of short-trip mode choice, classified roadside vehicle counts converted to emissions with standard factors, and a small survey of pullers' earnings. Compare before and after if the restriction dates are known; otherwise compare matched wards cross-sectionally.",
+"disconfirming": "Restricted wards show a shift of short trips mainly to walking or buses with no rise in motorized short trips, or no difference in emissions per trip."
+},
+{
+"a": "spatial configuration",
+"b": "transport preferences",
+"hypothesis": "People with a high need for predictability and autonomy, such as commuters who score high on ontological-security attachment to the car or people with autism spectrum disorder, are more willing to use walking or public transport where the spatial configuration of routes is legible and predictable (high space-syntax integration, consistent layouts, few complex crossings). Part of car preference is therefore a response to unpredictable alternatives rather than to travel time.",
+"sources": [
+{"paper_id": "W2475326767", "role": "mechanism"},
+{"paper_id": "W2889821359", "role": "setting"}
+],
+"test": "Survey about 400 commuters in Sydney with an ontological security and predictability-need scale and current mode choice. Measure the spatial configuration of home-to-station walking routes using space-syntax integration and counts of complex intersections. Fit a logit model of non-car commuting with a predictability-need x route-legibility interaction, controlling for travel time and cost.",
+"disconfirming": "Route legibility does not raise non-car mode choice more strongly among high-predictability-need respondents, or car preference is fully explained by time and cost."
+},
+{
+"a": "transport policy",
+"b": "urban environment",
+"hypothesis": "Cities whose transport plans set quantitative sustainability indicators with targets and monitoring achieve larger subsequent reductions in roadside NO2 and transport CO2 per capita than cities whose plans state only qualitative sustainability goals.",
+"sources": [
+{"paper_id": "W1983638675", "role": "measure"},
+{"paper_id": "W2089680749", "role": "method"},
+{"paper_id": "W2147839630", "role": "mechanism"},
+{"paper_id": "W1137932433", "role": "setting"}
+],
+"test": "Code the transport strategy documents of about 40 European, Australian and Chinese cities for indicator specificity (none, qualitative, quantified with targets). Link the coding to 10-year air-quality monitoring series and transport CO2 inventories, and estimate a panel or difference-in-differences model of pollutant trends after plan adoption by indicator specificity, controlling for GDP and population growth.",
+"disconfirming": "Pollutant and CO2 trends after plan adoption do not differ by indicator specificity."
+},
+{
+"a": "european union policy",
+"b": "transportation research",
+"hypothesis": "The topic mix of EU-funded transport research follows EU transport policy priorities with a lag. After each Transport White Paper, the share of Framework Programme transport projects on the newly emphasized themes (such as decarbonization, user-pays charging and the single transport area) rises within two to four years.",
+"sources": [
+{"paper_id": "W2043276841", "role": "setting"},
+{"paper_id": "W2188729473", "role": "method"},
+{"paper_id": "W4365808833", "role": "mechanism"}
+],
+"test": "Download CORDIS records of transport projects from FP5 to Horizon 2020 and code their abstracts by theme with a dictionary or topic model. Build annual theme shares and run an interrupted time-series analysis around White Paper publication years (2001, 2011), comparing emphasized themes with non-emphasized ones.",
+"disconfirming": "Shares of emphasized themes do not rise after White Papers relative to other themes, or they rise before the policy documents, which would suggest research leads policy."
+},
+{
+"a": "european union research funding",
+"b": "research ethics",
+"hypothesis": "EU Framework Programme funding for surface transport management research is concentrated in a few older member states beyond what their research capacity predicts, and it is not aligned with need. Countries with the worst road-safety and congestion outcomes receive less funding per researcher, which conflicts with need-based fairness criteria for allocating research funds.",
+"sources": [
+{"paper_id": "W1967993126", "role": "measure"},
+{"paper_id": "W81283528", "role": "mechanism"}
+],
+"test": "Use CORDIS data on FP6 and FP7 surface-transport projects (coordinator and partner countries, EU contribution) together with country-level transport researcher counts (Eurostat R&D personnel) and need indicators (road fatalities per capita, congestion indices). Regress the funding share on capacity and need, and compute concentration (Gini) before and after capacity adjustment.",
+"disconfirming": "Funding shares are fully explained by research capacity, with no residual concentration, or funding is positively related to transport need."
+}
+]}
