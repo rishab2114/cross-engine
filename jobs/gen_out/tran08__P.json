@@ -1,0 +1,99 @@
+{"ideas": [
+{"a": "advanced public transportation systems", "b": "tramway construction",
+ "hypothesis": "New tramway lines whose bus-tram interchanges have APTS real-time passenger information and coordinated dispatching gain more transfer ridership and higher satisfaction than lines without them, because real-time information reduces the perceived transfer penalty.",
+ "sources": [
+  {"paper_id": "W2390144119", "role": "method: ATIS and APTS information system framework for public bus services"},
+  {"paper_id": "W597959792", "role": "mechanism: integrated information, ticketing and interchanges drive modal shift"},
+  {"paper_id": "W610448315", "role": "setting: Barcelona tramway construction with an interchange programme"},
+  {"paper_id": "W2372603146", "role": "method: minimum-time transfer scheduling for buses using ITS traffic information"},
+  {"paper_id": "W2022618714", "role": "measure: structural equation model of bus satisfaction with perceived quality as a latent variable"}
+ ],
+ "test": "Before-and-after study at 6 to 10 tram-bus interchanges, half of which receive real-time displays and transfer-coordinated dispatching. Outcomes are smart-card transfer counts and intercept surveys of perceived transfer wait and satisfaction (n about 300 per wave), analysed with difference-in-differences.",
+ "disconfirming": "Treated interchanges show no larger increase in transfers or satisfaction than control interchanges."},
+{"a": "surface transportation", "b": "tramway construction",
+ "hypothesis": "Changes to federal surface transportation funding eligibility, such as new small-capital transit grant programmes that also fund ITS and APTS components, are followed within 2 to 4 years by more construction starts on urban tramways and streetcars than local economic factors alone predict.",
+ "sources": [
+  {"paper_id": "W2133832678", "role": "setting: stakeholder consensus and programme design in surface transportation reauthorisation"},
+  {"paper_id": "W184857748", "role": "mechanism: regulatory and funding regime shifts reshape investment in surface transport"},
+  {"paper_id": "W610448315", "role": "setting: tramway construction driven by a funded metropolitan plan"}
+ ],
+ "test": "Annual count of US tram and streetcar construction starts from 1995 to 2019, compiled from agency and federal grant records. Run an event study around changes in federal programme eligibility, controlling for metro GDP and population growth.",
+ "disconfirming": "Construction starts do not rise after eligibility changes, or they rise before them."},
+{"a": "advanced public transportation systems", "b": "systems theory",
+ "hypothesis": "APTS deployments (AVL, CAD, smart cards) that follow a systems-engineering process with requirements, a concept of operations and integration testing deliver larger gains in on-time performance. The advantage is greatest for small agencies working in immature ITS environments.",
+ "sources": [
+  {"paper_id": "W2373497720", "role": "mechanism: systems-engineering integration of APTS with an integrated transit system"},
+  {"paper_id": "W2378474437", "role": "method: system-science principles for coordinating traffic and transport systems"},
+  {"paper_id": "W2156448866", "role": "setting: APTS deployment in a small transit system within an immature ITS environment"},
+  {"paper_id": "W2043885739", "role": "finding: research needs for integrating automated transit systems"}
+ ],
+ "test": "Survey of about 50 transit agencies with APTS deployments, scoring adherence to the systems-engineering process from project documents. Link the scores to before-and-after on-time performance and operating cost per revenue hour from national transit data. Regress the outcomes on the score, interacted with fleet size.",
+ "disconfirming": "On-time and cost gains are unrelated to systems-engineering adherence, including for small agencies."},
+{"a": "advanced traffic management systems", "b": "transportation research funding",
+ "hypothesis": "Agencies that receive research funding to archive ATMS sensor data adopt travel-reliability performance measures sooner. Measures derived from the archived data, such as network variability and corridor volatility, detect operational improvements that average travel time misses.",
+ "sources": [
+  {"paper_id": "W2042922611", "role": "method: processing archived ITS data into measures of network variability and corridor volatility"},
+  {"paper_id": "W2140351263", "role": "measure: criteria for selecting travel-reliability measures"},
+  {"paper_id": "W2605036439", "role": "setting: federal innovation research funding portfolio and its priorities"},
+  {"paper_id": "W1827524174", "role": "mechanism: ITS and congestion management linked to network flow modelling"},
+  {"paper_id": "W7210881373", "role": "setting: ITS institute research activity in a university transportation centre"}
+ ],
+ "test": "Difference-in-differences across about 40 agencies, comparing those with and without federal research grants for ATMS data archiving. The outcome is the year reliability measures first appear in their performance reports. In addition, for 2 to 3 corridors with documented operational changes, compare the significance of changes in volatility measures against changes in mean travel time.",
+ "disconfirming": "Grant recipients adopt reliability measures no sooner, and reliability measures detect no change that the mean misses."},
+{"a": "systems theory", "b": "transportation research funding",
+ "hypothesis": "A whole-system appraisal of driverless transit that includes land-value capture shows larger capturable property-value uplift near stations than conventional metros have, because driverless systems run at very high frequency. This lowers the public research and demonstration funding needed per kilometre.",
+ "sources": [
+  {"paper_id": "W2043885739", "role": "finding: driverless transit trades lower labour cost and higher frequency against higher capital cost"},
+  {"paper_id": "W651870069", "role": "setting: Orestad driverless mini-metro financed largely by value capture with 90-second service"},
+  {"paper_id": "W7211233817", "role": "mechanism: state-funded university study of value capture for transportation finance"},
+  {"paper_id": "W2378474437", "role": "method: system-engineering view of coordinating transport and development"},
+  {"paper_id": "W7210242612", "role": "setting: research grants and accessibility measurement in transport research centres"}
+ ],
+ "test": "Hedonic property-price study around stations of one driverless metro (Copenhagen) and one comparable conventional metro line. Estimate the distance-decay of the price premium, convert it into capturable value per km of line, and compare it with capital cost per km.",
+ "disconfirming": "The price uplift near driverless stations is no larger than near conventional ones, and the share of costs that could be recovered is similar."},
+{"a": "advanced traffic management systems", "b": "interagency partnerships",
+ "hypothesis": "Along ATMS-controlled arterials that cross jurisdictions, travel-time reliability drops at jurisdictional boundaries unless a formal regional concept for transportation operations or an interagency agreement covers signal and detection coordination.",
+ "sources": [
+  {"paper_id": "W572598955", "role": "setting: FAST-TRAC ATMS with SCATS signals and video vehicle detection in Oakland County"},
+  {"paper_id": "W2133565856", "role": "mechanism: a regional concept for transportation operations structures interagency collaboration"},
+  {"paper_id": "W629417211", "role": "mechanism: MPO partnerships with local, regional and state agencies"},
+  {"paper_id": "W1827524174", "role": "mechanism: ITS as a congestion management tool"},
+  {"paper_id": "W318220019", "role": "finding: lack of coordination across many programmes causes inefficiency"}
+ ],
+ "test": "Use probe-vehicle travel-time data on arterial segments in 6 to 8 regions, half with formal regional operations agreements. Compare the buffer index on segments that cross a boundary with the index on interior segments, with a region-type interaction, in a segment-level regression.",
+ "disconfirming": "Boundary segments show no reliability penalty, or the penalty is the same with and without agreements."},
+{"a": "data analytics", "b": "surface transportation",
+ "hypothesis": "Surface transportation agencies with a more mature data-driven, customer-focused culture, using usage data to segment and serve customers as leading banks do, achieve higher customer satisfaction and better operational performance than agencies that use data only for asset management.",
+ "sources": [
+  {"paper_id": "W4400994274", "role": "mechanism: internal and external barriers to data-driven culture and the value of customer data in banking"},
+  {"paper_id": "W606857209", "role": "mechanism: shift from construction to operations and customer-oriented system performance"}
+ ],
+ "test": "Survey of about 50 state DOTs and transit agencies using a data-analytics maturity index. Link it to published customer satisfaction scores and reliability indices, and run a cross-sectional regression with controls for size and budget.",
+ "disconfirming": "Maturity scores have no association with satisfaction or with operational performance."},
+{"a": "data analytics", "b": "infrastructure impacts",
+ "hypothesis": "Estimates of how an infrastructure change, such as a lane addition or bridge closure, affects network travel times depend on how missing traffic data are repaired. Naive interpolation of loop and GPS floating-car data biases the estimated impact compared with spatio-temporal repair methods.",
+ "sources": [
+  {"paper_id": "W2752930804", "role": "method: methods for collecting, repairing and mining traffic data, with evaluation of repair effects"},
+  {"paper_id": "W2174659563", "role": "measure: travel-time estimation from GPS floating-car data"},
+  {"paper_id": "W604223630", "role": "mechanism: multimodal network analysis to quantify the impacts of infrastructure and operational changes"}
+ ],
+ "test": "Take a real before-and-after infrastructure change with near-complete loop and floating-car data. Mask 10 to 40 percent of observations at random and in blocks, repair them with linear interpolation, historical averages and a spatio-temporal method, re-estimate the travel-time impact, and compare bias and RMSE against the full-data estimate.",
+ "disconfirming": "Impact estimates are statistically the same across repair methods at all missingness levels."},
+{"a": "future research directions", "b": "intelligent transportation systems",
+ "hypothesis": "ITS-enabled mobility management, such as a GIS web platform for carpool matching at a large employer, reduces single-occupancy commuting more for long-distance suburban commuters than for short urban commuters, because spatial mismatch creates matching density and a larger cost saving.",
+ "sources": [
+  {"paper_id": "W1863098671", "role": "finding: review naming the spatial dimensions of commuting as a future research direction"},
+  {"paper_id": "W2038689354", "role": "method: web structure using ITS, GIS and web services for mobility managers and carpooling"},
+  {"paper_id": "W1576507286", "role": "mechanism: ITS efficiency gains need behavioural measures to deliver sustainability"}
+ ],
+ "test": "Deploy or evaluate a carpool-matching platform at one or two large employers (n about 1000 employees) with geocoded homes. Compare mode share before and after, and model uptake as a function of commute distance and the density of potential matches.",
+ "disconfirming": "Uptake and reductions in single-occupancy commuting do not increase with commute distance or match density."},
+{"a": "infrastructure impacts", "b": "vehicle dispatching",
+ "hypothesis": "In shared electric-vehicle systems, ITS-based dispatching and relocation that use vehicle location and charge data reduce the number of vehicles, chargers and parking spaces needed to reach a given service level, compared with operation without dispatching.",
+ "sources": [
+  {"paper_id": "W2106489692", "role": "setting: UC Riverside and Honda shared EV programme using vehicle location, dispatching and smart cards"},
+  {"paper_id": "W604223630", "role": "method: system-level analysis quantifying how operational decisions affect infrastructure needs"}
+ ],
+ "test": "Trip-log simulation using historical shared-EV booking data. Compare no relocation, rule-based relocation and ITS-optimised dispatching, finding the minimum fleet, chargers and parking needed for 95 percent availability.",
+ "disconfirming": "ITS dispatching does not reduce the fleet or infrastructure needed for the same availability."}
+]}

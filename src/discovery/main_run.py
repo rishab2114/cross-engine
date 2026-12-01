@@ -14,8 +14,10 @@ same as running D everywhere. The decision logic is pure (`unit_state`, `hit`, `
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import random
+import re
 from collections import Counter
 
 from . import llm, manifest
@@ -23,7 +25,8 @@ from . import openalex as oa
 from .budget import est_tokens
 from .contracts import SchemaError, parse_judgments
 from .matchers import SEL, _fmt, search_A
-from .study import DATA, jdump, jload, opaque_id, pair_key, idea_pair, read_jsonl, render_items, write_jsonl
+from .study import (DATA, METHODS_LLM, idea_pair, jdump, jload, opaque_id, pair_key, questions, read_jsonl,
+                    render_items, write_jsonl)
 
 QSET = "main"
 WINDOWS = ("pre2020", "post2019")
@@ -34,6 +37,8 @@ AGENTIC_PER_JOB = 8
 MAX_JOB_TOKENS = 30_000
 MISS = ("no_match", "no_candidates")
 RULES = ("primary", "S1", "S2")
+MAX_ATTEMPTS = 3          # bounded retries per unit and job type; exhausted units are surfaced, never treated as misses
+SHORT, RN_WANT = 10, 30
 
 
 # ---------------------------------------------------------------- pure decision logic
@@ -92,7 +97,8 @@ def next_actions(f_pre: dict, f_post: dict) -> set[tuple[str, str]]:
         (ps, pr), (qs, qr) = unit_state(f_pre, rule), unit_state(f_post, rule)
         if hit(ps, qs) is not None:
             continue
-        cand = [(w, r) for w, s, r in (("pre2020", ps, pr), ("post2019", qs, qr)) if s == "pending" and r in ("C", "J1")]
+        cand = [(w, r) for w, s, r in (("pre2020", ps, pr), ("post2019", qs, qr))
+                if s in ("pending", "error") and r in ("C", "J1")]  # errors are retried (bounded in jobs())
         if not cand:
             continue  # waiting on A, or stuck on an error
         j1 = [c for c in cand if c[1] == "J1"]
@@ -150,12 +156,19 @@ def _lists(store: dict, stage: str) -> dict:
     return {k.split("::", 1)[1]: v for k, v in store.items() if k.startswith(f"{stage}::")}
 
 
-def _judged(kind: str, lists: dict, quote: bool) -> tuple[dict, set, set]:
-    """unit -> judgment record; plus the units queued and the units whose output was invalid."""
-    out, queued, bad = {}, set(), set()
+def _judged(kind: str, lists: dict, quote: bool) -> tuple[dict, dict]:
+    """(unit -> latest valid judgment, unit -> {"attempts", "pending", "invalid"}).
+
+    Every job a unit appears in is one attempt. An invalid output never yields a judgment, and a later valid
+    attempt settles the unit; an earlier invalid one can never override it (C03/P1 recovery)."""
+    out, track = {}, {}
     for p, op in _job_outputs(kind):
         idm = llm.read_meta(kind, p.stem)["id_map"]
-        queued |= set(idm.values())
+        for u in idm.values():
+            t = track.setdefault(u, {"attempts": 0, "pending": False, "invalid": 0})
+            t["attempts"] += 1
+            if not op.exists():
+                t["pending"] = True
         if not op.exists():
             continue
         its = {u: {"windows": {u.rsplit("::", 1)[1]: lists[u]["papers"]}} for u in idm.values() if u in lists}
@@ -163,16 +176,46 @@ def _judged(kind: str, lists: dict, quote: bool) -> tuple[dict, set, set]:
             llm.check_provenance(kind, p.stem)
             out.update(parse_judgments(op.read_text(), idm, its, quote_judge=quote))
         except (SchemaError, llm.JobConflict, KeyError):
-            bad |= set(idm.values())
-    return out, queued, bad
+            for u in idm.values():
+                track[u]["invalid"] += 1
+    return out, track
 
 
-def c_candidates(store: dict) -> tuple[dict, set]:
-    """Parse C searcher outputs into C lists (works fetched by id, which is free; window enforced)."""
-    queued = set()
+def _needs_job(u: str, done: bool, track: dict) -> str:
+    """"run" (first attempt or retry), "wait" (a job is pending), "done", or "exhausted"."""
+    if done:
+        return "done"
+    t = track.get(u)
+    if t is None:
+        return "run"
+    if t["pending"]:
+        return "wait"
+    return "run" if t["attempts"] < MAX_ATTEMPTS else "exhausted"
+
+
+def _lookup(wid: str) -> dict:
+    return _fmt([oa.get(f"works/{str(wid).rsplit('/', 1)[-1]}", {"select": SEL})])[0]
+
+
+def _in_window(x: dict, w: str) -> bool:
+    return bool(x.get("year")) and ((x["year"] <= 2019) if w == "pre2020" else (2020 <= x["year"] <= 2024))
+
+
+def c_candidates(store: dict) -> tuple[dict, dict]:
+    """Parse C searcher outputs into C lists; returns the store and per-unit attempt tracking.
+
+    Each candidate id is resolved by a free OpenAlex lookup. A failed lookup is kept as a retryable
+    `lookup_error` (ids that resolved are kept); the unit only becomes `ok` once every id is resolved, and
+    MAX_ATTEMPTS failed lookup rounds make it an `error` that the planner retries with a new search. An explicit
+    `"error"` from the searcher is an error, never an empty list. An empty candidate list is a genuine miss."""
+    track = {}
     for p, op in _job_outputs(K_C):
         idm = llm.read_meta(K_C, p.stem)["id_map"]
-        queued |= set(idm.values())
+        for u in idm.values():
+            t = track.setdefault(u, {"attempts": 0, "pending": False, "invalid": 0})
+            t["attempts"] += 1
+            if not op.exists():
+                t["pending"] = True
         if not op.exists():
             continue
         try:
@@ -180,45 +223,59 @@ def c_candidates(store: dict) -> tuple[dict, set]:
             res = llm.parse_json(op.read_text())["results"]
         except Exception as exc:
             for u in idm.values():
-                store.setdefault(f"C::{u}", {"status": "error", "error": f"invalid searcher output: {exc}"[:300]})
+                k = f"C::{u}"
+                if store.get(k, {}).get("status") != "ok":
+                    store[k] = {"status": "error", "error": f"invalid searcher output: {exc}"[:300], "job": p.stem}
             continue
-        seen = set()
+        seen = {}
         for r in res:
-            iid = r.get("item_id")
-            if iid not in idm or iid in seen:
-                continue
-            seen.add(iid)
-            u = idm[iid]
+            if r.get("item_id") in idm and r["item_id"] not in seen:
+                seen[r["item_id"]] = r
+        for iid, u in idm.items():
             k = f"C::{u}"
-            if k in store and store[k]["status"] == "ok":
+            prev = store.get(k, {})
+            if prev.get("status") == "ok" or (prev.get("job") not in (None, p.stem) and prev.get("status") != "error"):
+                continue
+            if prev.get("job") == p.stem and prev.get("status") == "error" and "failed_ids" not in prev:
+                continue  # an explicit error from this attempt stays an error (retried by a new search)
+            r = seen.get(iid)
+            if r is None:
+                store[k] = {"status": "error", "error": "searcher omitted this item", "job": p.stem}
                 continue
             if r.get("error"):
                 store[k] = {"status": "error", "error": str(r["error"])[:300], "job": p.stem}
                 continue
-            papers, w = [], u.rsplit("::", 1)[1]
-            for wid in (r.get("candidates") or [])[:3]:
+            ids = [str(x).rsplit("/", 1)[-1] for x in (r.get("candidates") or [])[:3]]
+            got = {x["id"]: x for x in prev.get("resolved", [])} if prev.get("job") == p.stem else {}
+            failed = []
+            for wid in ids:
+                if wid in got:
+                    continue
                 try:
-                    papers.extend(_fmt([oa.get(f"works/{str(wid).rsplit('/', 1)[-1]}", {"select": SEL})]))
-                except Exception:
-                    pass
-            papers = [x for x in papers if x.get("year") and ((x["year"] <= 2019) if w == "pre2020" else (2020 <= x["year"] <= 2024))]
-            store[k] = {"status": "ok", "papers": papers, "queries": r.get("queries", []), "job": p.stem}
-        for iid, u in idm.items():
-            if iid not in seen:
-                store.setdefault(f"C::{u}", {"status": "error", "error": "searcher omitted this item", "job": p.stem})
-    return store, queued
+                    got[wid] = _lookup(wid)
+                except Exception as exc:
+                    failed.append(wid)
+            w = u.rsplit("::", 1)[1]
+            rounds = (prev.get("lookup_rounds", 0) + 1) if prev.get("job") == p.stem else 1
+            if failed:
+                store[k] = {"status": "lookup_error" if rounds < MAX_ATTEMPTS else "error", "job": p.stem,
+                            "failed_ids": failed, "resolved": list(got.values()), "lookup_rounds": rounds,
+                            "queries": r.get("queries", []), "error": f"lookup failed for {failed}"}
+            else:
+                store[k] = {"status": "ok", "job": p.stem, "queries": r.get("queries", []),
+                            "papers": [got[i] for i in ids if i in got and _in_window(got[i], w)]}
+    return store, track
 
 
 def facts() -> tuple[dict, dict]:
-    """unit -> facts (A, A_paper, C, C_paper, J1) from the store and the judge outputs; and the queued-work sets."""
+    """unit -> facts (A, A_paper, C, C_paper, J1) from the store and the judge outputs; plus work tracking."""
     store = _store()
-    store, c_queued = c_candidates(store)
+    store, c_track = c_candidates(store)
     jdump(STORE, store)
     A, C = _lists(store, "A"), _lists(store, "C")
-    j0a, q0a, bad0a = _judged(K_J0A, A, quote=False)
-    j0c, q0c, bad0c = _judged(K_J0C, C, quote=False)
-    j1_lists = {}
-    F = {}
+    j0a, t0a = _judged(K_J0A, A, quote=False)
+    j0c, t0c = _judged(K_J0C, C, quote=False)
+    j1_lists, F = {}, {}
     for pk in pairs():
         for w in WINDOWS:
             u = f"{pk}::{w}"
@@ -230,46 +287,47 @@ def facts() -> tuple[dict, dict]:
                 f["A"] = "error"
             elif not a["papers"]:
                 f["A"] = "no_candidates"
-            elif u in bad0a:
-                f["A"] = "error"
             elif u in j0a:
                 f["A"] = "match" if j0a[u]["match"] else "no_match"
                 f["A_paper"] = j0a[u].get("paper_id")
             else:
-                f["A"] = "pending"
+                st = _needs_job(u, False, t0a)
+                f["A"] = "error" if st == "exhausted" else "pending"
             c = C.get(u)
             if c is not None:
-                if c["status"] != "ok":
+                if c["status"] == "lookup_error":
+                    f["C"] = "pending"
+                elif c["status"] != "ok":
                     f["C"] = "error"
                 elif not c["papers"]:
                     f["C"] = "no_candidates"
-                elif u in bad0c:
-                    f["C"] = "error"
                 elif u in j0c:
                     f["C"] = "match" if j0c[u]["match"] else "no_match"
                     f["C_paper"] = j0c[u].get("paper_id")
                 else:
-                    f["C"] = "pending"
-            elif u in c_queued:
+                    st = _needs_job(u, False, t0c)
+                    f["C"] = "error" if st == "exhausted" else "pending"
+            elif c_track.get(u, {}).get("pending"):
                 f["C"] = "pending"
             ml = matched_list(f)
             if ml:
                 j1_lists[u] = (A if ml == "A" else C)[u]
             F[u] = f
-    j1, q1, bad1 = _judged(K_J1, j1_lists, quote=True)
+    j1, t1 = _judged(K_J1, j1_lists, quote=True)
     for u, f in F.items():
         if u in j1:
             f["J1"] = j1[u]
-    queued = {"J0A": q0a, "J0C": q0c, "C": c_queued, "J1": q1, "j1_lists": j1_lists, "A": A, "C_lists": C}
-    return F, queued
+    work = {"t0a": t0a, "t0c": t0c, "t1": t1, "tc": c_track, "j1_lists": j1_lists, "A": A, "C_lists": C,
+            "j0a": j0a, "j0c": j0c, "j1": j1}
+    return F, work
 
 
 def _write(kind: str, items: list[dict], per_job: int, template: str, render) -> int:
     if not items:
         return 0
     items = sorted(items, key=lambda x: x["item_id"])
-    random.Random(llm.stable_seed(kind, len(list((llm.JOBS / kind).glob("*.json"))) if (llm.JOBS / kind).exists() else 0)).shuffle(items)
     start = len(list((llm.JOBS / kind).glob("*.json"))) if (llm.JOBS / kind).exists() else 0
+    random.Random(llm.stable_seed(kind, start)).shuffle(items)
     n, i = 0, 0
     while i < len(items):
         batch = items[i:i + per_job]
@@ -283,68 +341,166 @@ def _write(kind: str, items: list[dict], per_job: int, template: str, render) ->
     return n
 
 
-def _list_item(kind: str, u: str, papers: list) -> dict:
+def _list_item(kind: str, u: str, papers: list, attempt: int) -> dict:
     pk, w = u.rsplit("::", 1)
     a, b = pk.split(" || ")
-    return {"key": u, "item_id": opaque_id(kind, u), "A": a, "B": b, "windows": {w: papers}}
+    return {"key": u, "item_id": opaque_id(kind, f"{u}#{attempt}"), "A": a, "B": b, "windows": {w: papers}}
 
 
 def jobs(max_c_units: int | None = None) -> dict:
-    """Queue every job needed now. C searcher jobs are capped by `max_c_units` (budget pacing)."""
+    """Queue every job needed now, including bounded retries. C searcher jobs are capped by `max_c_units`."""
     manifest.require(judge="J0", matcher="D")  # the main run measures only with the frozen pipeline
-    F, Q = facts()
-    made = {}
-    # 1. J0 on every A list with candidates
-    items = [_list_item(K_J0A, u, v["papers"]) for u, v in Q["A"].items()
-             if v["status"] == "ok" and v["papers"] and u not in Q["J0A"]]
-    made[K_J0A] = _write(K_J0A, items, PER_JOB, "judge_match.md", render_items)
-    # 2. J0 on every C list with candidates
-    items = [_list_item(K_J0C, u, v["papers"]) for u, v in Q["C_lists"].items()
-             if v["status"] == "ok" and v["papers"] and u not in Q["J0C"]]
-    made[K_J0C] = _write(K_J0C, items, PER_JOB, "judge_match.md", render_items)
-    # 3. decisive work from the planner
-    want_c, want_j1 = [], []
+    F, W = facts()
+    made, exhausted = {}, []
+    # 1-2. J0 on every A list and every C list with candidates (first attempts and retries)
+    for kind, lists, done, track in ((K_J0A, W["A"], W["j0a"], W["t0a"]), (K_J0C, W["C_lists"], W["j0c"], W["t0c"])):
+        items = []
+        for u, v in sorted(lists.items()):
+            if v["status"] != "ok" or not v["papers"]:
+                continue
+            st = _needs_job(u, u in done, track)
+            if st == "run":
+                items.append(_list_item(kind, u, v["papers"], track.get(u, {}).get("attempts", 0)))
+            elif st == "exhausted":
+                exhausted.append((kind, u))
+        made[kind] = _write(kind, items, PER_JOB, "judge_match.md", render_items)
+    # 3. decisive work from the planner (errors are retried within MAX_ATTEMPTS)
+    want_c, want_j1 = set(), set()
     for pk in pairs():
         u_pre, u_post = f"{pk}::pre2020", f"{pk}::post2019"
         for w, act in next_actions(F[u_pre], F[u_post]):
-            u = f"{pk}::{w}"
-            if act == "J1" and u not in Q["J1"] and u in Q["j1_lists"]:
-                want_j1.append(u)
-            if act == "C" and (u not in Q["C"] or F[u].get("C") == "error"):
-                want_c.append(u)
-    items = [_list_item(K_J1, u, Q["j1_lists"][u]["papers"]) for u in sorted(set(want_j1))]
+            (want_c if act == "C" else want_j1).add(f"{pk}::{w}")
+    items = []
+    for u in sorted(want_j1):
+        if u not in W["j1_lists"]:
+            continue
+        st = _needs_job(u, u in W["j1"], W["t1"])
+        if st == "run":
+            items.append(_list_item(K_J1, u, W["j1_lists"][u]["papers"], W["t1"].get(u, {}).get("attempts", 0)))
+        elif st == "exhausted":
+            exhausted.append((K_J1, u))
     made[K_J1] = _write(K_J1, items, PER_JOB, "judge_match_quote.md", render_items)
-    want_c = sorted(set(want_c))[: max_c_units if max_c_units is not None else None]
     citems = []
-    for u in want_c:
+    for u in sorted(want_c):
+        c = W["C_lists"].get(u, {})
+        st = _needs_job(u, c.get("status") in ("ok", "lookup_error"), W["tc"])
+        if st == "exhausted":
+            exhausted.append((K_C, u))
+        if st != "run":
+            continue
         pk, w = u.rsplit("::", 1)
         a, b = pk.split(" || ")
-        # a re-queued unit (after an error) gets a fresh opaque id so its new job is distinct
-        n_prev = sum(1 for p, _ in _job_outputs(K_C) if u in llm.read_meta(K_C, p.stem)["id_map"].values())
-        citems.append({"key": u, "item_id": opaque_id(K_C, f"{u}#{n_prev}"), "a": a, "b": b, "w": w})
-    made[K_C] = _write(K_C, citems, AGENTIC_PER_JOB, "match_agentic.md",
+        citems.append({"key": u, "item_id": opaque_id(K_C, f"{u}#{W['tc'].get(u, {}).get('attempts', 0)}"),
+                       "a": a, "b": b, "w": w})
+    citems = citems[: max_c_units if max_c_units is not None else None]
+    made[K_C] = _write(K_C, citems, AGENTIC_PER_JOB, "match_agentic_v2.md",
                        lambda bs: "\n".join(f"- item_id: {x['item_id']}\n  A = {x['a']}\n  B = {x['b']}\n  window = {x['w']}"
                                             for x in bs))
-    print({k: v for k, v in made.items()})
+    made["exhausted"] = len(exhausted)
+    if exhausted:
+        jdump(DATA / f"{QSET}_exhausted_units.json", sorted(exhausted))
+    print(made)
     return made
 
 
+# ---------------------------------------------------------------- generation manifest and final receipt
+MANIFEST_FILE = DATA / "main_generation_manifest.json"
+RECEIPT_FILE = DATA.parent / "results" / "main_final_receipt.json"
+PLACEHOLDER = re.compile(r"placeholder|\bTODO\b|lorem ipsum", re.I)
+
+
+class IncompleteGeneration(RuntimeError):
+    pass
+
+
+def _sha_file(p) -> str | None:
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+
+
+def build_manifest() -> dict:
+    """Receipt of the 160 LLM generation jobs, the 40 popularity baselines and the 2,000 fixed slots."""
+    qs = questions(QSET)
+    jobs_, b = {}, {}
+    for q in qs:
+        for m in METHODS_LLM:
+            jid = f"{q['qid']}__{m}"
+            jp, op = llm.JOBS / "gen" / f"{jid}.json", llm.out_path("gen", jid)
+            rec = {"prompt_sha256": _sha_file(jp), "output_sha256": _sha_file(op)}
+            if not jp.exists():
+                rec["status"] = "missing_job"
+            elif not op.exists():
+                rec["status"] = "pending"
+            else:
+                try:
+                    llm.check_provenance("gen", jid)
+                    ideas = llm.read_output("gen", jid).get("ideas", [])
+                    want = RN_WANT if m == "RN" else (len(llm.read_meta("gen", jid).get("candidates", [])) or SHORT)
+                    bad = PLACEHOLDER.search(op.read_text())
+                    rec.update({"n_ideas": len(ideas),
+                                "status": "valid" if len(ideas) >= want and not bad else "invalid"})
+                except Exception as exc:
+                    rec.update({"status": "invalid", "error": str(exc)[:200]})
+            jobs_[jid] = rec
+        bp = DATA / "b_ideas" / f"{q['qid']}.json"
+        b[q["qid"]] = {"sha256": _sha_file(bp), "status": "valid" if bp.exists() and jload(bp) else "missing"}
+    ideas_path = DATA / f"ideas_{QSET}.jsonl"
+    rows = read_jsonl(ideas_path)
+    keys = [(r["qid"], r["method"], r.get("rank")) for r in rows]
+    dup = len(keys) - len(set(keys))
+    slots = Counter()
+    for q in qs:
+        for m in METHODS_LLM + ["B"]:
+            ok = (b[q["qid"]]["status"] == "valid") if m == "B" else (jobs_[f"{q['qid']}__{m}"]["status"] == "valid")
+            filled = sum(1 for r in rows if r["qid"] == q["qid"] and r["method"] == m)
+            if not ok:  # rows from a missing or invalid job are not trusted: every slot is missing
+                slots["missing_job"] += SHORT
+                continue
+            slots["filled"] += min(filled, SHORT)
+            slots["empty_by_rule"] += SHORT - min(filled, SHORT)
+    complete = (all(j["status"] == "valid" for j in jobs_.values()) and all(x["status"] == "valid" for x in b.values())
+                and dup == 0 and sum(slots.values()) == len(qs) * len(METHODS_LLM + ["B"]) * SHORT
+                and slots["missing_job"] == 0 and bool(rows))
+    man = {"qset": QSET, "n_questions": len(qs), "llm_jobs": jobs_, "baselines": b,
+           "status_counts": dict(Counter(j["status"] for j in jobs_.values())),
+           "slots": dict(slots), "duplicate_slot_keys": dup, "ideas_file_sha256": _sha_file(ideas_path),
+           "n_ideas": len(rows), "complete": complete}
+    jdump(MANIFEST_FILE, man)
+    return man
+
+
+def require_complete_generation() -> dict:
+    man = jload(MANIFEST_FILE) if MANIFEST_FILE.exists() else None
+    if not man or not man.get("complete"):
+        raise IncompleteGeneration("generation manifest missing or incomplete; run `main_run manifest` after all 160 jobs")
+    if man["ideas_file_sha256"] != _sha_file(DATA / f"ideas_{QSET}.jsonl"):
+        raise IncompleteGeneration("ideas file changed since the manifest was built (stale input)")
+    return man
+
+
 def label(provisional: bool = False) -> dict:
+    """Primary, S1, S2 and the unmappable-as-non-hit sensitivity (_U), all from one input snapshot."""
+    if not provisional:
+        require_complete_generation()
     F, _ = facts()
     rows = read_jsonl(DATA / f"ideas_{QSET}.jsonl")
+    if not rows:
+        raise IncompleteGeneration("no ideas to label")
     summary = {}
-    for rule in RULES:
+    for rule, suffix in (("primary", ""), ("S1", "_S1"), ("S2", "_S2"), ("primary", "_U")):
         out, undetermined = [], 0
         for r in rows:
             r = dict(r)
             p = idea_pair(r)
             r["pair_key"] = pair_key(*p) if p else None
-            if not p:  # empty or unmappable slot: counts as a non-hit (fixed denominator of 10)
+            r["unmapped"] = bool(p) and (r.get("a") is None or r.get("b") is None)
+            if not p:  # genuinely empty or degenerate slot: a non-hit under every rule (fixed denominator of 10)
                 r.update({"pre2020_match": False, "post2019_match": False, "hit": False, "measure_status": "no_pair"})
                 out.append(r)
                 continue
             st = {w: unit_state(F[f"{r['pair_key']}::{w}"], rule)[0] for w in WINDOWS}
             h = hit(st["pre2020"], st["post2019"])
+            if suffix == "_U" and r["unmapped"]:
+                h = False  # sensitivity rule: an idea whose concept could not be mapped to the vocabulary is a non-hit
             a_pre = F[f"{r['pair_key']}::pre2020"].get("A")
             r["pre2020_match"] = True if st["pre2020"] == "match" else False if st["pre2020"] == "nomatch" else None
             r["post2019_match"] = True if st["post2019"] == "match" else False if st["post2019"] == "nomatch" else None
@@ -353,38 +509,67 @@ def label(provisional: bool = False) -> dict:
             r["measure_status"] = "determined" if h is not None else "undetermined"
             undetermined += h is None
             out.append(r)
-        suffix = "" if rule == "primary" else f"_{rule}"
+        name = f"{rule}{suffix if suffix == '_U' else ''}"
         if undetermined and not provisional:
-            summary[rule] = {"undetermined": undetermined}
+            summary[name] = {"undetermined": undetermined}
             continue
         write_jsonl(DATA / f"labelled_{QSET}{suffix}.jsonl", out)
-        summary[rule] = {"ideas": len(out), "hits": sum(1 for x in out if x["hit"]), "undetermined": undetermined}
+        summary[name] = {"ideas": len(out), "hits": sum(1 for x in out if x["hit"]), "undetermined": undetermined,
+                         "unmapped": sum(1 for x in out if x["unmapped"])}
     print(summary)
     return summary
 
 
+def report() -> dict:
+    """One final receipt binding the manifest, labels and the Primary/S1/S2/_U analyses to the same input."""
+    from . import analysis
+    man = require_complete_generation()
+    lab = label()
+    if any("undetermined" in v and v.get("ideas") is None for v in lab.values()):
+        raise IncompleteGeneration(f"undetermined hits remain: {lab}")
+    res = {}
+    for suffix in ("", "_S1", "_S2", "_U"):
+        a = analysis.run(QSET, suffix)
+        t = a["primary_G_vs_R"]
+        res[suffix or "primary"] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": t, "key_secondary": a["key_secondary"],
+                                    "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl")}
+    sign = {k: (v["G_vs_R"].get("mean_diff") or 0) > 0 for k, v in res.items()}
+    receipt = {"manifest_sha256": _sha_file(MANIFEST_FILE), "ideas_file_sha256": man["ideas_file_sha256"],
+               "results": res,
+               "reversal_check": {"G_minus_R_positive": sign,
+                                  "inconclusive": len(set(sign.values())) > 1,
+                                  "rule": "Amendment 7: a conclusion that reverses under S1 or S2 is reported as inconclusive"},
+               "openalex_usd_logged_total": round(sum(json.loads(l).get("cost_usd", 0) for l in oa.COST_LOG.open()), 4)
+               if oa.COST_LOG.exists() else None}
+    RECEIPT_FILE.parent.mkdir(exist_ok=True)
+    RECEIPT_FILE.write_text(json.dumps(receipt, indent=1))
+    return receipt
+
+
 def status() -> dict:
-    F, Q = facts()
+    F, W = facts()
     s = {"pairs": len(pairs()), "units": len(F),
-         "A": Counter(f.get("A") for f in F.values()), "C": Counter(f.get("C") for f in F.values() if "C" in f),
-         "J1": sum(1 for f in F.values() if "J1" in f)}
+         "A": dict(Counter(f.get("A") for f in F.values())), "C": dict(Counter(f.get("C") for f in F.values() if "C" in f)),
+         "J1": sum(1 for f in F.values() if "J1" in f),
+         "exhausted": {k: sum(1 for u, t in W[k].items() if not t["pending"] and t["attempts"] >= MAX_ATTEMPTS
+                              and u not in W.get({"t0a": "j0a", "t0c": "j0c", "t1": "j1"}.get(k, ""), {}))
+                       for k in ("t0a", "t0c", "t1")}}
     for rule in RULES:
         hs = Counter()
         for pk in pairs():
             hs[str(hit(unit_state(F[f"{pk}::pre2020"], rule)[0], unit_state(F[f"{pk}::post2019"], rule)[0]))] += 1
         s[f"hits_{rule}"] = dict(hs)
-    s["A"], s["C"] = dict(s["A"]), dict(s["C"])
     print(json.dumps(s, indent=1))
     return s
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["search", "jobs", "status", "label"])
+    ap.add_argument("cmd", choices=["search", "jobs", "status", "label", "manifest", "report"])
     ap.add_argument("--max-c-units", type=int)
     ap.add_argument("--provisional", action="store_true")
     a = ap.parse_args()
-    {"search": search, "status": status}.get(a.cmd, lambda: None)()
+    {"search": search, "status": status, "manifest": build_manifest, "report": report}.get(a.cmd, lambda: None)()
     if a.cmd == "jobs":
         jobs(a.max_c_units)
     if a.cmd == "label":

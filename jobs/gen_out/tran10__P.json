@@ -1,0 +1,137 @@
+{"ideas": [
+  {
+    "a": "research design",
+    "b": "transit fare policy",
+    "hypothesis": "Fare equity analyses that rely on on-board survey records with specific geocodes, or on registered smart cards only, under-represent low-income riders. They therefore understate the burden that fare increases or distance-based fares place on low-income riders compared with analyses that keep and impute nonspecific geocodes and unregistered cards.",
+    "sources": [
+      {"paper_id": "W2593577340", "role": "finding and method: excluding nonspecific geocodes can bias ridership profiles in survey data"},
+      {"paper_id": "W2898699930", "role": "mechanism: data quality problems in big-data social sensing distort spatial analysis results"},
+      {"paper_id": "W2883648239", "role": "method: smart card trip chaining used to estimate where riders actually start and end trips"},
+      {"paper_id": "W264128935", "role": "setting: transit fare affordability for low-income riders in New York City"},
+      {"paper_id": "W10846168", "role": "setting: smartcard migration as an occasion for fare policy reform"}
+    ],
+    "test": "Take one agency's on-board survey (with income and fare-payment fields) and a month of smart card data. Compare the income and fare-media profiles of records with specific and nonspecific geocodes, and of registered and unregistered cards. Simulate a fare change (for example a move to distance-based fares) and compute the burden by income group under three samples: specific-only, all records with imputation, and smart-card-registered only.",
+    "disconfirming": "Excluded records do not differ in income from retained ones, and the estimated low-income burden is the same across the three samples."
+  },
+  {
+    "a": "new jersey transit",
+    "b": "research trends",
+    "hypothesis": "Rolling out real-time bus arrival prediction on New Jersey Transit routes raises route-level ridership, with larger gains on low-frequency routes, where uncertainty about waiting time is greatest. Gains are also larger where predictions are more accurate, for example from stop-based rather than link-based neural network models.",
+    "sources": [
+      {"paper_id": "W2026184121", "role": "method: artificial neural network bus arrival prediction that reduces passenger wait times"},
+      {"paper_id": "W3213937839", "role": "measure: review of neural network applications in public transport that benchmarks prediction accuracy"},
+      {"paper_id": "W643780212", "role": "setting: New Jersey Transit ridership and revenue growth tied to investment"},
+      {"paper_id": "W1988388445", "role": "mechanism: transit research supply is skewed toward some topics, so the ridership effects of prediction tools are rarely tested"}
+    ],
+    "test": "Staggered difference-in-differences on monthly route-level ridership (automatic passenger counts or fare data) for 2 years around the dates real-time information was deployed. Interact treatment with scheduled headway and with route-level prediction error measured from AVL logs.",
+    "disconfirming": "No ridership increase after deployment, or effects that are no larger on low-frequency routes."
+  },
+  {
+    "a": "new jersey transit",
+    "b": "research methodology",
+    "hypothesis": "New Jersey Transit ridership responds asymmetrically to gasoline prices. An error-correction model will find a long-run cointegrating relationship among ridership, gas price, employment, fares and service supply, with a short-run response to price increases larger than the response to decreases. Agency-controlled factors such as service levels and customer service will explain more of long-run ridership than macroeconomic factors.",
+    "sources": [
+      {"paper_id": "W2021747369", "role": "finding and data: effects of gasoline price spikes on New Jersey Transit ridership, 1980-2008"},
+      {"paper_id": "W2621921859", "role": "method: error-correction modelling of long-run and short-run determinants"},
+      {"paper_id": "W2519794224", "role": "method: separating firm-specific determinants from macroeconomic ones in a regression"},
+      {"paper_id": "W637711567", "role": "mechanism: customer relationship management at New Jersey Transit as an agency-controlled ridership factor"},
+      {"paper_id": "W2271507677", "role": "method: content analysis that could be used to code agency initiatives over time"}
+    ],
+    "test": "Assemble monthly ridership by mode (rail, bus, light rail) for about 1990-2019 together with regional gasoline prices, employment, real fares, revenue vehicle miles, and dummies for customer-service initiatives. Test for cointegration, then estimate an asymmetric error-correction model with separate terms for positive and negative gas-price changes.",
+    "disconfirming": "No cointegration, symmetric price responses, or macroeconomic variables dominating the long-run variance decomposition."
+  },
+  {
+    "a": "new york city transit",
+    "b": "research trends",
+    "hypothesis": "Customer-perceived passenger environment quality measured by Passenger Environment Survey scores (cleanliness, announcements, signage) predicts later station-level ridership changes, after controlling for local employment and service levels. The effect is larger off-peak, when trips are more discretionary.",
+    "sources": [
+      {"paper_id": "W2000622425", "role": "measure: New York City Transit's Passenger Environment Survey indicators of rider-perceived quality"},
+      {"paper_id": "W298241207", "role": "setting and control: the MetroCard fare change that stabilized ridership, to be controlled for"},
+      {"paper_id": "W1988388445", "role": "mechanism: research trends show little work linking perceived quality to ridership"},
+      {"paper_id": "W2105470013", "role": "setting: transit industry preparing for growth, where retaining riders matters"}
+    ],
+    "test": "Build a station-by-quarter panel of turnstile entries by time of day, Passenger Environment Survey scores by station and line, service frequency, and tract employment. Estimate a fixed-effects model with lagged survey scores, split into peak and off-peak.",
+    "disconfirming": "Lagged survey scores have no significant association with ridership, or the off-peak effect is no larger than the peak effect."
+  },
+  {
+    "a": "new york city subway",
+    "b": "transit equity",
+    "hypothesis": "Subway service supply measured against zero-car households is more unequal (higher Gini) than supply measured against total population. Tracts with high transit dependence but low supply show larger ridership gains per added service hour than well-served tracts.",
+    "sources": [
+      {"paper_id": "W2795382993", "role": "method: Lorenz curves and Gini coefficients of transit supply relative to population"},
+      {"paper_id": "W1859143439", "role": "mechanism: a mismatch between system design and development pattern leaves transit-dependent riders without access"},
+      {"paper_id": "W574223146", "role": "setting: dispute over whether New York rail transit investment is justified, which calls for ridership-response evidence"}
+    ],
+    "test": "Use GTFS schedules over several years and census tract data. Compute frequency-weighted station access per tract, build Lorenz curves against population and against zero-car households, and regress tract ridership change on service change interacted with the need-supply gap.",
+    "disconfirming": "The two Gini values are similar, or the ridership response to added service is no larger in high-need, low-supply tracts."
+  },
+  {
+    "a": "outcome measurement",
+    "b": "transit technology",
+    "hypothesis": "Installing security technology (vehicle and station CCTV, silent alarms) raises evening and off-peak ridership more than peak ridership, because perceived safety limits discretionary trips more than commute trips. Reported security incidents mediate part of this effect.",
+    "sources": [
+      {"paper_id": "W1599486382", "role": "measure: transit agencies seldom measure the effectiveness of security campaigns, which calls for ridership-based outcome measures"},
+      {"paper_id": "W2938232577", "role": "data: National Transit Database tables on operations and safety"},
+      {"paper_id": "W594487734", "role": "setting: light rail operations under high-demand, security-sensitive events"},
+      {"paper_id": "W2035671923", "role": "setting: underfunded transit research means technology outcomes are seldom evaluated"}
+    ],
+    "test": "Use a panel of agencies or lines with known CCTV deployment dates, ridership by time of day, and reported security incidents. Run a difference-in-differences comparing off-peak with peak ridership, with a mediation analysis on incident rates.",
+    "disconfirming": "Ridership changes after deployment are the same in peak and off-peak periods, or are absent."
+  },
+  {
+    "a": "outcome measurement",
+    "b": "transit fare policy",
+    "hypothesis": "University students' increase in ridership after a discounted pass is introduced is moderated by social value orientation measured with a validated scale. Prosocial students respond more when the pass is framed around collective benefits, and this effect holds beyond the effect of price alone.",
+    "sources": [
+      {"paper_id": "W3159594361", "role": "measure: validated Social Value Orientation Slider Measure for university students"},
+      {"paper_id": "W1972286186", "role": "method: psychometric principles (validity, reliability, responsiveness) for outcome measures"},
+      {"paper_id": "W594766242", "role": "mechanism: distributive cost pricing that targets fares to build ridership in specific markets"},
+      {"paper_id": "W1599486382", "role": "measure: the need to measure campaign effectiveness with observed outcomes"},
+      {"paper_id": "W780648252", "role": "setting: targeted groups with specific transit needs and concerns"}
+    ],
+    "test": "Randomized experiment with about 400 students offered a discounted pass under collective-benefit or personal-savings framing. Measure social value orientation at baseline and track smart card trips for one semester.",
+    "disconfirming": "Social value orientation does not moderate ridership response under either framing."
+  },
+  {
+    "a": "new york city transit",
+    "b": "transportation research",
+    "hypothesis": "Riders' satisfaction and intended ridership respond to how identical service metrics are framed: a positive frame (for example 85 percent on time) yields higher ratings than a negative frame (15 percent late). The effect is weaker among frequent riders, who rely on direct experience.",
+    "sources": [
+      {"paper_id": "W779595925", "role": "mechanism: framing effects in media reports shift perceptions and decisions"},
+      {"paper_id": "W2000622425", "role": "measure: rider-perception survey instruments at New York City Transit"},
+      {"paper_id": "W573913534", "role": "setting: New York City Transit ITS and customer programs during ridership growth"},
+      {"paper_id": "W2081291247", "role": "setting: public acceptance shapes the transport policy choices available to politicians"},
+      {"paper_id": "W7209460853", "role": "setting: dissemination of transportation research findings to the public"}
+    ],
+    "test": "Online survey experiment with 800 NYC transit riders, randomly assigned to a positive or negative frame of the same performance statistics. Outcomes: satisfaction rating and intended trips next month, moderated by self-reported trip frequency.",
+    "disconfirming": "No framing difference, or an equal framing effect for frequent and infrequent riders."
+  },
+  {
+    "a": "transit ridership growth",
+    "b": "transportation research",
+    "hypothesis": "Replacing fuel taxes with mileage-based user fees shifts trips to transit mainly in corridors that meet market-viability criteria (concentrated common origin-destination flows and transit access). The cross-elasticity of transit use with respect to per-mile charges is therefore much higher there than elsewhere.",
+    "sources": [
+      {"paper_id": "W633601568", "role": "mechanism: Utah Transit Authority criteria for a viable transit market (common origin-destination flows, access, expectations)"},
+      {"paper_id": "W606345690", "role": "setting: rate structure for mileage-based user fees by vehicle and roadway type"},
+      {"paper_id": "W7210327661", "role": "setting: transition strategies for public acceptance of mileage-based user fees"},
+      {"paper_id": "W2993926187", "role": "method: correcting biases in call-detail records used to estimate flows"},
+      {"paper_id": "W7210594174", "role": "setting: research dissemination on congestion pricing and regional growth"}
+    ],
+    "test": "Use mobile phone origin-destination flows reweighted to census data to classify corridors by flow concentration and transit access. Then run a stated-preference mode-choice survey of drivers in high- and low-viability corridors under per-mile fee scenarios and estimate cross-elasticities.",
+    "disconfirming": "The shift to transit is similar across corridors, or negligible everywhere."
+  },
+  {
+    "a": "research methodology",
+    "b": "transit technology",
+    "hypothesis": "Transit agencies with formal university or federally funded research partnerships adopt operational technologies (AVL, automatic passenger counters, smart cards) earlier. Earlier adoption is followed by ridership gains relative to non-partnered agencies.",
+    "sources": [
+      {"paper_id": "W2035671923", "role": "setting: US transit research receives fewer resources than research on other modes"},
+      {"paper_id": "W2271507677", "role": "method: content analysis of academic-industry links"},
+      {"paper_id": "W1550556956", "role": "mechanism: technological change reshaping how research is practiced and applied"},
+      {"paper_id": "W2479022287", "role": "method: comparing innovation indicators across units"},
+      {"paper_id": "W312752814", "role": "method: parameter estimation as an example of research methods that need agency data"}
+    ],
+    "test": "Code research partnerships from funded-project lists for about 100 agencies, record technology adoption dates, and link to National Transit Database ridership. Estimate a hazard model of adoption and an event study of ridership.",
+    "disconfirming": "Partnerships do not predict earlier adoption, or adoption has no effect on ridership."
+  }
+]}

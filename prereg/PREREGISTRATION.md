@@ -354,3 +354,16 @@ The owner chose the full 40-question main run, in free mode. This amendment fixe
 - **Not affected:** the pair-level primary outcome. The 10 selected pairs per question, their order and their path flags come from the candidates, not the writer.
 - **Affected:** the pilot's hypothesis-level secondary result (17 of 35 items).
 - **The fix:** ingest now matches by pair name (`study.match_pair_ideas`, tested), keeping the selected-pair order and recording `matched_by` and `writer_rank`. The pilot hypothesis-level items are re-judged with corrected text (`jobs/hyp_c`), and the result replaces the earlier one with a dated note.
+
+**Amendment 8, clarifications (1 Dec 2026; response to the Codex audit of 27 Nov; written before any main-run judging, labelling or analysis).**
+1. **Generation completeness.** Before any labelling, `main_run manifest` writes `data/main_generation_manifest.json`:
+   - It records all 160 LLM generation jobs (prompt and output SHA-256, idea count, validity including a placeholder check) and the 40 popularity baselines.
+   - It accounts for the fixed 2,000 slots as filled, empty-by-rule (the RN novelty filter or a short list) or `missing_job`. Rows from a missing or invalid job are never trusted.
+   - `label` and the final main analysis refuse to run unless the manifest is complete and the ideas file is unchanged since it was built.
+   - `main_run report` writes `results/main_final_receipt.json`, binding Primary, S1, S2 and the `_U` sensitivity analysis to the same manifest and idea-file hashes, with the Amendment 7 reversal check.
+2. **Candidate-resolution errors.** A failed lookup of a C candidate id is a retryable `lookup_error`; ids that resolved are kept. The unit becomes a final list only once every id resolves. Repeated failures (3 rounds) make it an error that is retried with a new search. Main-run C jobs use `prompts/match_agentic_v2.md`, which adds an explicit `"error"` field; an empty list with no error means a genuine miss.
+3. **Bounded retries.** Invalid J0-A, J0-C and J1 outputs, and C errors, are retried with a fresh opaque id per attempt, up to 3 attempts. A valid attempt settles the unit, and earlier invalid outputs cannot override it. Exhausted units are surfaced as errors (`data/main_exhausted_units.json`) and leave the affected hits undetermined, so they block the final report.
+4. **Unmappable concepts.** The text of Amendment 8 §1 ("unmappable idea slots count as non-hits") contradicted the code and the pilot, both of which search the writer's raw concept names when a concept cannot be mapped to the vocabulary.
+   - **Primary rule (pilot-consistent):** search and judge the raw names. Only R ideas can be unmappable: G/P pairs come from the vocabulary, and the RN filter drops unmappable pairs. Counting them as non-hits would therefore lower R alone and bias the primary G-vs-R comparison.
+   - **Sensitivity:** `labelled_main_U.jsonl` counts unmappable ideas as non-hits and is reported alongside.
+   - An idea with no usable pair (empty or identical concepts) is a non-hit under every rule.

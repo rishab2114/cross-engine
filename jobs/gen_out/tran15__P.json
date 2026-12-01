@@ -1,0 +1,142 @@
+{"ideas": [
+{
+"a": "freight operators",
+"b": "rail transit ridership",
+"hypothesis": "On shared-use corridors where passenger trains run over freight-owned track, more freight trains lower passenger on-time performance, and lower on-time performance in turn suppresses passenger ridership growth. Freight operators' dispatching decisions are therefore an indirect cause of passenger ridership outcomes.",
+"sources": [
+{"paper_id": "W598642016", "role": "setting"},
+{"paper_id": "W561435706", "role": "mechanism"},
+{"paper_id": "W613543818", "role": "finding"},
+{"paper_id": "W2137798005", "role": "method"},
+{"paper_id": "W2283664555", "role": "method"}
+],
+"test": "Assemble monthly data for a shared-use corridor (for example, Pacific Northwest Cascades) over about 10-15 years: freight trains per day by segment, passenger on-time performance, ridership, fares and service frequency. Estimate a two-stage model (freight volume to on-time performance, then on-time performance to ridership) with seasonal and fare controls and lagged terms.",
+"disconfirming": "Freight train volume is unrelated to passenger on-time performance. Or on-time performance has no effect on ridership once fares and frequency are controlled."
+},
+{
+"a": "environmental impact of freight transport",
+"b": "network rail",
+"hypothesis": "On the GB network, as coal haulage declines and intermodal traffic replaces it, rail freight's CO2 advantage over road per tonne-km narrows, because intermodal trains carry fewer tonnes. The advantage holds only where flexible, short-notice path allocation lets operators run fuller trains.",
+"sources": [
+{"paper_id": "W611737929", "role": "finding"},
+{"paper_id": "W2277684075", "role": "mechanism"},
+{"paper_id": "W648866308", "role": "setting"},
+{"paper_id": "W1571207159", "role": "mechanism"},
+{"paper_id": "W2306616103", "role": "finding"}
+],
+"test": "Use flow-level data for intermodal services over 2005-2015 (net tonnes per train, distance, traction type) to compute CO2 per tonne-km against an HGV benchmark. Link each flow to the share of its train paths booked as short-term or variable. Regress emission intensity on path flexibility, controlling for route and train length.",
+"disconfirming": "Emission intensity per tonne-km does not rise as the traffic mix shifts. Or path flexibility is unrelated to load factor or emission intensity."
+},
+{
+"a": "freight data collection",
+"b": "rail freight market",
+"hypothesis": "Regional freight models enriched with primary shipment data from shipper and carrier data-sharing partnerships identify substantially more rail-addressable volume (long-haul, consolidated, intermodal-suitable flows) than models built only from public aggregate data. Firms are more willing to share data when they expect planning benefits.",
+"sources": [
+{"paper_id": "W590078591", "role": "method"},
+{"paper_id": "W568521655", "role": "mechanism"},
+{"paper_id": "W2102078098", "role": "method"},
+{"paper_id": "W611737929", "role": "finding"},
+{"paper_id": "W1543533955", "role": "mechanism"}
+],
+"test": "In one state, recruit 20-40 shippers and carriers to share a year of shipment records, and survey their motives for participating. Estimate origin-destination flows meeting rail-competitiveness criteria (distance over 500 km, volume threshold, compatible commodities) from public data alone and from public plus partnership data. Compare the rail-addressable tonnage identified, and relate participation to expected benefits.",
+"disconfirming": "Partnership data do not change the identified rail-addressable volume meaningfully (for example, by less than 10%). Or willingness to share data is unrelated to perceived benefit."
+},
+{
+"a": "environmental impact of freight transport",
+"b": "federal railroad administration",
+"hypothesis": "Moving passenger services onto new high-speed lines frees capacity on conventional lines, which raises freight tonne-km on those lines and cuts freight CO2 through mode shift from road. Benefit-cost analysis of high-speed rail grants (FRA-type programmes) understates benefits if it omits this freight effect.",
+"sources": [
+{"paper_id": "W616603104", "role": "setting"},
+{"paper_id": "W576678765", "role": "setting"},
+{"paper_id": "W605888966", "role": "method"},
+{"paper_id": "W2277684075", "role": "mechanism"},
+{"paper_id": "W1981303225", "role": "finding"}
+],
+"test": "Use a difference-in-differences design on a corridor where high-speed rail opened (for example, Seoul-Busan in 2004) against comparison conventional lines. Data: annual freight tonne-km and train counts by line, 5 years before and after. Convert the estimated freight gain into avoided road CO2, and classify lines by traffic composition to check the mechanism.",
+"disconfirming": "Freight traffic on the relieved conventional line does not grow relative to comparison lines after high-speed rail opens."
+},
+{
+"a": "cross-border rail transport",
+"b": "freight data collection",
+"hypothesis": "Cross-border rail corridors where operators share wagon-status data through a common information system have lower mean and variance of border dwell time. The shared data can also replace survey-based collection of cross-border rail flow statistics, reproducing official flows within a few percent.",
+"sources": [
+{"paper_id": "W746612785", "role": "setting"},
+{"paper_id": "W568933072", "role": "mechanism"},
+{"paper_id": "W2623816719", "role": "method"},
+{"paper_id": "W590078591", "role": "method"},
+{"paper_id": "W1543533955", "role": "mechanism"}
+],
+"test": "Compare two border crossings, one with operators connected to a shared wagon-information system and one without, over 2 years, using wagon-level arrival and departure timestamps. Aggregate the shared system's records into monthly origin-destination tonnage and compare them with official national statistics for the same corridor.",
+"disconfirming": "Dwell-time mean and variance are no lower at the connected crossing. Or flows derived from the shared system deviate substantially (more than 10%) from official statistics."
+},
+{
+"a": "cross-border rail transport",
+"b": "freight data",
+"hypothesis": "A large part of the discrepancy between neighbouring countries' cross-border rail freight statistics (mirror statistics) comes from incompatible commodity coding. Mapping commodity codes across databases removes most of the commodity-level discrepancy on a transport corridor.",
+"sources": [
+{"paper_id": "W572566931", "role": "method"},
+{"paper_id": "W746612785", "role": "setting"},
+{"paper_id": "W2623816719", "role": "method"},
+{"paper_id": "W568933072", "role": "setting"},
+{"paper_id": "W3121834251", "role": "finding"}
+],
+"test": "For one border corridor, obtain both countries' rail freight export and import statistics by commodity for 3-5 years. Compute commodity-level mirror discrepancies before and after applying a harmonized commodity crosswalk, and break the total discrepancy down into coding and residual parts.",
+"disconfirming": "Harmonizing commodity codes reduces the commodity-level discrepancies only marginally (for example, by less than 20%)."
+},
+{
+"a": "freight market share",
+"b": "research methodology",
+"hypothesis": "Reported rail and intermodal market shares depend systematically on the measurement method. Shipment-based statistics that classify intermodal moves as 'multiple modes', and leg-based carrier statistics, produce rail shares several percentage points apart on high-intermodal corridors. Claims such as 'one train replaces 50 lorries' vary widely with the payload assumed.",
+"sources": [
+{"paper_id": "W643631811", "role": "mechanism"},
+{"paper_id": "W580425523", "role": "setting"},
+{"paper_id": "W593975082", "role": "finding"},
+{"paper_id": "W2271507677", "role": "method"},
+{"paper_id": "W2153159762", "role": "method"}
+],
+"test": "For one state (for example, Texas), compute rail freight share for the same year from a shipment-based commodity flow survey, from rail waybill sample data split into carload and intermodal, and from a leg-based allocation. Report the spread across methods by distance band, and recompute the lorry-equivalence figure under alternative payload assumptions.",
+"disconfirming": "The methods give rail shares within about 1 percentage point of each other on high-intermodal corridors."
+},
+{
+"a": "rail freight market",
+"b": "research methodology",
+"hypothesis": "The reported positive effect of rail freight market liberalization on rail modal share is fragile. When the full space of reasonable specifications is estimated and multiple-testing corrections from empirical finance are applied, the effect is significant in fewer than half of the specifications.",
+"sources": [
+{"paper_id": "W1998424058", "role": "setting"},
+{"paper_id": "W2344475792", "role": "method"},
+{"paper_id": "W1517372076", "role": "measure"},
+{"paper_id": "W3009175124", "role": "setting"},
+{"paper_id": "W2960224121", "role": "method"}
+],
+"test": "Build an EU country-year panel for 2000-2018 with rail modal share, a liberalization index or new-entrant share, GDP structure and road prices. Run a specification curve over all combinations of controls, lags, samples and estimators, and apply a deflated or multiple-testing-adjusted significance threshold. Report the fraction of specifications that remain significant.",
+"disconfirming": "After adjustment, the liberalization effect stays positive and significant in most specifications."
+},
+{
+"a": "freight market share",
+"b": "research trends",
+"hypothesis": "National rail research portfolios are heavily weighted towards infrastructure. Countries whose research gives more attention to operations, network design (hub-and-spoke, dynamic routing) and interoperability (rolling stock, signalling) lose less rail freight market share.",
+"sources": [
+{"paper_id": "W3144249884", "role": "method"},
+{"paper_id": "W578798499", "role": "finding"},
+{"paper_id": "W2029372120", "role": "measure"},
+{"paper_id": "W2376881277", "role": "finding"},
+{"paper_id": "W580425523", "role": "setting"}
+],
+"test": "Code rail research publications from about 15 European countries over 2000-2015 into the categories of the interoperability technical specifications (TSI), and compute each country's share of non-infrastructure research. Correlate this share with the change in rail freight modal share over the following period, controlling for GDP growth and industrial structure.",
+"disconfirming": "The non-infrastructure research share shows no association, or a negative one, with changes in rail freight market share."
+},
+{
+"a": "freight operators",
+"b": "rail transit planning",
+"hypothesis": "Where few operators dominate the freight market (high CR4 or Gini concentration), regional rail transit plans contain fewer freight provisions, such as shared tracks, transloading nodes and off-peak freight paths. Dominant operators negotiate bilaterally rather than through public planning.",
+"sources": [
+{"paper_id": "W2353774010", "role": "method"},
+{"paper_id": "W2366275690", "role": "setting"},
+{"paper_id": "W605241316", "role": "mechanism"},
+{"paper_id": "W650302325", "role": "finding"},
+{"paper_id": "W2283664555", "role": "method"}
+],
+"test": "Collect regional or urban rail transit plans for about 30 regions (for example, cities and provinces in China), and code the number and type of freight provisions in each. Compute freight-operator concentration (CR4, Gini) per region from registry or tonnage data. Regress the count of provisions on concentration, controlling for freight volume and city size.",
+"disconfirming": "Concentration is unrelated to the freight provisions in plans, or positively related to them."
+}
+]}

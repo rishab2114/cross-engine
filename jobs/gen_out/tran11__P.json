@@ -1,0 +1,138 @@
+{"ideas": [
+  {
+    "a": "living environment",
+    "b": "participatory mapping",
+    "hypothesis": "Built-environment attributes measured around places people map themselves (workplace, goal-related destinations) explain more variance in BMI and perceived health than attributes measured in residential buffers. The gain is largest for working adults whose daily activity space extends well beyond home.",
+    "sources": [
+      {"paper_id": "W2905759834", "role": "method: online map-based survey of older adults' walking across spatial scales"},
+      {"paper_id": "W1859937065", "role": "finding: the workplace neighbourhood is associated with walking, BMI and perceived health"},
+      {"paper_id": "W2777607339", "role": "mechanism: regional environment (public transport, parks) affects BMI and health-related quality of life indirectly"},
+      {"paper_id": "W2923844999", "role": "method: body mapping as a participatory way to link health and environment"},
+      {"paper_id": "W2187585974", "role": "control: housing wealth shocks affect health and confound neighbourhood effects"}
+    ],
+    "test": "Recruit about 300 adults for a participatory mapping survey of their regular activity places, plus self-reported BMI and SF-12. Compute walkability, green space and transit access around the home and around the mapped activity space, and compare model fit (R2, AIC) with tenure and wealth controls.",
+    "disconfirming": "Activity-space attributes add no explanatory power beyond residential buffers."
+  },
+  {
+    "a": "built environment interventions",
+    "b": "tramway construction",
+    "hypothesis": "Opening a new tramway increases total physical activity among residents within 800 m of new stops relative to control areas, through walking to and from stops. This gain is not offset by lower leisure-time activity.",
+    "sources": [
+      {"paper_id": "W2915115014", "role": "setting: many new tramway systems opening worldwide, providing natural experiments"},
+      {"paper_id": "W2320865779", "role": "mechanism: built environment interventions as a public health tool"},
+      {"paper_id": "W834722952", "role": "mechanism: public transport-oriented cities support population health while sprawl undermines it"},
+      {"paper_id": "W2030007163", "role": "measure: review of built-environment and physical activity measures"}
+    ],
+    "test": "Controlled before-after cohort in one city opening a tram line. Measure about 200 residents near new stops and 200 in matched control areas with 7-day accelerometry and the IPAQ before opening and 12 months after, and estimate a difference-in-differences.",
+    "disconfirming": "No net increase in moderate-to-vigorous physical activity, or transport walking gains fully offset by lower leisure-time activity."
+  },
+  {
+    "a": "google street view",
+    "b": "living environment",
+    "hypothesis": "Street-segment features extracted from Google Street View images with deep learning (sidewalk continuity, greenery, active frontages) predict directly observed physical activity on segments about as well as in-person audits. Along metro corridors, these features differ between commercial- and residential-oriented station areas.",
+    "sources": [
+      {"paper_id": "W2015867241", "role": "finding and data: built-environment measures on 291 street segments predict observed physical activity"},
+      {"paper_id": "W4288101107", "role": "method: extracting neighbourhood qualities from street-view and satellite images"},
+      {"paper_id": "W2365707923", "role": "setting: living environment along Shanghai Metro Line 2, split into commercial and residential station types"},
+      {"paper_id": "W618264843", "role": "mechanism: urban quality improvements affect area performance"},
+      {"paper_id": "W2154558018", "role": "mechanism: slow transport and the living environment"}
+    ],
+    "test": "On segments with existing audit and observation data, extract image features with a pretrained segmentation model and compare cross-validated R2 for observed activity under the image model, the audit model and the combined model. Then score station areas along one metro line.",
+    "disconfirming": "Image-based models explain substantially less variance than audits, or show no difference between station types."
+  },
+  {
+    "a": "external environment",
+    "b": "neighbourhood built environment",
+    "hypothesis": "Neighbourhoods built in different planning eras differ in footway quality (width, surface, dropped kerbs, obstructions). Footway quality mediates the planning-era differences in both children's and older adults' walking.",
+    "sources": [
+      {"paper_id": "W2027480983", "role": "setting and finding: city planning eras in Saskatoon have measurable effects on children's physical activity"},
+      {"paper_id": "W166013626", "role": "measure and mechanism: footway walkability audit and older people's experience of footways"}
+    ],
+    "test": "Audit footways in about 30 neighbourhoods across three planning eras in one city. Measure children's activity by accelerometry and older adults' walking by survey, then fit a multilevel mediation model with planning era, footway quality and walking.",
+    "disconfirming": "Planning-era differences in walking are not reduced once footway quality is controlled."
+  },
+  {
+    "a": "transportation research",
+    "b": "urban built environment",
+    "hypothesis": "Non-auto accessibility to destinations (opportunities within a 10-minute walk) explains hour-by-hour differences in moderate physical activity better than a composite walkability index. The advantage is largest at midday and in the evening, and for low-income residents.",
+    "sources": [
+      {"paper_id": "W2044536853", "role": "data and finding: hour-by-hour accelerometry by neighbourhood walkability and income in Stockholm"},
+      {"paper_id": "W7209460853", "role": "measure: access-to-destinations studies of non-auto travel"},
+      {"paper_id": "W2061208740", "role": "finding: perceived built environment is associated with leisure-time physical activity in Hangzhou"},
+      {"paper_id": "W2968781891", "role": "setting: car sharing services in Stockholm that may substitute for walking trips"},
+      {"paper_id": "W7210452111", "role": "setting: transportation research dissemination"}
+    ],
+    "test": "Reanalyse accelerometry data (about 2,000 adults) with both a walkability index and walking accessibility to destinations, and compare hourly model fit with income interactions.",
+    "disconfirming": "The accessibility measure fits no better than walkability in any hour."
+  },
+  {
+    "a": "built environment",
+    "b": "legal environment",
+    "hypothesis": "The association between walkable built environment and physical activity or BMI is weaker in neighbourhoods with a weak legal environment (low code enforcement, slow police response, high crime).",
+    "sources": [
+      {"paper_id": "W1010062377", "role": "method: urban form measured from Earth observation images linked to physical activity and BMI"},
+      {"paper_id": "W2109497439", "role": "mechanism: safety and crime suppress physical activity in a disadvantaged community"},
+      {"paper_id": "W2393844298", "role": "mechanism: weak law enforcement suppresses beneficial behaviour"},
+      {"paper_id": "W2030243662", "role": "measure: legal environment as a distinct element of the place environment"},
+      {"paper_id": "W2777607339", "role": "method: causal modelling of regional environment and health"}
+    ],
+    "test": "Combine a geocoded health survey across about 50 neighbourhoods with walkability, crime and code-enforcement records. Fit a multilevel model with a walkability-by-legal-environment interaction.",
+    "disconfirming": "No interaction: walkability effects are the same regardless of legal environment."
+  },
+  {
+    "a": "tramway construction",
+    "b": "urban built environment",
+    "hypothesis": "A built-environment audit tool extended with tram-stop travel-chain accessibility items reaches acceptable inter-rater reliability (ICC above 0.7). It predicts transit-related walking better than the base audit, especially for older and mobility-impaired residents.",
+    "sources": [
+      {"paper_id": "W2142977635", "role": "method: China Urban Built Environment Scan Tool and its reliability and validity testing"},
+      {"paper_id": "W645042339", "role": "mechanism: travel-chain accessibility as person-environment fit (Enabler concept)"},
+      {"paper_id": "W2372163021", "role": "measure: dimensions of public transport service quality in Hangzhou"},
+      {"paper_id": "W2061208740", "role": "setting and finding: perceived built environment and physical activity in Hangzhou"},
+      {"paper_id": "W2915115014", "role": "setting: new tram systems"}
+    ],
+    "test": "Two raters audit 8 neighbourhoods along a tram line. Survey about 400 residents on tram use and walking, then compute ICC and the incremental R2 from the travel-chain items.",
+    "disconfirming": "ICC below 0.6, or the travel-chain items add no predictive power."
+  },
+  {
+    "a": "built environment interventions",
+    "b": "soft environment",
+    "hypothesis": "Physical built-environment improvements raise physical activity more where soft-environment supports are present, such as social norms delivered through peer-comparison feedback and programmed activities.",
+    "sources": [
+      {"paper_id": "W1983199577", "role": "finding: on-campus and off-campus perceived environments relate differently to students' physical activity"},
+      {"paper_id": "W2911631033", "role": "mechanism: relative concerns and peer comparison shape behaviour"},
+      {"paper_id": "W2185706766", "role": "setting: evidence gaps on whether the built environment causally influences physical activity"},
+      {"paper_id": "W2382600100", "role": "measure: soft environment as government services and social and cultural factors"},
+      {"paper_id": "W2264331809", "role": "mechanism: social-science research gaps in intervention programmes"}
+    ],
+    "test": "2x2 field experiment on a campus: residence areas with and without recent walkability upgrades, crossed with randomized peer-comparison step feedback. Outcome: 8 weeks of wearable step counts.",
+    "disconfirming": "No positive interaction between physical upgrades and peer-comparison feedback."
+  },
+  {
+    "a": "google street view",
+    "b": "soft environment",
+    "hypothesis": "Visual quality features from Google Street View (maintenance, greenery, commercial vitality) proxy soft neighbourhood qualities and improve house-price models. The improvement is largest in rapidly changing neighbourhoods where official statistics lag.",
+    "sources": [
+      {"paper_id": "W4288101107", "role": "method: street-view and satellite images used to estimate house prices"},
+      {"paper_id": "W2770820547", "role": "method: deep learning on street view to estimate demographics between survey waves"},
+      {"paper_id": "W2999288259", "role": "method: machine-learning price index with external regional variables"},
+      {"paper_id": "W2385033085", "role": "measure: framework of soft-environment factors"},
+      {"paper_id": "W2015997750", "role": "mechanism: lag and cost of official data"}
+    ],
+    "test": "Hedonic and machine-learning models on one city's transactions with and without image features. Compare out-of-sample error by tercile of neighbourhood change rate between survey waves.",
+    "disconfirming": "No error reduction, or a reduction that does not vary with neighbourhood change rate."
+  },
+  {
+    "a": "ecological environment",
+    "b": "neighbourhood built environment",
+    "hypothesis": "Spatial clusters of obesity are better explained when ecological environment measures (green cover, air quality) are added to walkability. BE exposure measured over mobile-phone-derived activity spaces outperforms residential buffers.",
+    "sources": [
+      {"paper_id": "W2009737768", "role": "method and data: spatial scan detection of obesity clusters with geocoded individuals"},
+      {"paper_id": "W2385238509", "role": "method: cell phone signalling data used to delineate the areas people actually visit"},
+      {"paper_id": "W2365647166", "role": "setting: rail-based metropolitan planning shaping the neighbourhood environment"},
+      {"paper_id": "W2605528705", "role": "measure: ecological-economic zone concept"},
+      {"paper_id": "W2343617335", "role": "setting: vulnerable groups' input on the local environment"}
+    ],
+    "test": "Geocoded BMI survey: run spatial scan clustering, then a logistic model of cluster membership on walkability, NDVI and PM2.5, using residential and activity-space exposures.",
+    "disconfirming": "Ecological measures add nothing beyond walkability and socioeconomic status."
+  }
+]}

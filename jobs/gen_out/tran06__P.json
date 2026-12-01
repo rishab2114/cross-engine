@@ -1,0 +1,107 @@
+{"ideas": [
+{"a": "future research directions", "b": "new jersey department of transportation",
+ "hypothesis": "If NJDOT-style performance-based capital programming adds performance measures derived from time-use and activity surveys (time spent travelling per activity, access to daily activities), the resulting project rankings differ substantially from rankings based on traffic counts and volumes. Transit and state-of-good-repair projects move up the ranking.",
+ "sources": [
+  {"paper_id": "W768255412", "role": "finding: workshop agenda proposing time-use data as a future direction for travel behaviour research"},
+  {"paper_id": "W642583543", "role": "measure: time-use and activity surveys capture the spatio-temporal continuum of activities and travel for planning"},
+  {"paper_id": "W2036735575", "role": "setting: NJDOT Capital Investment Strategy using performance measures and investment scenarios"},
+  {"paper_id": "W1994843500", "role": "mechanism: call to bring social and behavioural science into travel demand modelling"},
+  {"paper_id": "W1236062842", "role": "measure: origin-destination estimates from traffic counts as the conventional volume-based baseline"}
+ ],
+ "test": "Take about 40 candidate projects from one NJDOT Capital Investment Strategy cycle. Score them with the agency's existing volume and condition measures, and again with accessibility and travel-time-budget measures built from the New Jersey subsample of the American Time Use Survey and a regional activity survey. Compute the Spearman rank correlation and the shift in rank by project type.",
+ "disconfirming": "The rank correlation between the two scorings is above about 0.9, and transit and repair projects do not move systematically."},
+{"a": "transportation planning process", "b": "transportation research",
+ "hypothesis": "How fair citizens judge the planning process to be, measured separately from how they judge the decision, predicts their acceptance of new transport pricing such as mileage-based user fees, over and above self-interest. Process evaluations are higher where outreach complies with Title VI and reaches minority and low-income groups.",
+ "sources": [
+  {"paper_id": "W2515498694", "role": "measure: citizen evaluation items for the road planning process, kept separate from evaluation of the decision (Japan)"},
+  {"paper_id": "W7210327661", "role": "finding: transition strategies could help public acceptance of mileage-based user fees"},
+  {"paper_id": "W2887989119", "role": "mechanism: Title VI requirements in a state transportation planning process"},
+  {"paper_id": "W2597105336", "role": "method: standardised data collection that makes survey measures comparable"}
+ ],
+ "test": "Survey of about 800 residents in a region that recently ran a public-involvement process. Measure process evaluation, decision evaluation, expected personal cost, demographics and acceptance of a mileage-based user fee. Estimate a structural equation model and test the direct path from process evaluation to acceptance, and test differences by group targeted for outreach.",
+ "disconfirming": "Process evaluation has no significant effect on acceptance once decision evaluation and personal cost are controlled."},
+{"a": "research priorities", "b": "transportation planning process",
+ "hypothesis": "Planning processes that handle uncertainty through exploratory scenarios rather than a single demand forecast produce plans that integrate land use and transport more closely, with a higher share of pedestrian and bicycle funding and explicit land-use policies.",
+ "sources": [
+  {"paper_id": "W566747285", "role": "finding: TRANSLAND agenda making land-use and transport integration a research priority"},
+  {"paper_id": "W2988066993", "role": "mechanism: how the forecasting paradigm opens out or closes down uncertainty"},
+  {"paper_id": "W2624740354", "role": "measure: MPO practices for integrating pedestrian and bicycle planning"},
+  {"paper_id": "W30511374", "role": "mechanism: conflicting objectives as barriers in decisions on sustainable urban transport"},
+  {"paper_id": "W2529620050", "role": "setting: changes to appraisal guidance on wider economic impacts"}
+ ],
+ "test": "Content analysis of about 40 recent MPO long-range transportation plans. Code how each treats uncertainty (single forecast vs. multiple scenarios) and score integration indicators (share of active-transport funding, land-use or TOD policies). Regress the integration scores on scenario use, controlling for region size and growth.",
+ "disconfirming": "Plans that use scenarios show the same or lower integration scores than plans that use a single forecast."},
+{"a": "planning principles", "b": "transportation research funding",
+ "hypothesis": "Institutional changes that write new planning principles into law, such as state greenhouse-gas or sustainability mandates, are followed within 2 to 3 years by a measurable shift in state transportation research funding toward those principles. Research funding therefore follows institutional change rather than leading it.",
+ "sources": [
+  {"paper_id": "W2582160143", "role": "mechanism: plans reflect policies, and institutions are the vehicles that deliver them"},
+  {"paper_id": "W1970561143", "role": "mechanism: evolutionary institutionalism, in which institutional shifts restructure activity"},
+  {"paper_id": "W7210881373", "role": "setting: technology, finance and institutional changes shaping transit, plus selection of LRRB research projects"},
+  {"paper_id": "W2378356594", "role": "measure: principles of sustainable development planning used to classify research topics"},
+  {"paper_id": "W2374231697", "role": "mechanism: planning principles and methods as the foundation of regional planning"}
+ ],
+ "test": "Code the titles and budgets of state DOT research programme projects (for example the Minnesota LRRB and other states) from 1995 to 2015 by topic. Run an event study around dates of institutional change, such as state GHG legislation, and compare with states without such change.",
+ "disconfirming": "The share of funding for the new topic does not rise after the institutional change, or it rose before the change."},
+{"a": "new jersey department of transportation", "b": "research agenda",
+ "hypothesis": "New Jersey counties that received a larger share of statewide capital investment for state-of-good-repair and network redundancy recovered traffic volumes and employment faster after the 2008 recession and Hurricane Sandy. Regional economic resilience should therefore be a research agenda item for performance-based capital programming.",
+ "sources": [
+  {"paper_id": "W2916671598", "role": "setting: multi-agency Statewide Capital Investment Strategy FY2007-2011 giving investment allocations"},
+  {"paper_id": "W2036735575", "role": "method: NJDOT performance-based programming and investment scenarios"},
+  {"paper_id": "W2341535126", "role": "measure: concepts and empirical measures of regional economic resilience"},
+  {"paper_id": "W641113967", "role": "method: building a practice-oriented research and demonstration agenda"}
+ ],
+ "test": "County panel for New Jersey (21 counties): capital investment per capita by category from the investment strategy documents, monthly traffic counts and quarterly employment. Estimate recovery time after each shock and regress it on prior investment in repair and redundancy, with controls for exposure.",
+ "disconfirming": "Investment in repair and redundancy is not associated with faster recovery, or it is associated with slower recovery."},
+{"a": "planning principles", "b": "transportation data collection",
+ "hypothesis": "GIS-based scores of potential bicycle use built from readily available data predict observed bicycle counts on resident-serving highways but systematically underpredict them on tourism corridors. Adding data on long-distance and tourism travel improves prioritisation that follows connectivity and demand principles.",
+ "sources": [
+  {"paper_id": "W804005749", "role": "mechanism: prioritisation principles of connectivity, safety, demand including latent demand, and cost-effectiveness"},
+  {"paper_id": "W2570390339", "role": "method: GIS categorisation of potential bicycle use on Vermont state highways"},
+  {"paper_id": "W2763633396", "role": "measure: new methods for collecting long-distance and tourism travel data in Vermont"},
+  {"paper_id": "W7233691746", "role": "measure: performance measures used by MPOs to judge prioritisation"},
+  {"paper_id": "W2609050831", "role": "mechanism: participative planning and budgeting processes that allocate scarce funds"}
+ ],
+ "test": "Install short-term counters, or use crowdsourced cycling data, on about 50 Vermont state-highway segments in summer. Regress the observed counts on GIS potential scores, with and without a tourism-corridor indicator and with tourism trip data from long-distance data sources, and compare model fit and residuals.",
+ "disconfirming": "Residuals on tourism corridors do not differ from those on other segments, and tourism data do not improve fit."},
+{"a": "comprehensive transportation hub", "b": "planning practice",
+ "hypothesis": "Comprehensive transportation hubs planned under one integrated authority with co-located modes (such as Hongqiao) achieve shorter average transfer times and higher shares of air-rail and rail-metro transfers than hubs whose modal facilities were planned separately.",
+ "sources": [
+  {"paper_id": "W2358812441", "role": "setting: integrated planning and operation of the Hongqiao comprehensive hub"},
+  {"paper_id": "W3151658769", "role": "mechanism: integrated hub construction aiming at seamless connection and zero transfer"},
+  {"paper_id": "W1569025207", "role": "measure: performance-based planning focused on moving people between origin and destination across modes"}
+ ],
+ "test": "Compare 6 to 10 Chinese hubs. Code the degree of planning integration from planning documents, and measure transfer walking distances from layouts, observed transfer times from passenger tracking or surveys, and transfer volumes from smart-card data. Use simple regression or matched comparison.",
+ "disconfirming": "Integrated hubs show no shorter transfer times or higher transfer shares than hubs planned separately."},
+{"a": "planning strategies", "b": "transportation programming",
+ "hypothesis": "Agencies whose project prioritisation includes multi-criteria, non-instrumental criteria (place quality, equity) programme a larger share of pedestrian projects than agencies that rely on benefit-cost analysis. Legislative earmarking weakens the link between priorities in the plan and projects that are actually programmed.",
+ "sources": [
+  {"paper_id": "W2468146657", "role": "mechanism: instrumental rationality persists and disadvantages pedestrian planning"},
+  {"paper_id": "W2045791776", "role": "method: prioritisation methods and the influence of legislatures on project selection"},
+  {"paper_id": "W436371599", "role": "setting: strategic freight network plan linking strategies to staged capital programmes"},
+  {"paper_id": "W2389438285", "role": "mechanism: planning priority, technique and administration in city-agglomeration strategies"}
+ ],
+ "test": "For about 20 state or regional agencies, code the prioritisation method and the earmark share, then compare the plan's priority project lists with projects in the TIP or STIP over 5 years. Outcomes are the share of pedestrian funding and the rank concordance between plan and programme.",
+ "disconfirming": "Pedestrian shares do not differ by prioritisation method, and earmarking does not reduce plan-programme concordance."},
+{"a": "planning strategies", "b": "transportation planning software",
+ "hypothesis": "In medium-sized cities with signal-controlled networks, the ranking of alternative planning strategies produced by planning software changes when it switches from loosely converged Frank-Wolfe assignment to tightly converged bush- or path-based assignment, because convergence noise is as large as project-level differences.",
+ "sources": [
+  {"paper_id": "W2003493605", "role": "method: convergence costs and benefits of changing equilibrium assignment algorithms in commercial software"},
+  {"paper_id": "W2367684001", "role": "method: network model and assignment algorithm adapted to traffic control conditions"},
+  {"paper_id": "W2381782423", "role": "setting: traffic planning strategies specific to medium-sized cities"},
+  {"paper_id": "W1587255780", "role": "measure: best practices in MPO regional transportation plans that rely on such models"},
+  {"paper_id": "W4205374798", "role": "setting: staged public transport planning strategy and project changes in Ile-de-France"}
+ ],
+ "test": "Using the regional model of one medium-sized city, run 5 to 8 alternative strategies under Frank-Wolfe with relative gaps of 1e-2 and 1e-3 and under a bush-based algorithm with a gap of 1e-5. Compare vehicle-hours-travelled differences between scenarios, link-level differences, and the ranking of strategies.",
+ "disconfirming": "Strategy rankings and the size of benefits stay the same across algorithms and convergence levels."},
+{"a": "future research directions", "b": "performance-based planning",
+ "hypothesis": "GIS-based multimodal accessibility measures (jobs or services reachable by transit, walking and cycling) distinguish candidate projects more sharply than conventional highway level-of-service measures. Using them in statewide and rural performance-based planning shifts project selection toward multimodal projects.",
+ "sources": [
+  {"paper_id": "W1863098671", "role": "finding: review naming geographic and spatial analysis of commuting as a future research direction"},
+  {"paper_id": "W1964432768", "role": "method: GIS-based multimodal transportation planning tool for rural Georgia"},
+  {"paper_id": "W2244011293", "role": "setting: statewide performance-based planning and management systems"},
+  {"paper_id": "W1991994426", "role": "mechanism: proposal to monitor sustainability with indicator-based performance systems"},
+  {"paper_id": "W2355807267", "role": "finding: green transport research gaps calling for practical evaluation methods"}
+ ],
+ "test": "For about 30 candidate projects in one state programme, compute accessibility changes with GIS and change in highway level of service. Compare the coefficient of variation across projects, then simulate selection under a fixed budget with each measure set and compare the share of multimodal projects selected.",
+ "disconfirming": "Accessibility measures vary no more across projects than LOS measures, and the share of multimodal projects selected does not change."}
+]}

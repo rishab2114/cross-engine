@@ -1,0 +1,118 @@
+{"ideas": [
+{
+"a": "large-scale infrastructure projects",
+"b": "road projects",
+"hypothesis": "Demand forecast errors for large transport infrastructure projects differ systematically in sign by mode: rail demand is overestimated and road traffic is underestimated. The road underestimate grows with project size because induced traffic is omitted, which biases cost-benefit rankings of road projects against rail projects.",
+"sources": [
+{"paper_id": "W2119086939", "role": "finding: review showing that demand and cost forecasts for large infrastructure projects are often very poor"},
+{"paper_id": "W2052719898", "role": "mechanism: difficulties of long-horizon forecasting and network effects in cost-benefit analysis (CBA) of large projects"},
+{"paper_id": "W1493564956", "role": "method and setting: CBA of EU-funded transport infrastructure in Latvia, including user-benefit measurement and regional distribution"}
+],
+"test": "Compile ex-ante forecasts and ex-post outcomes (traffic or ridership, opening year plus 3–5 years) for about 40 EU Cohesion Fund or national road and rail projects from appraisal documents and ex-post evaluations. Regress the log ratio of actual to forecast demand on a mode indicator, project size and their interaction, then recompute benefit-cost ratios with forecasts corrected for bias.",
+"disconfirming": "Forecast errors do not differ in sign between road and rail, or the road error does not grow with project size."
+},
+{
+"a": "border infrastructure",
+"b": "transport infrastructure management",
+"hypothesis": "On the China–Russia–EU rail container corridor, variability in total transit time is dominated by dwell at border and gauge-change terminals. Crossings run under unified management (single-window customs, harmonized rules, coordinated regional and national control) have shorter and less variable dwell times than crossings managed by fragmented regional and municipal bodies.",
+"sources": [
+{"paper_id": "W4312831903", "role": "mechanism: border and terminal infrastructure and harmonization of rules and tariffs are the key constraints on China–Russia–EU transit capacity"},
+{"paper_id": "W2734407847", "role": "mechanism: institutional problems and coordination between regional and municipal bodies in managing regional transport infrastructure"}
+],
+"test": "Obtain container-train timetable and tracking records for one year on two or three border crossings with different management arrangements. Decompose end-to-end transit time into running time and border dwell, then compare the mean and variance of dwell across crossings, controlling for train volume and season.",
+"disconfirming": "Border dwell accounts for a minor share of transit-time variance, or dwell does not differ between unified and fragmented management arrangements."
+},
+{
+"a": "european transport system",
+"b": "infrastructure efficiency",
+"hypothesis": "Within the Croatian rail network, segments of Pan-European corridors that have been upgraded to EU interoperability standards (electrification, axle load, signalling) achieve higher commercial speeds and lower incident rates per train-km than segments that have not been upgraded.",
+"sources": [
+{"paper_id": "W2334919298", "role": "mechanism: harmonization with the EU transport system through interoperability and intermodality is expected to make rail competitive"},
+{"paper_id": "W590436136", "role": "measure: technical and safety indicators (commercial speed, corridor speeds, safety) of HZ Infrastructure"}
+],
+"test": "Assemble a segment-level dataset for the HZ network covering interoperability status, year of upgrade, commercial speed from timetables, and safety incidents per train-km over about 10 years. Estimate a difference-in-differences comparing segments before and after upgrade with segments not yet upgraded.",
+"disconfirming": "Upgraded segments show no improvement in commercial speed or safety relative to segments not upgraded."
+},
+{
+"a": "short sea shipping",
+"b": "transport infrastructure",
+"hypothesis": "Short sea shipping's share of corridor freight responds more strongly to port–hinterland intermodal infrastructure (terminals, rail links, and handling of standardized 45-ft units) than to increases in road transport costs, because shippers prioritize logistics costs other than transport.",
+"sources": [
+{"paper_id": "W13213941", "role": "mechanism: shippers have become less sensitive to transport costs, so road taxation has a limited effect on mode choice"},
+{"paper_id": "W2531548879", "role": "mechanism: innovative intermodal loading units usable on road, rail and short sea routes"},
+{"paper_id": "W1572692022", "role": "method and measure: multidimensional indices of transport infrastructure development in the new EU member states"},
+{"paper_id": "W1497383212", "role": "setting: logistics infrastructure constraints on automotive supply chains in Central and Eastern Europe"}
+],
+"test": "Build an EU country-pair panel (2005–2018) from Eurostat with short sea shipping tonnage, road freight costs (tolls and fuel tax), and an index of port intermodal terminal capacity and rail access. Estimate the elasticities of short sea shipping share with respect to road cost and with respect to infrastructure, using fixed effects.",
+"disconfirming": "The elasticity with respect to road cost exceeds the elasticity with respect to infrastructure, or infrastructure has no significant effect."
+},
+{
+"a": "infrastructure efficiency",
+"b": "political commitment",
+"hypothesis": "Transport infrastructure programs where political commitment is institutionalized (stable multi-year funding and an independent project pipeline) deliver projects with smaller cost overruns and delays than programs with volatile, discretionary funding.",
+"sources": [
+{"paper_id": "W642492917", "role": "finding: instability in Australian government funding and politically selected projects, compared on cost and delivery performance"},
+{"paper_id": "W650518779", "role": "mechanism: reform success requires political commitment from the outset and an integrated approach"}
+],
+"test": "For about 50 large Australian transport projects (1990–2015), code cost overrun and schedule delay, the year-to-year volatility of the relevant funding program, and whether the project went through independent appraisal. Regress overrun on funding volatility and appraisal status, controlling for project size and mode.",
+"disconfirming": "Funding volatility and independent appraisal are unrelated to cost overruns and delays."
+},
+{
+"a": "infrastructure reform",
+"b": "rail transport competitiveness",
+"hypothesis": "Rail investments selected through politically driven processes, without independent appraisal, produce smaller gains in rail mode share and commercial speed per dollar invested than rail investments selected through reformed, transparent appraisal processes.",
+"sources": [
+{"paper_id": "W642492917", "role": "finding: transport modes and projects in Australia were selected on ideological or political grounds rather than to meet transport objectives"},
+{"paper_id": "W590436136", "role": "measure: technical-efficiency indicators (commercial speed, safety) that link infrastructure condition to rail competitiveness"}
+],
+"test": "For 20–30 rail projects in Australia (or Croatia), classify the selection process from public records and measure the change in corridor rail mode share and commercial speed 3 years after opening, scaled by capital cost. Compare the two selection groups.",
+"disconfirming": "Politically selected projects deliver equal or greater gains in mode share or speed per dollar."
+},
+{
+"a": "european union research funding",
+"b": "transport network integration",
+"hypothesis": "TEN-T nodes that hosted demonstration sites for EU Framework Programme transport research projects achieved more complete intermodal interconnection (air–high-speed rail–motorway hubs, or 'trinômes') and faster completion of the related priority projects than comparable nodes without such research involvement.",
+"sources": [
+{"paper_id": "W793920792", "role": "measure: overview of FP6/FP7 research and DG MOVE studies on TEN-T infrastructure"},
+{"paper_id": "W2087619659", "role": "mechanism and measure: the concept of interconnection nodes (complete or integral trinômes) in European rapid transport networks"},
+{"paper_id": "W616812852", "role": "finding: funding gap and other obstacles to completing TEN-T priority projects"}
+],
+"test": "Match CORDIS records of FP6/FP7 transport projects with demonstration sites to TEN-T nodes. Code each node's interconnection status in 2005 and 2015 and the completion status of the related priority projects, then compare change in interconnection between nodes with and without research involvement using propensity matching on node size and traffic.",
+"disconfirming": "Nodes with research involvement show no greater gain in interconnection or project completion than matched nodes without it."
+},
+{
+"a": "infrastructure capacity",
+"b": "transportation research",
+"hypothesis": "Countries with weaker national transport research capacity respond to infrastructure capacity shortfalls mainly by building new capacity rather than by optimizing use (pricing and management), so research capacity positively predicts how quickly countries adopt marginal-cost pricing instruments.",
+"sources": [
+{"paper_id": "W2145461535", "role": "finding: Irish transport research is limited and driven by EU investment in new infrastructure"},
+{"paper_id": "W2337843658", "role": "mechanism: EU policy shift toward optimizing infrastructure use through fiscal instruments and social marginal cost pricing"},
+{"paper_id": "W2006326923", "role": "setting: Swedish research feeding scenario-based transport and environment policy"},
+{"paper_id": "W590436136", "role": "measure: indicators of infrastructure capacity and condition in Croatian rail"}
+],
+"test": "For EU member states, measure transport research capacity (transport publications and Framework Programme participation per capita, around 2000–2010). Also measure the share of transport infrastructure spending going to new construction versus maintenance and management, and the year of adoption of distance-based road or rail access charging. Estimate cross-country regressions and survival models.",
+"disconfirming": "Research capacity is unrelated to the build-versus-optimize spending mix or to the timing of pricing adoption."
+},
+{
+"a": "european union research funding",
+"b": "research ethics",
+"hypothesis": "Allocation of EU Framework Programme surface transport research funding across member states follows existing research capacity rather than transport infrastructure need. As a result, countries with the largest infrastructure deficits (new member states) receive less funding per unit of need, which conflicts with the justice criteria proposed for setting research priorities.",
+"sources": [
+{"paper_id": "W1967993126", "role": "measure: overview of FP6 surface transport management projects, national participation and funding shares"},
+{"paper_id": "W81283528", "role": "mechanism: justice and fairness criteria for allocating limited research funding"}
+],
+"test": "Extract FP6/FP7 transport project funding by country from CORDIS. Regress country funding share on research capacity (researchers, publications) and on infrastructure need (e.g., motorway and rail density gaps, road fatality rates), then test whether the need coefficient is near zero once capacity is controlled for.",
+"disconfirming": "Funding shares track infrastructure need significantly, independent of research capacity."
+},
+{
+"a": "infrastructure reform",
+"b": "transportation",
+"hypothesis": "After Arizona's regulatory reform permitting autonomous vehicle (AV) operation, AV crash and incident rates per mile are lower on corridors with connected (vehicle-to-infrastructure, V2I) signal infrastructure. AV deployment also concentrated on corridors with high freight and commuter flows rather than being spread across the network.",
+"sources": [
+{"paper_id": "W3123203024", "role": "mechanism and setting: smart-city data sharing with driverless vehicles, with Arizona as a major testing ground"},
+{"paper_id": "W7209131019", "role": "measure: Commodity Flow Survey data on freight flows in Arizona for characterizing corridors"}
+],
+"test": "Compile police-reported crashes involving AVs in Phoenix-area municipalities (2016–2019), AV operating areas and mileage from operator disclosures, and the locations of connected signal installations. Compare crash rates per AV-mile at intersections with and without connected signals, and relate AV operating areas to corridor freight and commuter flows.",
+"disconfirming": "AV crash rates do not differ by connected-signal presence, or AV deployment is unrelated to corridor flow intensity."
+}
+]}

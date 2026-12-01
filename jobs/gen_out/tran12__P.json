@@ -1,0 +1,137 @@
+{"ideas": [
+  {
+    "a": "transportation research",
+    "b": "urban design quality",
+    "hypothesis": "Street-level urban design qualities (imageability, enclosure, human scale, transparency, complexity) around residents' homes are associated with lower BMI through more transport walking, independent of gross walkability (density, connectivity, land-use mix).",
+    "sources": [
+      {"paper_id": "W2121626621", "role": "measure: operational protocols for urban design qualities related to walkability"},
+      {"paper_id": "W1860139870", "role": "finding: urban design qualities predict pedestrian counts in Salt Lake City"},
+      {"paper_id": "W2111240325", "role": "method: mediation of built environment-body size links by physical activity and sedentary time"},
+      {"paper_id": "W7209460853", "role": "setting: research on non-auto travel"},
+      {"paper_id": "W7210009291", "role": "setting: research on walking and cycling travel times"}
+    ],
+    "test": "Rate the design qualities of street segments around about 1,000 geocoded survey respondents (field or image-based rating). Fit a mediation model: design quality to transport walking to BMI, controlling for the walkability index.",
+    "disconfirming": "No association of design quality with walking or BMI beyond the walkability index."
+  },
+  {
+    "a": "tramway construction",
+    "b": "transport preferences",
+    "hypothesis": "Stated preference for a new tram over a bus with equal time and cost (the rail premium) is larger in smaller cities. The premium shrinks sharply when the tram trip requires an interchange.",
+    "sources": [
+      {"paper_id": "W2915115014", "role": "setting: new tram systems across city sizes"},
+      {"paper_id": "W610448315", "role": "setting: Barcelona metropolitan plan adding tram lines"},
+      {"paper_id": "W288925842", "role": "mechanism: interchange made up of access mode, facility and egress, each adding disutility"},
+      {"paper_id": "W2470713131", "role": "mechanism: transport behaviour in smaller towns differs from large cities"},
+      {"paper_id": "W598068737", "role": "method: surveying preferences before designing a new mode"}
+    ],
+    "test": "Stated-preference survey (about 400 per city) in one large and one small city before tram openings, with a tram versus bus choice that varies the interchange. Estimate a mixed logit with a mode constant interacted with city and interchange.",
+    "disconfirming": "No tram constant, or a constant that does not vary with interchange or city size."
+  },
+  {
+    "a": "future research directions",
+    "b": "metropolitanization",
+    "hypothesis": "As metropolitan areas expand, informal transport (motorcycle taxis) mainly serves periphery-to-periphery and first/last-mile trips. The share of informal trips rises with distance from the core and from formal trunk routes, so informal transport complements rather than competes with formal transit.",
+    "sources": [
+      {"paper_id": "W2790993279", "role": "method and setting: GPS plus qualitative study of boda-boda motorcycle taxis in Kampala"},
+      {"paper_id": "W2079485316", "role": "mechanism: informal transport adapting to metropolization in Southeast Asia"},
+      {"paper_id": "W2619206163", "role": "mechanism: multiscale transport networks in a metropolitan region"},
+      {"paper_id": "W1863098671", "role": "setting: spatial structure of urban commuting"},
+      {"paper_id": "W2943258203", "role": "mechanism: preferences for access over ownership in new mobility services"}
+    ],
+    "test": "Collect GPS traces from about 200 motorcycle taxi drivers over 2 weeks and overlay them on a formal transit network map. Regress trip-end density on distance to the core and distance to the nearest trunk route.",
+    "disconfirming": "Informal trips concentrate in the core and along trunk routes."
+  },
+  {
+    "a": "public urban transport",
+    "b": "research gaps",
+    "hypothesis": "Space-time (time-geographic) accessibility computed from realized AVL/GPS service is substantially lower than schedule-based accessibility, especially off-peak and for trips to large generators such as hospital-campus areas.",
+    "sources": [
+      {"paper_id": "W2168714332", "role": "method: time-geographic measures of individual accessibility"},
+      {"paper_id": "W565845669", "role": "data: trip, action and GPS tables from vehicle information technology"},
+      {"paper_id": "W2889137272", "role": "setting: traffic solution for a university campus and hospital area in Rijeka"},
+      {"paper_id": "W2612883806", "role": "method: disaggregate passenger behaviour models in urban public transport"},
+      {"paper_id": "W1991994426", "role": "mechanism: identified research gaps in sustainable transport research"}
+    ],
+    "test": "In one city, compute space-time prism accessibility to a hospital or campus for sampled origins by hour, using GTFS schedules and then AVL-realized trips, and compare the two.",
+    "disconfirming": "Negligible difference between realized and scheduled accessibility."
+  },
+  {
+    "a": "urban design quality",
+    "b": "urban transport strategy",
+    "hypothesis": "Districts that pair form-based codes with parking maximums or reductions achieve higher street design quality scores and pedestrian counts than districts with form-based codes alone.",
+    "sources": [
+      {"paper_id": "W3144977594", "role": "mechanism: form-based codes as a tool for walkable streets"},
+      {"paper_id": "W1494217427", "role": "mechanism: parking as the bridge between land use and transport"},
+      {"paper_id": "W1860139870", "role": "measure: urban design qualities and pedestrian counts"},
+      {"paper_id": "W2241890184", "role": "mechanism: transport energy dominates building-scale gains, so the city-scale strategy matters"},
+      {"paper_id": "W1985058895", "role": "mechanism: good city form aligned with healthy communities"}
+    ],
+    "test": "Sample about 120 street segments across three groups of districts (form-based code plus parking reform, form-based code only, conventional zoning). Rate design quality and count pedestrians, controlling for density.",
+    "disconfirming": "No difference between form-based code alone and form-based code with parking reform."
+  },
+  {
+    "a": "european union research funding",
+    "b": "urban space",
+    "hypothesis": "Bikescape routes (bike lanes combined with places and small parks) carry more cycling and more stationary social activity than conventional lanes of similar connectivity. Standard sustainability indicators used in EU-funded evaluations miss this place function and under-rank such schemes.",
+    "sources": [
+      {"paper_id": "W2594100447", "role": "setting and mechanism: Nørrebro Bike Route as an urban bikescape that combines mobility and place"},
+      {"paper_id": "W2466526676", "role": "method: methodology for selecting sustainable transport strategies and measures"},
+      {"paper_id": "W1991994426", "role": "mechanism: gaps in how EU sustainable transport research is operationalized"},
+      {"paper_id": "W793920792", "role": "setting: EU-funded infrastructure research"},
+      {"paper_id": "W2171851946", "role": "method: network-based market-area comparison"}
+    ],
+    "test": "Compare 2 bikescape routes with 2 conventional routes using bike counters and stationary-activity observation, and score each with a standard indicator set.",
+    "disconfirming": "Bikescape routes show no higher volumes or stay activity."
+  },
+  {
+    "a": "future research directions",
+    "b": "urban transport strategy",
+    "hypothesis": "Cities whose transport strategies balance supply, demand and spatial measures (including freight) show slower growth in car mode share than cities with supply-dominant strategies.",
+    "sources": [
+      {"paper_id": "W2369531396", "role": "mechanism: global cities combine supply, demand and spatial strategies, while Chinese cities focus on supply"},
+      {"paper_id": "W2384237239", "role": "setting: development of urban transport planning in China"},
+      {"paper_id": "W2355807267", "role": "setting: green transport research in China"},
+      {"paper_id": "W3001553805", "role": "mechanism: neglect of multimodal sustainability"},
+      {"paper_id": "W3139889779", "role": "mechanism: urban freight left out of strategies"}
+    ],
+    "test": "Content-analyse the transport strategies of about 30 cities, build a balance index, and regress subsequent change in mode share on it.",
+    "disconfirming": "The balance index does not predict mode share change."
+  },
+  {
+    "a": "european union research funding",
+    "b": "urban transport problems",
+    "hypothesis": "Cities that took part in EU-funded land-use and transport projects show larger later reductions in car mode share and more densification near transit than matched non-participants.",
+    "sources": [
+      {"paper_id": "W1002331779", "role": "setting: EU-funded land-use and transport research projects"},
+      {"paper_id": "W1991994426", "role": "mechanism: EU research agenda on sustainable transport"},
+      {"paper_id": "W2353631643", "role": "method: GIS and remote sensing to measure land-use change from transport"}
+    ],
+    "test": "Matched difference-in-differences using Urban Audit mode share and remote-sensing land use for participating and non-participating cities.",
+    "disconfirming": "No difference in outcomes, or pre-existing trends that explain the gap."
+  },
+  {
+    "a": "transportation research",
+    "b": "urban transport problems",
+    "hypothesis": "Chinese cities with integrated transport institutions adopt balanced packages (capacity, public transport and restraint) and show slower congestion growth than cities with fragmented institutions.",
+    "sources": [
+      {"paper_id": "W1603431562", "role": "mechanism: institutional building for sustainable urban transport in China"},
+      {"paper_id": "W2081291247", "role": "mechanism: the Buchanan-style combined package"},
+      {"paper_id": "W2347803462", "role": "setting: problems of urban transport in China"}
+    ],
+    "test": "Code institutional integration and policy packages for about 30 cities and regress navigation-data congestion index trends on them.",
+    "disconfirming": "Integration is unrelated to policy mix or congestion growth."
+  },
+  {
+    "a": "metropolitanization",
+    "b": "research priorities",
+    "hypothesis": "In metropolitan regions, industrial sites with good accessibility at several network scales (local, metropolitan, national) gain more employment than sites with equivalent single-scale accessibility. Impact assessment should therefore prioritize multiscale accessibility metrics.",
+    "sources": [
+      {"paper_id": "W2619206163", "role": "mechanism: multiscale networks in the Lille metropolitan region"},
+      {"paper_id": "W633554090", "role": "measure: logistic benchmark of industrial site accessibility"},
+      {"paper_id": "W584756604", "role": "method: stakeholder workshops to define research needs"},
+      {"paper_id": "W2529620050", "role": "setting: broadening impact assessment guidance"}
+    ],
+    "test": "Build a site-level employment panel for one region, compute accessibility at each scale, and regress employment growth on a multiscale index. Use stakeholder workshops to set the index weights.",
+    "disconfirming": "No premium for multiscale accessibility."
+  }
+]}

@@ -1,0 +1,129 @@
+{"ideas": [
+{
+"a": "cycling frequency",
+"b": "temperature",
+"hypothesis": "Daily cycling frequency has an inverted-U relationship with temperature, and wind speed interacts with temperature: wind lowers cycling much more on cold days than on warm days.",
+"sources": [
+{"paper_id": "W2133600553", "role": "finding and method: panel travel-diary analysis of combined, possibly nonlinear effects of meteorological variables on cycling frequency and duration in Rotterdam"},
+{"paper_id": "W2160169976", "role": "method and measure: GPS traces from mobile phones linked to temperature, rainfall and wind show weather-dependent activity patterns"},
+{"paper_id": "W2048267334", "role": "method: long-horizon reconstruction of climate–outcome associations, which motivates testing how warming trends shift seasonal cycling"}
+],
+"test": "Collect 3–5 years of daily data from automatic bicycle counters in one city, together with hourly temperature, wind speed and precipitation from the nearest weather station. Fit a generalized additive model of log daily counts with a smooth temperature term and a temperature-by-wind tensor interaction, controlling for day of week, holidays and precipitation.",
+"disconfirming": "The temperature effect is monotonic (no decline at high temperatures), or the effect of wind does not differ between cold and warm days."
+},
+{
+"a": "cycling policy",
+"b": "walking",
+"hypothesis": "A meaningful share of new cycling trips induced by cycling policy (new bicycle facilities) replaces walking trips rather than car trips. Demand forecasts and benefit accounting that ignore this walking-to-cycling substitution therefore overstate the net health and active-travel gains of cycling policy by at least 20%.",
+"sources": [
+{"paper_id": "W1577598680", "role": "method: review of bicycle demand forecasting methods, which typically forecast cycling without modelling substitution from walking"},
+{"paper_id": "W1149276781", "role": "method: accounting framework for estimating the total benefits of bicycling"},
+{"paper_id": "W101383056", "role": "mechanism: walking and cycling carry different health benefits and injury and pollution risks"},
+{"paper_id": "W1499487593", "role": "setting: policy action programme to promote cycling, the kind of intervention whose effects are being appraised"}
+],
+"test": "Run before-and-after intercept surveys and counts of cyclists and pedestrians on 3–5 corridors with new bicycle facilities and on matched control corridors. Ask new cyclists what mode they previously used for the same trip, then recompute a standard benefit estimate with and without netting out the walking trips that were replaced.",
+"disconfirming": "Fewer than about 10% of new cycling trips previously walked, and net benefits change by less than 5% when the substitution is accounted for."
+},
+{
+"a": "cycling policy",
+"b": "physical activity",
+"hypothesis": "Cycling commuting induced by cycling policy increases total moderate-to-vigorous physical activity (MVPA) only among people who were insufficiently active beforehand. Among people who were already active, new commute cycling largely replaces leisure-time exercise, so total MVPA barely changes.",
+"sources": [
+{"paper_id": "W101383056", "role": "mechanism: active transport users are fitter, with lower cardiovascular risk"},
+{"paper_id": "W1178991212", "role": "mechanism: built environment and active transport as a route to building physical activity into routines"},
+{"paper_id": "W1577598680", "role": "method: demand forecasting of the cycling response to new facilities, used to identify who switches"}
+],
+"test": "Recruit about 200 commuters near a planned cycle route. Measure accelerometer-based MVPA and collect travel diaries before the route opens and again 12 months after. Estimate the change in total MVPA among people who took up cycle commuting, stratified by baseline activity level, against non-adopters.",
+"disconfirming": "Total MVPA among adopters rises by similar amounts regardless of baseline activity, with no evidence that leisure exercise is replaced."
+},
+{
+"a": "built environment",
+"b": "cycling promotion",
+"hypothesis": "Soft cycling promotion (campaigns, events, information) shifts trips to cycling only in neighbourhoods with a supportive built environment (high street connectivity, mixed land use, short trip distances). In car-oriented built environments, promotion alone has a near-zero effect.",
+"sources": [
+{"paper_id": "W1178991212", "role": "mechanism: connectivity, land use and safety shape active transport"},
+{"paper_id": "W1567675911", "role": "mechanism: community design determines where it is possible to bicycle"},
+{"paper_id": "W2103233947", "role": "finding: even in Copenhagen, car-dominated planning shapes cyclists' practices and stories"},
+{"paper_id": "W1993972087", "role": "setting: national promotion policy in the Netherlands, separate from infrastructure decisions"}
+],
+"test": "Evaluate an existing citywide promotion campaign. Use pre- and post-campaign household travel surveys in 20–30 neighbourhoods scored on a built-environment index (intersection density, land-use mix, distance to centre), and estimate the change in cycling mode share with a campaign-by-index interaction against non-campaign periods or cities.",
+"disconfirming": "Promotion effects are similar in low and high built-environment neighbourhoods, or larger in car-oriented ones."
+},
+{
+"a": "cyclist safety",
+"b": "walkability",
+"hypothesis": "After controlling for cycling volume, cyclist injury rates per km cycled are lower in high-walkability neighbourhoods (dense, mixed-use, low-speed streets), even though they have more intersections. Perceived traffic safety affects cycling more among women and lower-income residents.",
+"sources": [
+{"paper_id": "W1567675911", "role": "mechanism: community design for walking and bicycling"},
+{"paper_id": "W1967946958", "role": "method and finding: sociodemographic moderators of how perceived neighbourhood safety relates to physical activity"},
+{"paper_id": "W1554005063", "role": "mechanism: public policies that improve cycling safety and convenience"},
+{"paper_id": "W143307986", "role": "setting: pedestrian and bicycle safety in a megacity with high use of non-motorised transport"}
+],
+"test": "For one metropolitan area, link police-reported cyclist injury crashes (5 years) to census tracts with a walkability index and an estimate of cycling exposure (count stations or app-based km). Fit negative binomial models of crashes with exposure as an offset. Add a household survey of perceived traffic safety and cycling, with gender and income interactions.",
+"disconfirming": "Injury rates per km are higher in high-walkability tracts, or perceived safety has the same effect across sociodemographic groups."
+},
+{
+"a": "active commuting",
+"b": "cyclist safety",
+"hypothesis": "As the cycling commute share rises in a city or region, cyclist injury rates per commuter fall (safety in numbers). On shared bus–bicycle lanes, however, conflicts and injuries rise with cyclist volume.",
+"sources": [
+{"paper_id": "W1973232532", "role": "measure: census data on regional cycling and walking to work over 15 years"},
+{"paper_id": "W1480511933", "role": "finding: Berlin's cycling boom increased clashes on shared bus and bicycle lanes"},
+{"paper_id": "W1870765178", "role": "mechanism: safety is a key deterrent for potential cyclists"},
+{"paper_id": "W1724496432", "role": "setting: active commuting among adolescents, a group sensitive to safety"}
+],
+"test": "Build a panel of regions (census years) with the cycling commute share and police or hospital cyclist injury counts, and estimate the elasticity of injuries per cycling commuter with respect to cycling share. Separately, compare injury and conflict rates per cyclist on shared bus–bike lanes with those on dedicated bike lanes across years of rising volume in one city.",
+"disconfirming": "Injury rates per cyclist do not fall with a rising share, or shared bus–bike lanes show no increase in conflicts as cyclist volume grows."
+},
+{
+"a": "cycling culture",
+"b": "walking",
+"hypothesis": "In high-cycling enclaves within low-cycling countries (such as Cambridge, UK), walking's share of 1–3 km trips is lower than in otherwise similar towns, because a strong cycling culture substitutes cycling for walking on short trips.",
+"sources": [
+{"paper_id": "W2026639682", "role": "setting and mechanism: cycling citizenship in high-cycling Cambridge shapes identity and practice"},
+{"paper_id": "W2145826450", "role": "finding: Dutch before-and-after studies of bicycle infrastructure"},
+{"paper_id": "W101383056", "role": "mechanism: different health benefits and risk profiles of walking and cycling"},
+{"paper_id": "W1149276781", "role": "method: survey-based estimate of how much people cycle"}
+],
+"test": "Using national travel survey microdata, compare mode shares by distance band (under 1 km, 1–3 km, 3–5 km) between high-cycling towns and 5–10 matched towns of similar size, density and student population. Estimate the walking share for 1–3 km trips with town-level controls.",
+"disconfirming": "Walking share for 1–3 km trips is equal or higher in high-cycling towns, which would mean cycling replaces car trips rather than walking."
+},
+{
+"a": "built environment",
+"b": "health benefits of cycling",
+"hypothesis": "City-level urban form (road connectivity and land-use mix derived from Earth-observation imagery) is associated with lower average BMI, and a substantial part of this association is mediated by the bicycle commuting share.",
+"sources": [
+{"paper_id": "W1010062377", "role": "method: ISS photographs used to classify urban form across 39 US cities and link it to health data"},
+{"paper_id": "W2027069506", "role": "finding: systematic review evidence that cycling has specific health benefits"},
+{"paper_id": "W1178991212", "role": "mechanism: built-environment factors (connectivity, land use) drive active transport"}
+],
+"test": "For 39+ US cities, combine urban-form indices from satellite or ISS imagery, the bicycle commuting share from the American Community Survey, and adult BMI from BRFSS. Run a mediation analysis (urban form to cycling share to BMI) controlling for income, age structure and climate.",
+"disconfirming": "Urban form is unrelated to BMI, or the indirect path through cycling share is negligible compared with the direct effect."
+},
+{
+"a": "active travel",
+"b": "cyclist attitudes",
+"hypothesis": "Cyclists' stated attitudes toward sharing space with pedestrians (yielding, slowing, dismounting) overstate the courteous behaviour actually observed, and the gap widens as pedestrian density on shared paths rises.",
+"sources": [
+{"paper_id": "W2183578888", "role": "method: opinion surveys of cyclists and pedestrians validated with unobtrusive video recordings"},
+{"paper_id": "W2561297101", "role": "measure: questionnaire on cyclists' reasons for and perceived benefits of cycling"},
+{"paper_id": "W101383056", "role": "mechanism: injury risks to active travellers"},
+{"paper_id": "W2133541907", "role": "setting: economic appraisal of walking and cycling investment that depends on assumptions about safe shared use"}
+],
+"test": "At 6–10 shared paths, survey about 300 passing cyclists on their stated yielding and speed behaviour, and video-record the same sites to code cyclist speed and yielding at pedestrian encounters, along with pedestrian density. Compare stated and observed compliance rates and model the gap as a function of pedestrian density.",
+"disconfirming": "Observed behaviour matches or exceeds stated behaviour, or the gap does not change with pedestrian density."
+},
+{
+"a": "cycling promotion",
+"b": "physical activity",
+"hypothesis": "Municipalities where the health sector co-funds or co-leads cycling promotion (a Health in All Policies approach) achieve larger population increases in physical activity than municipalities with promotion led only by transport departments, because health-led programmes target inactive groups.",
+"sources": [
+{"paper_id": "W1993972087", "role": "finding: Health in All Policies approaches are absent from Dutch national bicycle policy; method of document analysis and focus groups"},
+{"paper_id": "W2103233947", "role": "mechanism: cycling promotion competes with car-centred structural stories in planning"},
+{"paper_id": "W1567675911", "role": "mechanism: public health practitioners' role in creating active community environments"},
+{"paper_id": "W1178991212", "role": "mechanism: environmental determinants of active transport"}
+],
+"test": "Survey Dutch municipalities on the governance and funding of their cycling promotion (health sector involved or not). Link to municipal physical activity indicators from the national health monitor in two waves 4 years apart, and estimate the change in the share meeting activity guidelines by governance type, controlling for baseline cycling and demographics.",
+"disconfirming": "There is no difference in physical activity change between health-involved and transport-only municipalities, or the change is larger in transport-only ones."
+}
+]}

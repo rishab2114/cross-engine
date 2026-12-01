@@ -220,6 +220,12 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
     """Final analysis. Refuses unjudged ideas (review finding C06) unless provisional=True, in which case
     the whole output is stamped provisional. Empty planned shortlist slots are not unjudged ideas."""
     rows = read_jsonl(DATA / f"labelled_{qset}{suffix}.jsonl")
+    if qset == "main" and not provisional:
+        # Codex audit P1: never report an absent, partial or stale main-run input as complete
+        from .main_run import IncompleteGeneration, require_complete_generation
+        man = require_complete_generation()
+        if len(rows) != man["n_ideas"]:
+            raise IncompleteGeneration(f"labelled file has {len(rows)} ideas; the generation manifest has {man['n_ideas']}")
     qids = [q["qid"] for q in jload(DATA / "questions.json")[qset]]
     unjudged = sum(1 for r in rows if r.get("hit") is None)
     if unjudged and not provisional:

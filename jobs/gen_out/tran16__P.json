@@ -1,0 +1,136 @@
+{"ideas": [
+{
+"a": "mobility practices",
+"b": "urban design quality",
+"hypothesis": "After residents move into a neighbourhood with higher urban design quality, their walking increases mainly when their prior mobility practices and walking self-efficacy fit the new environment. The effect of design quality on walking change is therefore moderated by existing practices, as reciprocal causation would predict, rather than being uniform.",
+"sources": [
+{"paper_id": "W2328792881", "role": "setting"},
+{"paper_id": "W2913267212", "role": "mechanism"},
+{"paper_id": "W3144977594", "role": "measure"},
+{"paper_id": "W2325679802", "role": "finding"},
+{"paper_id": "W2750644354", "role": "mechanism"}
+],
+"test": "Run a longitudinal movers study of about 200 households: measure walking (diary plus accelerometer) and walking self-efficacy and habit before the move and 12 months after. Audit the destination streetscapes for design quality using form-based code criteria. Regress walking change on design quality, baseline practice and their interaction.",
+"disconfirming": "Design quality raises walking equally regardless of baseline practice and self-efficacy. Or design quality has no effect on walking change at all."
+},
+{
+"a": "human mobility data",
+"b": "sustainable urban mobility plans",
+"hypothesis": "SUMP baseline indicators estimated from passive mobile and ITS data differ systematically from those based on household travel surveys. Passive data record more short, non-commute and freight-vehicle trips, which changes the modal split and freight vehicle-km figures that plan targets are set against.",
+"sources": [
+{"paper_id": "W2550789020", "role": "setting"},
+{"paper_id": "W2981083402", "role": "method"},
+{"paper_id": "W2883009811", "role": "method"},
+{"paper_id": "W2587155883", "role": "mechanism"},
+{"paper_id": "W2462718630", "role": "mechanism"}
+],
+"test": "In one SUMP city with an operational traffic management system, compare, for the same period: trip counts by length and purpose and the modal split from a household survey, against those derived from anonymized mobile device traces. Also compare freight vehicle-km from ITS detector classification with model-based estimates. Test the differences with confidence intervals from the survey sampling.",
+"disconfirming": "The passive-data and survey-based estimates agree within survey sampling error for modal split, short-trip share and freight vehicle-km."
+},
+{
+"a": "research methodology",
+"b": "sustainable urban mobility plans",
+"hypothesis": "SUMPs whose freight demand analysis used direct perception surveys of logistics actors contain more numerous and more specific urban logistics measures than plans based only on traffic counts or models. The effect works through better coordination among actors.",
+"sources": [
+{"paper_id": "W2385245412", "role": "method"},
+{"paper_id": "W2556946667", "role": "finding"}
+],
+"test": "Content-analyse about 30 European SUMPs. Code the freight data method used (actor survey, counts or models, none), the number of logistics measures, and their specificity (target, budget, responsible actor), and record whether a freight stakeholder forum exists. Regress measure count and specificity on method, controlling for city size.",
+"disconfirming": "Plans based on actor surveys contain no more, or no more specific, logistics measures than other plans."
+},
+{
+"a": "daily mobility",
+"b": "urban design quality",
+"hypothesis": "Among older adults, the urban design quality of the home area predicts GPS-derived daily mobility (life-space area, time out of home, number of walking episodes) beyond density and land-use mix. Part of the raw association reflects residential sorting by income, because design quality is capitalized into land prices.",
+"sources": [
+{"paper_id": "W2966789434", "role": "measure"},
+{"paper_id": "W2166342597", "role": "method"},
+{"paper_id": "W2886603401", "role": "mechanism"},
+{"paper_id": "W1914169233", "role": "setting"},
+{"paper_id": "W3144977594", "role": "measure"}
+],
+"test": "Track about 150 adults aged 65+ by GPS for 7 days, and audit the design quality within 500 m of each home. Regress the mobility indicators on design quality, first controlling for density and mix, and then also for income and local land price. Check how the coefficient changes.",
+"disconfirming": "Design quality has no association with the GPS mobility indicators once density and mix are controlled. Or the association is unaffected by income and land price controls."
+},
+{
+"a": "daily mobility",
+"b": "geneva",
+"hypothesis": "In Geneva, residents who value physical effort positively in daily mobility choose walking and cycling routes that are not effort-minimizing (longer or steeper than alternatives) and have a higher active-mode share for a given trip distance.",
+"sources": [
+{"paper_id": "W2600906006", "role": "finding"},
+{"paper_id": "W1568921262", "role": "method"}
+],
+"test": "Recruit about 200 Geneva residents. They complete an effort-valuation scale and carry a GPS logger for 1-2 weeks. For each active trip, compute the excess distance and elevation gain relative to the least-effort route, and model the probability of an active mode by distance and effort valuation.",
+"disconfirming": "Chosen routes are as effort-minimizing among high-valuation as among low-valuation residents. Or effort valuation does not predict active-mode share."
+},
+{
+"a": "mobility practices",
+"b": "provincial capitals",
+"hypothesis": "In Chinese provincial capitals, the effective population estimated from mobile device pings exceeds the census population most in capitals that are regional hubs for commuting and tourism. The bigger this gap, the bigger the bias in how travellers perceive the benefits of intelligent transport systems, because services sized for census populations serve many more users.",
+"sources": [
+{"paper_id": "W2995521327", "role": "method"},
+{"paper_id": "W2946902902", "role": "measure"},
+{"paper_id": "W2462718630", "role": "mechanism"},
+{"paper_id": "W1954523052", "role": "mechanism"},
+{"paper_id": "W2152142078", "role": "mechanism"}
+],
+"test": "For 10-15 provincial capitals, estimate monthly effective population from anonymized device pings over one year and compute its ratio to the census figure. Measure perception bias as the gap between online traveller evaluations of the intelligent transport system and objective performance from transit big data. Correlate the two measures, controlling for city size.",
+"disconfirming": "The ratio of effective to census population is unrelated to the size of the perception bias."
+},
+{
+"a": "research methodology",
+"b": "urban mobility planning",
+"hypothesis": "In historical cities, appraising urban freight options with an integral multi-criteria method (ecological, social, economic and accessibility for people with disabilities) reverses the ranking from cost-based appraisal. Urban distribution centres rank higher under the integral method.",
+"sources": [
+{"paper_id": "W1579478001", "role": "method"},
+{"paper_id": "W2960104336", "role": "setting"},
+{"paper_id": "W4401049209", "role": "measure"},
+{"paper_id": "W2385245412", "role": "method"},
+{"paper_id": "W2367039010", "role": "mechanism"}
+],
+"test": "In one historical city, define 4-6 freight options (an urban distribution centre, time windows, vehicle restrictions and others). Appraise them by cost-effectiveness and by integral multi-criteria analysis with stakeholder-elicited weights and accessibility indicators. Compare the rankings with Spearman correlation and sensitivity analysis on the weights.",
+"disconfirming": "The rankings are essentially identical across methods (Spearman close to 1) under plausible weights."
+},
+{
+"a": "mobility policy",
+"b": "provincial capitals",
+"hypothesis": "Provincial capitals whose functional hinterland extends beyond their province's boundary get less effect from province-level mobility policies (car restrictions, transit investment), measured as change in transit mode share. Cross-boundary flows fall outside the province's jurisdiction.",
+"sources": [
+{"paper_id": "W2365150703", "role": "method"},
+{"paper_id": "W811461923", "role": "method"},
+{"paper_id": "W2759563295", "role": "mechanism"},
+{"paper_id": "W1698717169", "role": "mechanism"},
+{"paper_id": "W2946902902", "role": "measure"}
+],
+"test": "Classify the 31 provincial capitals by how their calculated hinterland overlays the province boundary. For capitals that adopted comparable mobility policies, compare the change in transit share or car ownership growth before and after adoption, using overlay type as the moderator in a panel regression.",
+"disconfirming": "Policy effects do not differ between capitals whose hinterland exceeds the province boundary and those whose hinterland stays within it."
+},
+{
+"a": "jane jacobs",
+"b": "mobility services",
+"hypothesis": "Street segments with greater Jacobs-type diversity of small retail uses have higher pedestrian volumes. On those busier, more cluttered segments, visually impaired pedestrians rely more on mobility services (navigation rerouting, accessible signal requests).",
+"sources": [
+{"paper_id": "W2069064191", "role": "measure"},
+{"paper_id": "W259190603", "role": "setting"},
+{"paper_id": "W636154004", "role": "measure"},
+{"paper_id": "W2333448524", "role": "finding"},
+{"paper_id": "W650221021", "role": "mechanism"}
+],
+"test": "In one city with a pedestrian navigation service for visually impaired users, join a year of segment-level service logs (assistance and reroute requests per traversal) and accessible push-button signal activations with retail diversity indices and pedestrian counts. Estimate count models of service use per traversal on diversity, with pedestrian volume as a mediator.",
+"disconfirming": "Retail diversity is not associated with pedestrian volume. Or service use per traversal does not rise with diversity and pedestrian volume."
+},
+{
+"a": "mobility services",
+"b": "research trends",
+"hypothesis": "Metropolitan areas with faster growth in service-sector and knowledge-economy employment density introduce new mobility services (car-sharing, bike-sharing, MaaS) earlier and at greater scale. Research terminology shifting from 'mobility management' to 'smart mobility services' follows this adoption with a lag of a few years.",
+"sources": [
+{"paper_id": "W2947476171", "role": "setting"},
+{"paper_id": "W650221021", "role": "finding"},
+{"paper_id": "W2039784763", "role": "mechanism"},
+{"paper_id": "W4244843399", "role": "method"},
+{"paper_id": "W2358538862", "role": "method"}
+],
+"test": "For about 50 metropolitan areas in two or three countries, collect launch years and fleet sizes of new mobility services and the change in service-sector employment density. Fit a survival model of launch timing. Separately, count publications on these services by term per year and estimate the cross-correlation lag with the adoption counts.",
+"disconfirming": "Growth in service-sector employment density does not predict earlier launches. Or publication trends lead adoption rather than lag it."
+}
+]}

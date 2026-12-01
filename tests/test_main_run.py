@@ -119,6 +119,7 @@ def test_label_refuses_undetermined_hits(tmp_path, monkeypatch):
     monkeypatch.setattr(mr, "read_jsonl", lambda p: rows)
     monkeypatch.setattr(mr, "facts", lambda: ({"x || y::pre2020": {"A": "no_match"},
                                                "x || y::post2019": {"A": "match", "A_paper": "W1"}}, {}))
+    monkeypatch.setattr(mr, "require_complete_generation", lambda: {})
     s = mr.label()
     assert s["primary"] == {"undetermined": 1} and not (tmp_path / "labelled_main.jsonl").exists()
     s = mr.label(provisional=True)

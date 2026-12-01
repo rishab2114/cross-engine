@@ -1,0 +1,133 @@
+{"ideas": [
+{
+"a": "adolescent physical activity",
+"b": "research priorities",
+"hypothesis": "In low-income urban areas, after-school active commuting provides a larger share of adolescents' school-day MVPA than use of recreational facilities. Active commuting matters most for adolescents with no low-cost, well-maintained facility nearby, so research priorities should shift towards travel routes rather than facilities.",
+"sources": [
+{"paper_id": "W1724496432", "role": "finding"},
+{"paper_id": "W2065672185", "role": "mechanism"},
+{"paper_id": "W2137652936", "role": "method"}
+],
+"test": "About 150 adolescents from two urban high schools wear an accelerometer and GPS for 7 days. Assign each MVPA minute to the after-school commute, a recreational facility, or other locations. Audit all public facilities within 1 km of each home for cost and maintenance. Estimate mixed models of commute-attributed MVPA share, with an interaction between active commuting and facility access.",
+"disconfirming": "After-school commuting contributes a negligible share of MVPA compared with facilities. Or its contribution does not depend on facility access."
+},
+{
+"a": "high-intensity exercise",
+"b": "research priorities",
+"hypothesis": "Greenways with high access from active transport (linear siting with many access points) draw users who do more vigorous-intensity activity (running, cycling for transport) than loop-sited greenways with low access, which mainly host moderate recreational walking. How a greenway is sited therefore shapes the intensity of the physical activity it produces.",
+"sources": [
+{"paper_id": "W2327476749", "role": "setting"},
+{"paper_id": "W2022803439", "role": "measure"},
+{"paper_id": "W1984368175", "role": "finding"},
+{"paper_id": "W2137652936", "role": "method"}
+],
+"test": "On two or more greenways of contrasting siting, combine trail intercept surveys (about 250 per trail), automated counters that tell cyclists from pedestrians, and a subsample of 60 users per trail wearing an accelerometer on their next visit. Compare the proportion of visit time at vigorous intensity and the share of trips that are transport rather than recreation.",
+"disconfirming": "Vigorous-intensity minutes per visit, or the share of vigorous users, does not differ between the high-access and low-access greenways."
+},
+{
+"a": "high-intensity exercise",
+"b": "research agenda",
+"hypothesis": "The gap between self-reported and accelerometer-measured vigorous physical activity varies with the built environment: residents of low-density neighbourhoods overreport vigorous activity more. Built-environment associations estimated from self-report are therefore biased. A research agenda on high-intensity exercise should require objective measurement.",
+"sources": [
+{"paper_id": "W2022803439", "role": "measure"},
+{"paper_id": "W2137652936", "role": "method"},
+{"paper_id": "W1984368175", "role": "finding"},
+{"paper_id": "W2327476749", "role": "setting"}
+],
+"test": "Pool or collect paired self-report and 7-day accelerometer data from about 300 adults geocoded to residential density quintiles. Model the reporting difference (self-reported minus measured vigorous minutes) as a function of density, adjusting for age, sex and education. Re-estimate the density-vigorous activity correlation using each measure.",
+"disconfirming": "The reporting difference is constant across density levels. Or the density association is the same whichever measure is used."
+},
+{
+"a": "physical activity guidelines",
+"b": "research agenda",
+"hypothesis": "Transport-related walking and cycling make up a larger share of meeting WHO physical activity guidelines among low-SES adults than among high-SES adults. Surveillance that leaves out transport activity therefore overstates the socioeconomic gradient in guideline attainment.",
+"sources": [
+{"paper_id": "W2766295780", "role": "measure"},
+{"paper_id": "W1595911530", "role": "setting"},
+{"paper_id": "W2137652936", "role": "method"}
+],
+"test": "Using a national EHIS-PAQ dataset, compute guideline attainment with and without the transport domain, stratified by SES. Compare the SES odds ratios across the two definitions with logistic regression and bootstrap confidence intervals for the difference. Replicate in a small semi-urban sample from a low- or middle-income country using the same domain-specific questionnaire.",
+"disconfirming": "Adding transport activity leaves the SES gradient in attainment unchanged or makes it wider."
+},
+{
+"a": "barriers to physical activity",
+"b": "sequence alignment",
+"hypothesis": "Older adults who report more neighbourhood barriers (unsafe crossings, poor pavements, few places to sit) show larger sequence-alignment distances between their planned and executed daily schedules. The difference comes mainly from 'delete' operations on outdoor walking episodes, so barriers act by cancelling planned walking rather than by stopping it from being planned.",
+"sources": [
+{"paper_id": "W1978678291", "role": "method"},
+{"paper_id": "W1914169233", "role": "setting"},
+{"paper_id": "W2785433100", "role": "mechanism"},
+{"paper_id": "W2074714786", "role": "measure"},
+{"paper_id": "W2081160960", "role": "method"}
+],
+"test": "Recruit about 100 adults aged 65+ in deprived and non-deprived neighbourhoods. They keep a planned-activity diary each morning and an executed diary verified by GPS for 7 days, and complete a perceived-barrier scale. Compute alignment operations (insert, delete, substitute) for walking or outdoor episodes, and regress the count of walking deletions on barrier score with person-level random effects.",
+"disconfirming": "Barrier score is unrelated to the number of walking deletions. Or the reduced walking of high-barrier participants shows up only as walking never being planned."
+},
+{
+"a": "adolescent physical activity",
+"b": "new orleans",
+"hypothesis": "In New Orleans, citywide school choice after Katrina separated school from home location. Adolescents attending schools farther from home therefore commute less actively and accumulate fewer after-school MVPA minutes. Walking to transit stops (bus or streetcar) partly offsets this loss.",
+"sources": [
+{"paper_id": "W1724496432", "role": "finding"},
+{"paper_id": "W437033196", "role": "setting"},
+{"paper_id": "W2526228831", "role": "setting"},
+{"paper_id": "W2065672185", "role": "mechanism"},
+{"paper_id": "W2118321598", "role": "mechanism"}
+],
+"test": "Survey about 300 students in 4-6 New Orleans high schools on travel mode and home location, with an accelerometer and GPS subsample of 100. Calculate home-to-school network distance and the walking distance to transit stops. Regress after-school MVPA on distance, with an interaction for transit use.",
+"disconfirming": "Home-to-school distance shows no negative association with after-school MVPA. Or students who use transit gain no extra MVPA from walking to stops."
+},
+{
+"a": "activity-based travel demand model",
+"b": "barriers to physical activity",
+"hypothesis": "Adding perceived barriers (low social cohesion, traffic and personal safety) to an activity-based model as extra impedance in the walking space-time prism improves predictions of where and how often mid-aged and older adults walk. People with low perceived cohesion have smaller observed walking activity spaces than network-distance prisms imply.",
+"sources": [
+{"paper_id": "W611288235", "role": "method"},
+{"paper_id": "W2155921438", "role": "mechanism"},
+{"paper_id": "W2189093524", "role": "mechanism"},
+{"paper_id": "W2081160960", "role": "setting"},
+{"paper_id": "W2785433100", "role": "finding"}
+],
+"test": "Collect 7 days of GPS and activity diaries from about 200 adults aged 40-75, plus perceived cohesion and safety scales. Build feasible walking prisms for each person from network distance only, and from distance plus barrier-weighted impedance. Compare how well each predicts the walking destinations actually visited (hit rate, log-likelihood).",
+"disconfirming": "Barrier-adjusted prisms do not improve prediction. Or the size of the walking activity space is unrelated to perceived cohesion and safety."
+},
+{
+"a": "new orleans",
+"b": "physical activity guidelines",
+"hypothesis": "In New Orleans, perceived neighbourhood safety and walkability mediate a larger share of the association between education and meeting physical activity guidelines than national estimates (about 7% and 11%). This is because rebuilding after Katrina was uneven and concentrated poor walking environments in low-education areas.",
+"sources": [
+{"paper_id": "W2127990119", "role": "method"},
+{"paper_id": "W1987124649", "role": "setting"},
+{"paper_id": "W1511825762", "role": "measure"},
+{"paper_id": "W1595911530", "role": "finding"}
+],
+"test": "Use BRFSS-type survey data for the New Orleans metro area with perceived walkability and safety items. Link census-tract indicators of rebuilding (residential address occupancy). Fit the same structural equation mediation model as the national study, and compare proportions mediated, overall and by rebuilding tercile.",
+"disconfirming": "The proportions mediated are no larger than the national estimates. Or they do not differ by rebuilding level."
+},
+{
+"a": "physical activity promotion",
+"b": "sequence alignment",
+"hypothesis": "Street-environment interventions in deprived neighbourhoods mainly add walking by inserting short walking episodes into existing daily sequences, rather than by substituting walking for car trips. Increases made through low-effort insertions are more likely to last six months than those that require substitution.",
+"sources": [
+{"paper_id": "W2750384041", "role": "setting"},
+{"paper_id": "W1978678291", "role": "method"},
+{"paper_id": "W2070791754", "role": "finding"},
+{"paper_id": "W1914169233", "role": "setting"},
+{"paper_id": "W2037178889", "role": "mechanism"}
+],
+"test": "In intervention and comparison deprived neighbourhoods (about 100 adults each), collect 3-day activity-travel diaries at baseline, 1 month and 6 months after street improvements. Align each participant's sequences across waves to classify walking changes as insertion or substitution. Test whether the intervention raises insertions and whether insertion-type gains last longer.",
+"disconfirming": "Gains in walking arise mainly from substitution. Or insertion-type gains decay as fast as substitution-type gains."
+},
+{
+"a": "physical activity promotion",
+"b": "shopping activities",
+"hypothesis": "On residential streets redesigned for pedestrian priority and perceived as safe, households make shopping trips more often and in smaller amounts, more of them on foot, and children accompany adults on more of these trips. Shopping, a need-based recurrent activity, then becomes a route to more everyday walking.",
+"sources": [
+{"paper_id": "W1605914533", "role": "setting"},
+{"paper_id": "W1987673318", "role": "mechanism"},
+{"paper_id": "W1533187874", "role": "method"}
+],
+"test": "Compare about 150 households on streets redesigned to Manual for Streets principles with matched households on conventional streets. Collect one-week activity diaries recording shopping frequency, mode, basket size and accompanying children, plus perceived street-safety scales. Estimate the walking shopping-trip rate with count models, adjusting for distance to shops and car ownership.",
+"disconfirming": "Shopping-trip frequency and the share walked do not differ between redesigned and conventional streets once distance to shops is controlled. Or perceived safety does not mediate any difference."
+}
+]}

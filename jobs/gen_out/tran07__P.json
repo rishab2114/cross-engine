@@ -1,0 +1,97 @@
+{"ideas": [
+{"a": "definition of sustainability", "b": "european union research funding",
+ "hypothesis": "EU Framework Programme transport projects that set out an explicit, goal-based definition of sustainability produce indicator sets that later policy documents and decision makers adopt more often than projects that use generic definitions.",
+ "sources": [
+  {"paper_id": "W1997454492", "role": "mechanism: a definition deficit leaves indicator sets cut off from decision-making"},
+  {"paper_id": "W1991994426", "role": "setting: review of sustainable transport research funded under EU FP4 to FP6 and its proposals for indicators"}
+ ],
+ "test": "Sample about 60 FP4 to FP7 sustainable transport projects from project records. Code whether each defines sustainability with explicit goals or targets. Trace whether its indicators appear in later EU or national policy documents, such as white papers and sustainable urban mobility plan guidance, through document search, and compare adoption rates with logistic regression.",
+ "disconfirming": "Indicators from projects with explicit definitions are adopted no more often than those from projects with generic definitions."},
+{"a": "definition of sustainability", "b": "transport choice",
+ "hypothesis": "In non-metropolitan areas, appraisal under a narrow, mainly environmental definition of sustainability ranks shared or demand-responsive transport options below road options. Under a definition that includes social sustainability, measured as added transport choice for car-less residents, these options rank higher.",
+ "sources": [
+  {"paper_id": "W1997454492", "role": "method: sustainability appraisal framework built with decision makers and applied to strategy options"},
+  {"paper_id": "W1509073636", "role": "setting: potential of shared transport services to widen transport choice in non-metropolitan New Zealand"}
+ ],
+ "test": "Re-appraise 5 to 8 transport options for two or three New Zealand non-metropolitan regions with two scoring frameworks: environmental only, and environmental plus social access. Use census population data and a short resident survey on unmet trips. Compare the option rankings.",
+ "disconfirming": "Rankings of options are the same under both definitions, or shared services fall in rank under the broader definition."},
+{"a": "european union research funding", "b": "sustainable finance",
+ "hypothesis": "Replacing standard discount rates with the lower or declining discount rates advocated in sustainable finance moves the ranking of EU-funded transport options toward long-lived rail and active-transport investments. The shift is larger when appraisal includes long-term sustainability indicators with defined goals.",
+ "sources": [
+  {"paper_id": "W1901156082", "role": "mechanism: high discount rates conflict with sustainability goals"},
+  {"paper_id": "W2374915746", "role": "mechanism: green operation and the Equator Principles bring sustainability into bank lending"},
+  {"paper_id": "W1991994426", "role": "setting: EU-funded research on sustainability indicators for transport"},
+  {"paper_id": "W1997454492", "role": "measure: goal-based sustainability appraisal criteria"}
+ ],
+ "test": "Take the published cost-benefit analyses of about 20 EU co-funded transport projects. Recompute net present values with a 4 to 5 percent constant rate and with a declining schedule, with and without monetised long-term carbon indicators. Compare the rank changes by mode.",
+ "disconfirming": "The project ranking is insensitive to the discount schedule, or road projects gain rank."},
+{"a": "brundtland report", "b": "transport choice",
+ "hypothesis": "If the Brundtland goal of meeting present needs is put into practice as having a viable non-car option along the whole route, then indicators measured along the route (perceived safety, attractiveness, shared-service availability) predict active or shared transport choice better than indicators measured only in the home neighbourhood.",
+ "sources": [
+  {"paper_id": "W2129881018", "role": "mechanism: Brundtland-based goal of addressing transport's unsustainable impacts in planning"},
+  {"paper_id": "W2124991164", "role": "finding: perceived route features are linked to active transport choice for trips to sports facilities"},
+  {"paper_id": "W1509073636", "role": "setting: shared transport services that widen choice in low-density areas"},
+  {"paper_id": "W2346777407", "role": "method: conceptual framework of indicators linking urban planning to health behaviours"},
+  {"paper_id": "W4253228611", "role": "mechanism: ICT as an enabler of SDG-aligned services such as route information"}
+ ],
+ "test": "Cross-sectional survey of about 600 sports practitioners. Record mode to the facility, perceived route features and neighbourhood features, plus GIS route attributes. Estimate logistic models with neighbourhood indicators only and with route indicators added, and compare AIC and the area under the curve.",
+ "disconfirming": "Adding route-level indicators does not improve prediction of mode choice compared with neighbourhood indicators."},
+{"a": "sustainable development strategy", "b": "transportation research",
+ "hypothesis": "EU member states with more participation in transport research under the European Research Area (FP transport projects per capita) decouple transport CO2 from GDP faster. The effect is strongest in member states that started from a lower knowledge-economy base.",
+ "sources": [
+  {"paper_id": "W2352315352", "role": "mechanism: the knowledge economy as an enabler of sustainable development"},
+  {"paper_id": "W4365808833", "role": "mechanism: ERA and FP7 research investment as a lever for growth"},
+  {"paper_id": "W2188729473", "role": "setting: DETRA analysis of the ERA in transport and research fragmentation"},
+  {"paper_id": "W2081291247", "role": "mechanism: the role of transport research in meeting sustainable development goals"}
+ ],
+ "test": "Panel of EU-28 member states from 2000 to 2015 with FP transport project participation, government R&D spending on transport, transport CO2 and GDP. Estimate country fixed-effects models of the decoupling elasticity on lagged research participation, with an interaction by baseline R&D intensity.",
+ "disconfirming": "Research participation is not associated with faster decoupling, or the association is concentrated in countries with high baseline R&D."},
+{"a": "sustainable transport development", "b": "transportation research",
+ "hypothesis": "Metropolitan areas in newer EU member states whose authorities took part in EU-funded transport research and demonstration projects adopt sustainable transport measures (SUMPs, bus priority, low-emission zones) earlier and keep higher public-transport mode shares than matched areas that did not take part.",
+ "sources": [
+  {"paper_id": "W2890082111", "role": "setting: barriers to putting sustainable transport principles into practice in the Warsaw metropolitan area"},
+  {"paper_id": "W2043276841", "role": "mechanism: link between EU transport policy and FP-funded research"},
+  {"paper_id": "W2081291247", "role": "mechanism: research informing politically difficult transport decisions"},
+  {"paper_id": "W174869017", "role": "finding: the need for specific policy guidance in rapidly motorising contexts"}
+ ],
+ "test": "Match about 20 participating and 20 non-participating Central and Eastern European cities on population, GDP and baseline modal share. Compare the year of SUMP adoption (survival analysis) and changes in public transport share from urban audit data.",
+ "disconfirming": "Participating cities adopt measures no earlier and show no better modal-share trends than matched non-participants."},
+{"a": "analytical framework", "b": "sustainable transport development",
+ "hypothesis": "Modes that offer more exposure to diversity (public transport, walking) raise travellers' sense of connectedness compared with the private car. People who switch from car to transit report higher connectedness, which supports adding a social-connectedness indicator to sustainable transport assessment.",
+ "sources": [
+  {"paper_id": "W2592842441", "role": "mechanism: analytical framework linking mobility practices, exposure to diversity and connectedness"},
+  {"paper_id": "W2886977657", "role": "measure: national transportation statistics for mode-use context and weighting"},
+  {"paper_id": "W2394136525", "role": "mechanism: integrated transport management balancing system goals with social and environmental goals"},
+  {"paper_id": "W174869017", "role": "setting: sustainable transport development policy that currently stresses energy and the environment"}
+ ],
+ "test": "Two-wave panel of about 500 adults, oversampling people who change residence or job and so change mode. Measure mode use and validated connectedness scales in each wave. Estimate fixed-effects models of the change in connectedness on the change in mode.",
+ "disconfirming": "Switching from car to transit or walking brings no increase, or a decrease, in connectedness."},
+{"a": "policy implementation barriers", "b": "tramway construction",
+ "hypothesis": "Cities where a single metropolitan transport authority controls both planning and financing (as the Barcelona consortium does) complete tramway projects with shorter delays and smaller cost overruns than cities with split responsibilities and fragmented funding.",
+ "sources": [
+  {"paper_id": "W610448315", "role": "setting: Barcelona metropolitan transport authority coordinating planning and finance for new tramways"},
+  {"paper_id": "W330699835", "role": "mechanism: split responsibilities and unsuitable financing rules as barriers to delivery"},
+  {"paper_id": "W1562941251", "role": "mechanism: economic and political structures as barriers to implementing sustainable urban travel policies"},
+  {"paper_id": "W597959792", "role": "mechanism: role of public transport authorities in coordination and integration"}
+ ],
+ "test": "Build a database of about 40 European tram projects from 1995 to 2015 from project reports. Code the governance structure and the number of funding sources, and measure delay in months and cost overrun as a percentage. Regress the outcomes on governance, with controls for length and tunnelling.",
+ "disconfirming": "Projects under a single authority show equal or larger delays and overruns."},
+{"a": "analytical framework", "b": "policy implementation barriers",
+ "hypothesis": "Appraisal frameworks that rely mostly on monetised travel-time savings act as a barrier to sustainable urban measures such as bus priority and pedestrianisation. Local authorities that use multi-criteria decision-support tools carry more of these schemes through to implementation.",
+ "sources": [
+  {"paper_id": "W600390454", "role": "method: theoretical framework for valuing travel-time savings in project evaluation"},
+  {"paper_id": "W330699835", "role": "mechanism: decision-support tools from DISTILLATE that address barriers in the Local Transport Plan process"}
+ ],
+ "test": "For about 16 to 30 UK local transport authorities, collect appraisals of proposed sustainable schemes, compute the share of benefits from travel-time savings, record the appraisal tool used, and track implementation status after 3 years. Use logistic regression of implementation on these factors.",
+ "disconfirming": "Implementation rates do not depend on the share of travel-time savings in benefits or on whether multi-criteria tools were used."},
+{"a": "brundtland report", "b": "new realism",
+ "hypothesis": "Sustainability language from the Brundtland tradition in local and national transport plans goes with real new-realism capital allocation (less road capacity) only where traffic growth is modest. Where traffic growth is high, the gap between rhetoric and road spending widens, as in the return to trunk-road building.",
+ "sources": [
+  {"paper_id": "W2129881018", "role": "mechanism: Brundtland-based sustainability goals for transport planning"},
+  {"paper_id": "W2300939280", "role": "finding: new realism penetrated UK transport planning unevenly across organisations and places"},
+  {"paper_id": "W2019605911", "role": "finding: a large trunk-road programme continued alongside new-realism rhetoric as traffic grew"},
+  {"paper_id": "W4232487846", "role": "mechanism: tension between transport-driven globalisation and the three pillars of sustainability"}
+ ],
+ "test": "Content analysis of about 40 English Local Transport Plans from 2000 to 2010. Score the intensity of sustainability and demand-management language, extract the share of capital allocated to road capacity, and regress allocation on language intensity interacted with local traffic growth.",
+ "disconfirming": "Language intensity predicts lower road allocation equally at all levels of traffic growth, or it does not predict allocation at all."}
+]}

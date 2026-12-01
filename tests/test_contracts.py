@@ -276,9 +276,9 @@ def test_c05_evaluators_never_read_the_unsplit_label_file():
 def test_c06_final_analysis_refuses_unjudged(monkeypatch):
     from discovery import analysis
     monkeypatch.setattr(analysis, "read_jsonl", lambda p: [{"hit": True}, {"hit": None}])
-    monkeypatch.setattr(analysis, "jload", lambda p: {"main": [{"qid": "q1"}]})
+    monkeypatch.setattr(analysis, "jload", lambda p: {"pilot": [{"qid": "q1"}]})
     with pytest.raises(analysis.IncompleteLabels):
-        analysis.run("main")
+        analysis.run("pilot")
 
 
 def test_c06_evidence_block_respects_hard_cap():
