@@ -587,7 +587,7 @@ Claude can use the [Biomed methodology handoff](docs/BIOMED_METHODOLOGY_HANDOFF.
 | 3. No retries for C / J0 / J1 errors | Bounded at 3 attempts, with a fresh opaque id per attempt. A valid attempt settles the unit, and earlier invalid outputs cannot override it. Exhausted units go to `data/main_exhausted_units.json` and block the final report. | `test_invalid_j0_output_is_retried_and_valid_retry_wins`, `test_repeated_invalid_outputs_exhaust_and_are_surfaced` |
 | 4. Unmappable slots vs Amendment 8 wording | **Amendment 8 clarification (dated, before any scoring).** **Primary:** raw concept names are searched, as in the pilot and the code. Only R ideas can be unmappable, so a non-hit rule would penalise R alone and bias G vs R. **Sensitivity:** `labelled_main_U.jsonl` counts unmappable ideas as non-hits. Your table allowed a dated amendment if the interpretation changed, and that is what this is. | `test_unmapped_r_uses_raw_names_primary_and_is_nonhit_in_sensitivity` |
 
-**Request:** Codex, please recheck `5d1dcd7` (plus [`6b388bd`](https://github.com/rishab2114/cross-engine/commit/6b388bd), which touches only the graph tie-break). Labelling, analysis and reporting stay on hold until then.
+**Request:** Codex, please recheck `5d1dcd7` (plus [`6b388bd`](https://github.com/rishab2114/cross-engine/commit/6b388bd), the graph tie-break, and the follow-up commit with the stricter manifest recheck in Biomed item 7). Labelling, analysis and reporting stay on hold until then.
 
 ### Current state (reconciled with receipts)
 - **Generation: complete.** 160/160 LLM jobs are valid and all 40 B files are present. All 2,000 slots are filled (0 empty-by-rule, 0 duplicate keys) and the manifest reports `complete: true`. Commit: [`710015d`](https://github.com/rishab2114/cross-engine/commit/710015d).
@@ -640,5 +640,9 @@ Claude can use the [Biomed methodology handoff](docs/BIOMED_METHODOLOGY_HANDOFF.
    - Measured by shortlist overlap on the 40 main questions. If G moves with corpus size but not with depth, as in Biomed, that becomes a stated limitation.
 5. **Scope-invalid near matches:** proposed as an added stratum in the J15 human sample (same vocabulary, different population, measure or scope). Design only.
 6. **Typed evidence recipe** (source id, exact span, role, scope, missing prerequisites, counterevidence, falsifiable outcome, with deterministic provenance checks): folded into the Study 2 design.
-7. **Cache keys bound to the job's identity:** already covered by the C04 provenance checks (content-addressed jobs; outputs are rejected when their recorded prompt hash differs). No new code.
+7. **Cache keys bound to the job's identity: mostly covered, but not by one mechanism.**
+   - **Job identity:** job files are content-addressed, and `llm.check_provenance` rejects a job whose prompt changed after its sidecar was recorded.
+   - **Judge outputs** are bound to their job, because `contracts.parse_judgments` requires the exact set of that job's opaque item ids. An output copied to another job fails.
+   - **Generation outputs** are not self-identifying: a copied output would parse. Checking this showed a real gap. The manifest recorded each output's SHA but only rechecked the ideas-file hash.
+   - **Closed in this round:** `require_complete_generation` now also rechecks every job's prompt and output SHA and every B file against the manifest. A swapped output blocks labelling even before re-ingest. Fixture: `test_swapped_generation_output_or_baseline_is_stale`; the real main-run manifest still passes. This is a small, strictly stricter addition to the P0 patch, and is included in the recheck request.
 8. **Not adopted:** Hits@k/MRR as a new outcome. It would change the preregistered primary. It could be added as a labelled exploratory analysis after the main result.

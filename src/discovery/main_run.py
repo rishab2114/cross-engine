@@ -474,6 +474,13 @@ def require_complete_generation() -> dict:
         raise IncompleteGeneration("generation manifest missing or incomplete; run `main_run manifest` after all 160 jobs")
     if man["ideas_file_sha256"] != _sha_file(DATA / f"ideas_{QSET}.jsonl"):
         raise IncompleteGeneration("ideas file changed since the manifest was built (stale input)")
+    changed = [jid for jid, rec in man.get("llm_jobs", {}).items()
+               if rec.get("output_sha256") != _sha_file(llm.out_path("gen", jid))
+               or rec.get("prompt_sha256") != _sha_file(llm.JOBS / "gen" / f"{jid}.json")]
+    changed += [f"B:{qid}" for qid, rec in man.get("baselines", {}).items()
+                if rec.get("sha256") != _sha_file(DATA / "b_ideas" / f"{qid}.json")]
+    if changed:
+        raise IncompleteGeneration(f"generation inputs changed since the manifest was built (stale input): {changed[:5]}")
     return man
 
 

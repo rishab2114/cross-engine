@@ -77,6 +77,20 @@ def test_complete_manifest_then_stale_input(env):
         mr.require_complete_generation()  # stale: ideas changed after the manifest
 
 
+def test_swapped_generation_output_or_baseline_is_stale(env):
+    """An output copied over another job's output parses fine, so the manifest's per-output hashes must catch it."""
+    _gen(env)
+    mr.build_manifest()
+    llm.out_path("gen", "q1__G").write_text(llm.out_path("gen", "q2__G").read_text().replace("h", "h2"))
+    with pytest.raises(mr.IncompleteGeneration, match="q1__G"):
+        mr.require_complete_generation()
+    _gen(env)
+    mr.build_manifest()
+    (env / "b_ideas" / "q2.json").write_text(json.dumps([{"a": "p", "b": "q", "hypothesis": "h"}]))
+    with pytest.raises(mr.IncompleteGeneration, match="B:q2"):
+        mr.require_complete_generation()
+
+
 def test_invalid_or_placeholder_output_is_not_valid(env):
     _gen(env)
     llm.out_path("gen", "q1__G").write_text(json.dumps({"ideas": [{"a": "a0", "b": "b0", "hypothesis": "PLACEHOLDER"}] * 10}))
