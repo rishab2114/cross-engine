@@ -1,0 +1,123 @@
+{"ideas": [
+  {
+    "a": "noise exposure",
+    "b": "sustainable transport",
+    "hypothesis": "In integrated land-use and transport scenario evaluations, noise exposure and air pollution indicators rank policy packages differently: compact-city and densification packages cut per-capita emissions but raise the population exposed to high traffic noise, so leaving noise out changes which strategy looks most sustainable.",
+    "sources": [
+      {"paper_id": "W2089680749", "role": "method"},
+      {"paper_id": "W1010795081", "role": "setting"},
+      {"paper_id": "W1819506870", "role": "method"}
+    ],
+    "test": "Use indicator outputs from an integrated land-use/transport/environment model (PROPOLIS-type) for 2-3 cities and 5-8 policy packages. Compute the correlation across packages between the change in population exposed to noise above a threshold and the change in air pollutant emissions or exposure, and compare multi-criteria rankings of packages with and without the noise indicator.",
+    "disconfirming": "Noise exposure and air pollution change almost in lockstep across packages (correlation above about 0.9) and the preferred package is the same with or without the noise indicator."
+  },
+  {
+    "a": "new realism",
+    "b": "sustainable transport",
+    "hypothesis": "Local authorities whose transport plans adopted 'new realism' demand-management measures more strongly had lower road traffic growth over the following decade than authorities that kept predict-and-provide road building, after controlling for population and employment growth.",
+    "sources": [
+      {"paper_id": "W2300939280", "role": "finding"},
+      {"paper_id": "W2019605911", "role": "setting"},
+      {"paper_id": "W135575083", "role": "mechanism"},
+      {"paper_id": "W1504330850", "role": "mechanism"}
+    ],
+    "test": "Code the first-round English Local Transport Plans (around 2000) on a demand-management index (parking restraint, bus priority, road-space reallocation, charging proposals, road-building share). Link it to national road traffic count estimates by local authority for 2000-2010 and regress vehicle-km growth on the index with controls for population, employment and income growth.",
+    "disconfirming": "The demand-management index has no association, or a positive association, with traffic growth once demographic and economic growth are controlled."
+  },
+  {
+    "a": "sustainability assessment",
+    "b": "sustainable finance",
+    "hypothesis": "Much of the mismatch between indicator-based sustainability assessments of transport strategies and the strategies favoured in cost-benefit appraisal comes from discounting: at lower or declining discount rates, the CBA ranking of options moves toward the sustainability-assessment ranking.",
+    "sources": [
+      {"paper_id": "W1997454492", "role": "setting"},
+      {"paper_id": "W1901156082", "role": "mechanism"}
+    ],
+    "test": "Take a set of 4-8 metropolitan transport strategy options that have both a sustainability-appraisal score and monetized benefit and cost streams. Recompute net present values at the standard rate, at a declining schedule and at a low rate (e.g., 1 percent), and calculate the rank correlation between CBA and sustainability rankings under each rate.",
+    "disconfirming": "Rank agreement between CBA and sustainability rankings does not rise as the discount rate falls."
+  },
+  {
+    "a": "european union research funding",
+    "b": "transport network integration",
+    "hypothesis": "TEN-T priority corridors and intermodal nodes that were studied in EU Framework Programme research projects completed their intermodal interconnections (e.g., airport-high-speed-rail-motorway nodes) sooner than comparable corridors that were not, because research helped reduce planning uncertainty and supported bids for funding.",
+    "sources": [
+      {"paper_id": "W793920792", "role": "measure"},
+      {"paper_id": "W2087619659", "role": "mechanism"},
+      {"paper_id": "W616812852", "role": "finding"}
+    ],
+    "test": "List TEN-T priority projects and their planned intermodal nodes; map FP6/FP7 research projects to corridors using project records and thematic research summaries; record the opening year or completion share of each node. Run a survival analysis of time to completion with research involvement as the predictor, controlling for project cost and number of member states involved.",
+    "disconfirming": "Corridors with research involvement complete intermodal interconnections no sooner, or later, than comparable corridors without it."
+  },
+  {
+    "a": "sustainable development",
+    "b": "transport pricing",
+    "hypothesis": "Bottom-up marginal external cost estimates vary more within a mode across contexts (urban peak versus rural off-peak) than between modes on average, so uniform per-km charges based on average external costs cannot match sustainable-development pricing goals as well as differentiated charges by place and time.",
+    "sources": [
+      {"paper_id": "W18550887", "role": "method"},
+      {"paper_id": "W2520720592", "role": "measure"},
+      {"paper_id": "W130779532", "role": "mechanism"}
+    ],
+    "test": "Compile published marginal external cost estimates (congestion, accident, environment, infrastructure) for road car, road freight and rail in different contexts into one dataset in common units. Decompose the variance into between-mode and within-mode-across-context parts, and calculate the welfare loss from a uniform charge relative to a differentiated charge with standard demand elasticities.",
+    "disconfirming": "Between-mode differences account for most of the variance, and differentiated charges give little welfare gain over uniform charges."
+  },
+  {
+    "a": "brundtland report",
+    "b": "public transport",
+    "hypothesis": "Adopting Brundtland-derived sustainability goals in city transport plans raises public transport mode share only where the quality of public transport service (frequency, speed, fleet condition) also improves; adopting the goals alone does not change mode share.",
+    "sources": [
+      {"paper_id": "W2129881018", "role": "mechanism"},
+      {"paper_id": "W1010795081", "role": "setting"},
+      {"paper_id": "W1493139641", "role": "mechanism"},
+      {"paper_id": "W2188606774", "role": "mechanism"}
+    ],
+    "test": "Assemble a 2003-2010 panel of Brazilian cities with data on public transport mode share and service quality indicators (frequency, commercial speed, fleet age) from national urban mobility statistics, and code whether each city adopted a formal sustainable mobility plan. Estimate fixed-effects models of mode-share change on plan adoption, quality change and their interaction.",
+    "disconfirming": "Plan adoption raises mode share regardless of quality change, or quality improvements have no effect on mode share."
+  },
+  {
+    "a": "brundtland report",
+    "b": "car dependence",
+    "hypothesis": "Car dependence across urban locations is explained by the effective-speed gap between car and its alternatives: in sprawling outer suburbs the car's effective speed (distance divided by travel time plus the work time needed to pay its costs) exceeds that of transit and cycling, while in compact transit-oriented areas it falls to or below them.",
+    "sources": [
+      {"paper_id": "W2217587853", "role": "measure"},
+      {"paper_id": "W121347620", "role": "mechanism"},
+      {"paper_id": "W2188606774", "role": "setting"}
+    ],
+    "test": "Use an Australian metropolitan household travel survey with income, vehicle ownership and trip times. Compute effective speeds for car, public transport and cycling for each household's main commute using vehicle cost data and wage rates, then regress car mode share or vehicle ownership on the effective-speed gap and residential density.",
+    "disconfirming": "Car mode share is unrelated to the effective-speed gap once density is controlled, or the car's effective speed advantage does not vary between outer and inner locations."
+  },
+  {
+    "a": "policy implementation barriers",
+    "b": "swedish transport policy",
+    "hypothesis": "Lacking operational monitoring indicators is itself a barrier to implementation: Swedish regions that have working accessibility measures to follow up national transport policy objectives implement a larger share of the sustainable transport measures in their regional plans than regions without such measures.",
+    "sources": [
+      {"paper_id": "W2616425191", "role": "measure"},
+      {"paper_id": "W2240373663", "role": "method"},
+      {"paper_id": "W2247140515", "role": "mechanism"},
+      {"paper_id": "W2006326923", "role": "setting"}
+    ],
+    "test": "Survey the planning bodies of the 21 Swedish regions, plus document review, on (1) whether accessibility or other follow-up indicators are used operationally and (2) the share of measures listed in the previous regional transport plan that were implemented on time. Code the funding, legislative, administrative and stakeholder barriers reported and compare implementation rates with and without monitoring indicators.",
+    "disconfirming": "Implementation rates are the same in regions with and without operational monitoring indicators, or the difference disappears once funding constraints are controlled."
+  },
+  {
+    "a": "european union policy",
+    "b": "transportation research",
+    "hypothesis": "The topics of EU Framework Programme transport research calls follow the priorities of earlier EU transport policy documents with a lag of several years, and this alignment grew after the European Research Area strategy was adopted.",
+    "sources": [
+      {"paper_id": "W2043276841", "role": "finding"},
+      {"paper_id": "W4365808833", "role": "setting"},
+      {"paper_id": "W2188729473", "role": "mechanism"}
+    ],
+    "test": "Build a text corpus of EU transport White Papers and policy communications (about 1992-2011) and FP4-FP7 transport work programmes. Fit a topic model to both, compute topic-share time series, and estimate lagged cross-correlations between policy and research topic shares before and after 2000; link topics to project funding totals.",
+    "disconfirming": "No lagged correlation in which policy leads research is found, research topics lead policy topics, or alignment does not increase after 2000."
+  },
+  {
+    "a": "definition of sustainability",
+    "b": "social innovation",
+    "hypothesis": "Natural-resource and transport-corridor projects that use a strong-sustainability definition (natural capital such as biodiversity treated as non-substitutable) are more likely to include social innovations such as community co-management and participatory monitoring than projects using a weak-sustainability, substitutability definition.",
+    "sources": [
+      {"paper_id": "W1901156082", "role": "mechanism"},
+      {"paper_id": "W1534205246", "role": "setting"}
+    ],
+    "test": "Content-analyse about 40 project descriptions (Queensland natural-resource-management projects and road or rail corridor environmental management plans). Code the sustainability definition used (strong, weak, unspecified) and whether a social innovation is present, then test the association with a chi-square or logistic model controlling for project budget and sector.",
+    "disconfirming": "Social innovations are equally common in projects using strong and weak sustainability definitions."
+  }
+]}

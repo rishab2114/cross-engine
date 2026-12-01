@@ -1,0 +1,124 @@
+{"ideas": [
+{
+"a": "attitudes",
+"b": "personal norms",
+"hypothesis": "In a combined norm-activation/TPB model of car commuting, personal norms against car use will shape attitudes toward public transport and cycling, and those attitudes will carry part of the norms' effect on car use. This route adds to the habit-mediated route, so a model with the personal norm -> attitude -> intention path will fit better than one where norms act on behaviour only through habit.",
+"sources": [
+{"paper_id": "W2035402387", "role": "finding: in an extended norm activation model of student car use, personal norms affect behaviour through habits, alongside PBC and situational restraints"},
+{"paper_id": "W1760045999", "role": "measure: TPB constructs (attitudes, subjective norms, behavioural control) correlated with intention, plus value measures"}
+],
+"test": "Survey about 400 university commuters with validated scales for awareness of consequences, ascription of responsibility, personal norm, attitudes toward car and alternatives, subjective norm, PBC, a self-report habit index for car use, intention, and one week of self-reported car trips. Compare nested SEMs (habit-only mediation vs habit plus attitude mediation) using chi-square difference, CFI and RMSEA, with bootstrapped indirect effects.",
+"disconfirming": "The personal norm -> attitude path is not significant. Or adding attitude mediation does not improve fit and the indirect effect through attitudes has a confidence interval spanning zero."
+},
+{
+"a": "subjective norms",
+"b": "travel habits",
+"hypothesis": "Strong car habits weaken the effect of subjective norms on cycling intention. People with weak habits, such as recent residential movers, will show a markedly larger effect of social norms on intention to cycle than people with long-standing car habits.",
+"sources": [
+{"paper_id": "W565562048", "role": "mechanism: attitudes, habits and social environments jointly explain cycling for transport"},
+{"paper_id": "W2863858511", "role": "measure/setting: TPB-based measures of social norms toward cycling and road-sharing anxiety in an emerging cycling country"},
+{"paper_id": "W1760045999", "role": "method: TPB constructs predicting intention"}
+],
+"test": "Run a web survey of about 600 adult commuters in a low-cycling-share city, measuring subjective and descriptive norms toward cycling, attitudes, PBC, a self-report car habit index, cycling intention, and whether the respondent moved home in the last 12 months. Estimate a moderated regression or latent interaction SEM with an SN x habit term, and compare SN coefficients for recent movers vs non-movers.",
+"disconfirming": "The SN x habit interaction is null or positive, and recent movers show no larger SN effect than long-term residents."
+},
+{
+"a": "intention",
+"b": "perceived behavioral control",
+"hypothesis": "Real-time travel information (dynamic message signs announcing shuttle availability and park-and-ride capacity) raises visitors' perceived behavioural control over using a shuttle. Higher PBC then narrows the gap between intention and actual shuttle use, so on DMS-active days intention converts to use at a higher rate than on DMS-off days.",
+"sources": [
+{"paper_id": "W129250015", "role": "finding: dynamic message signs increased awareness of park shuttles while highway advisory radio did not"},
+{"paper_id": "W2174367756", "role": "mechanism: environmental features moderate the intention–behaviour relationship"},
+{"paper_id": "W2790596708", "role": "mechanism: TPB motivations change with the characteristics of demand-management applications"},
+{"paper_id": "W1760045999", "role": "measure: TPB scales for intention and behavioural control"}
+],
+"test": "Run a quasi-experiment at a national-park gateway, alternating DMS on and off by day over 4–6 weeks. Survey day-visitors at entry for shuttle-use intention and PBC, then record actual shuttle boarding through a matched onboard survey or a QR code scanned at boarding (target n of about 500). Estimate logistic regression of shuttle use on intention, PBC, DMS condition and intention x DMS, plus mediation of the DMS effect through PBC.",
+"disconfirming": "PBC does not differ between DMS-on and DMS-off days. Or the intention x DMS interaction on actual use is null."
+},
+{
+"a": "travel behavior",
+"b": "weekend travel",
+"hypothesis": "The weaker land-use effect on weekend mode choice compared with weekdays comes from work-structured schedules. For non-workers such as retirees and elderly women, the land use–mode choice relationship will be about the same on weekdays and weekends, while for full-time workers the weekday–weekend difference will be large.",
+"sources": [
+{"paper_id": "W2782940169", "role": "finding/method: SEM showing land use relates to mode-specific trips differently on weekdays and weekends in the same Seoul sample"},
+{"paper_id": "W2024312614", "role": "setting: travel frequencies of elderly women whose trips are not organised around work"},
+{"paper_id": "W112797554", "role": "mechanism: time-of-day and parking cost as drivers of mode choice in regional models"}
+],
+"test": "Use a household travel survey that records both a weekday and a weekend day for the same respondents (e.g., Seoul HTS). Estimate a multi-group SEM of land-use measures (density, mix, transit access) on auto, transit and non-motorised trip frequencies, with groups formed by employment status x day type. Test equality of land-use coefficients between weekday and weekend within workers and within non-workers.",
+"disconfirming": "Non-workers show a weekday–weekend gap in land-use coefficients as large as workers' gap. Or neither group shows a gap."
+},
+{
+"a": "built environment",
+"b": "travel policy",
+"hypothesis": "The link between sidewalk provision and tract-level walking miles depends on social context. It will be strong and positive in higher-income, low-crime tracts but weak or absent in low-income, high-crime tracts, so travel policies that rely only on pedestrian infrastructure will raise walking less in disadvantaged inner-city areas.",
+"sources": [
+{"paper_id": "W1840982854", "role": "mechanism: inner-city paradox in which dense, connected neighbourhoods with sidewalks still have high inactivity because of social factors"},
+{"paper_id": "W842092118", "role": "method: estimating total walking and biking miles by census tract from household travel survey, census and land-use data"},
+{"paper_id": "W1178991212", "role": "measure: built-environment factors (connectivity, safety, design) and GPS/GIS methods for active transport"},
+{"paper_id": "W637781917", "role": "setting: policy programme targeting short car trips through motivation rather than compulsion"}
+],
+"test": "For census tracts in one large California county, combine tract-level walking-mile estimates (survey-based method), a GIS sidewalk-coverage ratio, median household income and violent-crime rates. Fit spatial regression of walking miles per capita on sidewalk coverage, income, crime, sidewalk x income and sidewalk x crime, controlling for density and land-use mix.",
+"disconfirming": "Sidewalk coverage has the same positive association with walking across income and crime levels, with interaction terms near zero."
+},
+{
+"a": "neighborhood diversity",
+"b": "travel behavior",
+"hypothesis": "After accounting for residential self-selection, land-use diversity has a larger effect on the share of short trips made on foot than density does. At a given density, high-diversity neighbourhoods will have fewer 'steps in reserve' (short motorised trips that could be walked), and this will hold even among residentially dissonant residents.",
+"sources": [
+{"paper_id": "W2083251376", "role": "measure: elasticities of travel outcomes with respect to density, diversity, design and accessibility"},
+{"paper_id": "W2062976887", "role": "measure: latent walk trips ('steps in reserve') from origin–destination surveys by density segment"},
+{"paper_id": "W2118769700", "role": "method: classifying residents as consonant or dissonant with their neighbourhood type to address self-selection"},
+{"paper_id": "W112797554", "role": "mechanism: parking cost as a competing determinant of car use to be controlled"}
+],
+"test": "Use one metropolitan origin–destination survey with geocoded trips and a travel-preference item. Define latent walk trips as motorised trips under 1 km with no carrying or mobility constraint. Compute an entropy land-use mix index and residential density for each person's neighbourhood. Estimate a negative binomial model of latent walk trips on mix and density, controlling for socio-demographics and parking cost, separately for consonant and dissonant residents, and compare standardised coefficients.",
+"disconfirming": "Density's standardised effect is equal to or larger than diversity's. Or the diversity effect disappears among dissonant residents, implying it reflects self-selection."
+},
+{
+"a": "perceived behavioral control",
+"b": "travel habits",
+"hypothesis": "Strong car habits lower perceived behavioural control over cycling below what objective route conditions justify. A short, low-cost cycling trial will raise PBC more than it raises attitudes, and the rise in PBC will mediate the later increase in cycling frequency.",
+"sources": [
+{"paper_id": "W565562048", "role": "mechanism: habits and perceptions explain cycling as much as objective built environment"},
+{"paper_id": "W2863858511", "role": "measure: perceived difficulty/anxiety about sharing the road as a PBC-like barrier"},
+{"paper_id": "W129250015", "role": "mechanism: interventions that change awareness can shift voluntary mode use"},
+{"paper_id": "W1760045999", "role": "measure: behavioural control and attitude scales from TPB"}
+],
+"test": "Run a small randomised trial with about 120 car commuters living within 8 km of work: half get a free two-week (e-)bike loan, half are a waitlist control. Measure a self-report car habit index, PBC, attitudes and objective route quality (GIS bike-lane share) at baseline, two weeks and three months, and track cycling days by app or GPS at three months. Test mediation of the treatment effect on cycling through change in PBC vs change in attitudes.",
+"disconfirming": "Baseline PBC does not vary with habit strength once route quality is controlled for. Or the trial raises attitudes but not PBC, or later cycling is not mediated by PBC change."
+},
+{
+"a": "intention",
+"b": "subjective norms",
+"hypothesis": "Under demand-management scenarios, subjective norms carry more weight in intention to switch from solo driving to an alternative mode when congestion is severe and the alternative is visible to others (HOV/carpool, park-and-ride). Their weight is lower under light congestion or when the alternative is chosen privately (departure-time shift).",
+"sources": [
+{"paper_id": "W2790596708", "role": "method/mechanism: TPB used to measure travellers' motivations across traffic conditions and demand-management applications"},
+{"paper_id": "W2174367756", "role": "method: SEM testing TPB mediation and moderation in travel behaviour"},
+{"paper_id": "W1760045999", "role": "measure: subjective norms scale and its correlation with intention"}
+],
+"test": "Run an online stated-intention survey of about 800 regular peak-hour car commuters, with a within-subject design of four scenarios (light vs severe congestion x visible vs private alternative). Measure TPB constructs and intention for each scenario, then use multi-group SEM to test whether the SN -> intention path coefficient differs across scenarios.",
+"disconfirming": "The SN -> intention path is invariant across congestion levels and alternative visibility, or it is larger under light congestion and private alternatives."
+},
+{
+"a": "attitudes",
+"b": "workers",
+"hypothesis": "Information leaflets on the costs and drawbacks of car use will shift attitudes toward reducing car use less among workers who currently drive than among non-driving potential drivers (students). Among workers, leaflets with personalised commute-cost estimates will change attitudes and reported car days more than generic leaflets.",
+"sources": [
+{"paper_id": "W2912141976", "role": "finding: mobility-management leaflets significantly changed awareness of car use in driving workers and student potential drivers"},
+{"paper_id": "W1760045999", "role": "measure: attitude and intention constructs and their link to planned behaviour"}
+],
+"test": "Run a three-arm randomised experiment with about 300 driving employees at 3–4 workplaces (control, generic leaflet, personalised cost leaflet) and a parallel generic-leaflet arm with about 150 non-driving students. Measure attitude toward car-use reduction and intention at baseline and 2 weeks, and workers' self-reported car commute days at 4 weeks. Compare effect sizes across arms and populations with ANCOVA.",
+"disconfirming": "Workers' attitude change equals or exceeds students', or personalised leaflets have no greater effect than generic ones on attitudes or car days."
+},
+{
+"a": "personality",
+"b": "social behavior",
+"hypothesis": "Extraversion will predict both social exploration (rate of new contacts) and spatial exploration (rate of new activity locations), and part of extraversion's effect on spatial exploration will run through social exploration. The same traits will not predict spiteful or retaliatory choices in economic games, so personality links more strongly to exploratory travel than to antisocial social behaviour.",
+"sources": [
+{"paper_id": "W2889908638", "role": "finding/method: exploration–exploitation balance in mobility and phone interactions linked to Big Five traits"},
+{"paper_id": "W3126048258", "role": "finding: Big Five and Mach-IV scores did not correlate with spiteful behaviour in the Joy of Destruction game"},
+{"paper_id": "W2602360564", "role": "mechanism: serotonin modulates retaliatory responses in the ultimatum game, a non-trait driver of social behaviour"}
+],
+"test": "Recruit about 200 smartphone users for an 8-week passive data study with GPS traces and anonymised communication logs, plus a Big Five inventory and incentivised Joy of Destruction and ultimatum games at baseline. Compute weekly new-location and new-contact rates. Regress spatial exploration on traits, controlling for car access, employment and residential density, and test mediation through social exploration. Also regress the game choices on the same traits.",
+"disconfirming": "Extraversion does not predict spatial exploration once access and residence are controlled for, or the effect is not mediated by social exploration. Or traits predict game behaviour as strongly as they predict exploration."
+}
+]}

@@ -2766,5 +2766,655 @@
   "tokens_out": 0,
   "seconds": 0.0,
   "qset": "pilot"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2444,
+  "seconds": 0.0,
+  "qid": "econ01",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4034,
+  "seconds": 0.0,
+  "qid": "econ01",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2686,
+  "seconds": 0.0,
+  "qid": "econ01",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 6805,
+  "seconds": 0.0,
+  "qid": "econ01",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2422,
+  "seconds": 0.0,
+  "qid": "econ02",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3660,
+  "seconds": 0.0,
+  "qid": "econ02",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2625,
+  "seconds": 0.0,
+  "qid": "econ02",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5939,
+  "seconds": 0.0,
+  "qid": "econ02",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2196,
+  "seconds": 0.0,
+  "qid": "econ03",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3498,
+  "seconds": 0.0,
+  "qid": "econ03",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2471,
+  "seconds": 0.0,
+  "qid": "econ03",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4927,
+  "seconds": 0.0,
+  "qid": "econ03",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 1997,
+  "seconds": 0.0,
+  "qid": "econ04",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3497,
+  "seconds": 0.0,
+  "qid": "econ04",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2493,
+  "seconds": 0.0,
+  "qid": "econ04",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 1901,
+  "seconds": 0.0,
+  "qid": "econ05",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4221,
+  "seconds": 0.0,
+  "qid": "econ05",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3163,
+  "seconds": 0.0,
+  "qid": "econ05",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5497,
+  "seconds": 0.0,
+  "qid": "econ05",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3686,
+  "seconds": 0.0,
+  "qid": "econ06",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3920,
+  "seconds": 0.0,
+  "qid": "econ06",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2971,
+  "seconds": 0.0,
+  "qid": "econ06",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4871,
+  "seconds": 0.0,
+  "qid": "econ06",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3201,
+  "seconds": 0.0,
+  "qid": "econ07",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4067,
+  "seconds": 0.0,
+  "qid": "econ07",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2757,
+  "seconds": 0.0,
+  "qid": "econ07",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4819,
+  "seconds": 0.0,
+  "qid": "econ07",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3530,
+  "seconds": 0.0,
+  "qid": "econ08",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2767,
+  "seconds": 0.0,
+  "qid": "econ08",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3433,
+  "seconds": 0.0,
+  "qid": "econ09",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3606,
+  "seconds": 0.0,
+  "qid": "econ09",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3239,
+  "seconds": 0.0,
+  "qid": "econ09",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5141,
+  "seconds": 0.0,
+  "qid": "econ09",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3498,
+  "seconds": 0.0,
+  "qid": "econ10",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3372,
+  "seconds": 0.0,
+  "qid": "econ10",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2845,
+  "seconds": 0.0,
+  "qid": "econ10",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4860,
+  "seconds": 0.0,
+  "qid": "econ10",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3673,
+  "seconds": 0.0,
+  "qid": "econ11",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2939,
+  "seconds": 0.0,
+  "qid": "econ11",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2959,
+  "seconds": 0.0,
+  "qid": "econ11",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4707,
+  "seconds": 0.0,
+  "qid": "econ11",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3697,
+  "seconds": 0.0,
+  "qid": "econ12",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3367,
+  "seconds": 0.0,
+  "qid": "econ12",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2820,
+  "seconds": 0.0,
+  "qid": "econ12",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 4128,
+  "seconds": 0.0,
+  "qid": "econ12",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3629,
+  "seconds": 0.0,
+  "qid": "econ13",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3838,
+  "seconds": 0.0,
+  "qid": "econ13",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2598,
+  "seconds": 0.0,
+  "qid": "econ13",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5824,
+  "seconds": 0.0,
+  "qid": "econ13",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2742,
+  "seconds": 0.0,
+  "qid": "econ14",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3893,
+  "seconds": 0.0,
+  "qid": "econ14",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2690,
+  "seconds": 0.0,
+  "qid": "econ14",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5420,
+  "seconds": 0.0,
+  "qid": "econ14",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2549,
+  "seconds": 0.0,
+  "qid": "econ15",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3693,
+  "seconds": 0.0,
+  "qid": "econ15",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2353,
+  "seconds": 0.0,
+  "qid": "econ15",
+  "qset": "main"
+ },
+ {
+  "method": "RN",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 5291,
+  "seconds": 0.0,
+  "qid": "econ15",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2649,
+  "seconds": 0.0,
+  "qid": "econ16",
+  "qset": "main"
+ },
+ {
+  "method": "P",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3544,
+  "seconds": 0.0,
+  "qid": "econ16",
+  "qset": "main"
+ },
+ {
+  "method": "R",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2536,
+  "seconds": 0.0,
+  "qid": "econ16",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 2528,
+  "seconds": 0.0,
+  "qid": "econ17",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3251,
+  "seconds": 0.0,
+  "qid": "econ18",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3401,
+  "seconds": 0.0,
+  "qid": "econ19",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3420,
+  "seconds": 0.0,
+  "qid": "econ20",
+  "qset": "main"
+ },
+ {
+  "method": "G",
+  "stage": "generation_output",
+  "scope": "per_query",
+  "tokens_in": 0,
+  "tokens_out": 3154,
+  "seconds": 0.0,
+  "qid": "tran01",
+  "qset": "main"
  }
 ]

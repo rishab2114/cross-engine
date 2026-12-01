@@ -1,0 +1,130 @@
+{"ideas": [
+{
+"a": "chicago transit authority",
+"b": "welfare recipients",
+"hypothesis": "Among Chicago-area welfare recipients, receiving a free CTA/Pace 30-day pass raises 12-month job retention, and the gain is larger for recipients whose job sites lie within walking distance of a frequent CTA or Pace route than for those whose jobs are poorly served by transit.",
+"sources": [
+{"paper_id": "W2137450137", "role": "setting"},
+{"paper_id": "W2977480152", "role": "mechanism"},
+{"paper_id": "W1941854559", "role": "measure"}
+],
+"test": "Retrospective matched cohort using TANF/Welfare-to-Work administrative records for the Chicago region: pass recipients versus propensity-matched eligible non-recipients, with geocoded home and job addresses overlaid on CTA/Pace route and frequency GTFS (or archived schedule) data; outcome is continuous employment at 6 and 12 months from state unemployment-insurance wage records; estimate the pass effect and its interaction with job-site transit access.",
+"disconfirming": "No difference in job retention between pass recipients and matched non-recipients, or a pass effect that does not vary with (or is larger where there is poor) transit access to the job site."
+},
+{
+"a": "new york city transit",
+"b": "trimet",
+"hypothesis": "Route-level ridership responds more to headway regularity than to scheduled frequency: AVL-supported headway control (as at TriMet) and route restructuring for regularity (as on NYCT's Q44) each reduce the headway coefficient of variation, and each 0.1 drop in it is associated with a comparable percentage ridership gain and an improvement in passenger-perceived service scores in both agencies.",
+"sources": [
+{"paper_id": "W1576958661", "role": "mechanism"},
+{"paper_id": "W601610812", "role": "finding"},
+{"paper_id": "W2000622425", "role": "measure"},
+{"paper_id": "W2105470013", "role": "setting"}
+],
+"test": "Route-month panel from TriMet and NYCT bus AVL/APC archives covering routes that received holding control or restructuring and comparable routes that did not; compute headway coefficient of variation at key stops, monthly boardings, and (for NYCT) Passenger Environment Survey indicators; estimate a difference-in-differences model with scheduled frequency held constant and compare the regularity-ridership elasticity across agencies.",
+"disconfirming": "Regularity improves on treated routes but ridership and perceived-service scores do not change relative to controls, or ridership tracks scheduled frequency but not headway variability."
+},
+{
+"a": "transit ridership growth",
+"b": "transit-oriented development",
+"hypothesis": "Stations whose station-area residential and job density rises more after a rail line opens show larger boarding growth with a two- to five-year lag, so post-opening transit-oriented development accounts for a measurable share of system ridership growth beyond the opening-year jump.",
+"sources": [
+{"paper_id": "W131727027", "role": "method"},
+{"paper_id": "W2610220876", "role": "setting"},
+{"paper_id": "W632376571", "role": "finding"},
+{"paper_id": "W1490837459", "role": "mechanism"}
+],
+"test": "Station-year panel for Portland's Westside MAX and MARTA rail stations: annual boardings from agency counts, new housing units and jobs within 0.5 mile from building permits and LEHD data; fixed-effects distributed-lag regression of boardings on lagged station-area density change, controlling for service frequency and regional employment.",
+"disconfirming": "Boarding growth is unrelated to lagged station-area density change once service levels and regional trends are controlled, or density gains follow rather than precede boarding growth."
+},
+{
+"a": "federal transit funding",
+"b": "transit technology",
+"hypothesis": "An agency's likelihood of buying hybrid-electric or other alternative-fuel buses in a given year rises with the federal share of its capital funding, so a fall in the federal share is followed by a fall in alternative-fuel bus purchases.",
+"sources": [
+{"paper_id": "W648797343", "role": "finding"},
+{"paper_id": "W590212956", "role": "mechanism"},
+{"paper_id": "W628946710", "role": "setting"},
+{"paper_id": "W2035671923", "role": "measure"}
+],
+"test": "Agency-year panel from the National Transit Database: revenue-vehicle inventory (fuel type of new buses) and capital funding by source for US bus operators over a decade; logit or fractional-response model of alternative-fuel share of new purchases on lagged federal capital share, with agency and year fixed effects and controls for fleet size and fuel prices.",
+"disconfirming": "Alternative-fuel adoption is unrelated to federal capital share within agencies over time, or agencies with falling federal shares adopt alternative-fuel buses at the same or a higher rate."
+},
+{
+"a": "new york city subway",
+"b": "transit revenue",
+"hypothesis": "After a fare increase, subway stations with a higher share of unlimited-ride MetroCard use lose fewer riders but more revenue per trip, because riders shift from pay-per-ride to unlimited passes. A time-of-day differentiated fare would therefore raise more revenue per trip than a flat increase of equal average size.",
+"sources": [
+{"paper_id": "W2037774753", "role": "finding"},
+{"paper_id": "W789530140", "role": "measure"},
+{"paper_id": "W405917444", "role": "method"},
+{"paper_id": "W2187594719", "role": "setting"}
+],
+"test": "Station-level MetroCard swipe data by fare medium for 12 months before and after the May 2003 fare increase; regress the percentage change in swipes and in revenue per swipe on the pre-increase unlimited-pass share; then use the estimated medium-specific elasticities to simulate revenue under a peak/off-peak fare schedule, following the Vancouver differentiated-fare approach.",
+"disconfirming": "Revenue-per-trip losses are no larger at high-unlimited-share stations, or fare-medium shifting after the increase is negligible."
+},
+{
+"a": "bus rapid transit",
+"b": "transit agencies",
+"hypothesis": "BRT corridors raise agency productivity, measured as passengers per revenue vehicle-hour, more than comparable conventional trunk routes do, and the gain grows with the share of the corridor that runs on dedicated or separated right-of-way.",
+"sources": [
+{"paper_id": "W1570755754", "role": "finding"},
+{"paper_id": "W10089729", "role": "setting"},
+{"paper_id": "W2410426003", "role": "measure"},
+{"paper_id": "W1986267489", "role": "method"}
+],
+"test": "Before-after comparison for a set of BRT corridors (e.g., EmX, Auckland Northern Busway, and California BRT lines) against matched non-BRT trunk routes in the same agencies, using agency route-level boardings and revenue hours; regress the change in passengers per revenue hour on BRT status and on the percent of exclusive running way.",
+"disconfirming": "BRT corridors show no greater productivity gain than control routes, or the gain does not increase with the exclusive right-of-way share."
+},
+{
+"a": "light rail transit",
+"b": "transit marketing",
+"hypothesis": "Households near a new light rail station that receive targeted marketing (route information and a trial pass) in the first months after opening make more transit trips one year later than unmarketed households nearby, which adds to the VMT reduction attributed to the line itself.",
+"sources": [
+{"paper_id": "W131727027", "role": "mechanism"},
+{"paper_id": "W604001904", "role": "method"},
+{"paper_id": "W575427288", "role": "measure"},
+{"paper_id": "W594879991", "role": "setting"}
+],
+"test": "Randomized field experiment at a new light rail opening: randomly assign households within 0.5 mile of new stations to receive a marketing package or nothing; measure transit trips with smart-card registration or a two-wave travel diary (baseline and 12 months), plus self-reported VMT or odometer readings.",
+"disconfirming": "Treated and control households show no difference in transit trips or VMT at 12 months, or an early difference that disappears by 12 months."
+},
+{
+"a": "massachusetts bay transportation authority",
+"b": "transit marketing",
+"hypothesis": "Commuter rail stations in dense inner-city neighborhoods with low ridership relative to population (such as the Fairmount Line) are underused partly because few residents know the service exists. An awareness campaign increases boardings more at these stations than at stations whose ridership is already in line with population.",
+"sources": [
+{"paper_id": "W2086350668", "role": "setting"},
+{"paper_id": "W604001904", "role": "method"},
+{"paper_id": "W575427288", "role": "measure"},
+{"paper_id": "W594879991", "role": "finding"}
+],
+"test": "Pre-post awareness survey of residents within 0.5 mile of a few Fairmount Line stations and of comparison MBTA stations; run a targeted information campaign (schedules, fares, transfer options) at half of the Fairmount stations; compare changes in awareness and in MBTA station boarding counts over six months.",
+"disconfirming": "Awareness is already high before the campaign, or boardings rise no more at campaign stations than at comparison stations despite higher awareness."
+},
+{
+"a": "federal transit funding",
+"b": "new york city transit",
+"hypothesis": "NYCT subway stations that received federally funded rehabilitation show larger improvements in Passenger Environment Survey station indicators and larger ridership gains than comparable unrehabilitated stations, and part of the ridership effect runs through better perceived quality.",
+"sources": [
+{"paper_id": "W2000622425", "role": "measure"},
+{"paper_id": "W157472797", "role": "mechanism"},
+{"paper_id": "W604445156", "role": "setting"},
+{"paper_id": "W2105470013", "role": "setting"}
+],
+"test": "Station-year panel of NYCT stations: rehabilitation timing and funding source from MTA capital program records, PES station scores, and annual turnstile entries; event-study difference-in-differences with matched control stations, plus mediation analysis of entries via PES scores.",
+"disconfirming": "PES scores improve after rehabilitation but entries do not change relative to controls, or neither changes."
+},
+{
+"a": "new starts program",
+"b": "transit technology",
+"hypothesis": "When federal capital-grant eligibility rules (New Starts and Small Starts) began counting BRT with fixed-guideway elements, the technology content of BRT proposals shifted: proposals submitted after the change are more likely to include transit signal priority, off-board fare collection and real-time information.",
+"sources": [
+{"paper_id": "W2039369792", "role": "mechanism"},
+{"paper_id": "W2035671923", "role": "setting"},
+{"paper_id": "W2391708404", "role": "method"}
+],
+"test": "Content analysis of FTA Annual Reports on Funding Recommendations and project profiles before and after the 2005 Small Starts provision; code each BRT proposal for the presence of each technology feature; compare proportions with logistic regression, controlling for project cost and city size.",
+"disconfirming": "Technology feature adoption in BRT proposals does not change after the rule change, or it changes equally in projects that did not seek federal funding."
+}
+]}

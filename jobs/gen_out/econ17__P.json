@@ -1,0 +1,111 @@
+{"ideas": [
+{"a": "research trends", "b": "unrelated diversification",
+ "hypothesis": "Testing the law-and-finance research trend on diversification: after Italy's 1998 Consolidated Law on Finance strengthened minority-investor protection, the positive sensitivity of unrelated (but not related) diversification to free cash flow declined for listed Italian firms, while unlisted firms, whose diversification is driven mainly by internal-capital-market motives, show no change.",
+ "sources": [
+  {"paper_id": "W2370502501", "role": "mechanism: investor legal protection shapes corporate finance and constrains agency costs of managers"},
+  {"paper_id": "W2181231221", "role": "setting and method: hand-collected panel of listed and unlisted Italian firms 1980-2006 linking related/unrelated diversification to free-cash-flow and internal-capital-market drivers"},
+  {"paper_id": "W2963434333", "role": "mechanism: financialisation of large Italian companies as a rival explanation for diversification away from the core business"},
+  {"paper_id": "W2002471090", "role": "method: tracing research trends through structured literature review, used to motivate which explanation (agency vs financialisation) is put to test"}
+ ],
+ "test": "Difference-in-differences on a panel of Italian listed (treated) and unlisted (control) firms, 1990-2006: regress an entropy-based unrelated diversification index built from segment industry codes on free cash flow, a post-1998 dummy and their triple interaction with listing status, controlling for size, leverage, age and business-group affiliation. Data: annual reports and segment disclosures plus balance-sheet data for a few hundred firms; run the same model with related diversification as a placebo outcome.",
+ "disconfirming": "The free-cash-flow slope of unrelated diversification for listed firms is unchanged or rises after 1998 relative to unlisted firms, or an equal decline appears for related diversification, pointing to a general trend rather than an investor-protection channel."},
+{"a": "firm size", "b": "tramway construction",
+ "hypothesis": "During tramway construction, establishments next to the alignment face temporary access disruption, and small firms, which have less debt capacity because leverage rises with firm size, exit at higher rates than large firms, so tram corridors end up with a larger average establishment size after the line opens.",
+ "sources": [
+  {"paper_id": "W1533311555", "role": "finding: positive relationship between firm size and leverage, implying greater borrowing capacity to absorb shocks for large firms"},
+  {"paper_id": "W1525140395", "role": "mechanism: firm-specific and country-specific determinants of leverage, so credit access varies with firm characteristics"},
+  {"paper_id": "W25844118", "role": "setting: streetcar investment justified by expected downtown business growth, with large up-front construction cost"},
+  {"paper_id": "W2915115014", "role": "setting: a wave of 13-14 new tramway systems opening in one year provides several treated cities"},
+  {"paper_id": "W846469084", "role": "mechanism: after a survival shock firms must earn enough to recapitalize, so transient revenue losses select on financial resilience"}
+ ],
+ "test": "Establishment-level business register (national registers for French or Spanish cities, or a US establishment database) for 4-6 cities whose tram lines were built and opened around 2010-2016. Difference-in-differences comparing exit rates and mean employment of establishments within 400 m of the alignment versus a 400-1200 m ring, before, during and after construction, estimated separately by size class (fewer than 10, 10-49, 50 or more employees).",
+ "disconfirming": "Exit rates during construction are not higher near the alignment, or they rise equally across size classes, or average establishment size near the line does not increase relative to the control ring after opening."},
+{"a": "firm size distribution", "b": "research methodology",
+ "hypothesis": "Among new SMEs, using external business advice weakens the dependence of later size on size at entry: in a Pakes-Ericson conditional size-distribution test, initial-size dependence is significantly smaller for advised than for unadvised entrants, consistent with advice speeding up learning about efficiency in a model with adjustment costs.",
+ "sources": [
+  {"paper_id": "W1516837126", "role": "method: nonparametric Pakes-Ericson test of whether the conditional size distribution of survivors depends on initial conditions"},
+  {"paper_id": "W2123398584", "role": "mechanism: proportional adjustment costs plus learning make firms enter small and grow fast once efficiency is revealed"},
+  {"paper_id": "W1979217540", "role": "measure and method: large survey of SME use and impact of business advice by provider and client type, analysed with logit and ordered logit"},
+  {"paper_id": "W2271507677", "role": "method: content analysis showing SME research often lacks formal testing, motivating a formal distributional test"},
+  {"paper_id": "W1592140321", "role": "mechanism: repeated market participation erodes anomalies, supporting a learning interpretation of convergence"}
+ ],
+ "test": "A panel survey of one cohort of new SMEs (for example UK firms founded within the same 2-3 years) recording employment at birth and annually for five years, plus whether external advice was used in the first two years. Run the Pakes-Ericson test separately for advised and unadvised firms, and re-run with propensity-score weights based on pre-advice characteristics (sector, founder experience, initial size) to address selection into advice.",
+ "disconfirming": "Initial-size dependence is the same or stronger among advised firms, or the difference vanishes once propensity weights are applied."},
+{"a": "firm size", "b": "new orleans",
+ "hypothesis": "In post-Katrina New Orleans, commercial rebuilding close to streetcar stops was led by large multi-establishment firms whose investment does not depend on internal cash flow, whereas small single-establishment firms were cash-flow constrained and rebuilt later and farther from stops.",
+ "sources": [
+  {"paper_id": "W2079326036", "role": "setting and finding: post-Katrina building permits vary strongly with distance to streetcar stops after controlling for damage, with commercial and residential permits behaving differently"},
+  {"paper_id": "W1484056603", "role": "mechanism and method: investment-cash flow sensitivity as an indicator of financing constraints"},
+  {"paper_id": "W1533311555", "role": "finding: larger firms carry more leverage, i.e. have wider access to external finance"},
+  {"paper_id": "W3170039221", "role": "measure: classification of large firms' head offices and branch offices to identify multi-establishment firms"},
+  {"paper_id": "W25844118", "role": "mechanism: streetcars promoted as a tool to revitalize downtown business"}
+ ],
+ "test": "Geocode New Orleans commercial building permits 2005-2012, link applicants to establishment records (single vs multi-unit, employment) and to insurance payouts or disaster loans as cash-flow shocks. Estimate a hazard model of time to rebuild with distance-to-stop x firm size and cash shock x firm size interactions, controlling for flood depth and pre-storm commercial density.",
+ "disconfirming": "Small firms rebuild as early and as close to stops as large firms, or cash-flow shocks predict rebuilding equally strongly for both size groups."},
+{"a": "firm dynamics", "b": "research priorities",
+ "hypothesis": "In emerging and developing economies, public research investment yields larger productivity returns in industries where aggregate productivity growth comes mainly from within-incumbent improvement than in industries driven by net entry and reallocation, so firm-dynamics decompositions can be used to rank sectoral research priorities.",
+ "sources": [
+  {"paper_id": "W2531290842", "role": "method and finding: firm-level decomposition showing incumbents drive aggregate labor productivity growth while net entry contributes little"},
+  {"paper_id": "W2308289642", "role": "finding and method: dynamic panel linking public research investment to agricultural TFP growth"},
+  {"paper_id": "W2010579790", "role": "setting: revisiting a national policy research agenda to assess which priorities were pursued"},
+  {"paper_id": "W1994039222", "role": "method: key-informant interviews to construct a research agenda, used as the comparison ranking"},
+  {"paper_id": "W3023911648", "role": "mechanism: global value chain participation changes which firms grow and how productivity is reallocated"}
+ ],
+ "test": "Firm-level manufacturing panel for one emerging economy (2000-2015). Compute Melitz-Polanec productivity decompositions by 3-digit industry, merge with industry-level public R&D or extension spending, and regress subsequent industry TFP growth on R&D x incumbent-share with industry and year fixed effects. Compare the implied ranking of sectors with priorities elicited from 15-20 key-informant interviews.",
+ "disconfirming": "Returns to public R&D do not differ by decomposition type, or are larger in entry- and reallocation-dominated industries."},
+{"a": "firm dynamics", "b": "transportation research",
+ "hypothesis": "Short-sea shipping routes with lower sunk costs are more contestable: they show higher operator entry and exit rates and a larger contribution of net entry to route productivity growth, and operator survival there depends on port-access infrastructure, whereas on deep-sea liner trades turnover is low and survival depends on scale.",
+ "sources": [
+  {"paper_id": "W847667393", "role": "mechanism and setting: contestability, sunk costs and ease of exit in liner and short-sea shipping"},
+  {"paper_id": "W2531290842", "role": "method: decomposition of aggregate productivity growth into incumbent, entry and exit contributions"},
+  {"paper_id": "W2168304914", "role": "method: parametric duration models of firm survival with accessibility-to-infrastructure covariates"},
+  {"paper_id": "W782967053", "role": "setting: European long-distance transport research synthesis identifying route markets"},
+  {"paper_id": "W2042788278", "role": "mechanism: learning and aspiration-driven exploration as a model of route entry and exit decisions"}
+ ],
+ "test": "Build an operator-route-year panel for UK-Continent short-sea routes and Europe-Asia liner routes (2000-2015) from published schedules or port-call records. Estimate entry and exit rates and Weibull survival models with sunk-cost proxies (dedicated terminal needs, vessel specificity) and port accessibility, and decompose route-level capacity-utilization growth into incumbent and net-entry parts.",
+ "disconfirming": "Entry, exit and survival do not vary with sunk-cost proxies, or net entry contributes no more to productivity growth on short-sea than on liner routes."},
+{"a": "firm age", "b": "tramway construction",
+ "hypothesis": "Opening a tramway line raises the share of young firms (under five years old) near stops, because higher footfall lowers entry barriers for small commercial start-ups; this would explain why tram cities show strong commercial character but small firm scale.",
+ "sources": [
+  {"paper_id": "W2137722565", "role": "finding and method: matched comparison of Japanese cities with and without streetcars; tram cities are more commercial but have smaller firms"},
+  {"paper_id": "W1516837126", "role": "mechanism: conditions at birth persist in the growth of young firms"},
+  {"paper_id": "W25844118", "role": "mechanism: streetcar investment intended to encourage new downtown business"},
+  {"paper_id": "W2915115014", "role": "setting: many new tramway openings provide treated cities"},
+  {"paper_id": "W2189251311", "role": "method: aggregating location and investment-climate factors to address endogeneity in firm-level outcomes"}
+ ],
+ "test": "Business register with founding dates for 5-10 European or Japanese cities with tram openings and matched cities without. Difference-in-differences of entry rates and the share of firms under five years old within 500 m of new stops versus matched areas, five years before and after opening.",
+ "disconfirming": "No rise in entry or young-firm share near stops relative to controls, or the rise is fully offset by matching exits so that the age distribution is unchanged."},
+{"a": "firm age", "b": "transportation research",
+ "hypothesis": "In transport markets opened to competition, the technical-efficiency gap between older incumbent firms and young entrants narrows after liberalization, because competition disciplines incumbents more than it affects entrants.",
+ "sources": [
+  {"paper_id": "W2597925828", "role": "method and finding: stochastic frontier with size, age, competition and ownership as inefficiency determinants"},
+  {"paper_id": "W658666766", "role": "setting: European research on market opening and competition in transport"},
+  {"paper_id": "W2152744474", "role": "measure: firm-level energy intensity as a second efficiency outcome"},
+  {"paper_id": "W2279287352", "role": "mechanism: distance to the technology frontier shapes the need for innovation-based improvement"},
+  {"paper_id": "W2597105336", "role": "measure: standardized transport data collection to make firm records comparable"}
+ ],
+ "test": "Firm-level accounts for road freight and rail operators in one or two EU countries (2001-2015). Estimate a stochastic frontier where inefficiency depends on firm age, age x post-liberalization, ownership and market concentration; use fuel cost per tonne-km as a secondary outcome.",
+ "disconfirming": "The age-inefficiency gradient is unchanged or widens after liberalization."},
+{"a": "firm size distribution", "b": "research priorities",
+ "hypothesis": "In South Africa, financing conditions at birth (initial debt-to-asset ratio) explain more of the spread in the size distribution of surviving firms at age five than governance (CEO power, board independence) or exposure to emissions regulation, so business-growth research priorities should center on initial capital structure.",
+ "sources": [
+  {"paper_id": "W1516837126", "role": "method and finding: initial debt-to-asset ratio shapes the conditional size distribution of surviving new firms"},
+  {"paper_id": "W2982531526", "role": "measure and setting: CEO power and board vigilance as growth determinants in JSE-listed firms"},
+  {"paper_id": "W2056362273", "role": "mechanism: emissions regulation changes firm size distribution and the mass of firms through entry and exit"},
+  {"paper_id": "W2010579790", "role": "setting: South African policy research agenda and its revision"},
+  {"paper_id": "W75868396", "role": "setting: growing environmental regulation affecting firms' operating costs"}
+ ],
+ "test": "Link registry or tax records for South African firms founded 2005-2012 to their first balance sheet; for listed firms add CEO power and board-independence measures; regress log size at age five on initial leverage, governance and industry emission intensity using quantile regressions, and apportion explained variance with a Shapley decomposition.",
+ "disconfirming": "Initial leverage explains a small share of size dispersion compared with governance or regulatory exposure."},
+{"a": "new orleans", "b": "unrelated diversification",
+ "hypothesis": "Opportunity Zone funds investing in New Orleans that diversify across unrelated asset types (housing, commercial property and operating businesses) complete fewer projects and fewer affordable housing units per dollar than specialized funds, mirroring evidence that unrelated diversification strains knowledge management in venture capital.",
+ "sources": [
+  {"paper_id": "W2946184074", "role": "setting: New Orleans Opportunity Zones as a vehicle for affordable housing investment"},
+  {"paper_id": "W1986330350", "role": "mechanism and finding: related vs unrelated diversification affects investor performance through knowledge management and coordination needs"},
+  {"paper_id": "W2954326542", "role": "mechanism: state support for diversification programs may fail to translate into implemented projects"},
+  {"paper_id": "W3170039221", "role": "measure: head-office location used to classify local vs non-local investors"},
+  {"paper_id": "W605903198", "role": "setting: urban transit development as part of the investment context"}
+ ],
+ "test": "Compile funds with projects in New Orleans Opportunity Zone tracts from fund disclosures and city permit records; compute an entropy index of each fund's diversification across asset classes; regress permit issuance, project completion and affordable units per dollar on diversification, controlling for fund size and local headquarters.",
+ "disconfirming": "Unrelated-diversified funds complete as many or more projects and affordable units per dollar as specialized funds."}
+]}
