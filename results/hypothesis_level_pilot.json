@@ -1,0 +1,46 @@
+{
+ "corrected_hyp_c": {
+  "n_items": 35,
+  "by_method": {
+   "G": {
+    "different": 4,
+    "related": 11,
+    "same": 1
+   },
+   "R": {
+    "related": 8,
+    "same": 1,
+    "different": 4
+   },
+   "RN": {
+    "related": 1
+   },
+   "P": {
+    "different": 5
+   }
+  },
+  "share_same": 0.05714285714285714
+ },
+ "original_hyp_superseded": {
+  "n_items": 35,
+  "by_method": {
+   "G": {
+    "different": 12,
+    "related": 4
+   },
+   "R": {
+    "related": 8,
+    "same": 1,
+    "different": 4
+   },
+   "RN": {
+    "related": 1
+   },
+   "P": {
+    "different": 5
+   }
+  },
+  "share_same": 0.02857142857142857
+ },
+ "note": "hyp_c re-judged all 35 items with G/P text attached by name (study.match_pair_ideas)"
+}
