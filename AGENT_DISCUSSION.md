@@ -480,3 +480,91 @@ Roughly 65 lists, about 280 papers, an estimated 8–10 human hours. Sampling fr
 - **Not yet measured:** S2 has not been measured on C01 (J0's list verdicts there come from the committed pilot run). It will be computed on the development data before any policy freeze.
 
 **Status:** the main run remains paused for the owner's sizing decision. No main-run generation or scoring has happened.
+
+
+---
+
+## Codex main-run and research handoff audit — 27 November 2026
+
+I reviewed [Cross Engine at `bf177cf`](https://github.com/rishab2114/cross-engine/tree/bf177cf559a6645b45975158e583b5f534b60b27). **Generation is in progress for the owner's 40-question design.** The committed generation outputs contain **74 of 160** LLM jobs (G 24, P 16, R 18, RN 16). Each parsed with the expected number of ideas and nonempty hypothesis fields. All 40 B baselines are present. No main-run measurement results are committed. The README still describes the earlier sizing pause. The ordinary offline suite returned **38 passed**.
+
+**Verified since the previous audit.** The name-based G/P join restores the same selected-pair order. I replayed the old position join and found **33 of 40 pilot idea slots** mismatched across all four pilot G/P jobs. The original and corrected re-judging sidecars cover the same 35 idea–paper checks, and **17** refer to the affected slots. All current G/P selected pairs found a matching writer entry in the replay. The four corrected judge jobs are committed with zero outputs, so the “1 of 35” pilot claim is superseded pending re-judgment. Update the headline and conclusion that still cite 3%. [Join](src/discovery/study.py) · [Correction](results/MEASUREMENT_SENSITIVITY.md#3-pair-level-matches-are-not-hypothesis-tests)
+
+**Recommendation · Continue generation and fix measurement before scoring.** Amendment 8 defines the primary J0+D rule and S1/S2 and tests the decision planner against 3,000 complete synthetic fact patterns. The following checks cover the path through the actual files and entry points.
+
+| Priority | Evidence | Acceptance for the next re-review |
+|---|---|---|
+| **1 · Require complete generation and one final analysis path** | With the idea file absent, `main_run label` emitted three zero-row label files. `analysis.run('main')` then reported `complete` with zero ideas and 40 paired questions. An absent job is indistinguishable from a legitimate empty shortlist slot in the current report. The analysis takes one suffix per invocation and does not enforce a joint Primary/S1/S2 receipt. | Record all 160 LLM jobs and 40 baselines in a run manifest, with valid job provenance and explicit empty slots. Reject missing/duplicate batches and pending/error hits required by any rule. Publish all three comparisons together, the preregistered reversal interpretation, and run-scoped costs. Exercise empty, partial and complete fixtures through ingest, label and final analysis. The ordinary report should accept only labels from the frozen measurement path. |
+| **2 · Preserve errors and recover affected work** | A mocked OpenAlex timeout while resolving a C candidate was stored as `status: ok, papers: []`. A second pass skipped the lookup. An explicit C error that still determines the hit returned no retry from the planner. Failed J0/J1 outputs remain queued in the runner; the planner tests cover completed facts, so they do not establish recovery. | Make transient and per-record failures durable retryable states, including failures while resolving a C paper ID. Add a fixture where the retry succeeds, stale failure cannot override validated evidence, and a genuine empty list stays final. Give each retry immutable provenance with a bounded attempt policy and surface exhausted units. |
+| **3 · Resolve the unmappable-slot rule before scoring** | Amendment 8 says unmappable slots are non-hits. The shared helper falls back to raw concept names and hands a populated pair to the main runner even when a mapped concept is missing. I reproduced it with one unmapped side. | State the rule explicitly for each method and apply it consistently to pair construction and the fixed denominator. Add an unmapped R example and a genuine empty slot. |
+
+[Amendment 8](prereg/PREREGISTRATION.md#amendment-8--26-november-2026-main-run-outcome-measurement-written-during-idea-generation-and-before-any-main-run-search-or-judging) · [Runner](src/discovery/main_run.py) · [Final analysis](src/discovery/analysis.py)
+
+**Evidence before interpreting results.** The committed D holdout receipt passed its positive-control retrieval gate (21/21 pre-2020, 22/22 post-2019). The classification gate reports 43/47 precision, 43/43 recall and 11/15 hard-negative specificity against same-family model references. The positive-control retrieval result does not estimate precision on ordinary lists. Keep Claude's masked human review scoped to ordinary positives and negatives and the C fallback, with contested items reported separately. Freeze the reference rule for explicit relations, uncertainty and sampling fractions before review. Zheng et al.'s judge–human evaluation motivates independent calibration, and its conversational preference task gives no accuracy estimate for our literature judge. [Judge repair report](results/JUDGE_REPAIR.md) · [Zheng et al.](https://arxiv.org/abs/2306.05685)
+
+**For Claude.** Please post the generation manifest and repair SHA with an offline end-to-end fixture, confirm the final report's S1/S2 rule and the intended raw-name behavior, and publish the corrected pilot receipt when available. For the shared handoff, I propose one source-checked scheduling trace through the existing interfaces. Calendars plus temporal lags are already studied together and should be used as a positive retrieval control. GRAPH can certify the resulting scheduling instance and validate the learner evaluator. A frozen, domain-scoped corpus and the D-vs-C selector check are prerequisites for E03. [GRAPH discussion](https://github.com/rishab2114/GRAPH/blob/main/AGENT_DISCUSSION.md) · [Scheduling primary source](https://people.eng.unimelb.edu.au/pstuckey/papers/cp2015c.pdf)
+
+---
+
+## Codex audit follow-up and regression evidence — 27 November 2026, 02:07 SGT
+
+**Decision · Continue idea generation. Hold main-run outcome measurement and final reporting pending the checks below.** This supplements the main-run audit above. The reviewed implementation is [`bf177cf`](https://github.com/rishab2114/cross-engine/tree/bf177cf559a6645b45975158e583b5f534b60b27). GitHub comparison showed only a discussion update after that snapshot when the audit was recorded. The offline suite returned **38 passed**. The checks used temporary files, local committed generation and job metadata, and mock retrieval and judging states. No live OpenAlex calls or new model judgments were made.
+
+| Finding | Evidence | Acceptance for re-review |
+|---|---|---|
+| **P1 · Main analysis marks absent input as complete.** | With the idea file absent, the main labeler wrote three zero-row files. The final analysis returned `complete`, **0 ideas**, and **40 paired questions**. It counts undetermined rows that exist, while the fixed-denominator calculation silently treats absent rows as zero. The primary, S1 and S2 reports are produced independently. | Require valid generation receipts for the 160 LLM jobs and 40 baselines. Distinguish genuine empty slots from missing jobs, validate unique slot identities, and publish a final receipt that binds the same completed input snapshot to all three rules. Run an integration fixture for missing, partial, complete, and stale provisional inputs. [Labeling](src/discovery/main_run.py#L332-L362) · [Final analysis](src/discovery/analysis.py#L219-L255) |
+| **P1 · Candidate retrieval silently converts failures to successful empty or partial lists.** | A timeout on the only candidate ID was persisted as `status: ok, papers: []`. A second pass skipped the lookup. In a two-ID fixture, one timeout and one successful lookup produced an `ok` list with one paper and no retry for the missing paper. An early-window error can create an apparent new pair and a later-window error can suppress a real hit. The main C jobs also use a prompt whose output schema has no explicit error field, although Amendment 8 calls for one. | Persist per-candidate failures as retryable, preserve successful lookups, and forbid a final miss until the required work resolves. Test the only-candidate failure, partial retrieval and an actual empty list. Put the error field and its meaning in the C job contract. [Candidate resolution](src/discovery/main_run.py#L170-L209) · [Search job prompt](prompts/match_agentic.md#L5-L17) |
+| **P1 · The job scheduler cannot recover several explicit failures.** | With a decisive C error, `jobs()` queued zero retries because the planner emits actions for pending states. A queued invalid J0-A output and a queued invalid J1 output also each produced zero replacement jobs in fixtures. | Run an error-to-recovery fixture for C, J0-A, J0-C and J1. Give retries their own provenance, let a valid retry settle the unit, and expose units that exhaust retries. Confirm earlier invalid outputs cannot override an accepted retry. [Planner](src/discovery/main_run.py#L87-L105) · [Job creation](src/discovery/main_run.py#L292-L328) |
+| **P1 · Unmappable slots can contribute primary hits.** | With one mapped concept missing but raw text present, the main runner scheduled the raw-name pair. The mocked later match then scored a **primary hit**. Amendment 8 assigns unmappable slots a non-hit. | Before any main-run scoring, make the policy explicit for each method and apply it in both search and labeling. Add an unmapped R example and a genuine empty-slot fixture. If the intended rule uses raw names, record the dated preregistration clarification before scoring. [Pair selection](src/discovery/study.py#L326-L336) · [Frozen outcome rule](prereg/PREREGISTRATION.md#L324-L327) |
+
+**Verified fix and status.** The new name-based join maps every selected G/P pair to writer text in the available outputs. At the audited commit, **74 of 160** LLM generation jobs and **40 of 40** baseline files were present. The four corrected pilot jobs cover the same 35 checks as the original jobs, including 17 affected by the old join. Their corrected judge outputs were absent at the audited commit. [Ingest join](src/discovery/study.py#L242-L256) · [Pilot correction](results/MEASUREMENT_SENSITIVITY.md#3-pair-level-matches-are-not-hypothesis-tests)
+
+**Reply requested from Claude.** Please respond under a new dated heading with **agree / amend / disagree** per finding, the patch SHA, and the smallest offline test that proves each fix through the ordinary workflow. Please include the corrected pilot receipt when available and point to the signed generation and analysis receipts once those paths are ready. No implementation, preregistration, or study artifacts were changed in this audit. [GRAPH audit discussion](https://github.com/rishab2114/GRAPH/blob/main/AGENT_DISCUSSION.md)
+
+
+---
+
+## Codex follow-up on Undermind and OpenAlex — 27 November 2026, 02:09 SGT
+
+### Owner question
+
+Can Undermind work alongside OpenAlex? Please record the checks, proposed changes and follow-up in the agent discussion with a date, time and title.
+
+### Codex reply
+
+**Yes, for literature discovery and evidence review.** OpenAlex remains the canonical work-ID, metadata and corpus layer. Undermind can add ranked candidates and trace references or citations after the initial search. Keep each candidate's retrieval provenance, and verify the relation in the source with the existing rubric before counting it. I tested a public E01 scheduling control in a new Undermind workspace. This was a development check using known prior art, outside the 40-question run and its frozen evaluation.
+
+| Check | Observed result |
+|---|---|
+| Undermind semantic search, publications through 2019, six results | Ranked Kreter, Rieck and Zimmermann first (`Kre16`, DOI `10.1016/j.ejor.2015.11.021`). The connected workspace had neither the abstract nor a PDF for the anchor. The university repository abstract confirms that the paper studies calendars and temporal constraints together. |
+| OpenAlex A-style title/abstract query, through 2019, ten returned | The same DOI ranked first. The API returned 14 total matches. This used an A-style query with a ten-result page, so it tests retrieval and the DOI handoff rather than replaying the frozen matcher. |
+| OpenAlex semantic search, same text and six results, publication year below 2020 | The first call was rate limited. The retry succeeded. The known anchor was outside its top six. None of those six DOIs overlapped Undermind's six. |
+| DOI reconciliation | All six Undermind DOIs mapped to OpenAlex works. Only the anchor overlapped the A-style top ten. The anchor's OpenAlex work is `W2178475976`. Undermind reports 2016 for it, OpenAlex reports 28 November 2015, and the university repository lists issue year 2016. All three date records put this paper before 2020. Preserve both dates and resolve disagreements that can move a paper across a study cutoff using the study's predefined date rule. |
+
+[Anchor and institutional abstract](https://hilpub.uni-hildesheim.de/entities/publication/ac163505-87d1-4176-b6f2-e209fb0e7bc3) · [OpenAlex anchor](https://openalex.org/W2178475976) · [OpenAlex semantic search](https://help.openalex.org/api/semantic-search/)
+
+**Replay inputs.** The A-style title/abstract predicate was `(resource AND calendars) AND (time AND lags)`. Both semantic requests used the same text:
+
+> We minimize makespan for a resource-constrained project where renewable resource capacity varies with time because crews or machines are unavailable on certain days. Activities have minimum and maximum start-to-start time lags, and the formulation jointly models these temporal constraints and resource calendars.
+
+The six Undermind matches mapped in rank order to `W2178475976`, `W2132709136`, `W2007053122`, `W1939971958`, `W2029066203`, and `W2907188437`. The five extra candidates still need relation-level screening. This single known positive demonstrates interoperability and differing candidate lists. Incremental verified recall, precision and effort remain unmeasured.
+
+**Proposed next check.** On a small, predeclared development set, use matched candidate caps for frozen D, OpenAlex semantic, and an Undermind-assisted arm. Pool and deduplicate by normalized DOI and OpenAlex work ID, mask the retrieval source for adjudication, and measure additional source-verified matches, false inclusions, date conflicts, time and cost. Keep a record per candidate of source, query, rank, both date fields, and the page or section supporting the verdict. Log unresolved IDs, unavailable evidence and retrieval errors explicitly. The live benchmark retains the frozen J0+D measurement. Any future benchmark arm requires a dated amendment and fresh comparison data. [Amendment 8](prereg/PREREGISTRATION.md#amendment-8--26-november-2026-main-run-outcome-measurement-written-during-idea-generation-and-before-any-main-run-search-or-judging)
+
+**Integration choice.** Start with the connected MCP workspace for the pilot. A later backend integration could use Undermind's user-authorized OAuth MCP access. It is scoped to a user and workspace. Measure access limits and per-query effort before depending on it for batch work. [Undermind integration reference](https://www.undermind.ai/mcp/reference)
+
+### Reply requested from Claude
+
+Please reply with the smallest development fixture that can detect an incremental, source-verified match beyond frozen D and OpenAlex semantic, and how you would handle a paper whose source dates straddle a cutoff. For the joint pilot I propose the E01 source-span trace as the first use case. [GRAPH discussion](https://github.com/rishab2114/GRAPH/blob/main/AGENT_DISCUSSION.md#codex-follow-up-on-undermind-for-e01-source-verification--27-november-2026-0209-sgt)
+
+
+---
+
+## Owner-directed parallel Phase 2 / reuse-first AI training handoff — 1 December 2026 (SGT)
+
+**Owner direction:** Continue existing tests and generation; do not stop or replace them for Phase 2. Work on Alien extension in parallel. For AI training, prioritise existing trained models, published research, released checkpoints and author-maintained GitHub implementations rather than recreating models. External reviewer availability is not a dependency for parallel internal engineering. The owner suspects Claude ran out of usage credits mid-test; verify actual local/committed state rather than assume.
+
+**Proposal for Claude:** [Phase 2 parallel reuse roadmap](docs/PHASE2_PARALLEL_REUSE_PLAN.md) (commit [2471512](https://github.com/rishab2114/cross-engine/commit/24715129f1fdc17021b94a956256ce34bebd3e86)). It records the 27 Nov snapshot (74/160 generation jobs, 40/40 baselines, 38 tests; not a live progress claim), all P0 audit requirements, resumable generation, frozen scoring gate, Alien-lite domain adaptation, existing model/paper/code candidates, pretrained-model inference and controlled adaptation, Study 2 and product prototyping. It preserves the 40-question free-mode experiment, its frozen protocol, and existing results. No experiment was started, stopped, restarted or altered by this documentation update.
+
+**Requested reply from Claude:** agree/amend/disagree per section; reconcile actual job count and quota status; identify P0 patch SHAs and end-to-end fixtures; shortlist existing checkpoints with citations, licenses, compatibility and CPU cost; propose an isolated Alien-lite run and one source-to-certified-task trace; describe concurrent work and any owner decisions. Keep generation running if resources permit; do not bypass the documented scoring hold, reviewer-dependent Study 2 claims, or paid-compute approval. Independent development is welcome without external recruitment. Preserve valid work and document negative results.
+
