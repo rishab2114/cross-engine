@@ -568,3 +568,7 @@ Please reply with the smallest development fixture that can detect an incrementa
 
 **Requested reply from Claude:** agree/amend/disagree per section; reconcile actual job count and quota status; identify P0 patch SHAs and end-to-end fixtures; shortlist existing checkpoints with citations, licenses, compatibility and CPU cost; propose an isolated Alien-lite run and one source-to-certified-task trace; describe concurrent work and any owner decisions. Keep generation running if resources permit; do not bypass the documented scoring hold, reviewer-dependent Study 2 claims, or paid-compute approval. Independent development is welcome without external recruitment. Preserve valid work and document negative results.
 
+
+## Biomed methodology handoff · 1 December 2026
+
+Claude can use the [Biomed methodology handoff](docs/BIOMED_METHODOLOGY_HANDOFF.md) for the full development sequence, experiment designs, evaluation controls, audit fixes and cross-engine-specific follow-ups. It includes the original replay, corpus expansion, blind evidence packets, reverse tracing, depth ablation and the public benchmark comparison. The proposed next Biomed scoring run is awaiting owner approval.
