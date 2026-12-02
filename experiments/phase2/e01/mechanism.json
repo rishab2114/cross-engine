@@ -1,0 +1,25 @@
+{
+ "problem_class": "RCPSP/max-cal",
+ "elements": [
+  {
+   "id": "renewable_resources",
+   "statement": "activities consume renewable resources with fixed capacity",
+   "basis": "title (resource-constrained project scheduling)"
+  },
+  {
+   "id": "general_temporal_constraints",
+   "statement": "minimum and maximum time lags between activity start times (S_j - S_i >= delta_ij, delta may be negative)",
+   "basis": "title (general temporal constraints) + standard definition; exact form NOT verified against the paper"
+  },
+  {
+   "id": "calendars",
+   "statement": "resources have break periods; an activity is processed only in working periods of its calendar and is interrupted by breaks",
+   "basis": "title (calendars) + standard definition; whether activities may be interrupted, and whether resources stay engaged during breaks, is NOT verified against the paper (assumption A1, A2)"
+  }
+ ],
+ "assumptions": {
+  "A1": "activities are interruptible by calendar breaks but not voluntarily (no idle working period inside an activity)",
+  "A2": "resources are released during breaks",
+  "A3": "objective: minimise project makespan"
+ }
+}

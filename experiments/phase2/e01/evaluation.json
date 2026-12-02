@@ -1,0 +1,23 @@
+{
+ "provisional": true,
+ "no_calendars": {
+  "status": "OPTIMAL",
+  "makespan": 10,
+  "check_errors": []
+ },
+ "no_max_lags": {
+  "status": "OPTIMAL",
+  "makespan": 12,
+  "check_errors": []
+ },
+ "neither": {
+  "status": "OPTIMAL",
+  "makespan": 10,
+  "check_errors": []
+ },
+ "full": {
+  "status": "OPTIMAL",
+  "makespan": 15
+ },
+ "reading": "The mechanism matters on this instance if removing calendars or maximum lags changes the optimal makespan. This shows the trace is executable end to end; it says nothing about the paper's algorithms or results."
+}

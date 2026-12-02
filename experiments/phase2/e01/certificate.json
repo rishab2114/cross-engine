@@ -1,0 +1,69 @@
+{
+ "provisional": true,
+ "solver": "OR-Tools CP-SAT 9.15.6755, 1 worker, seed 0",
+ "instance_sha256": "c5ba71a3b486f3e21411a20d7ab64a4d3d28e718a6f97fa31eac8e7ac02608f3",
+ "mechanism_sha256": "01e5cfe2629ff3e40cb2cc024f9baa0d221589f526f2275992f42c58f77876b8",
+ "status": "OPTIMAL",
+ "makespan": 15,
+ "lower_bound": 15.0,
+ "optimality_proven": true,
+ "independent_check_errors": [],
+ "checker_self_test": {
+  "work_in_break_rejected": true,
+  "max_lag_violation_rejected": true,
+  "capacity_violation_rejected": true
+ },
+ "schedule": {
+  "A": {
+   "start": 0,
+   "end": 3,
+   "worked": [
+    0,
+    1,
+    2
+   ]
+  },
+  "B": {
+   "start": 0,
+   "end": 4,
+   "worked": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "C": {
+   "start": 9,
+   "end": 11,
+   "worked": [
+    9,
+    10
+   ]
+  },
+  "D": {
+   "start": 4,
+   "end": 9,
+   "worked": [
+    4,
+    7,
+    8
+   ]
+  },
+  "E": {
+   "start": 11,
+   "end": 15,
+   "worked": [
+    11,
+    14
+   ]
+  },
+  "F": {
+   "start": 14,
+   "end": 15,
+   "worked": [
+    14
+   ]
+  }
+ }
+}

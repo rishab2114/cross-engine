@@ -1,0 +1,24 @@
+{
+ "openalex_id": "W2178475976",
+ "doi": "10.1016/j.ejor.2015.11.021",
+ "title": "Models and solution procedures for the resource-constrained project scheduling problem with general temporal constraints and calendars",
+ "authors": [
+  "Stefan Kreter",
+  "Julia Rieck",
+  "Jürgen Zimmermann"
+ ],
+ "venue": "European Journal of Operational Research",
+ "volume": "251",
+ "issue": "2",
+ "pages": "387-403",
+ "openalex_publication_year": 2015,
+ "openalex_publication_date": "2015-11-28",
+ "issue_year": 2016,
+ "date_discrepancy": "OpenAlex dates the work 2015 (online first, 28 Nov 2015); the journal issue is 2016. Under the Study 1 date rule OpenAlex publication_year decides window membership (pre-2020 either way here), and the discrepancy is recorded, not resolved.",
+ "access": "closed; no abstract in OpenAlex (checked 2 Dec 2026)",
+ "verified_span": {
+  "field": "title",
+  "text": "resource-constrained project scheduling problem with general temporal constraints and calendars"
+ },
+ "human_source_span_review": "queued: the mechanism details below need checking against the paper text"
+}
