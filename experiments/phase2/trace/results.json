@@ -1,0 +1,2696 @@
+{
+ "seed": 20261202,
+ "units_file": "data/units_v2_selection.json",
+ "coverage": {
+  "positives": 77,
+  "both_in_graph": 77
+ },
+ "windows": {
+  "pre2020": {
+   "positives": {
+    "n": 42,
+    "share_with_bridge": 1.0,
+    "median_bridges": 20.5,
+    "median_path_score": 0.04640397832074489,
+    "landmark_n": 24,
+    "share_direct_wo_landmark": 0.5,
+    "share_bridge_wo_landmark": 1.0
+   },
+   "mismatched": {
+    "n": 42,
+    "share_with_bridge": 0.8333333333333334,
+    "median_bridges": 10.0,
+    "median_path_score": 0.0033947105234921845
+   },
+   "auc_bridges": 0.6584467120181405,
+   "auc_path_score": 0.8968253968253969,
+   "auc_cosine": 0.8905895691609977,
+   "auc_popularity": 0.5099206349206349
+  },
+  "post2019": {
+   "positives": {
+    "n": 35,
+    "share_with_bridge": 0.9714285714285714,
+    "median_bridges": 14,
+    "median_path_score": 0.017227590220603464,
+    "median_path_pctl": 0.97,
+    "median_cosine_pctl": 0.97,
+    "median_popularity_pctl": 0.8775
+   },
+   "mismatched": {
+    "n": 30,
+    "share_with_bridge": 0.7333333333333333,
+    "median_bridges": 6.0,
+    "median_path_score": 0.002559411248349043,
+    "median_path_pctl": 0.695,
+    "median_cosine_pctl": 0.6675,
+    "median_popularity_pctl": 0.87625
+   },
+   "auc_bridges": 0.6657142857142857,
+   "auc_path_score": 0.7733333333333333,
+   "auc_cosine": 0.8380952380952381,
+   "auc_popularity": 0.5480952380952381
+  }
+ },
+ "rows": {
+  "positives": {
+   "pre2020": [
+    {
+     "a": "human mobility",
+     "b": "movement patterns",
+     "window": "pre2020",
+     "direct": 6,
+     "cosine": 0.9314838264022918,
+     "popularity": 4033,
+     "bridges": 44,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "activity space",
+      "big data",
+      "call detail records",
+      "city-regions"
+     ],
+     "path_score": 0.1318585451567557,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 5,
+     "bridges_wo_landmark": 44
+    },
+    {
+     "a": "cycling infrastructure",
+     "b": "traffic flow",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.46917136445290775,
+     "popularity": 90513,
+     "bridges": 197,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "active travel",
+      "agent-based modeling",
+      "air pollution"
+     ],
+     "path_score": 0.07547129810128479
+    },
+    {
+     "a": "transportation technology",
+     "b": "urban transport",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.75134782422066,
+     "popularity": 33350,
+     "bridges": 126,
+     "bridge_examples": [
+      "air quality",
+      "airline industry",
+      "alternative transportation",
+      "autonomous vehicles",
+      "best practices"
+     ],
+     "path_score": 0.051710388850016574
+    },
+    {
+     "a": "bank management",
+     "b": "competitiveness",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.3689230858243451,
+     "popularity": 3066,
+     "bridges": 16,
+     "bridge_examples": [
+      "bank lending",
+      "bank profitability",
+      "central and eastern europe",
+      "china",
+      "chinese banking sector"
+     ],
+     "path_score": 0.013668464915605178,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 16
+    },
+    {
+     "a": "economic growth",
+     "b": "macroprudential policy",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.5163160382119608,
+     "popularity": 51911,
+     "bridges": 108,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "asset price bubbles",
+      "bank capital",
+      "bank capital adequacy",
+      "bank lending"
+     ],
+     "path_score": 0.0674528451949022
+    },
+    {
+     "a": "feasibility study",
+     "b": "risk and uncertainty",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5196471176136999,
+     "popularity": 924,
+     "bridges": 2,
+     "bridge_examples": [
+      "discounted cash flow",
+      "high-speed rail"
+     ],
+     "path_score": 0.02580517823431055,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 2
+    },
+    {
+     "a": "carbon tax",
+     "b": "climate policy",
+     "window": "pre2020",
+     "direct": 18,
+     "cosine": 0.8425219491828189,
+     "popularity": 9130,
+     "bridges": 61,
+     "bridge_examples": [
+      "australia",
+      "behavior change",
+      "burden sharing",
+      "carbon allowances",
+      "carbon emission reduction"
+     ],
+     "path_score": 0.47406844233391315
+    },
+    {
+     "a": "existence of solutions",
+     "b": "variational inequalities",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.8877396142941185,
+     "popularity": 600,
+     "bridges": 12,
+     "bridge_examples": [
+      "column generation",
+      "dynamic network loading",
+      "dynamic user equilibrium",
+      "forward-backward stochastic differential equations",
+      "network congestion"
+     ],
+     "path_score": 0.07421496287756568,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 1,
+     "bridges_wo_landmark": 12
+    },
+    {
+     "a": "credit default swaps",
+     "b": "insurance contracts",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.2688723416712037,
+     "popularity": 810,
+     "bridges": 3,
+     "bridge_examples": [
+      "information asymmetry",
+      "monte carlo simulation",
+      "risk transfer"
+     ],
+     "path_score": 0.004715424207570035,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 3
+    },
+    {
+     "a": "heavy-tailed distributions",
+     "b": "long-range dependence",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.7955881694875885,
+     "popularity": 2967,
+     "bridges": 38,
+     "bridge_examples": [
+      "arch models",
+      "asymmetric volatility",
+      "asymptotic distribution",
+      "autocorrelation",
+      "central limit theorem"
+     ],
+     "path_score": 0.15388592039045498,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 2,
+     "bridges_wo_landmark": 38
+    },
+    {
+     "a": "campus sustainability",
+     "b": "student housing",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.672085751708027,
+     "popularity": 81,
+     "bridges": 2,
+     "bridge_examples": [
+      "campus transportation",
+      "university students"
+     ],
+     "path_score": 0.09572515948126034
+    },
+    {
+     "a": "e-commerce",
+     "b": "transport emissions",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.529766180843477,
+     "popularity": 8906,
+     "bridges": 59,
+     "bridge_examples": [
+      "air pollution",
+      "airline industry",
+      "australia",
+      "autonomous vehicles",
+      "beijing"
+     ],
+     "path_score": 0.023231472234257786,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 1,
+     "bridges_wo_landmark": 59
+    },
+    {
+     "a": "electric railways",
+     "b": "high-speed rail",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.37975840448800746,
+     "popularity": 6630,
+     "bridges": 23,
+     "bridge_examples": [
+      "artificial neural networks",
+      "china railways",
+      "commuter rail",
+      "economic benefits",
+      "energy conservation"
+     ],
+     "path_score": 0.02645453888386348,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 23
+    },
+    {
+     "a": "regional innovation",
+     "b": "shandong province",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.6138995894056749,
+     "popularity": 1100,
+     "bridges": 13,
+     "bridge_examples": [
+      "anhui province",
+      "business innovation",
+      "economic growth",
+      "gravity model",
+      "innovation output"
+     ],
+     "path_score": 0.030020523543470144
+    },
+    {
+     "a": "disaster response",
+     "b": "vehicle trajectory data",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.47020118218448836,
+     "popularity": 45,
+     "bridges": 1,
+     "bridge_examples": [
+      "traffic congestion"
+     ],
+     "path_score": 0.039202776189135334,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 1
+    },
+    {
+     "a": "beijing",
+     "b": "market concentration",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.4046018415660673,
+     "popularity": 29988,
+     "bridges": 25,
+     "bridge_examples": [
+      "capital investment",
+      "china",
+      "developing countries",
+      "e-commerce",
+      "economic development"
+     ],
+     "path_score": 0.008437991310048831,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 25
+    },
+    {
+     "a": "demand-responsive transport",
+     "b": "toyota city",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5160281204677695,
+     "popularity": 1824,
+     "bridges": 17,
+     "bridge_examples": [
+      "car dependence",
+      "car sharing",
+      "carpooling",
+      "commuting",
+      "field testing"
+     ],
+     "path_score": 0.014445113921812051,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 17
+    },
+    {
+     "a": "road safety",
+     "b": "transport regulation",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.6827912551884111,
+     "popularity": 47196,
+     "bridges": 181,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "african cities",
+      "agent-based modeling",
+      "air pollution"
+     ],
+     "path_score": 0.05348758773865957,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 2,
+     "bridges_wo_landmark": 181
+    },
+    {
+     "a": "capital expenditure",
+     "b": "sales growth",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.7167104618565738,
+     "popularity": 1036,
+     "bridges": 13,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "capital structure",
+      "cash flow",
+      "corporate governance",
+      "debt financing"
+     ],
+     "path_score": 0.02704568465069691
+    },
+    {
+     "a": "new zealand",
+     "b": "wage curve",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.2947621856478788,
+     "popularity": 390,
+     "bridges": 4,
+     "bridge_examples": [
+      "inflation targeting",
+      "oecd countries",
+      "real wages",
+      "unemployment"
+     ],
+     "path_score": 0.012278029651338255,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 4
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "federal transit administration",
+     "window": "pre2020",
+     "direct": 7,
+     "cosine": 0.4998266453526391,
+     "popularity": 26448,
+     "bridges": 68,
+     "bridge_examples": [
+      "access to employment",
+      "accessible transportation",
+      "air quality",
+      "capital costs",
+      "car use reduction"
+     ],
+     "path_score": 0.1322540022446169,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 6,
+     "bridges_wo_landmark": 68
+    },
+    {
+     "a": "transportation technology",
+     "b": "urban transport",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.75134782422066,
+     "popularity": 33350,
+     "bridges": 126,
+     "bridge_examples": [
+      "air quality",
+      "airline industry",
+      "alternative transportation",
+      "autonomous vehicles",
+      "best practices"
+     ],
+     "path_score": 0.051710388850016574,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 2,
+     "bridges_wo_landmark": 126
+    },
+    {
+     "a": "sensitivity analysis",
+     "b": "train acceleration and deceleration",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.41753571480446083,
+     "popularity": 1005,
+     "bridges": 4,
+     "bridge_examples": [
+      "genetic algorithm",
+      "passenger comfort",
+      "railway capacity",
+      "traffic flow"
+     ],
+     "path_score": 0.011390644198742514,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 4
+    },
+    {
+     "a": "level of service",
+     "b": "urban public transportation",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.6054148706276878,
+     "popularity": 16798,
+     "bridges": 85,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "analytic hierarchy process",
+      "beijing",
+      "beijing subway",
+      "bicycle sharing systems"
+     ],
+     "path_score": 0.023892576528180807
+    },
+    {
+     "a": "regional innovation",
+     "b": "shandong province",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.6138995894056749,
+     "popularity": 1100,
+     "bridges": 13,
+     "bridge_examples": [
+      "anhui province",
+      "business innovation",
+      "economic growth",
+      "gravity model",
+      "innovation output"
+     ],
+     "path_score": 0.030020523543470144
+    },
+    {
+     "a": "labor market outcomes",
+     "b": "wage premium",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.8196595846516094,
+     "popularity": 374,
+     "bridges": 7,
+     "bridge_examples": [
+      "cognitive ability",
+      "educational attainment",
+      "human capital",
+      "low-skilled workers",
+      "returns to education"
+     ],
+     "path_score": 0.0410975677914732,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 7
+    },
+    {
+     "a": "exchange rate fluctuations",
+     "b": "noise trading",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5074479775762,
+     "popularity": 720,
+     "bridges": 7,
+     "bridge_examples": [
+      "exchange rate volatility",
+      "financial liberalization",
+      "foreign exchange market",
+      "market microstructure",
+      "order flow"
+     ],
+     "path_score": 0.06173776982867566,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 7
+    },
+    {
+     "a": "carbon tax",
+     "b": "climate policy",
+     "window": "pre2020",
+     "direct": 18,
+     "cosine": 0.8425219491828189,
+     "popularity": 9130,
+     "bridges": 61,
+     "bridge_examples": [
+      "australia",
+      "behavior change",
+      "burden sharing",
+      "carbon allowances",
+      "carbon emission reduction"
+     ],
+     "path_score": 0.47406844233391315
+    },
+    {
+     "a": "road infrastructure financing",
+     "b": "transport policy",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.5915347426515979,
+     "popularity": 52972,
+     "bridges": 99,
+     "bridge_examples": [
+      "air pollution",
+      "australia",
+      "car culture",
+      "car use reduction",
+      "central and eastern europe"
+     ],
+     "path_score": 0.07730854975529591
+    },
+    {
+     "a": "logistics industry",
+     "b": "macroeconomic policy",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.3298718381182724,
+     "popularity": 3312,
+     "bridges": 18,
+     "bridge_examples": [
+      "china",
+      "chinese economy",
+      "cointegration",
+      "cross-national comparison",
+      "economic development"
+     ],
+     "path_score": 0.014462347007965169
+    },
+    {
+     "a": "intermodal transport",
+     "b": "railways",
+     "window": "pre2020",
+     "direct": 15,
+     "cosine": 0.786383467614683,
+     "popularity": 88938,
+     "bridges": 264,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "air cargo",
+      "air pollution",
+      "airline industry"
+     ],
+     "path_score": 0.19346225299723557,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 15,
+     "bridges_wo_landmark": 264
+    },
+    {
+     "a": "population decline",
+     "b": "regional policy",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5483307024140568,
+     "popularity": 1584,
+     "bridges": 13,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "east germany",
+      "economic growth",
+      "german reunification",
+      "labor market"
+     ],
+     "path_score": 0.017447356047558527
+    },
+    {
+     "a": "energy consumption",
+     "b": "internet of things",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.3268334806840589,
+     "popularity": 18034,
+     "bridges": 28,
+     "bridge_examples": [
+      "automobility",
+      "autonomous vehicles",
+      "beijing metro",
+      "bike sharing",
+      "bus lanes"
+     ],
+     "path_score": 0.01899424319545115
+    },
+    {
+     "a": "health care delivery",
+     "b": "teaching hospitals",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.7423129711927751,
+     "popularity": 360,
+     "bridges": 7,
+     "bridge_examples": [
+      "affordable care act",
+      "health care reform",
+      "hospital efficiency",
+      "hospital mergers",
+      "hospital readmission"
+     ],
+     "path_score": 0.14316331789597442
+    },
+    {
+     "a": "age differences",
+     "b": "body mass index",
+     "window": "pre2020",
+     "direct": 5,
+     "cosine": 0.8353287017787367,
+     "popularity": 7708,
+     "bridges": 99,
+     "bridge_examples": [
+      "accelerometer-measured activity",
+      "active commuting",
+      "active transport",
+      "active travel",
+      "adolescents"
+     ],
+     "path_score": 0.28601704958176233,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 4,
+     "bridges_wo_landmark": 99
+    },
+    {
+     "a": "lagrangian relaxation",
+     "b": "train scheduling",
+     "window": "pre2020",
+     "direct": 5,
+     "cosine": 0.8604198106727758,
+     "popularity": 2130,
+     "bridges": 16,
+     "bridge_examples": [
+      "capacity constraints",
+      "column generation",
+      "integer programming",
+      "mathematical programming",
+      "mixed-integer linear programming"
+     ],
+     "path_score": 0.14091292982260253,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 4,
+     "bridges_wo_landmark": 16
+    },
+    {
+     "a": "accessibility (transport and spatial geography)",
+     "b": "sustainable urban mobility",
+     "window": "pre2020",
+     "direct": 4,
+     "cosine": 0.7276497807220013,
+     "popularity": 64160,
+     "bridges": 242,
+     "bridge_examples": [
+      "accessibility indicators",
+      "active transport",
+      "active travel",
+      "activity-based travel demand modeling",
+      "air pollutant emissions"
+     ],
+     "path_score": 0.0905491854000804,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 3,
+     "bridges_wo_landmark": 242
+    },
+    {
+     "a": "helmet use",
+     "b": "scooters",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5703422053507771,
+     "popularity": 63,
+     "bridges": 2,
+     "bridge_examples": [
+      "mode choice",
+      "urban transport"
+     ],
+     "path_score": 0.058818996549276956
+    },
+    {
+     "a": "origin-destination matrix",
+     "b": "trip distribution",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.7726862770892107,
+     "popularity": 8624,
+     "bridges": 73,
+     "bridge_examples": [
+      "activity-based modeling",
+      "activity-based travel demand modeling",
+      "agent-based modeling",
+      "beijing",
+      "bi-level optimization"
+     ],
+     "path_score": 0.05731363522298095,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 2,
+     "bridges_wo_landmark": 73
+    },
+    {
+     "a": "level of service",
+     "b": "urban public transportation",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.6054148706276878,
+     "popularity": 16798,
+     "bridges": 85,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "analytic hierarchy process",
+      "beijing",
+      "beijing subway",
+      "bicycle sharing systems"
+     ],
+     "path_score": 0.023892576528180807
+    },
+    {
+     "a": "monetary-fiscal policy interaction",
+     "b": "nash equilibrium",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.3077311032543218,
+     "popularity": 400,
+     "bridges": 3,
+     "bridge_examples": [
+      "budget deficit",
+      "fiscal policy",
+      "non-cooperative game"
+     ],
+     "path_score": 0.01693913962114247,
+     "landmark_in_corpus": true,
+     "direct_wo_landmark": 0,
+     "bridges_wo_landmark": 3
+    },
+    {
+     "a": "population decline",
+     "b": "regional policy",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.5483307024140568,
+     "popularity": 1584,
+     "bridges": 13,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "east germany",
+      "economic growth",
+      "german reunification",
+      "labor market"
+     ],
+     "path_score": 0.017447356047558527
+    }
+   ],
+   "post2019": [
+    {
+     "a": "excise tax",
+     "b": "tax equity",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.8985380220404346,
+     "popularity": 740,
+     "bridges": 25,
+     "bridge_examples": [
+      "australia",
+      "capital taxation",
+      "china",
+      "consumption tax",
+      "corporate income tax"
+     ],
+     "path_score": 0.22121829515859223,
+     "path_pctl": 1.0,
+     "cosine_pctl": 1.0,
+     "popularity_pctl": 0.8775
+    },
+    {
+     "a": "economic growth",
+     "b": "surakarta",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.18389407464948138,
+     "popularity": 8418,
+     "bridges": 6,
+     "bridge_examples": [
+      "operating costs",
+      "public transport planning",
+      "traffic congestion",
+      "transit-oriented development",
+      "travel behavior"
+     ],
+     "path_score": 0.0012781431644692648,
+     "path_pctl": 0.15,
+     "cosine_pctl": 0.24,
+     "popularity_pctl": 0.2525
+    },
+    {
+     "a": "public transport",
+     "b": "urban traffic planning",
+     "window": "post2019",
+     "direct": 6,
+     "cosine": 0.5372239254416337,
+     "popularity": 95013,
+     "bridges": 107,
+     "bridge_examples": [
+      "air pollution",
+      "beijing",
+      "berlin",
+      "bicycle and pedestrian infrastructure",
+      "bus transit"
+     ],
+     "path_score": 0.06731352575023626,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.935,
+     "popularity_pctl": 0.975
+    },
+    {
+     "a": "state government revenue",
+     "b": "tax system",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.6249839396921937,
+     "popularity": 120,
+     "bridges": 9,
+     "bridge_examples": [
+      "corporate income tax",
+      "croatia",
+      "globalization",
+      "kazakhstan",
+      "personal income tax"
+     ],
+     "path_score": 0.03861356211606368,
+     "path_pctl": 1.0,
+     "cosine_pctl": 1.0,
+     "popularity_pctl": 0.78
+    },
+    {
+     "a": "post-conflict reconstruction",
+     "b": "ukraine",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5085081100315538,
+     "popularity": 1640,
+     "bridges": 7,
+     "bridge_examples": [
+      "best practices",
+      "physical capital",
+      "privatization",
+      "rail freight",
+      "railway infrastructure"
+     ],
+     "path_score": 0.006160297459494542,
+     "path_pctl": 0.955,
+     "cosine_pctl": 0.995,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "freight transportation planning",
+     "b": "national highway system",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5442879561510022,
+     "popularity": 342,
+     "bridges": 2,
+     "bridge_examples": [
+      "freight transport",
+      "infrastructure investment"
+     ],
+     "path_score": 0.0036758497830398145,
+     "path_pctl": 0.78,
+     "cosine_pctl": 1.0,
+     "popularity_pctl": 0.22999999999999998
+    },
+    {
+     "a": "housing policy",
+     "b": "local government planning",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.31450716884981306,
+     "popularity": 2214,
+     "bridges": 7,
+     "bridge_examples": [
+      "australia",
+      "china",
+      "france",
+      "land use",
+      "land use policy"
+     ],
+     "path_score": 0.0094785119913683,
+     "path_pctl": 0.87,
+     "cosine_pctl": 0.895,
+     "popularity_pctl": 0.7725
+    },
+    {
+     "a": "organizational barriers",
+     "b": "sustainable urban mobility",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.41308093003701035,
+     "popularity": 800,
+     "bridges": 5,
+     "bridge_examples": [
+      "implementation barriers",
+      "older adults",
+      "public transport",
+      "transport policy",
+      "travel behavior"
+     ],
+     "path_score": 0.005358060396755122,
+     "path_pctl": 0.885,
+     "cosine_pctl": 0.845,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "personality traits",
+     "b": "sustainable consumption",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3408930793799741,
+     "popularity": 40,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.001214939834912239,
+     "path_pctl": 0.495,
+     "cosine_pctl": 0.63,
+     "popularity_pctl": 0.07
+    },
+    {
+     "a": "housing policy",
+     "b": "local government planning",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.31450716884981306,
+     "popularity": 2214,
+     "bridges": 7,
+     "bridge_examples": [
+      "australia",
+      "china",
+      "france",
+      "land use",
+      "land use policy"
+     ],
+     "path_score": 0.0094785119913683,
+     "path_pctl": 0.915,
+     "cosine_pctl": 0.935,
+     "popularity_pctl": 0.765
+    },
+    {
+     "a": "daily returns",
+     "b": "emerging markets",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.4737007417390106,
+     "popularity": 2610,
+     "bridges": 14,
+     "bridge_examples": [
+      "copulas",
+      "latin american stock markets",
+      "leverage effect",
+      "long-range dependence",
+      "mean reversion"
+     ],
+     "path_score": 0.025471536612091658,
+     "path_pctl": 0.985,
+     "cosine_pctl": 0.97,
+     "popularity_pctl": 0.995
+    },
+    {
+     "a": "municipalities",
+     "b": "urban structure",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.6053913726739752,
+     "popularity": 2831,
+     "bridges": 27,
+     "bridge_examples": [
+      "accessibility indicators",
+      "activities and participation",
+      "commuting",
+      "commuting distance",
+      "demographic change"
+     ],
+     "path_score": 0.022420043889435543,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.98,
+     "popularity_pctl": 0.97
+    },
+    {
+     "a": "agricultural development",
+     "b": "post-conflict reconstruction",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.33742716895786895,
+     "popularity": 544,
+     "bridges": 3,
+     "bridge_examples": [
+      "japan",
+      "privatization",
+      "road network"
+     ],
+     "path_score": 0.0017531126984112167,
+     "path_pctl": 0.65,
+     "cosine_pctl": 0.9,
+     "popularity_pctl": 0.4325
+    },
+    {
+     "a": "cointegration",
+     "b": "currency futures",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.4359797316326153,
+     "popularity": 1410,
+     "bridges": 9,
+     "bridge_examples": [
+      "china",
+      "commodity futures",
+      "financial liberalization",
+      "foreign exchange market",
+      "granger causality"
+     ],
+     "path_score": 0.04380724444707129,
+     "path_pctl": 0.985,
+     "cosine_pctl": 0.955,
+     "popularity_pctl": 0.255
+    },
+    {
+     "a": "conditional heteroskedasticity",
+     "b": "confidence intervals",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.4553721575015494,
+     "popularity": 646,
+     "bridges": 4,
+     "bridge_examples": [
+      "garch models",
+      "monetary policy",
+      "regime switching",
+      "t-distribution"
+     ],
+     "path_score": 0.01935548931564837,
+     "path_pctl": 0.95,
+     "cosine_pctl": 0.97,
+     "popularity_pctl": 0.715
+    },
+    {
+     "a": "output losses",
+     "b": "traffic congestion",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.29896812948845275,
+     "popularity": 14176,
+     "bridges": 3,
+     "bridge_examples": [
+      "india",
+      "price stability",
+      "trucking costs"
+     ],
+     "path_score": 0.002133504071828083,
+     "path_pctl": 0.72,
+     "cosine_pctl": 0.715,
+     "popularity_pctl": 1.0
+    },
+    {
+     "a": "market power",
+     "b": "united states",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.40525950911918823,
+     "popularity": 15931,
+     "bridges": 50,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "adverse selection",
+      "brazil",
+      "business cycles",
+      "china"
+     ],
+     "path_score": 0.009572057988342531,
+     "path_pctl": 0.905,
+     "cosine_pctl": 0.92,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "urban development patterns",
+     "window": "post2019",
+     "direct": 3,
+     "cosine": 0.5885122868441924,
+     "popularity": 4176,
+     "bridges": 16,
+     "bridge_examples": [
+      "car ownership",
+      "hong kong",
+      "mode choice",
+      "population density",
+      "property values"
+     ],
+     "path_score": 0.025672814221567416,
+     "path_pctl": 0.96,
+     "cosine_pctl": 1.0,
+     "popularity_pctl": 0.44999999999999996
+    },
+    {
+     "a": "job creation",
+     "b": "sub-saharan africa",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5285984669263397,
+     "popularity": 18981,
+     "bridges": 111,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "access to credit",
+      "agricultural development",
+      "bank capital",
+      "bus rapid transit"
+     ],
+     "path_score": 0.04426362397206805,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.935,
+     "popularity_pctl": 0.995
+    },
+    {
+     "a": "pedestrian network",
+     "b": "subway stations",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5152641426734781,
+     "popularity": 670,
+     "bridges": 13,
+     "bridge_examples": [
+      "bus stops",
+      "children",
+      "genetic algorithm",
+      "mixed-use development",
+      "mode choice"
+     ],
+     "path_score": 0.010166625147198552,
+     "path_pctl": 0.93,
+     "cosine_pctl": 0.935,
+     "popularity_pctl": 0.9225
+    },
+    {
+     "a": "credit demand",
+     "b": "farm income",
+     "window": "post2019",
+     "direct": 2,
+     "cosine": 0.43822683646229166,
+     "popularity": 2337,
+     "bridges": 15,
+     "bridge_examples": [
+      "access to credit",
+      "agricultural credit",
+      "china",
+      "cross-national comparison",
+      "employment"
+     ],
+     "path_score": 0.04432981634497001,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.98,
+     "popularity_pctl": 0.975
+    },
+    {
+     "a": "daily returns",
+     "b": "emerging markets",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.4737007417390106,
+     "popularity": 2610,
+     "bridges": 14,
+     "bridge_examples": [
+      "copulas",
+      "latin american stock markets",
+      "leverage effect",
+      "long-range dependence",
+      "mean reversion"
+     ],
+     "path_score": 0.025471536612091658,
+     "path_pctl": 0.975,
+     "cosine_pctl": 0.975,
+     "popularity_pctl": 0.995
+    },
+    {
+     "a": "management information systems",
+     "b": "train operation scheduling",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.5259397890128716,
+     "popularity": 190,
+     "bridges": 1,
+     "bridge_examples": [
+      "freight trains"
+     ],
+     "path_score": 0.004656856856329148,
+     "path_pctl": 0.98,
+     "cosine_pctl": 1.0,
+     "popularity_pctl": 0.74
+    },
+    {
+     "a": "air quality",
+     "b": "transportation equity",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.6829933805359901,
+     "popularity": 16159,
+     "bridges": 125,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "active travel",
+      "activity-based modeling",
+      "air pollution"
+     ],
+     "path_score": 0.041366495376669705,
+     "path_pctl": 0.99,
+     "cosine_pctl": 0.995,
+     "popularity_pctl": 0.9874999999999999
+    },
+    {
+     "a": "cost-benefit analysis",
+     "b": "generic drugs",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2503955122326856,
+     "popularity": 34503,
+     "bridges": 35,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "adverse drug reactions",
+      "antiretroviral drugs",
+      "austria",
+      "consumer welfare"
+     ],
+     "path_score": 0.01535665541248818,
+     "path_pctl": 0.88,
+     "cosine_pctl": 0.22,
+     "popularity_pctl": 0.975
+    },
+    {
+     "a": "sustainable tourism",
+     "b": "willingness to pay",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.39270772856458935,
+     "popularity": 21328,
+     "bridges": 71,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "age differences",
+      "alternative transportation",
+      "arterial roads"
+     ],
+     "path_score": 0.024779047035515527,
+     "path_pctl": 0.985,
+     "cosine_pctl": 0.715,
+     "popularity_pctl": 0.995
+    },
+    {
+     "a": "electric bicycles",
+     "b": "trip distance",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.49943597871875023,
+     "popularity": 2256,
+     "bridges": 39,
+     "bridge_examples": [
+      "active transport",
+      "active travel",
+      "barriers to cycling",
+      "built environment",
+      "car dependence"
+     ],
+     "path_score": 0.017227590220603464,
+     "path_pctl": 0.975,
+     "cosine_pctl": 0.98,
+     "popularity_pctl": 0.955
+    },
+    {
+     "a": "credit growth",
+     "b": "unconventional monetary policy",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5607569413237449,
+     "popularity": 608,
+     "bridges": 18,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "asset prices",
+      "bank lending",
+      "banking sector",
+      "china"
+     ],
+     "path_score": 0.041145520360440384,
+     "path_pctl": 0.98,
+     "cosine_pctl": 0.97,
+     "popularity_pctl": 0.7
+    },
+    {
+     "a": "economic resilience",
+     "b": "indonesia",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5980170529827016,
+     "popularity": 1599,
+     "bridges": 15,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "access to finance",
+      "credit supply",
+      "exchange rate pass-through",
+      "external shocks"
+     ],
+     "path_score": 0.012646757569380983,
+     "path_pctl": 0.975,
+     "cosine_pctl": 0.995,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "railway history",
+     "b": "russian railways",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5085414591343104,
+     "popularity": 1404,
+     "bridges": 13,
+     "bridge_examples": [
+      "high-speed rail",
+      "passenger rail",
+      "rail freight",
+      "railroad regulation",
+      "railway development"
+     ],
+     "path_score": 0.017697095764368485,
+     "path_pctl": 0.97,
+     "cosine_pctl": 0.97,
+     "popularity_pctl": 0.8574999999999999
+    },
+    {
+     "a": "ningbo",
+     "b": "vehicle trajectory data",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.4488249367058385,
+     "popularity": 75,
+     "bridges": 1,
+     "bridge_examples": [
+      "traffic congestion"
+     ],
+     "path_score": 0.0012920504184077872,
+     "path_pctl": 0.495,
+     "cosine_pctl": 0.895,
+     "popularity_pctl": 0.0925
+    },
+    {
+     "a": "coefficient of variation",
+     "b": "network capacity",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.5671779486419306,
+     "popularity": 616,
+     "bridges": 3,
+     "bridge_examples": [
+      "demand uncertainty",
+      "travel behavior",
+      "travel time reliability"
+     ],
+     "path_score": 0.005066437738684794,
+     "path_pctl": 0.805,
+     "cosine_pctl": 0.97,
+     "popularity_pctl": 0.795
+    },
+    {
+     "a": "road network design",
+     "b": "urban road networks",
+     "window": "post2019",
+     "direct": 1,
+     "cosine": 0.7852115742984376,
+     "popularity": 6357,
+     "bridges": 47,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "beijing",
+      "bi-level optimization",
+      "car travel reduction"
+     ],
+     "path_score": 0.024632672047189323,
+     "path_pctl": 0.99,
+     "cosine_pctl": 0.995,
+     "popularity_pctl": 0.985
+    },
+    {
+     "a": "risk aversion",
+     "b": "two-period model",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5889792161813949,
+     "popularity": 1560,
+     "bridges": 14,
+     "bridge_examples": [
+      "agency theory",
+      "asset allocation",
+      "capital accumulation",
+      "demand shocks",
+      "health insurance"
+     ],
+     "path_score": 0.023079522742361858,
+     "path_pctl": 0.995,
+     "cosine_pctl": 0.985,
+     "popularity_pctl": 0.61
+    },
+    {
+     "a": "economic development",
+     "b": "rail baltica",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3770475139437451,
+     "popularity": 5500,
+     "bridges": 26,
+     "bridge_examples": [
+      "czech republic",
+      "data envelopment analysis",
+      "demographic change",
+      "economic growth",
+      "energy consumption"
+     ],
+     "path_score": 0.014111651404082645,
+     "path_pctl": 0.88,
+     "cosine_pctl": 0.69,
+     "popularity_pctl": 0.5874999999999999
+    }
+   ]
+  },
+  "mismatched": {
+   "pre2020": [
+    {
+     "a": "human mobility",
+     "b": "risk and uncertainty",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.24239502828737017,
+     "popularity": 1308,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.00023507746534982818
+    },
+    {
+     "a": "cycling infrastructure",
+     "b": "urban public transportation",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.41237916596030416,
+     "popularity": 25086,
+     "bridges": 65,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "beijing",
+      "bike sharing",
+      "bus rapid transit",
+      "bus ridership"
+     ],
+     "path_score": 0.011434798018260249
+    },
+    {
+     "a": "transportation technology",
+     "b": "shandong province",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.2891283401255855,
+     "popularity": 2552,
+     "bridges": 10,
+     "bridge_examples": [
+      "co2 emissions",
+      "consumption patterns",
+      "energy efficiency",
+      "low-carbon transportation",
+      "regional economic growth"
+     ],
+     "path_score": 0.00284436917483041
+    },
+    {
+     "a": "bank management",
+     "b": "sales growth",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.27071636793361775,
+     "popularity": 588,
+     "bridges": 3,
+     "bridge_examples": [
+      "banking sector",
+      "corporate governance",
+      "market orientation"
+     ],
+     "path_score": 0.007433535859019929
+    },
+    {
+     "a": "economic growth",
+     "b": "traffic flow",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.263802660036486,
+     "popularity": 374601,
+     "bridges": 126,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "air pollution",
+      "air quality",
+      "airline industry",
+      "bayesian estimation"
+     ],
+     "path_score": 0.012129715049275059
+    },
+    {
+     "a": "feasibility study",
+     "b": "macroprudential policy",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.2787143617831037,
+     "popularity": 2849,
+     "bridges": 1,
+     "bridge_examples": [
+      "regulatory agencies"
+     ],
+     "path_score": 0.0012034090920473289
+    },
+    {
+     "a": "carbon tax",
+     "b": "teaching hospitals",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.21684071625228094,
+     "popularity": 495,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 7.32458363568586e-05
+    },
+    {
+     "a": "existence of solutions",
+     "b": "wage premium",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.12696681187081627,
+     "popularity": 204,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0005597931826853872
+    },
+    {
+     "a": "credit default swaps",
+     "b": "federal transit administration",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.12645880373671756,
+     "popularity": 2565,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 7.6235376802972e-05
+    },
+    {
+     "a": "heavy-tailed distributions",
+     "b": "body mass index",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.21979100595812345,
+     "popularity": 4042,
+     "bridges": 3,
+     "bridge_examples": [
+      "health care costs",
+      "health outcomes",
+      "travel distance"
+     ],
+     "path_score": 0.0013441722683430206
+    },
+    {
+     "a": "campus sustainability",
+     "b": "vehicle trajectory data",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.24749360793844266,
+     "popularity": 45,
+     "bridges": 1,
+     "bridge_examples": [
+      "traffic congestion"
+     ],
+     "path_score": 0.0009502587244040388
+    },
+    {
+     "a": "e-commerce",
+     "b": "train scheduling",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.2784976473006069,
+     "popularity": 17324,
+     "bridges": 18,
+     "bridge_examples": [
+      "cost-benefit analysis",
+      "customer service",
+      "decision support system",
+      "energy consumption",
+      "energy efficiency"
+     ],
+     "path_score": 0.0031507231638449717
+    },
+    {
+     "a": "electric railways",
+     "b": "shandong province",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.153442190283138,
+     "popularity": 748,
+     "bridges": 3,
+     "bridge_examples": [
+      "commodity flows",
+      "energy conservation",
+      "energy efficiency"
+     ],
+     "path_score": 0.001893960046306584
+    },
+    {
+     "a": "regional innovation",
+     "b": "noise trading",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.19110470473390487,
+     "popularity": 250,
+     "bridges": 1,
+     "bridge_examples": [
+      "granger causality"
+     ],
+     "path_score": 0.0008207590692746534
+    },
+    {
+     "a": "disaster response",
+     "b": "climate policy",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.19178723243089982,
+     "popularity": 1494,
+     "bridges": 3,
+     "bridge_examples": [
+      "national security",
+      "public transport",
+      "transport policy"
+     ],
+     "path_score": 0.002537398809834817
+    },
+    {
+     "a": "beijing",
+     "b": "long-range dependence",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.3241247735237543,
+     "popularity": 13524,
+     "bridges": 11,
+     "bridge_examples": [
+      "cointegration",
+      "developing countries",
+      "exchange rates",
+      "granger causality",
+      "hong kong"
+     ],
+     "path_score": 0.0022804969825965
+    },
+    {
+     "a": "demand-responsive transport",
+     "b": "nash equilibrium",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.33668602403541786,
+     "popularity": 7600,
+     "bridges": 23,
+     "bridge_examples": [
+      "autonomous vehicles",
+      "average cost pricing",
+      "deregulation",
+      "efficiency",
+      "land use"
+     ],
+     "path_score": 0.007386956165760658
+    },
+    {
+     "a": "road safety",
+     "b": "trip distribution",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.42318856108262004,
+     "popularity": 30096,
+     "bridges": 98,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "agent-based modeling",
+      "air pollutant emissions",
+      "air quality impacts",
+      "artificial neural networks"
+     ],
+     "path_score": 0.025545474982312705
+    },
+    {
+     "a": "capital expenditure",
+     "b": "transport emissions",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.37896459919044173,
+     "popularity": 2701,
+     "bridges": 13,
+     "bridge_examples": [
+      "brazil",
+      "development costs",
+      "economic growth",
+      "energy consumption",
+      "energy efficiency"
+     ],
+     "path_score": 0.007161604808985901
+    },
+    {
+     "a": "new zealand",
+     "b": "student housing",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.3571640057596289,
+     "popularity": 702,
+     "bridges": 9,
+     "bridge_examples": [
+      "active travel",
+      "housing policy",
+      "mode choice",
+      "transport policy",
+      "travel behavior"
+     ],
+     "path_score": 0.004430069937056282
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "sustainable urban mobility",
+     "window": "pre2020",
+     "direct": 9,
+     "cosine": 0.43150950157794665,
+     "popularity": 74240,
+     "bridges": 213,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "ahmedabad",
+      "air pollutant emissions",
+      "air pollution",
+      "air quality"
+     ],
+     "path_score": 0.08584056444897159
+    },
+    {
+     "a": "transportation technology",
+     "b": "transport policy",
+     "window": "pre2020",
+     "direct": 8,
+     "cosine": 0.8161857758217134,
+     "popularity": 74936,
+     "bridges": 168,
+     "bridge_examples": [
+      "airline industry",
+      "alternative transportation",
+      "autonomous vehicles",
+      "best practices",
+      "business history"
+     ],
+     "path_score": 0.09784355758886745
+    },
+    {
+     "a": "sensitivity analysis",
+     "b": "regional policy",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.41123489374389816,
+     "popularity": 8844,
+     "bridges": 23,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "china",
+      "commuting",
+      "economic development",
+      "european union transport policy"
+     ],
+     "path_score": 0.00464140286189424
+    },
+    {
+     "a": "level of service",
+     "b": "scooters",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.5085841475926426,
+     "popularity": 2043,
+     "bridges": 12,
+     "bridge_examples": [
+      "mode choice",
+      "parking fees",
+      "parking shortage",
+      "public transport",
+      "road safety"
+     ],
+     "path_score": 0.0041396681355747745
+    },
+    {
+     "a": "regional innovation",
+     "b": "wage curve",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.21509530089688655,
+     "popularity": 125,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0009875933872393796
+    },
+    {
+     "a": "labor market outcomes",
+     "b": "urban public transportation",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.14011477608414036,
+     "popularity": 1628,
+     "bridges": 2,
+     "bridge_examples": [
+      "demographic factors",
+      "transit ridership"
+     ],
+     "path_score": 0.0006351487088227953
+    },
+    {
+     "a": "exchange rate fluctuations",
+     "b": "urban transport",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.19341525637806703,
+     "popularity": 41400,
+     "bridges": 27,
+     "bridge_examples": [
+      "2008 financial crisis",
+      "asian financial crisis",
+      "canada",
+      "china",
+      "cointegration"
+     ],
+     "path_score": 0.004033797470492315
+    },
+    {
+     "a": "carbon tax",
+     "b": "regional policy",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.3183415092461463,
+     "popularity": 2420,
+     "bridges": 10,
+     "bridge_examples": [
+      "china",
+      "decentralization",
+      "economic growth",
+      "environmental policy",
+      "gdp growth"
+     ],
+     "path_score": 0.0036386978831393973
+    },
+    {
+     "a": "road infrastructure financing",
+     "b": "macroeconomic policy",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.3034358302888701,
+     "popularity": 3772,
+     "bridges": 8,
+     "bridge_examples": [
+      "china",
+      "developing countries",
+      "economic recession",
+      "france",
+      "operating costs"
+     ],
+     "path_score": 0.0015750488310504014
+    },
+    {
+     "a": "logistics industry",
+     "b": "insurance contracts",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.10505063409194122,
+     "popularity": 648,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.001659016635903474
+    },
+    {
+     "a": "intermodal transport",
+     "b": "high-speed rail",
+     "window": "pre2020",
+     "direct": 3,
+     "cosine": 0.38231392428408967,
+     "popularity": 94770,
+     "bridges": 190,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "accessible tourism",
+      "alternative transportation",
+      "amtrak",
+      "arterial roads"
+     ],
+     "path_score": 0.06402752163727228
+    },
+    {
+     "a": "population decline",
+     "b": "urban transport",
+     "window": "pre2020",
+     "direct": 1,
+     "cosine": 0.6246463844173953,
+     "popularity": 20700,
+     "bridges": 69,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active travel",
+      "aging society",
+      "alternative transportation",
+      "australia"
+     ],
+     "path_score": 0.027778137796070194
+    },
+    {
+     "a": "energy consumption",
+     "b": "climate policy",
+     "window": "pre2020",
+     "direct": 2,
+     "cosine": 0.42248088293172625,
+     "popularity": 42164,
+     "bridges": 94,
+     "bridge_examples": [
+      "air pollution",
+      "air quality",
+      "air travel",
+      "australia",
+      "brazil"
+     ],
+     "path_score": 0.11781911665721195
+    },
+    {
+     "a": "health care delivery",
+     "b": "train acceleration and deceleration",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.09376596412241303,
+     "popularity": 200,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 2.407699770450133e-05
+    },
+    {
+     "a": "age differences",
+     "b": "competitiveness",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.3818270122473511,
+     "popularity": 11972,
+     "bridges": 22,
+     "bridge_examples": [
+      "business cycles",
+      "children",
+      "colombia",
+      "developing countries",
+      "diabetes mellitus"
+     ],
+     "path_score": 0.005402565154748534
+    },
+    {
+     "a": "lagrangian relaxation",
+     "b": "movement patterns",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.23608429411013448,
+     "popularity": 555,
+     "bridges": 5,
+     "bridge_examples": [
+      "entropy maximization",
+      "operational cost reduction",
+      "public transport",
+      "transit-oriented development",
+      "travel time"
+     ],
+     "path_score": 0.003746681564720744
+    },
+    {
+     "a": "accessibility (transport and spatial geography)",
+     "b": "internet of things",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.4070427414669372,
+     "popularity": 28471,
+     "bridges": 49,
+     "bridge_examples": [
+      "air pollution",
+      "automobility",
+      "autonomous vehicles",
+      "bangalore",
+      "bike sharing"
+     ],
+     "path_score": 0.01552209201734631
+    },
+    {
+     "a": "helmet use",
+     "b": "variational inequalities",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.18693480847854801,
+     "popularity": 350,
+     "bridges": 3,
+     "bridge_examples": [
+      "active transport",
+      "mode choice",
+      "travel behavior"
+     ],
+     "path_score": 0.0011900641191404126
+    },
+    {
+     "a": "origin-destination matrix",
+     "b": "market concentration",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.26848189027452457,
+     "popularity": 14994,
+     "bridges": 14,
+     "bridge_examples": [
+      "beijing",
+      "demand uncertainty",
+      "developing countries",
+      "european union transport policy",
+      "information and communication technologies"
+     ],
+     "path_score": 0.002482316161651415
+    },
+    {
+     "a": "level of service",
+     "b": "toyota city",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.5023136517970619,
+     "popularity": 2724,
+     "bridges": 25,
+     "bridge_examples": [
+      "car dependence",
+      "car sharing",
+      "carpooling",
+      "demand-responsive transport",
+      "driver behavior"
+     ],
+     "path_score": 0.016619075437738065
+    },
+    {
+     "a": "monetary-fiscal policy interaction",
+     "b": "transport regulation",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.24737845419061888,
+     "popularity": 1104,
+     "bridges": 4,
+     "bridge_examples": [
+      "developing countries",
+      "european union",
+      "great depression",
+      "nash equilibrium"
+     ],
+     "path_score": 0.0025461216440771884
+    },
+    {
+     "a": "population decline",
+     "b": "railways",
+     "window": "pre2020",
+     "direct": 0,
+     "cosine": 0.5171740913847815,
+     "popularity": 13176,
+     "bridges": 44,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "africa",
+      "alternative transportation",
+      "australia",
+      "car travel"
+     ],
+     "path_score": 0.01174940698558695
+    }
+   ],
+   "post2019": [
+    {
+     "a": "excise tax",
+     "b": "united states",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3953883734792504,
+     "popularity": 3580,
+     "bridges": 18,
+     "bridge_examples": [
+      "australia",
+      "budget deficit",
+      "china",
+      "developing countries",
+      "externalities"
+     ],
+     "path_score": 0.014479795515638626,
+     "path_pctl": 0.975,
+     "cosine_pctl": 0.975,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "state government revenue",
+     "b": "transportation equity",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2999853800398136,
+     "popularity": 678,
+     "bridges": 2,
+     "bridge_examples": [
+      "transport infrastructure",
+      "transportation costs"
+     ],
+     "path_score": 0.0009248767270233815,
+     "path_pctl": 0.51,
+     "cosine_pctl": 0.71,
+     "popularity_pctl": 0.985
+    },
+    {
+     "a": "post-conflict reconstruction",
+     "b": "russian railways",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.4307296276615097,
+     "popularity": 216,
+     "bridges": 4,
+     "bridge_examples": [
+      "privatization",
+      "rail freight",
+      "railway development",
+      "railway infrastructure"
+     ],
+     "path_score": 0.01118677227146453,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.94,
+     "popularity_pctl": 0.865
+    },
+    {
+     "a": "freight transportation planning",
+     "b": "surakarta",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.22454326717582201,
+     "popularity": 342,
+     "bridges": 4,
+     "bridge_examples": [
+      "land use",
+      "public transport planning",
+      "traffic congestion",
+      "trip distribution"
+     ],
+     "path_score": 0.0017894495648584665,
+     "path_pctl": 0.585,
+     "cosine_pctl": 0.415,
+     "popularity_pctl": 0.2275
+    },
+    {
+     "a": "housing policy",
+     "b": "urban road networks",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.15865774671043814,
+     "popularity": 20049,
+     "bridges": 15,
+     "bridge_examples": [
+      "beijing",
+      "chongqing",
+      "commuting",
+      "countermeasures",
+      "hangzhou"
+     ],
+     "path_score": 0.0017299800333874728,
+     "path_pctl": 0.48,
+     "cosine_pctl": 0.215,
+     "popularity_pctl": 0.985
+    },
+    {
+     "a": "organizational barriers",
+     "b": "tax system",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3034238731023209,
+     "popularity": 100,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.003032769687628924,
+     "path_pctl": 0.765,
+     "cosine_pctl": 0.535,
+     "popularity_pctl": 0.7925
+    },
+    {
+     "a": "personality traits",
+     "b": "farm income",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2729268023222177,
+     "popularity": 984,
+     "bridges": 1,
+     "bridge_examples": [
+      "financial stress"
+     ],
+     "path_score": 0.0016612604296129207,
+     "path_pctl": 0.635,
+     "cosine_pctl": 0.355,
+     "popularity_pctl": 0.975
+    },
+    {
+     "a": "housing policy",
+     "b": "confidence intervals",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2199245084934564,
+     "popularity": 2091,
+     "bridges": 7,
+     "bridge_examples": [
+      "credit risk",
+      "great britain",
+      "inflation",
+      "land use",
+      "public transport"
+     ],
+     "path_score": 0.002086052809069161,
+     "path_pctl": 0.515,
+     "cosine_pctl": 0.625,
+     "popularity_pctl": 0.7474999999999999
+    },
+    {
+     "a": "daily returns",
+     "b": "subway stations",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.19325488238042032,
+     "popularity": 603,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0001341989444663875,
+     "path_pctl": 0.27,
+     "cosine_pctl": 0.49,
+     "popularity_pctl": 0.965
+    },
+    {
+     "a": "municipalities",
+     "b": "local government planning",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5588703573569755,
+     "popularity": 342,
+     "bridges": 10,
+     "bridge_examples": [
+      "built environment",
+      "car sharing",
+      "master plan",
+      "physical activity",
+      "public transport"
+     ],
+     "path_score": 0.007971792760652043,
+     "path_pctl": 0.91,
+     "cosine_pctl": 0.945,
+     "popularity_pctl": 0.765
+    },
+    {
+     "a": "agricultural development",
+     "b": "train operation scheduling",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.14770376912110597,
+     "popularity": 1292,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 1.4633939434769742e-05,
+     "path_pctl": 0.015,
+     "cosine_pctl": 0.12,
+     "popularity_pctl": 0.7925
+    },
+    {
+     "a": "cointegration",
+     "b": "post-conflict reconstruction",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2483091191580213,
+     "popularity": 1880,
+     "bridges": 4,
+     "bridge_examples": [
+      "croatia",
+      "economic growth forecasting",
+      "japan",
+      "tourism development"
+     ],
+     "path_score": 0.007931171974377973,
+     "path_pctl": 0.71,
+     "cosine_pctl": 0.57,
+     "popularity_pctl": 0.42
+    },
+    {
+     "a": "conditional heteroskedasticity",
+     "b": "vehicle trajectory data",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2640717851462299,
+     "popularity": 190,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0009650642925896103,
+     "path_pctl": 0.695,
+     "cosine_pctl": 0.86,
+     "popularity_pctl": 0.0925
+    },
+    {
+     "a": "output losses",
+     "b": "local government planning",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.15295029925599732,
+     "popularity": 144,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0020167965145011977,
+     "path_pctl": 0.695,
+     "cosine_pctl": 0.125,
+     "popularity_pctl": 0.75
+    },
+    {
+     "a": "market power",
+     "b": "tax equity",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.20072739082544608,
+     "popularity": 3293,
+     "bridges": 10,
+     "bridge_examples": [
+      "china",
+      "climate policy",
+      "developing countries",
+      "economic growth",
+      "romania"
+     ],
+     "path_score": 0.003301158683839994,
+     "path_pctl": 0.615,
+     "cosine_pctl": 0.23,
+     "popularity_pctl": 0.8875
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "urban traffic planning",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.314046972214095,
+     "popularity": 23664,
+     "bridges": 71,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "air pollution",
+      "beijing",
+      "bicycle and pedestrian infrastructure",
+      "bus transit"
+     ],
+     "path_score": 0.0270553996289619,
+     "path_pctl": 0.945,
+     "cosine_pctl": 0.825,
+     "popularity_pctl": 0.96
+    },
+    {
+     "a": "job creation",
+     "b": "national highway system",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.31692455574650974,
+     "popularity": 1026,
+     "bridges": 7,
+     "bridge_examples": [
+      "cost-benefit analysis",
+      "economic recovery",
+      "freight transport",
+      "great recession",
+      "infrastructure prioritization"
+     ],
+     "path_score": 0.006809432456170769,
+     "path_pctl": 0.69,
+     "cosine_pctl": 0.49,
+     "popularity_pctl": 0.26
+    },
+    {
+     "a": "pedestrian network",
+     "b": "emerging markets",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2290699776724014,
+     "popularity": 2900,
+     "bridges": 5,
+     "bridge_examples": [
+      "mode choice",
+      "older adults",
+      "people with disabilities",
+      "public space",
+      "public transport"
+     ],
+     "path_score": 0.0006337603649600354,
+     "path_pctl": 0.36,
+     "cosine_pctl": 0.38,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "credit demand",
+     "b": "unconventional monetary policy",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3649827358291469,
+     "popularity": 304,
+     "bridges": 8,
+     "bridge_examples": [
+      "banking sector",
+      "china",
+      "commercial banks",
+      "inflation",
+      "inflation expectations"
+     ],
+     "path_score": 0.030934203329831666,
+     "path_pctl": 0.975,
+     "cosine_pctl": 0.92,
+     "popularity_pctl": 0.7625
+    },
+    {
+     "a": "daily returns",
+     "b": "two-period model",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3099932284555543,
+     "popularity": 117,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0015859346866185255,
+     "path_pctl": 0.785,
+     "cosine_pctl": 0.87,
+     "popularity_pctl": 0.7074999999999999
+    },
+    {
+     "a": "management information systems",
+     "b": "sustainable consumption",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.19930236003859203,
+     "popularity": 50,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.00017595289268965955,
+     "path_pctl": 0.445,
+     "cosine_pctl": 0.62,
+     "popularity_pctl": 0.08
+    },
+    {
+     "a": "air quality",
+     "b": "urban structure",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5041225717892669,
+     "popularity": 21307,
+     "bridges": 128,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "active travel",
+      "air pollutant emissions",
+      "air pollution"
+     ],
+     "path_score": 0.041159416098710704,
+     "path_pctl": 0.995,
+     "cosine_pctl": 0.915,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "cost-benefit analysis",
+     "b": "network capacity",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.47861837943937197,
+     "popularity": 8162,
+     "bridges": 31,
+     "bridge_examples": [
+      "accessibility (transport and spatial geography)",
+      "active transport",
+      "demand variability",
+      "dwell time",
+      "dynamic traffic assignment"
+     ],
+     "path_score": 0.009869506965603547,
+     "path_pctl": 0.805,
+     "cosine_pctl": 0.95,
+     "popularity_pctl": 0.795
+    },
+    {
+     "a": "sustainable tourism",
+     "b": "indonesia",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3986040865942912,
+     "popularity": 7626,
+     "bridges": 18,
+     "bridge_examples": [
+      "car ownership",
+      "car sharing",
+      "china",
+      "climate policy",
+      "co2 emissions"
+     ],
+     "path_score": 0.004654644881649038,
+     "path_pctl": 0.81,
+     "cosine_pctl": 0.785,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "economic resilience",
+     "b": "currency futures",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.2556504788061732,
+     "popularity": 78,
+     "bridges": 0,
+     "bridge_examples": [],
+     "path_score": 0.0007293378028589233,
+     "path_pctl": 0.235,
+     "cosine_pctl": 0.235,
+     "popularity_pctl": 0.23
+    },
+    {
+     "a": "railway history",
+     "b": "sustainable urban mobility",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.25873532498227847,
+     "popularity": 8320,
+     "bridges": 8,
+     "bridge_examples": [
+      "freight transport",
+      "railways",
+      "road transport",
+      "suburbanization",
+      "tokyo"
+     ],
+     "path_score": 0.0020508320888406586,
+     "path_pctl": 0.785,
+     "cosine_pctl": 0.71,
+     "popularity_pctl": 0.99
+    },
+    {
+     "a": "ningbo",
+     "b": "ukraine",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.39511839637326673,
+     "popularity": 3075,
+     "bridges": 8,
+     "bridge_examples": [
+      "economic development",
+      "international trade",
+      "mode choice",
+      "public transport",
+      "regional development"
+     ],
+     "path_score": 0.003097867163040825,
+     "path_pctl": 0.78,
+     "cosine_pctl": 0.79,
+     "popularity_pctl": 1.0
+    },
+    {
+     "a": "coefficient of variation",
+     "b": "traffic congestion",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.5628954853787667,
+     "popularity": 49616,
+     "bridges": 64,
+     "bridge_examples": [
+      "buffer index",
+      "bus bunching",
+      "bus headway",
+      "bus lanes",
+      "bus punctuality"
+     ],
+     "path_score": 0.040575373648332864,
+     "path_pctl": 1.0,
+     "cosine_pctl": 0.965,
+     "popularity_pctl": 1.0
+    },
+    {
+     "a": "road network design",
+     "b": "generic drugs",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.12125809435912785,
+     "popularity": 3627,
+     "bridges": 1,
+     "bridge_examples": [
+      "ontario"
+     ],
+     "path_score": 0.0016516219542030202,
+     "path_pctl": 0.575,
+     "cosine_pctl": 0.065,
+     "popularity_pctl": 0.995
+    },
+    {
+     "a": "risk aversion",
+     "b": "trip distance",
+     "window": "post2019",
+     "direct": 0,
+     "cosine": 0.3763107734277711,
+     "popularity": 5760,
+     "bridges": 21,
+     "bridge_examples": [
+      "congestion pricing",
+      "externalities",
+      "gender differences",
+      "japan",
+      "mode choice"
+     ],
+     "path_score": 0.0031396144243214094,
+     "path_pctl": 0.56,
+     "cosine_pctl": 0.71,
+     "popularity_pctl": 0.93
+    }
+   ]
+  }
+ }
+}
