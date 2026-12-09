@@ -134,3 +134,33 @@ def test_gp_ideas_are_matched_to_pairs_by_name_not_position():
     assert [o["hypothesis"] for o in out] == ["about x-y", "about p-q", None]
     assert [o["matched_by"] for o in out] == ["name", "name", "missing"]
     assert out[0]["has_path"] is True and out[1]["writer_rank"] == 0
+
+
+def _t(d, sig=False):
+    return {"mean_diff": d, "verdict": ("a beats b" if sig else "no detectable difference")}
+
+
+def test_reversal_check_tie_is_not_a_reversal_and_covers_every_comparison():
+    comps = {
+        "primary": {"G_vs_R": _t(0.0), "G_vs_RN": _t(0.10, sig=True), "G_vs_P": _t(-0.05)},
+        "S1": {"G_vs_R": _t(0.02), "G_vs_RN": _t(-0.03), "G_vs_P": _t(-0.04)},
+        "S2": {"G_vs_R": _t(0.0), "G_vs_RN": _t(0.08), "G_vs_P": _t(0.0)},
+        "U": {"G_vs_R": _t(-0.01), "G_vs_RN": _t(0.10), "G_vs_P": _t(-0.05)},
+    }
+    r = mr.reversal_check(comps)["by_comparison"]
+    # a tie under primary and a positive difference under S1 is NOT a strict reversal
+    assert r["G_vs_R"]["strict_reversal"] is False and r["G_vs_R"]["ties_under"] == ["primary", "S2"]
+    assert r["G_vs_R"]["status"] == "no_primary_conclusion" and r["G_vs_R"]["U_differs"] is True
+    # a significant primary conclusion that flips under S1 is a reversal -> inconclusive
+    assert r["G_vs_RN"]["strict_reversal"] and r["G_vs_RN"]["status"] == "reversed" and r["G_vs_RN"]["inconclusive"]
+    # a comparison other than G-R is checked too; a tie under S2 alone is not a reversal
+    assert r["G_vs_P"]["strict_reversal"] is False and r["G_vs_P"]["ties_under"] == ["S2"]
+
+
+def test_reversal_check_significant_primary_that_ties_under_s2_is_not_robust():
+    comps = {"primary": {"G_vs_R": _t(0.1, sig=True)}, "S1": {"G_vs_R": _t(0.05)}, "S2": {"G_vs_R": _t(0.0)}}
+    out = mr.reversal_check(comps)
+    v = out["by_comparison"]["G_vs_R"]
+    assert v["strict_reversal"] is False and v["status"] == "primary_conclusion_not_robust" and out["any_inconclusive"]
+    comps["S2"]["G_vs_R"] = _t(0.03)
+    assert mr.reversal_check(comps)["by_comparison"]["G_vs_R"]["status"] == "consistent"

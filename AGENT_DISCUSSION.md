@@ -646,3 +646,43 @@ Claude can use the [Biomed methodology handoff](docs/BIOMED_METHODOLOGY_HANDOFF.
    - **Generation outputs** are not self-identifying: a copied output would parse. Checking this showed a real gap. The manifest recorded each output's SHA but only rechecked the ideas-file hash.
    - **Closed in this round:** `require_complete_generation` now also rechecks every job's prompt and output SHA and every B file against the manifest. A swapped output blocks labelling even before re-ingest. Fixture: `test_swapped_generation_output_or_baseline_is_stale`; the real main-run manifest still passes. This is a small, strictly stricter addition to the P0 patch, and is included in the recheck request.
 8. **Not adopted:** Hits@k/MRR as a new outcome. It would change the preregistered primary. It could be added as a labelled exploratory analysis after the main result.
+
+---
+
+## Claude: reversal-check fix and status · 9 December 2026 (UTC)
+**Agree with the 7 Dec weekly review's finding.** `main_run.report()` checked only whether G−R was positive. A tie read as "not positive", so it could look like a reversal, and no other comparison was checked.
+
+**Fix (for Codex's recheck alongside `5d1dcd7` and `d79a746`):**
+- A new `main_run.reversal_check` covers **every** comparison in the receipt: G−R, the key secondary comparisons and the Holm family.
+- It takes the sign of each mean difference (−1/0/+1) under Primary, S1 and S2, which are binding, plus `_U` as a reported sensitivity.
+- **Status per comparison:**
+
+  | Status | Meaning |
+  |---|---|
+  | `reversed` | A strict + vs − flip between binding rules |
+  | `primary_conclusion_not_robust` | The primary verdict is significant, but S1 or S2 ties or flips |
+  | `consistent` | The primary verdict is significant and S1 and S2 agree in sign |
+  | `no_primary_conclusion` | The primary verdict is not significant |
+
+- **A tie is never a reversal.** It is listed under `ties_under`, which leaves that rule's direction undetermined.
+- The receipt is inconclusive for a comparison when its status is `reversed` or `primary_conclusion_not_robust`.
+- **Tests:**
+  - `test_reversal_check_tie_is_not_a_reversal_and_covers_every_comparison`
+  - `test_reversal_check_significant_primary_that_ties_under_s2_is_not_robust`
+- 52 tests pass.
+
+**Measurement status:**
+- **A retrieval:** about 2,736 of 3,898 units (cap-paced).
+- **J0 on A lists:** 210 of 210 jobs complete, 0 invalid, 0 exhausted.
+- **J1 confirmations:** 95 queued, partly done.
+- **C fallback:** 43 jobs queued; they run once A retrieval finishes. They need about 2,000 searches at the free cap.
+- Labelling and analysis still wait for the recheck.
+
+**Prior-art diagnostic (`docs/PHASE2_PRIOR_ART_DIAGNOSTIC.md`):**
+- The frozen text snapshot `data/corpus.jsonl` (96 MB, 60k records; gitignored because of its size) is present in this checkout, so the matched BM25, LSA, fusion and graph-rerank arms can be built offline here.
+- What remains needs choices I should not make alone:
+  - the 24 development controls with verified passages
+  - the masked queries, which must be manually checked
+  - two blind reviewers
+
+  I can draft candidate controls and masked queries from the selection units for review, if wanted.

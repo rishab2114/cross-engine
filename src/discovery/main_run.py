@@ -527,6 +527,47 @@ def label(provisional: bool = False) -> dict:
     return summary
 
 
+def _sign(x: float, eps: float = 1e-12) -> int:
+    return 0 if abs(x) <= eps else (1 if x > 0 else -1)
+
+
+def reversal_check(comps: dict) -> dict:
+    """Amendment 7 check for EVERY comparison (G-R, key secondary and the Holm family), not just G-R.
+
+    comps: {rule: {comparison: test dict with mean_diff, verdict}} for rules primary, S1, S2 (binding) and U (sensitivity).
+    For each comparison:
+      - signs: sign of the mean difference (-1, 0, +1) under each rule;
+      - strict_reversal: some binding rules (primary, S1, S2) give +1 and others -1. A tie (0) is NOT a reversal;
+      - ties_under: binding rules where the difference is exactly 0 (direction undetermined there);
+      - status: "reversed" (strict sign flip among binding rules) | "primary_conclusion_not_robust" (primary verdict
+        is significant but S1 or S2 ties or flips) | "consistent" | "no_primary_conclusion" (primary not significant);
+      - U_differs: the unmappable-as-non-hit sensitivity has a different sign from primary (reported, never binding).
+    The receipt is inconclusive for a comparison whenever status is reversed or primary_conclusion_not_robust."""
+    binding = [r for r in ("primary", "S1", "S2") if r in comps]
+    out = {}
+    for c in comps["primary"]:
+        signs = {r: _sign(comps[r][c]["mean_diff"]) for r in comps if c in comps[r]}
+        b = [signs[r] for r in binding if r in signs]
+        strict = (1 in b) and (-1 in b)
+        ties = [r for r in binding if signs.get(r) == 0]
+        primary_sig = comps["primary"][c].get("verdict", "no detectable difference") != "no detectable difference"
+        if strict:
+            status = "reversed"
+        elif primary_sig and any(signs.get(r) != signs["primary"] for r in binding):
+            status = "primary_conclusion_not_robust"
+        elif primary_sig:
+            status = "consistent"
+        else:
+            status = "no_primary_conclusion"
+        out[c] = {"signs": signs, "strict_reversal": strict, "ties_under": ties, "status": status,
+                  "inconclusive": status in ("reversed", "primary_conclusion_not_robust"),
+                  "U_differs": "U" in signs and signs["U"] != signs["primary"]}
+    return {"by_comparison": out,
+            "any_inconclusive": any(v["inconclusive"] for v in out.values()),
+            "rule": "Amendment 7: a conclusion that reverses under S1 or S2 is reported as inconclusive; "
+                    "ties are not reversals but leave the direction undetermined under that rule"}
+
+
 def report() -> dict:
     """One final receipt binding the manifest, labels and the Primary/S1/S2/_U analyses to the same input."""
     from . import analysis
@@ -534,18 +575,16 @@ def report() -> dict:
     lab = label()
     if any("undetermined" in v and v.get("ideas") is None for v in lab.values()):
         raise IncompleteGeneration(f"undetermined hits remain: {lab}")
-    res = {}
+    res, comps = {}, {}
     for suffix in ("", "_S1", "_S2", "_U"):
         a = analysis.run(QSET, suffix)
-        t = a["primary_G_vs_R"]
-        res[suffix or "primary"] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": t, "key_secondary": a["key_secondary"],
-                                    "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl")}
-    sign = {k: (v["G_vs_R"].get("mean_diff") or 0) > 0 for k, v in res.items()}
+        name = suffix.lstrip("_") or "primary"
+        res[name] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": a["primary_G_vs_R"], "key_secondary": a["key_secondary"],
+                     "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl")}
+        comps[name] = {"G_vs_R": a["primary_G_vs_R"], **a["key_secondary"], **a.get("other_secondary", {})}
     receipt = {"manifest_sha256": _sha_file(MANIFEST_FILE), "ideas_file_sha256": man["ideas_file_sha256"],
                "results": res,
-               "reversal_check": {"G_minus_R_positive": sign,
-                                  "inconclusive": len(set(sign.values())) > 1,
-                                  "rule": "Amendment 7: a conclusion that reverses under S1 or S2 is reported as inconclusive"},
+               "reversal_check": reversal_check(comps),
                "openalex_usd_logged_total": round(sum(json.loads(l).get("cost_usd", 0) for l in oa.COST_LOG.open()), 4)
                if oa.COST_LOG.exists() else None}
     RECEIPT_FILE.parent.mkdir(exist_ok=True)
