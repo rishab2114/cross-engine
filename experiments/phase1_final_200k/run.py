@@ -41,7 +41,22 @@ QUESTIONS = {
     "psychology": "How do feedback and uncertainty influence learning and collective decision making?",
 }
 BASE_HASH = "fdc748c33178e43256c2eb636044493da68197e5a3bae2d4ce6c0d79b0551763"
-BASE_N, PER_YEAR, TARGET = 60000, 500, 200000
+BASE_N, TARGET = 60000, 200000
+END_YEAR = 2025
+CORPUS_VERSION = "200k-2000-2025-v2"
+
+def strata():
+    """Exactly 126k new-domain papers and 14k recent original-domain papers."""
+    for name, field in FIELDS.items():
+        years = list(range(2000, END_YEAR + 1))
+        q, rem = divmod(9000, len(years))
+        for i, year in enumerate(years):
+            yield name, f"primary_topic.field.id:{field}", year, q + (i >= len(years) - rem)
+    for name, filt in old.FIELDS.items():
+        years = list(range(2020, END_YEAR + 1))
+        q, rem = divmod(7000, len(years))
+        for i, year in enumerate(years):
+            yield name, filt, year, q + (i >= len(years) - rem)
 BASE_COMMIT = "eaa9781a45d556e7287458f101e4d2127a41d5eb"
 SEED = 20261210
 
@@ -73,9 +88,9 @@ def original(path):
         raise ValueError("Original corpus count or identity mismatch")
     return rows
 
-def validate_shard(rows, name, year, seen):
+def validate_shard(rows, name, year, seen, quota):
     ids = {r["id"] for r in rows}
-    if (len(rows) != PER_YEAR or len(ids) != PER_YEAR or ids & seen or
+    if (len(rows) != quota or len(ids) != quota or ids & seen or
         any(r["field"] != name or r["year"] != year or not r["abstract"] for r in rows)):
         raise ValueError(f"Invalid or overlapping shard {name}/{year}")
     return ids
@@ -88,40 +103,40 @@ def acquire(base_path, out):
     shards.mkdir(exist_ok=True)
     # The repo client's cost ledger and $0.90/day limit remain active.
     # Do not run concurrent clients on the same account near the cap.
-    for name, field in FIELDS.items():
-        for year in range(2000, 2020):
-            path = shards / f"{name}-{year}.jsonl"
-            if path.exists():
-                part = read_rows(path)
-            else:
-                if not key:
-                    raise RuntimeError("Set OPENALEX_API_KEY to an existing free account key; no paid requests authorized.")
-                part, local = [], set()
-                for retry in range(4):
-                    n = 800
-                    filt = f"primary_topic.field.id:{field},publication_year:{year},{old.BASE_FILTER}"
-                    seed = SEED + field * 10000 + year + retry * 1000000
-                    for page in range(1, 9):
-                        data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
-                            "per_page": 100, "page": page, "select": oa.WORK_SELECT, "api_key": key})
-                        for w in data.get("results", []):
-                            rec = old.slim(w, name)
-                            if (rec["id"] in seen or rec["id"] in local or not rec["abstract"] or
-                                rec["year"] != year):
-                                continue
-                            part.append(rec)
-                            local.add(rec["id"])
-                            if len(part) == PER_YEAR:
-                                break
-                        if len(part) == PER_YEAR or not data.get("results"):
+    for name, field_filter, year, quota in strata():
+        field = int(field_filter.rsplit(":", 1)[-1])
+        path = shards / f"{name}-{year}.jsonl"
+        if path.exists():
+            part = read_rows(path)
+        else:
+            if not key:
+                raise RuntimeError("Set OPENALEX_API_KEY to an existing free account key; no paid requests authorized.")
+            part, local = [], set()
+            for retry in range(4):
+                n = max(800, quota + 300)
+                filt = f"{field_filter},publication_year:{year},{old.BASE_FILTER}"
+                seed = SEED + field * 10000 + year + retry * 1000000
+                for page in range(1, (n + 99) // 100 + 1):
+                    data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
+                        "per_page": 100, "page": page, "select": oa.WORK_SELECT, "api_key": key})
+                    for w in data.get("results", []):
+                        rec = old.slim(w, name)
+                        if (rec["id"] in seen or rec["id"] in local or not rec["abstract"] or
+                            rec["year"] != year):
+                            continue
+                        part.append(rec)
+                        local.add(rec["id"])
+                        if len(part) == quota:
                             break
-                    if len(part) == PER_YEAR:
+                    if len(part) == quota or not data.get("results"):
                         break
-                validate_shard(part, name, year, seen)
-                atomic_rows(path, part)
-            seen.update(validate_shard(part, name, year, seen))
-            rows.extend(part)
-            print(name, year, len(rows), flush=True)
+                if len(part) == quota:
+                    break
+            validate_shard(part, name, year, seen, quota)
+            atomic_rows(path, part)
+        seen.update(validate_shard(part, name, year, seen, quota))
+        rows.extend(part)
+        print(name, year, len(rows), flush=True)
     if len(rows) != TARGET or len(seen) != TARGET:
         raise ValueError("Corpus incomplete; no benchmark permitted")
     expanded = out / "corpus_200k.jsonl"
@@ -129,7 +144,8 @@ def acquire(base_path, out):
     atomic_json(out / "manifest.json", {"base_sha256": BASE_HASH, "base_commit": BASE_COMMIT,
         "expanded_sha256": digest(expanded), "total": len(rows), "field_counts": dict(Counter(r["field"] for r in rows)),
         "year_counts": dict(Counter(r["year"] for r in rows)), "seed": SEED,
-        "fields": FIELDS, "source": "OpenAlex titles/abstracts, 2000-2019, current metadata",
+        "fields": FIELDS, "original_fields": old.FIELDS, "corpus_version": CORPUS_VERSION,
+        "publication_years": [2000, END_YEAR], "source": "OpenAlex titles/abstracts, 2000-2025, current metadata",
         "shards": {p.name: digest(p) for p in sorted(shards.glob("*.jsonl"))}})
     return expanded
 
@@ -190,7 +206,8 @@ def run_one(rows, label, out, qs, source_hash):
 def benchmark(base_path, out):
     expanded = out / "corpus_200k.jsonl"
     manifest = json.loads((out / "manifest.json").read_text())
-    if manifest["total"] != TARGET or manifest["expanded_sha256"] != digest(expanded):
+    if (manifest.get("corpus_version") != CORPUS_VERSION or manifest["total"] != TARGET
+        or manifest["expanded_sha256"] != digest(expanded)):
         raise ValueError("Incomplete or changed expanded corpus")
     base = original(base_path)
     qs = questions()
@@ -217,7 +234,7 @@ def benchmark(base_path, out):
                 "candidate_seconds_60k": sum(x["seconds"] for x in aa),
                 "candidate_seconds_200k": sum(x["seconds"] for x in bb)}
     atomic_json(out / "comparison.json", {"status": "complete", "summary": summary,
-        "limitations": "CPU-only shortlist diagnostic; breadth and size change jointly. No novelty, coherence, or hypothesis validation; no LLM generation or human evaluation."})
+        "limitations": "CPU-only shortlist diagnostic; breadth, size and time coverage change jointly. Expanded corpus includes post-2019 papers and is not eligible for the frozen historical discovery evaluation. Existing popularity growth windows remain unchanged. No novelty, coherence, or hypothesis validation; no LLM generation or human evaluation."})
 
 def main():
     ap = argparse.ArgumentParser()
