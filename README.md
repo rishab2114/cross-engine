@@ -71,3 +71,16 @@ discover explore --concepts "congestion pricing" "air quality"
 ```bash
 discover export --ideas results/shortlist.json --out shortlist.md
 ```
+
+
+## Local research dashboard (development prototype)
+
+After installing the project and building the trusted local engine cache, run:
+
+```bash
+python -m discovery.dashboard
+```
+
+Open http://127.0.0.1:8765. Enter any research topic or question and select a method; G is the default. The dashboard executes existing local retrieval and selection, displays candidate pairs, association paths, cited paper metadata and related literature, and saves an isolated downloadable JSON receipt and (for G/P/R/RN) generation job. B produces the existing baseline only. Research history is local in gitignored data/dashboard_runs. The UI is synchronous, single-user, loopback-only, and not suitable for public deployment. No external calls or paid LLM calls are made. It uses only the locally built corpus, and does not automatically acquire papers or complete LLM generation, novelty checking or Phase 2 atom discovery. Never load untrusted pickle caches.
+
+Development status: source committed, full integration test pending in Claude's network-enabled checkout with the actual trusted local corpus/index. Do not rebuild or modify frozen benchmark artifacts to launch the UI. Next: verify smoke tests and receipt provenance, add explicit provider/runner configuration and resumable stages, then connect independently validated Phase 2 discovery modules and authorized literature acquisition. Goal: one topic triggers a complete autonomous research workflow with real stage status and evidence, no code changes per query.
