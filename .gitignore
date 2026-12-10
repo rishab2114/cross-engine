@@ -7,3 +7,6 @@ __pycache__/
 .pytest_cache/
 data/corpus.jsonl
 data/build.log
+
+# Local dashboard requests and evidence exports (may contain private research)
+data/dashboard_runs/
