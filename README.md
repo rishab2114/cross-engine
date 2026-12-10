@@ -73,14 +73,18 @@ discover export --ideas results/shortlist.json --out shortlist.md
 ```
 
 
-## Local research dashboard (development prototype)
+## Research dashboard (non-LLM development prototype)
 
-After installing the project and building the trusted local engine cache, run:
+The owner wants a hosted web application, not a personal-computer workflow. This branch provides a local-only initial service adapter, **not a deployed site**. Its eventual host needs the authorized corpus and trusted engine index.
+
+In the development/hosting environment, install the project and build or restore the trusted local engine cache, then launch:
 
 ```bash
 python -m discovery.dashboard
 ```
 
-Open http://127.0.0.1:8765. Enter any research topic or question and select a method; G is the default. The dashboard executes existing local retrieval and selection, displays candidate pairs, association paths, cited paper metadata and related literature, and saves an isolated downloadable JSON receipt and (for G/P/R/RN) generation job. B produces the existing baseline only. Research history is local in gitignored data/dashboard_runs. The UI is synchronous, single-user, loopback-only, and not suitable for public deployment. No external calls or paid LLM calls are made. It uses only the locally built corpus, and does not automatically acquire papers or complete LLM generation, novelty checking or Phase 2 atom discovery. Never load untrusted pickle caches.
+The loopback service is available to that environment at http://127.0.0.1:8765. Enter a subject or topic. Default G runs existing graph paths; P runs pairwise selection, R retrieves literature, B runs popularity baseline. All four modes run without any LLM, generation job, API key or external retrieval calls. The dashboard displays real local retrieved papers, concepts, candidate associations, evidence metadata and run history; receipts are isolated in gitignored data/dashboard_runs. Candidate associations are not verified hypotheses or novelty claims. No idea-atom or cross-field acquisition functionality beyond the current engine is implied.
 
-Development status: source committed, full integration test pending in Claude's network-enabled checkout with the actual trusted local corpus/index. Do not rebuild or modify frozen benchmark artifacts to launch the UI. Next: verify smoke tests and receipt provenance, add explicit provider/runner configuration and resumable stages, then connect independently validated Phase 2 discovery modules and authorized literature acquisition. Goal: one topic triggers a complete autonomous research workflow with real stage status and evidence, no code changes per query.
+Next: test in an authorized environment with the real index; add a managed persistent Python worker, job queue, storage, authenticated web frontend and bounded acquisition as appropriate. Expose stage status and errors. Do not publish a loopback-only prototype directly, load untrusted pickle files, upload private corpus content or incur charges without approval. Generative LLM features are explicitly out of scope of current prototyping; later consider an opt-in paid feature with usage caps, independent from the normal non-LLM discovery workflow. Preserve the existing registered study, including its experimental LLM arms, unchanged.
+
+Status: source committed on codex/topic-dashboard; full integration test, live hosting and production URL pending. GitHub stores source and receipts, not a continuously running backend. The actual 60k full corpus/index is gitignored; use the existing trusted artifact from the authorized research checkout, not an invented or silently rebuilt historical snapshot.
