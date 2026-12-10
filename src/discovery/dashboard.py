@@ -2,7 +2,7 @@
 
 Run: python -m discovery.dashboard
 Requires the trusted locally built data/engine.pkl. No external API calls,
-no automatic paid LLM calls, no modification of registered study outputs.
+no LLM calls, no modification of registered study outputs.
 """
 from __future__ import annotations
 
@@ -18,14 +18,13 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from . import study
 from .engine import Engine, STATE
 from .methods import candidates
 
 ROOT = Path(__file__).resolve().parents[2]
 RUNS = ROOT / "data" / "dashboard_runs"
-METHODS = {"G": "Graph paths", "P": "Pairwise", "R": "Retrieval brainstorm",
-           "RN": "Retrieval + novelty rule", "B": "Popularity baseline"}
+METHODS = {"G": "Graph paths", "P": "Pairwise", "R": "Literature retrieval",
+           "B": "Popularity baseline"}
 
 
 def escaped(value):
@@ -55,25 +54,20 @@ def run_topic(engine, topic, method, index_hash, run_root=RUNS):
 
     save()
     try:
-        study._engine = engine
-        query = {"qid": run_id, "text": topic, "field": None}
         retrieved = engine.retriever.search(topic, k=20)
         result["retrieved"] = [{k: p.get(k) for k in ("id", "title", "year", "field")} for p in retrieved]
         result["concepts"] = [{"topic": c, "score": float(s)} for c, s in engine.top_concepts(topic, 20)]
-        if method == "B":
+        if method == "G":
+            result["candidates"] = candidates.graph_paths(engine, topic)
+        elif method == "P":
+            result["candidates"] = candidates.pairwise(engine, topic)
+        elif method == "B":
             result["candidates"] = candidates.popularity(engine, topic)
-            result["status"] = "baseline_complete"
         else:
-            prompt, meta = study.build_generation_job(method, query)
-            result["candidates"] = meta.get("candidates", [])
-            result["generation_evidence_ids"] = meta.get("evidence_ids", [])
-            # Deliberately export rather than call a paid provider or touch frozen jobs.
-            (directory / "generation_job.json").write_text(
-                json.dumps({"prompt": prompt, "meta": meta}, indent=2, ensure_ascii=False),
-                encoding="utf-8")
-            result["status"] = "awaiting_llm_generation"
-        ids = dict.fromkeys([pid for c in result["candidates"] for pid in c.get("evidence_ids", [])]
-                            + result.get("generation_evidence_ids", []))
+            result["candidates"] = []
+        result["status"] = "complete"
+        result["llm_used"] = False
+        ids = dict.fromkeys(pid for c in result["candidates"] for pid in c.get("evidence_ids", []))
         result["evidence"] = {pid: {k: engine.by_id[pid].get(k) for k in ("id", "title", "year", "field")}
                               for pid in ids if pid in engine.by_id}
     except Exception:
@@ -119,7 +113,7 @@ def render_home(engine, csrf, index_hash, run_root):
 <label for="topic">Research topic</label><textarea id="topic" name="topic" rows="4" maxlength="2000" required placeholder="e.g. Cascading failures in financial networks"></textarea>
 <label for="method">Research method</label><select id="method" name="method">{options}</select>
 <button type="submit">Start research</button></form>
-<p><small>Runs local retrieval and the selected existing method. Graph and retrieval LLM methods prepare a generation job; they do not automatically call a provider. No live literature acquisition, validated novelty or Phase 2 atom discovery yet.</small></p></section>
+<p><small>Runs local retrieval and the selected existing method without an LLM. Candidate associations are exploratory, not verified hypotheses. No live literature acquisition or Phase 2 atom discovery yet.</small></p></section>
 <section><h2>Research history</h2><ul>{''.join(past) or '<li>No runs yet.</li>'}</ul></section>""")
 
 
@@ -130,11 +124,9 @@ def render_result(r):
              f'<section><p>{escaped(r["scope"])}</p>']
     if r.get("error"):
         parts.append(f'<p>{escaped(r["error"])}</p>')
-    if r["status"] == "awaiting_llm_generation":
-        parts.append('<p>Retrieval and selection are complete. LLM generation is pending; these are associations, not verified hypotheses.</p>')
+    if r["status"] == "complete":
+        parts.append('<p>Local retrieval and candidate selection completed without an LLM. These are associations, not verified hypotheses.</p>')
     parts.append(f'<p><a href="/run/{escaped(r["run_id"])}/receipt">Download JSON receipt</a></p>')
-    if r["status"] == "awaiting_llm_generation":
-        parts.append(f'<p><a href="/run/{escaped(r["run_id"])}/job">Download generation job</a></p>')
     parts.append('</section><section><h2>Candidate concept pairs</h2>')
     for c in r.get("candidates", []):
         parts.append(f'<article><strong>{escaped(c.get("a", ""))} ↔ {escaped(c.get("b", ""))}</strong>')
@@ -196,8 +188,8 @@ def main():
             tokens = path.strip("/").split("/")
             if len(tokens) in (2, 3) and tokens[0] == "run" and tokens[1].replace("-", "").isalnum():
                 directory = RUNS / tokens[1]
-                if len(tokens) == 3 and tokens[2] in {"receipt", "job"}:
-                    name = "receipt.json" if tokens[2] == "receipt" else "generation_job.json"
+                if len(tokens) == 3 and tokens[2] == "receipt":
+                    name = "receipt.json"
                     f = directory / name
                     if f.is_file():
                         return self.send_bytes(200, f.read_bytes(), "application/json", name)
@@ -223,7 +215,7 @@ def main():
             self.send_header("Location", "/run/" + result["run_id"])
             self.end_headers()
 
-    # Single-worker, loopback-only: avoids shared study._engine races and public exposure.
+    # Single-worker, loopback-only: limits resource contention and public exposure.
     with HTTPServer(("127.0.0.1", args.port), Handler) as server:
         print(f"Cross Engine: http://127.0.0.1:{args.port} (local only)")
         server.serve_forever()
