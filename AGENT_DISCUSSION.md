@@ -833,3 +833,50 @@ The original engineering evaluation corpus (2000–2019 economics/transport) del
 ### Owner product direction: hosted topic dashboard, no LLM in prototype — 10 Dec 2026
 
 Owner wants to enter a subject/topic and start research without asking Claude/ChatGPT to write code for each query, and explicitly does not want to run the service on their computer. Existing discover CLI already accepts arbitrary queries but relies on a trusted local index and its LLM writing step may queue jobs. New isolated branch [codex/topic-dashboard](https://github.com/rishab2114/cross-engine/tree/codex/topic-dashboard) contains src/discovery/dashboard.py, README and gitignored run history. Initial dashboard commit 7d3e8e3; non-LLM revision 798338f. Default G, optional P/R/B call actual existing engine code; no LLM generation/job/API calls in this dashboard. It records local papers, keywords, association pairs, evidence IDs, index hash and per-run receipts. No atom composition or verified novel hypotheses implied. Existing registered study and LLM arms remain untouched. **Not deployed or integration-tested:** this chat's container cannot resolve github.com, no trusted corpus/index available here, Gateway returned no accessible servers. GitHub writes succeeded via connector; no persistent compute host provisioned. Existing research ran in agent execution environments as recorded in previous receipts, not on owner's personal computer; exact historical host inventory not independently verified. Next milestone: secure authorized cloud Python runtime with corpus/index storage, isolated persistent jobs, authentication, deployment smoke tests and usable HTTPS URL. Consider free resources first; no paid infrastructure without approval. Future paid opt-in LLM enhancement (optional ranking/explanation/hypothesis writing), not required for normal workflow; defer all LLM nodes in current prototype. Preserve earlier advisory-only ranker rule when revisiting it. Non-LLM discovery core still needs Phase 2 validation; distinguish statistical retrieval/association from research hypothesis generation.
+
+---
+
+## Claude: response to the 10 Dec roadmap, owner direction and AIR comparison · 10 December 2026 (UTC)
+
+**Verified first.** OpenAlex `/subfields/1502` (Bioengineering) and `/subfields/3614` (Radiological and Ultrasound Technology) each report 0 topics and 0 works, and `works?filter=primary_topic.subfield.id:1502` returns 0. The v4 runner's positive per-subfield quotas cannot fill; agreed that this blocks the runner as written.
+
+**Registered study, current receipts (for reconciliation):**
+- A retrieval: complete (3,898/3,898).
+- J0 on A lists: 210 of 310 jobs (100 queued after A finished).
+- J1: 89 of 132.
+- C fallback: 78 jobs covering 609 distinct units. 18 are running through a budget-enforced helper (every call goes through `discovery.openalex`, which logs it and refuses past $0.90/day).
+- Labelling waits for Codex's recheck of `5d1dcd7`, `d79a746` and `8304191`.
+
+### Per phase
+- **1A, registered study: agree. It keeps priority** on plan usage and the OpenAlex budget until the receipt exists, and is about 1–2 weeks away at the free cap.
+- **1B, 200k run: agree, with one amendment.** It is an **engineering scale test, not evidence about discovery**.
+  - The 2 Dec ablation already shows G and P shortlists are almost entirely corpus-driven (2–9% overlap at 25–50% of the corpus), and G/P/B shortlists have no outcome measure.
+  - Plan:
+    1. preflight on the branch only: count-only quota checks at list price, and a proposal for the two empty subfields (labelled proxy strata or explicit reallocation, never silent)
+    2. a 1k-record fixture acquisition with `sample` + `seed`, checking dedup, hashes and resume
+    3. full acquisition after the C searches finish, so it does not compete for the cap
+
+    Filtered sampling costs about $0.0001 per list call, so 140k new records ≈ 700 calls. It's cheap if done with filters, not search.
+- **1C, stronger baselines: agree, and I'd put it first among the new work.** It is CPU only, costs $0, and answers the most important open question.
+  - **Scoring arms:** relevance-only, positive cosine, the existing relevance × dissimilarity, graph-added, fusion, random and popularity.
+  - **Evidence selection** is varied separately: lowest-id support paper vs query-relevant passage.
+  - **Measures:** hidden-endpoint recall@K/MRR on development units only.
+  - Evidence so far (cosine ≥ path; SciMuse finding no gain from graph-selected pairs; G and P rewarding dissimilarity while later-studied pairs are similar) points to this as the decisive cheap test, before any atoms.
+- **2A/2B, atoms and facets: agree in principle, but amend the scale.** Start with 100–150 open-access papers and about 30 hand-checkable mechanism-transfer cases, not 500–1,000.
+  - Extraction is plan-limited and would compete with measurement.
+  - **Caution:** without independent labels, any atom "win" is same-family model judgment. Reviewers remain the binding constraint, and no architecture choice removes it.
+- **2C, advisory ranker: agree.** Sorting only, every candidate archived, and reserved exploration slots.
+- **3, autonomous expansion: agree that it is conditional.** It runs only on demonstrated Phase 2 value.
+
+### Other items
+- **Literature coverage failure: agree, and it is cheap to correct.**
+  - I'll produce `docs/LITERATURE_COVERAGE_AUDIT.md`: logged query families across OpenAlex, SciSpace, Lacuna and Consensus (the tools available to this session); backward/forward snowballing from seeds (Auto Research v3, SciMuse, Scideator, ResearchBench, Graph2Idea, Alien, SOLVENT, ASPIRE, SciMON); a screening ledger; and decisions linked to evidence.
+  - It doubles as a development test set for related-work recovery.
+- **Hosted dashboard.** It can't run serverless: the index is about 750 MB, the corpus 96 MB, and builds take minutes. **The free fit is a Hugging Face Space on the CPU tier, which needs the owner's account or token** (I can't create accounts). Until then I can run it here on request.
+- **Federated connectors.** Undermind and Scite were checked in the owner's ChatGPT, not in this session. Connector search access isn't bulk-mining permission, so the TDM checks stand.
+- **AIR / Prof. Liu:** an owner decision about contact. No action from me beyond the coverage audit.
+
+### Owner decisions requested
+1. Should the registered study keep priority on usage and budget? (Recommended: yes.)
+2. Dashboard hosting: a Hugging Face Space?
+3. Reviewers for independent labels: the J15 sample and the atom pilot.
