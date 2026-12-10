@@ -45,25 +45,71 @@ FIELDS = {
     "dentistry": 35,
     "health_professions": 36,
 }
-COMBINATIONS = {
-    "biochemistry": "1303",
-    "biophysics": "1304",
-    "biotechnology": "1305",
-    "biomedical_engineering": "2204",
-    "mathematical_physics": "2610",
-    "cognitive_neuroscience": "2805",
-    "health_informatics": "2718",
-    "biomaterials": "2502",
-    "materials_chemistry": "2505",
-    "ecological_modeling": "2302",
-    "environmental_chemistry": "2304",
-    "geophysics": "1908",
-    "human_computer_interaction": "1709",
-    "operations_research": "1803",
+COMBO_SUBFIELDS = {
+    "biochemistry": "Biochemistry",
+    "biophysics": "Biophysics",
+    "biotechnology": "Biotechnology",
+    "biomedical_engineering": "Biomedical Engineering",
+    "mathematical_physics": "Mathematical Physics",
+    "cognitive_neuroscience": "Cognitive Neuroscience",
+    "health_informatics": "Health Informatics",
+    "biomaterials": "Biomaterials",
+    "materials_chemistry": "Materials Chemistry",
+    "ecological_modeling": "Ecological Modeling",
+    "environmental_chemistry": "Environmental Chemistry",
+    "geophysics": "Geophysics",
+    "human_computer_interaction": "Human-Computer Interaction",
+    "operations_research": "Management Science and Operations Research"
+}
+COMBO_TOPICS = {
     "quantum_information": "T10020",
     "machine_learning_bioinformatics": "T12254",
-    "behavioral_economics": "T10315",
+    "behavioral_economics": "T10315"
 }
+COMBO_FIELD_PAIRS = {
+    "economics_physics": [
+        20,
+        31
+    ],
+    "economics_environment": [
+        20,
+        23
+    ],
+    "economics_psychology": [
+        20,
+        32
+    ],
+    "social_science_computing": [
+        33,
+        17
+    ],
+    "biology_computing": [
+        13,
+        17
+    ],
+    "medicine_computing": [
+        27,
+        17
+    ],
+    "engineering_medicine": [
+        22,
+        27
+    ],
+    "energy_economics": [
+        21,
+        20
+    ],
+    "materials_environment": [
+        25,
+        23
+    ],
+    "neuroscience_computing": [
+        28,
+        17
+    ]
+}
+COMBO_LAW = "Law"
+COMBINATIONS = set(COMBO_SUBFIELDS) | set(COMBO_TOPICS) | set(COMBO_FIELD_PAIRS) | {"law_technology"}
 QUESTIONS = {
     "biology": "How do heterogeneous populations adapt to repeated environmental disturbances?",
     "humanities": "How do institutional memory and cultural transmission influence the persistence of social norms?",
@@ -110,27 +156,73 @@ QUESTIONS.update({
     "machine_learning_bioinformatics": "How can learning methods generalize across biological datasets with differing distributions?",
     "behavioral_economics": "How do cognitive biases and feedback affect economic choices under uncertainty?",
 })
+QUESTIONS.update({
+    "economics_physics": "How can statistical physics and interacting-agent models explain economic dynamics?",
+    "economics_environment": "How can ecological feedback and environmental exposure be incorporated into economic models?",
+    "economics_psychology": "How do cognitive mechanisms affect economic choices and market outcomes?",
+    "social_science_computing": "How can computational models explain institutional and social network behavior?",
+    "biology_computing": "How can computational methods identify transferable mechanisms in biological systems?",
+    "medicine_computing": "How can computational models improve the reliability of medical evidence?",
+    "engineering_medicine": "How can engineered systems and clinical constraints inform medical technology design?",
+    "energy_economics": "How do economic incentives affect the reliability and adoption of energy technologies?",
+    "materials_environment": "How do environmental exposures affect material performance and sustainability?",
+    "neuroscience_computing": "How can computational learning mechanisms and neuroscience inform each other?",
+    "law_technology": "How can computational methods support legal reasoning and regulatory analysis?"
+})
 BASE_HASH = "fdc748c33178e43256c2eb636044493da68197e5a3bae2d4ce6c0d79b0551763"
 BASE_N, TARGET = 60000, 200000
 END_YEAR = 2025
-CORPUS_VERSION = "200k-2000-2025-v3-all-fields"
+CORPUS_VERSION = "200k-2000-2025-v4-all-subfields"
 
-def strata():
-    """42 new strata x 3,000 plus 14,000 recent original-domain records."""
-    years = list(range(2000, END_YEAR + 1))
-    # Sample narrow strata first, ensuring their quotas before broad-field sampling.
-    pools = [(name, ("primary_topic.id:" if code.startswith("T") else
-              "primary_topic.subfield.id:") + code) for name, code in COMBINATIONS.items()]
-    pools += [(name, f"primary_topic.field.id:{field}") for name, field in FIELDS.items()]
-    for name, filt in pools:
-        q, rem = divmod(3000, len(years))
-        for i, year in enumerate(years):
-            yield name, filt, year, q + (i >= len(years) - rem)
+def short_id(obj):
+    return str((obj or {}).get("id") or "").rsplit("/", 1)[-1]
+
+def get_taxonomy(out):
+    """Freeze official subfield metadata; never invent or silently substitute IDs."""
+    path = out / "subfields.json"
+    if path.exists():
+        items = json.loads(path.read_text())
+    else:
+        key = os.environ.get("OPENALEX_API_KEY")
+        if not key:
+            raise RuntimeError("OPENALEX_API_KEY required to freeze taxonomy")
+        items = []
+        for page in (1, 2, 3):
+            data = oa.get("subfields", {"per_page": 100, "page": page,
+                "select": "id,display_name,field,domain", "api_key": key})
+            items.extend(data["results"])
+        items.sort(key=lambda x: int(short_id(x)))
+    ids = {short_id(x) for x in items}
+    fields = {short_id(x["field"]) for x in items}
+    if len(items) != 252 or len(ids) != 252 or fields != {str(i) for i in range(11,37)}:
+        raise ValueError("Unexpected OpenAlex taxonomy; review before acquisition")
+    if not path.exists():
+        atomic_json(path, items)
+    return items
+
+def strata(taxonomy):
+    """100,800 all-subfield + 25,200 interdisciplinary + 14,000 recent records."""
+    by_name = {r["display_name"].casefold(): short_id(r) for r in taxonomy}
+    narrow = [(k, "primary_topic.subfield.id:" + by_name[v.casefold()])
+              for k,v in COMBO_SUBFIELDS.items()]
+    narrow += [(k, "primary_topic.id:" + v) for k,v in COMBO_TOPICS.items()]
+    narrow += [(k, f"primary_topic.field.id:{a},topics.field.id:{b}")
+               for k,(a,b) in COMBO_FIELD_PAIRS.items()]
+    narrow += [("law_technology", "primary_topic.subfield.id:" +
+                by_name[COMBO_LAW.casefold()] + ",topics.field.id:17")]
+    assert len(narrow) == 28
+    # Period bands avoid forcing rare modern interdisciplinary topics into every early year.
+    bands = [(2000,2009),(2010,2019),(2020,2025)]
+    for name, filt in narrow:
+        # A larger recent quota, but all bands must fill; explicit failure for sparse strata.
+        for (lo,hi), quota in zip(bands, (150,300,450)):
+            yield name, filt, lo, hi, quota
+    for item in taxonomy:
+        sid = short_id(item)
+        for (lo,hi), quota in zip(bands, (100,150,150)):
+            yield "subfield_" + sid, "primary_topic.subfield.id:" + sid, lo, hi, quota
     for name, filt in old.FIELDS.items():
-        years = list(range(2020, END_YEAR + 1))
-        q, rem = divmod(7000, len(years))
-        for i, year in enumerate(years):
-            yield name, filt, year, q + (i >= len(years) - rem)
+        yield name, filt, 2020, END_YEAR, 7000
 
 def actual_field(work):
     topic = work.get("primary_topic") or {}
@@ -175,11 +267,11 @@ def original(path):
         raise ValueError("Original corpus count or identity mismatch")
     return rows
 
-def validate_shard(rows, name, year, seen, quota):
+def validate_shard(rows, name, lo, hi, seen, quota):
     ids = {r["id"] for r in rows}
     if (len(rows) != quota or len(ids) != quota or ids & seen or
-        any(r.get("sampling_stratum") != name or r["year"] != year or not r["abstract"] for r in rows)):
-        raise ValueError(f"Invalid or overlapping shard {name}/{year}")
+        any(r.get("sampling_stratum") != name or not lo <= r["year"] <= hi or not r["abstract"] for r in rows)):
+        raise ValueError(f"Invalid or overlapping shard {name}/{lo}-{hi}")
     return ids
 
 def acquire(base_path, out):
@@ -190,9 +282,11 @@ def acquire(base_path, out):
     shards.mkdir(parents=True, exist_ok=True)
     # The repo client's cost ledger and $0.90/day limit remain active.
     # Do not run concurrent clients on the same account near the cap.
-    for name, field_filter, year, quota in strata():
-        field = int(field_filter.rsplit(":", 1)[-1].lstrip("T"))
-        path = shards / f"{name}-{year}.jsonl"
+    taxonomy = get_taxonomy(out)
+    plan = list(strata(taxonomy))
+    assert sum(q for _,_,_,_,q in plan) == TARGET - BASE_N
+    for name, field_filter, lo, hi, quota in plan:
+        path = shards / f"{name}-{lo}-{hi}.jsonl"
         if path.exists():
             part = read_rows(path)
         else:
@@ -200,22 +294,28 @@ def acquire(base_path, out):
                 raise RuntimeError("Set OPENALEX_API_KEY to an existing free account key; no paid requests authorized.")
             part, local = [], set()
             for retry in range(4):
-                n = max(800, quota + 300)
-                filt = f"{field_filter},publication_year:{year},{old.BASE_FILTER}"
-                seed = SEED + field * 10000 + year + retry * 1000000
+                n = min(10000, max(800, quota + 500))
+                filt = f"{field_filter},from_publication_date:{lo}-01-01,to_publication_date:{hi}-12-31,{old.BASE_FILTER}"
+                seed = int(hashlib.sha256(f"{SEED}:{name}:{lo}:{hi}:{retry}".encode()).hexdigest()[:7], 16)
                 for page in range(1, (n + 99) // 100 + 1):
                     try:
                         data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
-                            "per_page": 100, "page": page, "select": oa.WORK_SELECT, "api_key": key})
+                            "per_page": 100, "page": page, "select": oa.WORK_SELECT + ",topics", "api_key": key})
                     except oa.BudgetExceeded:
                         raise
                     except Exception:
-                        raise RuntimeError(f"OpenAlex acquisition failed for {name}/{year}; retry using the same output directory") from None
+                        raise RuntimeError(f"OpenAlex acquisition failed for {name}/{lo}-{hi}; retry using the same output directory") from None
                     for w in data.get("results", []):
                         rec = old.slim(w, actual_field(w))
                         rec["sampling_stratum"] = name
+                        rec["primary_subfield_id"] = short_id((w.get("primary_topic") or {}).get("subfield"))
+                        rec["topic_assignments"] = w.get("topics") or []
+                        if ",topics.field.id:" in field_filter:
+                            required = field_filter.rsplit(":", 1)[-1]
+                            if required not in {short_id(t.get("field")) for t in rec["topic_assignments"]}:
+                                continue
                         if (rec["id"] in seen or rec["id"] in local or not rec["abstract"] or
-                            rec["year"] != year):
+                            not rec["year"] or not lo <= rec["year"] <= hi):
                             continue
                         part.append(rec)
                         local.add(rec["id"])
@@ -225,11 +325,11 @@ def acquire(base_path, out):
                         break
                 if len(part) == quota:
                     break
-            validate_shard(part, name, year, seen, quota)
+            validate_shard(part, name, lo, hi, seen, quota)
             atomic_rows(path, part)
-        seen.update(validate_shard(part, name, year, seen, quota))
+        seen.update(validate_shard(part, name, lo, hi, seen, quota))
         rows.extend(part)
-        print(name, year, len(rows), flush=True)
+        print(name, lo, hi, len(rows), flush=True)
     if len(rows) != TARGET or len(seen) != TARGET:
         raise ValueError("Corpus incomplete; no benchmark permitted")
     expanded = out / "corpus_200k.jsonl"
@@ -237,7 +337,7 @@ def acquire(base_path, out):
     atomic_json(out / "manifest.json", {"base_sha256": BASE_HASH, "base_commit": BASE_COMMIT,
         "expanded_sha256": digest(expanded), "total": len(rows), "field_counts": dict(Counter(r["field"] for r in rows)),
         "year_counts": dict(Counter(r["year"] for r in rows)), "seed": SEED,
-        "fields": FIELDS, "interdisciplinary_strata": COMBINATIONS, "original_fields": old.FIELDS,
+        "fields": FIELDS, "interdisciplinary_strata": sorted(COMBINATIONS), "taxonomy_sha256": digest(out / "subfields.json"), "subfields_target": 252, "subfields_sampled": len({r["sampling_stratum"] for r in rows if r.get("sampling_stratum", "").startswith("subfield_")}), "original_fields": old.FIELDS,
         "sampling_counts": dict(Counter(r.get("sampling_stratum", "original_" + r["field"]) for r in rows)), "corpus_version": CORPUS_VERSION,
         "publication_years": [2000, END_YEAR], "source": "OpenAlex titles/abstracts, 2000-2025, current metadata",
         "shards": {p.name: digest(p) for p in sorted(shards.glob("*.jsonl"))}})
@@ -250,7 +350,7 @@ def questions():
     qs = list(study.questions("main"))
     if len(qs) != 40:
         raise ValueError(f"Expected 40 original questions, got {len(qs)}")
-    assert set(QUESTIONS) == set(FIELDS) | set(COMBINATIONS)
+    assert set(QUESTIONS) == set(FIELDS) | COMBINATIONS
     return qs + [{"qid": "breadth_" + k, "text": v, "field": k} for k,v in QUESTIONS.items()]
 
 def jaccard(a,b):
@@ -313,7 +413,7 @@ def benchmark(base_path, out):
         raise ValueError("Invalid expanded corpus")
     b = run_one(rows, "200k", out, qs, manifest["expanded_sha256"])
     summary = {}
-    for group, subset in (("original_40", qs[:40]), ("new_42", qs[40:])):
+    for group, subset in (("original_40", qs[:40]), ("new_53", qs[40:])):
         summary[group] = {}
         for method in ("G","P","B"):
             aa = [a["questions"][q["qid"]][method] for q in subset]
