@@ -19,10 +19,50 @@ from discovery.engine import Engine
 from discovery.methods import candidates as cand
 
 FIELDS = {
-    "biology": 11, "humanities": 12, "genetics": 13, "business": 14,
-    "chemistry": 16, "computer_science": 17, "decision_sciences": 18,
-    "engineering": 22, "environment": 23, "mathematics": 26,
-    "medicine": 27, "neuroscience": 28, "physics": 31, "psychology": 32,
+    "biology": 11,
+    "humanities": 12,
+    "genetics": 13,
+    "business": 14,
+    "chemical_engineering": 15,
+    "chemistry": 16,
+    "computer_science": 17,
+    "decision_sciences": 18,
+    "earth_planetary_sciences": 19,
+    "energy": 21,
+    "engineering": 22,
+    "environment": 23,
+    "immunology_microbiology": 24,
+    "materials_science": 25,
+    "mathematics": 26,
+    "medicine": 27,
+    "neuroscience": 28,
+    "nursing": 29,
+    "pharmacology_toxicology": 30,
+    "physics": 31,
+    "psychology": 32,
+    "social_sciences": 33,
+    "veterinary": 34,
+    "dentistry": 35,
+    "health_professions": 36,
+}
+COMBINATIONS = {
+    "biochemistry": "1303",
+    "biophysics": "1304",
+    "biotechnology": "1305",
+    "biomedical_engineering": "2204",
+    "mathematical_physics": "2610",
+    "cognitive_neuroscience": "2805",
+    "health_informatics": "2718",
+    "biomaterials": "2502",
+    "materials_chemistry": "2505",
+    "ecological_modeling": "2302",
+    "environmental_chemistry": "2304",
+    "geophysics": "1908",
+    "human_computer_interaction": "1709",
+    "operations_research": "1803",
+    "quantum_information": "T10020",
+    "machine_learning_bioinformatics": "T12254",
+    "behavioral_economics": "T10315",
 }
 QUESTIONS = {
     "biology": "How do heterogeneous populations adapt to repeated environmental disturbances?",
@@ -40,23 +80,70 @@ QUESTIONS = {
     "physics": "How do interactions among components influence emergent transitions in complex systems?",
     "psychology": "How do feedback and uncertainty influence learning and collective decision making?",
 }
+QUESTIONS.update({
+    "chemical_engineering": "How can competing reaction and transport processes be controlled under uncertain operating conditions?",
+    "earth_planetary_sciences": "How do coupled physical processes shape the predictability of planetary and geological systems?",
+    "energy": "How can distributed energy systems adapt to variable supply and demand?",
+    "immunology_microbiology": "How do interactions among microbial communities and immune responses influence resilience?",
+    "materials_science": "How do microstructure and processing history jointly determine material performance?",
+    "nursing": "How can changing care environments affect adherence and patient outcomes?",
+    "pharmacology_toxicology": "How can heterogeneous exposure and response mechanisms improve predictions of treatment and toxicity?",
+    "social_sciences": "How do social networks and institutional incentives influence collective decisions?",
+    "veterinary": "How do environmental and population factors shape animal health outcomes?",
+    "dentistry": "How do material and microbial interactions influence oral health outcomes?",
+    "health_professions": "How can resource constraints affect the reliability of rehabilitation and care delivery?",
+    "biochemistry": "How do coupled biochemical pathways regulate responses to perturbations?",
+    "biophysics": "How do physical constraints influence collective behavior in living systems?",
+    "biotechnology": "How can adaptive control improve biological production under changing conditions?",
+    "biomedical_engineering": "How can physical and computational models improve biomedical device design?",
+    "mathematical_physics": "How can shared mathematical structures explain transitions across different physical systems?",
+    "cognitive_neuroscience": "How do neural dynamics relate to learning and adaptive decision-making?",
+    "health_informatics": "How can heterogeneous clinical data support reliable inference across institutions?",
+    "biomaterials": "How do material properties and biological responses interact at interfaces?",
+    "materials_chemistry": "How do chemical composition and microstructure interact to determine material properties?",
+    "ecological_modeling": "How do feedbacks and spatial heterogeneity influence ecological resilience?",
+    "environmental_chemistry": "How do transport and chemical transformation jointly determine environmental exposure?",
+    "geophysics": "How can multiple indirect measurements resolve uncertainty in subsurface processes?",
+    "human_computer_interaction": "How do interface design and cognitive limitations affect decision quality?",
+    "operations_research": "How can resource allocation remain robust under uncertain and dependent disruptions?",
+    "quantum_information": "How do physical constraints affect information processing and error resilience?",
+    "machine_learning_bioinformatics": "How can learning methods generalize across biological datasets with differing distributions?",
+    "behavioral_economics": "How do cognitive biases and feedback affect economic choices under uncertainty?",
+})
 BASE_HASH = "fdc748c33178e43256c2eb636044493da68197e5a3bae2d4ce6c0d79b0551763"
 BASE_N, TARGET = 60000, 200000
 END_YEAR = 2025
-CORPUS_VERSION = "200k-2000-2025-v2"
+CORPUS_VERSION = "200k-2000-2025-v3-all-fields"
 
 def strata():
-    """Exactly 126k new-domain papers and 14k recent original-domain papers."""
-    for name, field in FIELDS.items():
-        years = list(range(2000, END_YEAR + 1))
-        q, rem = divmod(9000, len(years))
+    """42 new strata x 3,000 plus 14,000 recent original-domain records."""
+    years = list(range(2000, END_YEAR + 1))
+    # Sample narrow strata first, ensuring their quotas before broad-field sampling.
+    pools = [(name, ("primary_topic.id:" if code.startswith("T") else
+              "primary_topic.subfield.id:") + code) for name, code in COMBINATIONS.items()]
+    pools += [(name, f"primary_topic.field.id:{field}") for name, field in FIELDS.items()]
+    for name, filt in pools:
+        q, rem = divmod(3000, len(years))
         for i, year in enumerate(years):
-            yield name, f"primary_topic.field.id:{field}", year, q + (i >= len(years) - rem)
+            yield name, filt, year, q + (i >= len(years) - rem)
     for name, filt in old.FIELDS.items():
         years = list(range(2020, END_YEAR + 1))
         q, rem = divmod(7000, len(years))
         for i, year in enumerate(years):
             yield name, filt, year, q + (i >= len(years) - rem)
+
+def actual_field(work):
+    topic = work.get("primary_topic") or {}
+    sub = str((topic.get("subfield") or {}).get("id", "")).rsplit("/", 1)[-1]
+    fld = str((topic.get("field") or {}).get("id", "")).rsplit("/", 1)[-1]
+    if sub == "3313":
+        return "transport"
+    labels = {str(v): k for k, v in FIELDS.items()}
+    labels["20"] = "economics"
+    if fld not in labels:
+        raise ValueError("OpenAlex primary field missing or unexpected")
+    return labels[fld]
+
 BASE_COMMIT = "eaa9781a45d556e7287458f101e4d2127a41d5eb"
 SEED = 20261210
 
@@ -91,7 +178,7 @@ def original(path):
 def validate_shard(rows, name, year, seen, quota):
     ids = {r["id"] for r in rows}
     if (len(rows) != quota or len(ids) != quota or ids & seen or
-        any(r["field"] != name or r["year"] != year or not r["abstract"] for r in rows)):
+        any(r.get("sampling_stratum") != name or r["year"] != year or not r["abstract"] for r in rows)):
         raise ValueError(f"Invalid or overlapping shard {name}/{year}")
     return ids
 
@@ -99,12 +186,12 @@ def acquire(base_path, out):
     rows = original(base_path)
     seen = {r["id"] for r in rows}
     key = os.environ.get("OPENALEX_API_KEY")
-    shards = out / "shards"
-    shards.mkdir(exist_ok=True)
+    shards = out / CORPUS_VERSION / "shards"
+    shards.mkdir(parents=True, exist_ok=True)
     # The repo client's cost ledger and $0.90/day limit remain active.
     # Do not run concurrent clients on the same account near the cap.
     for name, field_filter, year, quota in strata():
-        field = int(field_filter.rsplit(":", 1)[-1])
+        field = int(field_filter.rsplit(":", 1)[-1].lstrip("T"))
         path = shards / f"{name}-{year}.jsonl"
         if path.exists():
             part = read_rows(path)
@@ -117,10 +204,16 @@ def acquire(base_path, out):
                 filt = f"{field_filter},publication_year:{year},{old.BASE_FILTER}"
                 seed = SEED + field * 10000 + year + retry * 1000000
                 for page in range(1, (n + 99) // 100 + 1):
-                    data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
-                        "per_page": 100, "page": page, "select": oa.WORK_SELECT, "api_key": key})
+                    try:
+                        data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
+                            "per_page": 100, "page": page, "select": oa.WORK_SELECT, "api_key": key})
+                    except oa.BudgetExceeded:
+                        raise
+                    except Exception:
+                        raise RuntimeError(f"OpenAlex acquisition failed for {name}/{year}; retry using the same output directory") from None
                     for w in data.get("results", []):
-                        rec = old.slim(w, name)
+                        rec = old.slim(w, actual_field(w))
+                        rec["sampling_stratum"] = name
                         if (rec["id"] in seen or rec["id"] in local or not rec["abstract"] or
                             rec["year"] != year):
                             continue
@@ -144,7 +237,8 @@ def acquire(base_path, out):
     atomic_json(out / "manifest.json", {"base_sha256": BASE_HASH, "base_commit": BASE_COMMIT,
         "expanded_sha256": digest(expanded), "total": len(rows), "field_counts": dict(Counter(r["field"] for r in rows)),
         "year_counts": dict(Counter(r["year"] for r in rows)), "seed": SEED,
-        "fields": FIELDS, "original_fields": old.FIELDS, "corpus_version": CORPUS_VERSION,
+        "fields": FIELDS, "interdisciplinary_strata": COMBINATIONS, "original_fields": old.FIELDS,
+        "sampling_counts": dict(Counter(r.get("sampling_stratum", "original_" + r["field"]) for r in rows)), "corpus_version": CORPUS_VERSION,
         "publication_years": [2000, END_YEAR], "source": "OpenAlex titles/abstracts, 2000-2025, current metadata",
         "shards": {p.name: digest(p) for p in sorted(shards.glob("*.jsonl"))}})
     return expanded
@@ -156,6 +250,7 @@ def questions():
     qs = list(study.questions("main"))
     if len(qs) != 40:
         raise ValueError(f"Expected 40 original questions, got {len(qs)}")
+    assert set(QUESTIONS) == set(FIELDS) | set(COMBINATIONS)
     return qs + [{"qid": "breadth_" + k, "text": v, "field": k} for k,v in QUESTIONS.items()]
 
 def jaccard(a,b):
@@ -218,7 +313,7 @@ def benchmark(base_path, out):
         raise ValueError("Invalid expanded corpus")
     b = run_one(rows, "200k", out, qs, manifest["expanded_sha256"])
     summary = {}
-    for group, subset in (("original_40", qs[:40]), ("new_14", qs[40:])):
+    for group, subset in (("original_40", qs[:40]), ("new_42", qs[40:])):
         summary[group] = {}
         for method in ("G","P","B"):
             aa = [a["questions"][q["qid"]][method] for q in subset]
