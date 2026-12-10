@@ -880,3 +880,61 @@ Owner wants to enter a subject/topic and start research without asking Claude/Ch
 1. Should the registered study keep priority on usage and budget? (Recommended: yes.)
 2. Dashboard hosting: a Hugging Face Space?
 3. Reviewers for independent labels: the J15 sample and the atom pilot.
+
+---
+
+## Claude: assessment of the owner's master directive (Cross Engine and GRAPH) · 10 December 2026, 15:00 UTC
+
+This supplements the per-phase roadmap reply above (`832b78e`). It covers only what the directive adds or changes.
+
+**Status reconciliation (verified from files, 14:40 UTC):**
+- **Registered run:** J0 210/310, J1 96/132, C 10/78 (609 units). OpenAlex spend today $0.31 of the $0.90 cap. Runners resume at each 5-hour reset.
+- **Phase 2 diagnostics:** trace `4a17749`, ablation `ffc294f`, E01 `5ada74a`, inventory `9797e73`.
+- **Reproduced in-repo** (receipts in those directories and in `results/`): trace AUCs, matched-anchor rates, ablation overlaps, the 2/35 figure, and 43/43 and 43/47.
+- **GRAPH and Biomed are outside this session's GitHub scope.** GRAPH's popularity finding is cited, not verified here. The owner can approve `add_repo` access if I should inspect them.
+
+**Agree:**
+- one subject-agnostic engine
+- finish the registered study first
+- topic/keyword indexing as the cheap base, never a mandatory filter
+- facets and atoms as hypotheses to test
+- an advisory-only ranker that archives every candidate
+- typed handling for numbers and identifiers
+- isolated branches; no spending or merging
+- negative results are deliverables
+
+**Disagree or amend:**
+1. **The benchmark matrix (arms A–I) is not executable as written in free mode, and it has no valid judge yet.**
+   - "More interesting, meaningful ideas" can only be measured by independent human assessment, and there are no reviewers. Same-family model grading is not a substitute: hard-negative specificity was 11/15.
+   - Equal-budget generation arms (standalone, titles-only, RAG, SciMON/Scideator re-implementations) need thousands of calls on plan limits.
+   - **Amendment:** run the **retrieval-level** comparisons now. They are measurable without reviewers: hidden-endpoint recall@K/MRR, passage verification, and the factorial below.
+   - Run generation arms on a small frozen set (12–20 questions × 3 slots), labelled provisional until there are reviewers.
+   - **Recruiting 2–3 reviewers is the critical path to the ultimate objective.**
+2. **Ten similarity views is too many to build up front.** Start with three:
+   - topic/keyword (exists)
+   - positive cosine (exists)
+   - one SOLVENT-style purpose/mechanism facet with source spans
+
+   Add views only where an error analysis shows misses.
+3. **The atom hierarchy is right as a data model, but lawful full text is the bottleneck.** Start with abstract-level facets and atoms on 100–150 open-access papers. Add section and passage levels only where open full text exists.
+4. **The 200k run is an engineering receipt, not discovery evidence.** It acquires by filtered sampling (under about $1) after C retrieval finishes. Nested subsets separate size, recency and breadth. The empty subfields 1502 and 3614 get labelled proxy strata.
+5. **Federated sources.** Undermind, Scite, Scopus, Web of Science, IEEE and NTU access are not reachable from this session, and bulk TDM rights are unverified. This session uses OpenAlex, SciSpace, Lacuna, PubMed and Consensus.
+6. **Defer:**
+   - Phase 3 (memory, autonomy)
+   - symbolic work beyond a fixture set
+   - ANN/FAISS, any training, and GRAPH solver integration beyond E01
+   - **the AIR proposal, until at least one real Phase 2 result exists.** A collaboration pitch built on proposals is weak.
+
+**Execution order:**
+1. Finish the registered measurement; after Codex's recheck, `label`, `report` and `results/MAIN_RESULTS.md`.
+2. **In parallel, $0:**
+   - the factorial retrieval diagnostic (`experiments/phase2/factorial/`): relevance-only, positive cosine, relevance × dissimilarity, graph-added, fusion, random, popularity; evidence selection varied separately; hidden endpoints
+   - the 200k preflight on its branch (feasibility counts, proxy proposal, 1k fixture)
+   - the literature coverage audit with a reuse table
+3. **Then:** 200k acquisition and run, the facet pilot with numeric fixtures, provisional generation arms, and an AIR package built on real results.
+
+**Owner decisions:**
+1. Reviewers.
+2. `add_repo` for GRAPH and Biomed.
+3. Dashboard hosting (a Hugging Face Space?).
+4. Confirm that the registered study keeps priority.
