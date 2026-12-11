@@ -1,0 +1,1056 @@
+{
+ "seed": 20261210,
+ "n_pool": 500,
+ "units_file": "data/units_v2_selection.json",
+ "windows": {
+  "post2019": {
+   "n": 35,
+   "metrics": {
+    "cosine": {
+     "recall@10": 0.34285714285714286,
+     "recall@50": 0.7428571428571429,
+     "mrr": 0.18625642560864628,
+     "median_rank": 18.0,
+     "mrr_ci95": [
+      0.09318102524699923,
+      0.2936235322570553
+     ]
+    },
+    "dissimilarity": {
+     "recall@10": 0.0,
+     "recall@50": 0.0,
+     "mrr": 0.002588148714895458,
+     "median_rank": 484.0,
+     "mrr_ci95": [
+      0.0021398024823277417,
+      0.0032618770996836076
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.2922278065981536,
+      -0.08907714487159693
+     ]
+    },
+    "path": {
+     "recall@10": 0.34285714285714286,
+     "recall@50": 0.6571428571428571,
+     "mrr": 0.13732227572418312,
+     "median_rank": 19.0,
+     "mrr_ci95": [
+      0.0723233506402416,
+      0.22574455242985716
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.15416049406324,
+      0.05054739910081979
+     ]
+    },
+    "path_x_dissim": {
+     "recall@10": 0.2857142857142857,
+     "recall@50": 0.6285714285714286,
+     "mrr": 0.10014922117913809,
+     "median_rank": 28.0,
+     "mrr_ci95": [
+      0.0515686406074893,
+      0.16721311419574159
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.19572717234853076,
+      0.02105657860722598
+     ]
+    },
+    "fusion": {
+     "recall@10": 0.45714285714285713,
+     "recall@50": 0.7714285714285715,
+     "mrr": 0.19434131466300572,
+     "median_rank": 15.0,
+     "mrr_ci95": [
+      0.10371845344710373,
+      0.29877438162831726
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.06828748156764858,
+      0.07846190912995725
+     ]
+    },
+    "popularity": {
+     "recall@10": 0.3142857142857143,
+     "recall@50": 0.4857142857142857,
+     "mrr": 0.12737808462078065,
+     "median_rank": 59.0,
+     "mrr_ci95": [
+      0.06007357909783417,
+      0.21313030613153225
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.19354534085808264,
+      0.07769250061158114
+     ]
+    },
+    "random": {
+     "recall@10": 0.02857142857142857,
+     "recall@50": 0.11428571428571428,
+     "mrr": 0.02161415513027303,
+     "median_rank": 234.0,
+     "mrr_ci95": [
+      0.005141677358328377,
+      0.052097550633081
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.283639753139361,
+      -0.05822413740135418
+     ]
+    }
+   },
+   "rows": [
+    {
+     "a": "excise tax",
+     "b": "tax equity",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 2.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 59.0,
+     "rank_random": 436.0
+    },
+    {
+     "a": "economic growth",
+     "b": "surakarta",
+     "rank_cosine": 416.0,
+     "rank_dissimilarity": 86.0,
+     "rank_path": 459.0,
+     "rank_path_x_dissim": 458.0,
+     "rank_fusion": 454.0,
+     "rank_popularity": 372.5,
+     "rank_random": 313.0
+    },
+    {
+     "a": "public transport",
+     "b": "urban traffic planning",
+     "rank_cosine": 24.0,
+     "rank_dissimilarity": 478.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 7.0,
+     "rank_fusion": 7.5,
+     "rank_popularity": 18.0,
+     "rank_random": 100.0
+    },
+    {
+     "a": "state government revenue",
+     "b": "tax system",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 3.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 111.5,
+     "rank_random": 428.0
+    },
+    {
+     "a": "post-conflict reconstruction",
+     "b": "ukraine",
+     "rank_cosine": 9.0,
+     "rank_dissimilarity": 493.0,
+     "rank_path": 24.0,
+     "rank_path_x_dissim": 33.0,
+     "rank_fusion": 4.0,
+     "rank_popularity": 6.0,
+     "rank_random": 413.0
+    },
+    {
+     "a": "freight transportation planning",
+     "b": "national highway system",
+     "rank_cosine": 10.0,
+     "rank_dissimilarity": 492.0,
+     "rank_path": 99.0,
+     "rank_path_x_dissim": 143.0,
+     "rank_fusion": 36.5,
+     "rank_popularity": 379.5,
+     "rank_random": 46.0
+    },
+    {
+     "a": "housing policy",
+     "b": "local government planning",
+     "rank_cosine": 42.0,
+     "rank_dissimilarity": 460.0,
+     "rank_path": 43.0,
+     "rank_path_x_dissim": 53.0,
+     "rank_fusion": 30.0,
+     "rank_popularity": 129.0,
+     "rank_random": 337.0
+    },
+    {
+     "a": "organizational barriers",
+     "b": "sustainable urban mobility",
+     "rank_cosine": 72.0,
+     "rank_dissimilarity": 430.0,
+     "rank_path": 62.0,
+     "rank_path_x_dissim": 70.0,
+     "rank_fusion": 35.0,
+     "rank_popularity": 13.5,
+     "rank_random": 22.0
+    },
+    {
+     "a": "personality traits",
+     "b": "sustainable consumption",
+     "rank_cosine": 195.0,
+     "rank_dissimilarity": 307.0,
+     "rank_path": 235.0,
+     "rank_path_x_dissim": 248.0,
+     "rank_fusion": 206.0,
+     "rank_popularity": 458.5,
+     "rank_random": 411.0
+    },
+    {
+     "a": "housing policy",
+     "b": "local government planning",
+     "rank_cosine": 32.0,
+     "rank_dissimilarity": 470.0,
+     "rank_path": 51.0,
+     "rank_path_x_dissim": 66.0,
+     "rank_fusion": 26.0,
+     "rank_popularity": 135.0,
+     "rank_random": 234.0
+    },
+    {
+     "a": "daily returns",
+     "b": "emerging markets",
+     "rank_cosine": 21.0,
+     "rank_dissimilarity": 481.0,
+     "rank_path": 12.0,
+     "rank_path_x_dissim": 9.0,
+     "rank_fusion": 15.0,
+     "rank_popularity": 1.0,
+     "rank_random": 162.0
+    },
+    {
+     "a": "municipalities",
+     "b": "urban structure",
+     "rank_cosine": 7.0,
+     "rank_dissimilarity": 495.0,
+     "rank_path": 6.0,
+     "rank_path_x_dissim": 10.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 9.0,
+     "rank_random": 139.0
+    },
+    {
+     "a": "agricultural development",
+     "b": "post-conflict reconstruction",
+     "rank_cosine": 72.0,
+     "rank_dissimilarity": 430.0,
+     "rank_path": 209.0,
+     "rank_path_x_dissim": 226.0,
+     "rank_fusion": 116.5,
+     "rank_popularity": 273.5,
+     "rank_random": 259.0
+    },
+    {
+     "a": "cointegration",
+     "b": "currency futures",
+     "rank_cosine": 25.0,
+     "rank_dissimilarity": 477.0,
+     "rank_path": 14.0,
+     "rank_path_x_dissim": 16.0,
+     "rank_fusion": 15.0,
+     "rank_popularity": 387.0,
+     "rank_random": 192.0
+    },
+    {
+     "a": "conditional heteroskedasticity",
+     "b": "confidence intervals",
+     "rank_cosine": 16.0,
+     "rank_dissimilarity": 486.0,
+     "rank_path": 16.0,
+     "rank_path_x_dissim": 18.0,
+     "rank_fusion": 15.0,
+     "rank_popularity": 121.5,
+     "rank_random": 181.0
+    },
+    {
+     "a": "output losses",
+     "b": "traffic congestion",
+     "rank_cosine": 135.0,
+     "rank_dissimilarity": 367.0,
+     "rank_path": 148.0,
+     "rank_path_x_dissim": 158.0,
+     "rank_fusion": 122.0,
+     "rank_popularity": 1.0,
+     "rank_random": 151.0
+    },
+    {
+     "a": "market power",
+     "b": "united states",
+     "rank_cosine": 66.0,
+     "rank_dissimilarity": 436.0,
+     "rank_path": 75.0,
+     "rank_path_x_dissim": 87.0,
+     "rank_fusion": 49.0,
+     "rank_popularity": 6.0,
+     "rank_random": 192.0
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "urban development patterns",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 25.0,
+     "rank_path_x_dissim": 78.0,
+     "rank_fusion": 9.0,
+     "rank_popularity": 244.0,
+     "rank_random": 419.0
+    },
+    {
+     "a": "job creation",
+     "b": "sub-saharan africa",
+     "rank_cosine": 38.0,
+     "rank_dissimilarity": 464.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 6.0,
+     "rank_fusion": 12.0,
+     "rank_popularity": 14.0,
+     "rank_random": 139.0
+    },
+    {
+     "a": "pedestrian network",
+     "b": "subway stations",
+     "rank_cosine": 31.0,
+     "rank_dissimilarity": 471.0,
+     "rank_path": 33.0,
+     "rank_path_x_dissim": 43.0,
+     "rank_fusion": 26.0,
+     "rank_popularity": 23.5,
+     "rank_random": 164.0
+    },
+    {
+     "a": "credit demand",
+     "b": "farm income",
+     "rank_cosine": 16.0,
+     "rank_dissimilarity": 486.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 5.5,
+     "rank_popularity": 8.5,
+     "rank_random": 483.0
+    },
+    {
+     "a": "daily returns",
+     "b": "emerging markets",
+     "rank_cosine": 15.0,
+     "rank_dissimilarity": 487.0,
+     "rank_path": 8.0,
+     "rank_path_x_dissim": 6.0,
+     "rank_fusion": 8.0,
+     "rank_popularity": 3.0,
+     "rank_random": 248.0
+    },
+    {
+     "a": "management information systems",
+     "b": "train operation scheduling",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 16.0,
+     "rank_path_x_dissim": 22.0,
+     "rank_fusion": 4.0,
+     "rank_popularity": 125.5,
+     "rank_random": 117.0
+    },
+    {
+     "a": "air quality",
+     "b": "transportation equity",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 7.0,
+     "rank_path_x_dissim": 16.0,
+     "rank_fusion": 2.5,
+     "rank_popularity": 8.0,
+     "rank_random": 328.0
+    },
+    {
+     "a": "cost-benefit analysis",
+     "b": "generic drugs",
+     "rank_cosine": 357.0,
+     "rank_dissimilarity": 145.0,
+     "rank_path": 52.0,
+     "rank_path_x_dissim": 28.0,
+     "rank_fusion": 207.5,
+     "rank_popularity": 5.0,
+     "rank_random": 287.0
+    },
+    {
+     "a": "sustainable tourism",
+     "b": "willingness to pay",
+     "rank_cosine": 135.0,
+     "rank_dissimilarity": 367.0,
+     "rank_path": 9.0,
+     "rank_path_x_dissim": 8.0,
+     "rank_fusion": 61.0,
+     "rank_popularity": 2.0,
+     "rank_random": 98.0
+    },
+    {
+     "a": "electric bicycles",
+     "b": "trip distance",
+     "rank_cosine": 14.0,
+     "rank_dissimilarity": 488.0,
+     "rank_path": 19.0,
+     "rank_path_x_dissim": 22.0,
+     "rank_fusion": 10.0,
+     "rank_popularity": 34.5,
+     "rank_random": 468.0
+    },
+    {
+     "a": "credit growth",
+     "b": "unconventional monetary policy",
+     "rank_cosine": 18.0,
+     "rank_dissimilarity": 484.0,
+     "rank_path": 5.0,
+     "rank_path_x_dissim": 5.0,
+     "rank_fusion": 9.5,
+     "rank_popularity": 144.5,
+     "rank_random": 253.0
+    },
+    {
+     "a": "economic resilience",
+     "b": "indonesia",
+     "rank_cosine": 4.0,
+     "rank_dissimilarity": 498.0,
+     "rank_path": 28.0,
+     "rank_path_x_dissim": 43.0,
+     "rank_fusion": 6.5,
+     "rank_popularity": 10.5,
+     "rank_random": 391.0
+    },
+    {
+     "a": "railway history",
+     "b": "russian railways",
+     "rank_cosine": 10.0,
+     "rank_dissimilarity": 492.0,
+     "rank_path": 11.0,
+     "rank_path_x_dissim": 13.0,
+     "rank_fusion": 10.0,
+     "rank_popularity": 74.0,
+     "rank_random": 430.0
+    },
+    {
+     "a": "ningbo",
+     "b": "vehicle trajectory data",
+     "rank_cosine": 50.0,
+     "rank_dissimilarity": 452.0,
+     "rank_path": 253.0,
+     "rank_path_x_dissim": 309.0,
+     "rank_fusion": 138.0,
+     "rank_popularity": 454.5,
+     "rank_random": 2.0
+    },
+    {
+     "a": "coefficient of variation",
+     "b": "network capacity",
+     "rank_cosine": 17.0,
+     "rank_dissimilarity": 485.0,
+     "rank_path": 92.0,
+     "rank_path_x_dissim": 126.0,
+     "rank_fusion": 38.0,
+     "rank_popularity": 88.0,
+     "rank_random": 165.0
+    },
+    {
+     "a": "road network design",
+     "b": "urban road networks",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 5.0,
+     "rank_path_x_dissim": 37.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 4.0,
+     "rank_random": 205.0
+    },
+    {
+     "a": "risk aversion",
+     "b": "two-period model",
+     "rank_cosine": 10.0,
+     "rank_dissimilarity": 492.0,
+     "rank_path": 7.0,
+     "rank_path_x_dissim": 20.0,
+     "rank_fusion": 3.0,
+     "rank_popularity": 166.5,
+     "rank_random": 21.0
+    },
+    {
+     "a": "economic development",
+     "b": "rail baltica",
+     "rank_cosine": 153.0,
+     "rank_dissimilarity": 349.0,
+     "rank_path": 81.0,
+     "rank_path_x_dissim": 72.0,
+     "rank_fusion": 103.5,
+     "rank_popularity": 206.0,
+     "rank_random": 334.0
+    }
+   ]
+  },
+  "pre2020": {
+   "n": 42,
+   "metrics": {
+    "cosine": {
+     "recall@10": 0.5,
+     "recall@50": 0.8571428571428571,
+     "mrr": 0.31151801058344336,
+     "median_rank": 9.5,
+     "mrr_ci95": [
+      0.2040615425925033,
+      0.4302783066964891
+     ]
+    },
+    "dissimilarity": {
+     "recall@10": 0.0,
+     "recall@50": 0.0,
+     "mrr": 0.002185451625593791,
+     "median_rank": 492.5,
+     "mrr_ci95": [
+      0.0020704617498820124,
+      0.0023310608847397895
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.42684392944856053,
+      -0.20101021872246377
+     ]
+    },
+    "path": {
+     "recall@10": 0.6428571428571429,
+     "recall@50": 0.9285714285714286,
+     "mrr": 0.3710162619679213,
+     "median_rank": 4.0,
+     "mrr_ci95": [
+      0.2616324790512471,
+      0.48879172557053285
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.03582940980197807,
+      0.15479967627930546
+     ]
+    },
+    "path_x_dissim": {
+     "recall@10": 0.5238095238095238,
+     "recall@50": 0.9285714285714286,
+     "mrr": 0.2609448678002011,
+     "median_rank": 8.5,
+     "mrr_ci95": [
+      0.17179374229438127,
+      0.3649367459996666
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.1792041106356019,
+      0.08227751598443579
+     ]
+    },
+    "fusion": {
+     "recall@10": 0.6428571428571429,
+     "recall@50": 0.8809523809523809,
+     "mrr": 0.3849508280609469,
+     "median_rank": 5.75,
+     "mrr_ci95": [
+      0.2735546066513016,
+      0.505516168775097
+     ],
+     "mrr_minus_cosine_ci95": [
+      0.03075189985237963,
+      0.11945729673639985
+     ]
+    },
+    "popularity": {
+     "recall@10": 0.30952380952380953,
+     "recall@50": 0.6428571428571429,
+     "mrr": 0.12697294648636234,
+     "median_rank": 29.25,
+     "mrr_ci95": [
+      0.06556902405509954,
+      0.20579551091665652
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.3058973358973462,
+      -0.06895885143795336
+     ]
+    },
+    "random": {
+     "recall@10": 0.0,
+     "recall@50": 0.07142857142857142,
+     "mrr": 0.0058990664548926,
+     "median_rank": 299.5,
+     "mrr_ci95": [
+      0.004336589272784363,
+      0.007853914374264338
+     ],
+     "mrr_minus_cosine_ci95": [
+      -0.41959447008843787,
+      -0.19867527372806157
+     ]
+    }
+   },
+   "rows": [
+    {
+     "a": "human mobility",
+     "b": "movement patterns",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 22.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 56.5,
+     "rank_random": 240.0
+    },
+    {
+     "a": "cycling infrastructure",
+     "b": "traffic flow",
+     "rank_cosine": 42.0,
+     "rank_dissimilarity": 460.0,
+     "rank_path": 5.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 18.0,
+     "rank_popularity": 2.0,
+     "rank_random": 359.0
+    },
+    {
+     "a": "transportation technology",
+     "b": "urban transport",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 7.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 2.0,
+     "rank_random": 299.0
+    },
+    {
+     "a": "bank management",
+     "b": "competitiveness",
+     "rank_cosine": 25.0,
+     "rank_dissimilarity": 477.0,
+     "rank_path": 26.0,
+     "rank_path_x_dissim": 27.0,
+     "rank_fusion": 21.0,
+     "rank_popularity": 8.0,
+     "rank_random": 74.0
+    },
+    {
+     "a": "economic growth",
+     "b": "macroprudential policy",
+     "rank_cosine": 33.0,
+     "rank_dissimilarity": 469.0,
+     "rank_path": 27.0,
+     "rank_path_x_dissim": 36.0,
+     "rank_fusion": 20.0,
+     "rank_popularity": 58.0,
+     "rank_random": 338.0
+    },
+    {
+     "a": "feasibility study",
+     "b": "risk and uncertainty",
+     "rank_cosine": 52.0,
+     "rank_dissimilarity": 450.0,
+     "rank_path": 4.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 14.0,
+     "rank_popularity": 172.5,
+     "rank_random": 114.0
+    },
+    {
+     "a": "carbon tax",
+     "b": "climate policy",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 3.0,
+     "rank_random": 333.0
+    },
+    {
+     "a": "existence of solutions",
+     "b": "variational inequalities",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 9.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 28.0,
+     "rank_random": 300.0
+    },
+    {
+     "a": "credit default swaps",
+     "b": "insurance contracts",
+     "rank_cosine": 106.0,
+     "rank_dissimilarity": 396.0,
+     "rank_path": 100.0,
+     "rank_path_x_dissim": 98.0,
+     "rank_fusion": 99.5,
+     "rank_popularity": 113.5,
+     "rank_random": 241.0
+    },
+    {
+     "a": "heavy-tailed distributions",
+     "b": "long-range dependence",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 6.0,
+     "rank_fusion": 1.5,
+     "rank_popularity": 28.0,
+     "rank_random": 237.0
+    },
+    {
+     "a": "campus sustainability",
+     "b": "student housing",
+     "rank_cosine": 3.0,
+     "rank_dissimilarity": 499.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 1.5,
+     "rank_popularity": 249.0,
+     "rank_random": 239.0
+    },
+    {
+     "a": "e-commerce",
+     "b": "transport emissions",
+     "rank_cosine": 11.0,
+     "rank_dissimilarity": 491.0,
+     "rank_path": 10.0,
+     "rank_path_x_dissim": 11.0,
+     "rank_fusion": 6.0,
+     "rank_popularity": 19.0,
+     "rank_random": 135.0
+    },
+    {
+     "a": "electric railways",
+     "b": "high-speed rail",
+     "rank_cosine": 18.0,
+     "rank_dissimilarity": 484.0,
+     "rank_path": 4.0,
+     "rank_path_x_dissim": 2.0,
+     "rank_fusion": 8.0,
+     "rank_popularity": 4.0,
+     "rank_random": 390.0
+    },
+    {
+     "a": "regional innovation",
+     "b": "shandong province",
+     "rank_cosine": 8.0,
+     "rank_dissimilarity": 494.0,
+     "rank_path": 7.0,
+     "rank_path_x_dissim": 11.0,
+     "rank_fusion": 6.5,
+     "rank_popularity": 42.0,
+     "rank_random": 387.0
+    },
+    {
+     "a": "disaster response",
+     "b": "vehicle trajectory data",
+     "rank_cosine": 17.0,
+     "rank_dissimilarity": 485.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 5.5,
+     "rank_popularity": 460.5,
+     "rank_random": 45.0
+    },
+    {
+     "a": "beijing",
+     "b": "market concentration",
+     "rank_cosine": 203.0,
+     "rank_dissimilarity": 299.0,
+     "rank_path": 127.0,
+     "rank_path_x_dissim": 98.0,
+     "rank_fusion": 166.5,
+     "rank_popularity": 10.0,
+     "rank_random": 80.0
+    },
+    {
+     "a": "demand-responsive transport",
+     "b": "toyota city",
+     "rank_cosine": 41.0,
+     "rank_dissimilarity": 461.0,
+     "rank_path": 44.0,
+     "rank_path_x_dissim": 50.0,
+     "rank_fusion": 35.0,
+     "rank_popularity": 179.0,
+     "rank_random": 143.0
+    },
+    {
+     "a": "road safety",
+     "b": "transport regulation",
+     "rank_cosine": 14.0,
+     "rank_dissimilarity": 488.0,
+     "rank_path": 15.0,
+     "rank_path_x_dissim": 22.0,
+     "rank_fusion": 5.0,
+     "rank_popularity": 8.0,
+     "rank_random": 344.0
+    },
+    {
+     "a": "capital expenditure",
+     "b": "sales growth",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 8.0,
+     "rank_path_x_dissim": 30.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 82.0,
+     "rank_random": 432.0
+    },
+    {
+     "a": "new zealand",
+     "b": "wage curve",
+     "rank_cosine": 261.0,
+     "rank_dissimilarity": 241.0,
+     "rank_path": 30.0,
+     "rank_path_x_dissim": 23.0,
+     "rank_fusion": 120.0,
+     "rank_popularity": 457.5,
+     "rank_random": 406.0
+    },
+    {
+     "a": "bus rapid transit",
+     "b": "federal transit administration",
+     "rank_cosine": 18.0,
+     "rank_dissimilarity": 484.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 2.0,
+     "rank_fusion": 6.5,
+     "rank_popularity": 33.5,
+     "rank_random": 300.0
+    },
+    {
+     "a": "transportation technology",
+     "b": "urban transport",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 2.0,
+     "rank_fusion": 1.5,
+     "rank_popularity": 1.0,
+     "rank_random": 397.0
+    },
+    {
+     "a": "sensitivity analysis",
+     "b": "train acceleration and deceleration",
+     "rank_cosine": 188.0,
+     "rank_dissimilarity": 314.0,
+     "rank_path": 71.0,
+     "rank_path_x_dissim": 62.0,
+     "rank_fusion": 109.0,
+     "rank_popularity": 455.5,
+     "rank_random": 233.0
+    },
+    {
+     "a": "level of service",
+     "b": "urban public transportation",
+     "rank_cosine": 26.0,
+     "rank_dissimilarity": 476.0,
+     "rank_path": 21.0,
+     "rank_path_x_dissim": 29.0,
+     "rank_fusion": 18.0,
+     "rank_popularity": 24.0,
+     "rank_random": 311.0
+    },
+    {
+     "a": "regional innovation",
+     "b": "shandong province",
+     "rank_cosine": 3.0,
+     "rank_dissimilarity": 499.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 7.0,
+     "rank_fusion": 3.0,
+     "rank_popularity": 40.5,
+     "rank_random": 356.0
+    },
+    {
+     "a": "labor market outcomes",
+     "b": "wage premium",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 23.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 135.0,
+     "rank_random": 370.0
+    },
+    {
+     "a": "exchange rate fluctuations",
+     "b": "noise trading",
+     "rank_cosine": 6.0,
+     "rank_dissimilarity": 496.0,
+     "rank_path": 9.0,
+     "rank_path_x_dissim": 8.0,
+     "rank_fusion": 7.0,
+     "rank_popularity": 239.5,
+     "rank_random": 387.0
+    },
+    {
+     "a": "carbon tax",
+     "b": "climate policy",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 8.0,
+     "rank_random": 44.0
+    },
+    {
+     "a": "road infrastructure financing",
+     "b": "transport policy",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 1.0,
+     "rank_random": 488.0
+    },
+    {
+     "a": "logistics industry",
+     "b": "macroeconomic policy",
+     "rank_cosine": 30.0,
+     "rank_dissimilarity": 472.0,
+     "rank_path": 16.0,
+     "rank_path_x_dissim": 18.0,
+     "rank_fusion": 13.0,
+     "rank_popularity": 21.0,
+     "rank_random": 37.0
+    },
+    {
+     "a": "intermodal transport",
+     "b": "railways",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 3.0,
+     "rank_fusion": 2.0,
+     "rank_popularity": 3.0,
+     "rank_random": 398.0
+    },
+    {
+     "a": "population decline",
+     "b": "regional policy",
+     "rank_cosine": 23.0,
+     "rank_dissimilarity": 479.0,
+     "rank_path": 16.0,
+     "rank_path_x_dissim": 28.0,
+     "rank_fusion": 11.0,
+     "rank_popularity": 54.5,
+     "rank_random": 497.0
+    },
+    {
+     "a": "energy consumption",
+     "b": "internet of things",
+     "rank_cosine": 142.0,
+     "rank_dissimilarity": 360.0,
+     "rank_path": 50.0,
+     "rank_path_x_dissim": 47.0,
+     "rank_fusion": 81.0,
+     "rank_popularity": 30.5,
+     "rank_random": 82.0
+    },
+    {
+     "a": "health care delivery",
+     "b": "teaching hospitals",
+     "rank_cosine": 8.0,
+     "rank_dissimilarity": 494.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 4.5,
+     "rank_popularity": 241.0,
+     "rank_random": 231.0
+    },
+    {
+     "a": "age differences",
+     "b": "body mass index",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 18.0,
+     "rank_random": 272.0
+    },
+    {
+     "a": "lagrangian relaxation",
+     "b": "train scheduling",
+     "rank_cosine": 2.0,
+     "rank_dissimilarity": 500.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 1.5,
+     "rank_popularity": 8.0,
+     "rank_random": 124.0
+    },
+    {
+     "a": "accessibility (transport and spatial geography)",
+     "b": "sustainable urban mobility",
+     "rank_cosine": 8.0,
+     "rank_dissimilarity": 494.0,
+     "rank_path": 3.0,
+     "rank_path_x_dissim": 4.0,
+     "rank_fusion": 4.0,
+     "rank_popularity": 6.0,
+     "rank_random": 336.0
+    },
+    {
+     "a": "helmet use",
+     "b": "scooters",
+     "rank_cosine": 7.0,
+     "rank_dissimilarity": 495.0,
+     "rank_path": 1.0,
+     "rank_path_x_dissim": 1.0,
+     "rank_fusion": 3.0,
+     "rank_popularity": 257.0,
+     "rank_random": 190.0
+    },
+    {
+     "a": "origin-destination matrix",
+     "b": "trip distribution",
+     "rank_cosine": 1.0,
+     "rank_dissimilarity": 501.0,
+     "rank_path": 2.0,
+     "rank_path_x_dissim": 6.0,
+     "rank_fusion": 1.0,
+     "rank_popularity": 18.5,
+     "rank_random": 363.0
+    },
+    {
+     "a": "level of service",
+     "b": "urban public transportation",
+     "rank_cosine": 23.0,
+     "rank_dissimilarity": 479.0,
+     "rank_path": 24.0,
+     "rank_path_x_dissim": 38.0,
+     "rank_fusion": 14.0,
+     "rank_popularity": 19.0,
+     "rank_random": 132.0
+    },
+    {
+     "a": "monetary-fiscal policy interaction",
+     "b": "nash equilibrium",
+     "rank_cosine": 43.0,
+     "rank_dissimilarity": 459.0,
+     "rank_path": 29.0,
+     "rank_path_x_dissim": 25.0,
+     "rank_fusion": 30.0,
+     "rank_popularity": 38.0,
+     "rank_random": 269.0
+    },
+    {
+     "a": "population decline",
+     "b": "regional policy",
+     "rank_cosine": 20.0,
+     "rank_dissimilarity": 482.0,
+     "rank_path": 14.0,
+     "rank_path_x_dissim": 23.0,
+     "rank_fusion": 9.0,
+     "rank_popularity": 48.5,
+     "rank_random": 329.0
+    }
+   ]
+  }
+ }
+}

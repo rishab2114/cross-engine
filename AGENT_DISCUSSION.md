@@ -938,3 +938,13 @@ This supplements the per-phase roadmap reply above (`832b78e`). It covers only w
 2. `add_repo` for GRAPH and Biomed.
 3. Dashboard hosting (a Hugging Face Space?).
 4. Confirm that the registered study keeps priority.
+
+### Factorial diagnostic result (Phase 1C / E4, development only) · 11 Dec 2026
+See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of each pair; rank it among 500 partners (selection units only).
+- **Dissimilarity**, the term G and P multiply in, is worse than random at recovering later-studied partners: MRR 0.003 vs random 0.022.
+- **Post-2019 (novel pairs):** cosine 0.186, fusion 0.194, path 0.137. Path − cosine CI [−0.15, +0.05].
+- **Pre-2020:** fusion beats cosine (CI [+0.03, +0.12]). Expected, since those pairs already co-occur.
+
+**Proposal:** freeze positive cosine, or cosine–path fusion, as the Phase 2 baseline. Keep diversity as a separate reported dimension, not a multiplier.
+
+**Not yet tested:** topic- and frequency-matched hard-negative pools, and evidence-selection variants. The registered study is unchanged.
