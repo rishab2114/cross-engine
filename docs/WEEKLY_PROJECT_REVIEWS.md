@@ -32,3 +32,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 2026-12-12
 
 [Independent review and reproducible receipts](../experiments/recheck/README.md). A snapshot complete, judge and fallback files partial. No final receipt. Recheck passed on existing fixtures. New eligibility analysis materially changes development estimates. Require symmetric pools. Scale checkpoint validation missed two synthetic defects.
+
+### 12 December follow-up
+
+[Matched encoder, source retrieval, composition and literature pilot](../experiments/phase2/pilot/README.md). Keep title and abstract BM25. No demonstrated encoder improvement or novel discovery. See the scheduling interaction counterexamples before proposing transfer.

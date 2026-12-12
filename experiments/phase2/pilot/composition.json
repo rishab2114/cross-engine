@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "renewable_resources",
+      "statement": "activities consume renewable resources with fixed capacity",
+      "basis": "title (resource-constrained project scheduling)",
+      "work": "W2178475976",
+      "doi": "10.1016/j.ejor.2015.11.021",
+      "version": "1222ce96b3eaf1c33f5fe4c84c08d9448bd5c4aec5ae23e51a14214ad32aea91",
+      "section": "title",
+      "span": [
+        39,
+        59
+      ],
+      "evidence": "resource-constrained",
+      "status": "inferred operationalization"
+    },
+    {
+      "id": "general_temporal_constraints",
+      "statement": "minimum and maximum time lags between activity start times (S_j - S_i >= delta_ij, delta may be negative)",
+      "basis": "title (general temporal constraints) + standard definition; exact form NOT verified against the paper",
+      "work": "W2178475976",
+      "doi": "10.1016/j.ejor.2015.11.021",
+      "version": "1222ce96b3eaf1c33f5fe4c84c08d9448bd5c4aec5ae23e51a14214ad32aea91",
+      "section": "title",
+      "span": [
+        92,
+        120
+      ],
+      "evidence": "general temporal constraints",
+      "status": "inferred operationalization"
+    },
+    {
+      "id": "calendars",
+      "statement": "resources have break periods; an activity is processed only in working periods of its calendar and is interrupted by breaks",
+      "basis": "title (calendars) + standard definition; whether activities may be interrupted, and whether resources stay engaged during breaks, is NOT verified against the paper (assumption A1, A2)",
+      "work": "W2178475976",
+      "doi": "10.1016/j.ejor.2015.11.021",
+      "version": "1222ce96b3eaf1c33f5fe4c84c08d9448bd5c4aec5ae23e51a14214ad32aea91",
+      "section": "title",
+      "span": [
+        125,
+        134
+      ],
+      "evidence": "calendars",
+      "status": "inferred operationalization"
+    }
+  ],
+  "assumptions": {
+    "A1": "activities are interruptible by calendar breaks but not voluntarily (no idle working period inside an activity)",
+    "A2": "resources are released during breaks",
+    "A3": "objective: minimise project makespan"
+  },
+  "candidates": [
+    {
+      "nodes": [
+        "renewable_resources",
+        "general_temporal_constraints"
+      ],
+      "inferred_edges": []
+    },
+    {
+      "nodes": [
+        "renewable_resources",
+        "calendars"
+      ],
+      "inferred_edges": [
+        {
+          "left": "renewable_resources",
+          "right": "calendars",
+          "relation": "requires",
+          "condition": "A2"
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "general_temporal_constraints",
+        "calendars"
+      ],
+      "inferred_edges": [
+        {
+          "left": "general_temporal_constraints",
+          "right": "calendars",
+          "relation": "complements",
+          "condition": "A1"
+        }
+      ]
+    },
+    {
+      "nodes": [
+        "renewable_resources",
+        "general_temporal_constraints",
+        "calendars"
+      ],
+      "inferred_edges": [
+        {
+          "left": "renewable_resources",
+          "right": "calendars",
+          "relation": "requires",
+          "condition": "A2"
+        },
+        {
+          "left": "general_temporal_constraints",
+          "right": "calendars",
+          "relation": "complements",
+          "condition": "A1"
+        }
+      ]
+    }
+  ],
+  "graph_free": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "typed": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "proposal": {
+    "candidate": 3,
+    "status": "speculative, prior art unresolved",
+    "target": "Maintenance during planned electricity outages",
+    "mapping": {
+      "activities": "repair tasks",
+      "capacity": "crew slots",
+      "breaks": "outage periods",
+      "maximum_lag": "inspection deadline after repair starts"
+    },
+    "rationale": "A fixed inspection deadline can force a repair to start after an outage.",
+    "contradiction": "Safety staffing may be required during the outage, violating A2.",
+    "limitation": "Calendar interruption may invalidate a partially completed repair.",
+    "prediction": "On some feasible schedules the joint delay exceeds the sum of isolated delays.",
+    "test": "Solve all four conditions on new feasible instances. Report the interaction and infeasibility separately."
+  }
+}

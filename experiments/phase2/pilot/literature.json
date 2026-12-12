@@ -1,0 +1,114 @@
+{
+  "2404.07738": {
+    "sha256": "bca80901a962b710b18f712b619c0992d9a9650de70756fef0d2cc7129faad0c",
+    "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+    "references": 47,
+    "mentions": {}
+  },
+  "2409.14634": {
+    "sha256": "32a02ce616a420a42783693fb65cc774ed54ccb41e97282be3e348b6f101de6d",
+    "title": "Scideator: Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation",
+    "references": 67,
+    "mentions": {
+      "scimon": [
+        65
+      ],
+      "researchagent": [
+        5
+      ],
+      "solvent:": [
+        10
+      ]
+    }
+  },
+  "2502.01390": {
+    "sha256": "084595e17a20ed39df8c3030f2391b7578eaaf2d091915cf3f0cf8da38858917",
+    "title": "Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant",
+    "references": 110,
+    "mentions": {}
+  },
+  "2502.19295": {
+    "sha256": "35da490a46db7ce75f4602aa9dc07a7db46bfccabdb7c579af4374d92b7201d6",
+    "title": "Complex LLM Planning via Automated Heuristics Discovery",
+    "references": 39,
+    "mentions": {}
+  },
+  "2503.08549": {
+    "sha256": "dee403fe3387171636ccc298ac4914b1381c3405dd0403e55c9c049a182666cb",
+    "title": "GoAI: Enhancing AI Students\u2019 Learning Paths and Idea Generation via Graph of AI Ideas",
+    "references": 31,
+    "mentions": {
+      "scimon": [
+        26
+      ],
+      "researchagent": [
+        7
+      ]
+    }
+  },
+  "2503.21248": {
+    "sha256": "b915f8ba10e44e20129a3fdc48730e41d0d4750c59f8d1741ce1a898e2c2c4ab",
+    "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+    "references": 32,
+    "mentions": {
+      "scimon": [
+        26
+      ]
+    }
+  },
+  "2504.18765v3": {
+    "sha256": "d0da6f10a979f0feabe63ffb62daf8e981165653a1ff26dbbdc2bbff8852a98e",
+    "title": "A Vision for Auto Research with LLM Agents",
+    "references": 21,
+    "mentions": {}
+  },
+  "2603.01092": {
+    "sha256": "3c0033c4f2e60aacb57824ff96503fcb14f304086dfc22e662b33008036a76bb",
+    "title": "The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions",
+    "references": 51,
+    "mentions": {
+      "scideator": [
+        33
+      ],
+      "scimon": [
+        43
+      ],
+      "researchagent": [
+        4
+      ]
+    }
+  },
+  "2603.12226": {
+    "sha256": "bfe13f03d85d9ee5f4e4cb8402121575bd55bd99588e2aa8688fea674fb4b46f",
+    "title": "Sparking Scientific Creativity viaLLM-Driven Interdisciplinary Inspiration",
+    "references": 50,
+    "mentions": {
+      "scimon": [
+        43
+      ]
+    }
+  },
+  "2605.27905v2": {
+    "sha256": "272453cfa885129c218c0ae94b5d581d1018294506eea4d74889a382ad0aa8fb",
+    "title": "AI Research Agents Narrow Scientific Exploration",
+    "references": 39,
+    "mentions": {
+      "scimon": [
+        37
+      ],
+      "researchagent": [
+        3
+      ]
+    }
+  },
+  "2606.09105": {
+    "sha256": "2a9511546d766714a6c248d7851edb9828eb859e2650edc3624bb214dbea3fd1",
+    "title": "Graph2Idea: Retrieval-Augmented Scientific Idea Generation with Graph-Structured Contexts",
+    "references": 34,
+    "mentions": {
+      "researchagent": [
+        2
+      ]
+    }
+  }
+}

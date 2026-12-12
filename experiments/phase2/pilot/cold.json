@@ -1,0 +1,19 @@
+{
+  "manifest": {
+    "source": "96b73343d76ad49455206e2b5b25d9719f2a0bb0219ccd5dc4633e93860b8966",
+    "model": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "tokenizer": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "runtime": "1.32.0",
+    "pool": "CLS-L2-512-v1"
+  },
+  "encode_seconds": {
+    "queries": 0.9912511879999784,
+    "title": 1.2541443860000072,
+    "abstract": 13.835019824000028,
+    "paper": 14.081192409000096,
+    "context": 29.09399379299998,
+    "sentence": 15.887366387999919
+  },
+  "total_seconds": 76.21803942200017,
+  "peak_rss_kib": 842200
+}

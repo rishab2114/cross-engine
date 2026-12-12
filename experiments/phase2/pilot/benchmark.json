@@ -1,0 +1,5179 @@
+{
+  "manifest": {
+    "source": "96b73343d76ad49455206e2b5b25d9719f2a0bb0219ccd5dc4633e93860b8966",
+    "model": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "tokenizer": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "runtime": "1.32.0",
+    "pool": "CLS-L2-512-v1"
+  },
+  "queries": 77,
+  "clusters": 70,
+  "metrics": {
+    "tfidf": {
+      "mrr": 0.7331397913762012,
+      "recall5": 0.8701298701298701,
+      "ndcg": 0.793301083329363,
+      "ci_vs_bm25_paper": [
+        -0.2238098789070235,
+        -0.10105386399811245
+      ],
+      "ci_vs_tfidf": [
+        0.0,
+        0.0
+      ]
+    },
+    "bm25": {
+      "mrr": 0.7918347402913041,
+      "recall5": 0.8831168831168831,
+      "ndcg": 0.8363844553264885,
+      "ci_vs_bm25_paper": [
+        -0.16150901841396823,
+        -0.0446450799516586
+      ],
+      "ci_vs_tfidf": [
+        0.024764782070963748,
+        0.0973716487776239
+      ]
+    },
+    "tfidf_paper": {
+      "mrr": 0.8102870073649294,
+      "recall5": 0.961038961038961,
+      "ndcg": 0.8571590454398722,
+      "ci_vs_bm25_paper": [
+        -0.13576459516807618,
+        -0.03506620983183488
+      ],
+      "ci_vs_tfidf": [
+        0.03405074342980386,
+        0.12175727298860495
+      ]
+    },
+    "bm25_paper": {
+      "mrr": 0.8921356421356421,
+      "recall5": 0.987012987012987,
+      "ndcg": 0.9195177090466867,
+      "ci_vs_bm25_paper": [
+        0.0,
+        0.0
+      ],
+      "ci_vs_tfidf": [
+        0.10105386399811245,
+        0.2238098789070235
+      ]
+    },
+    "title": {
+      "mrr": 0.8243032390821942,
+      "recall5": 0.9090909090909091,
+      "ndcg": 0.8645999402579474,
+      "ci_vs_bm25_paper": [
+        -0.1375782096858435,
+        -0.0036990176330929966
+      ],
+      "ci_vs_tfidf": [
+        -0.0024812695625844993,
+        0.1830989208134621
+      ]
+    },
+    "abstract": {
+      "mrr": 0.8082292311935895,
+      "recall5": 0.9090909090909091,
+      "ndcg": 0.8509309340732507,
+      "ci_vs_bm25_paper": [
+        -0.1477002751311744,
+        -0.024805159300310173
+      ],
+      "ci_vs_tfidf": [
+        0.01562941879511791,
+        0.13825436217836992
+      ]
+    },
+    "paper": {
+      "mrr": 0.8911770768913627,
+      "recall5": 0.974025974025974,
+      "ndcg": 0.9181764145243503,
+      "ci_vs_bm25_paper": [
+        -0.054729990509100095,
+        0.052339431913116116
+      ],
+      "ci_vs_tfidf": [
+        0.09054430667641294,
+        0.22993191114572553
+      ]
+    },
+    "context": {
+      "mrr": 0.8382710127547993,
+      "recall5": 0.9090909090909091,
+      "ndcg": 0.8735452731444208,
+      "ci_vs_bm25_paper": [
+        -0.11701600715532864,
+        0.005830920102300122
+      ],
+      "ci_vs_tfidf": [
+        0.04796830409251996,
+        0.16771317924948845
+      ]
+    },
+    "sentence": {
+      "mrr": 0.7668837231862441,
+      "recall5": 0.8701298701298701,
+      "ndcg": 0.8191125502121629,
+      "ci_vs_bm25_paper": [
+        -0.1996838546529723,
+        -0.053763801353874915
+      ],
+      "ci_vs_tfidf": [
+        -0.021057180486647207,
+        0.09182388160889886
+      ]
+    },
+    "purpose": {
+      "mrr": 0.7633742701702309,
+      "recall5": 0.8441558441558441,
+      "ndcg": 0.8124518959701317,
+      "ci_vs_bm25_paper": [
+        -0.19828656812339976,
+        -0.06385630582974818
+      ],
+      "ci_vs_tfidf": [
+        -0.03834127316684603,
+        0.10009402579320481
+      ]
+    },
+    "method": {
+      "mrr": 0.7294929516296512,
+      "recall5": 0.8051948051948052,
+      "ndcg": 0.7873814508734704,
+      "ci_vs_bm25_paper": [
+        -0.2427498070652077,
+        -0.08621287018121955
+      ],
+      "ci_vs_tfidf": [
+        -0.07915437919655213,
+        0.07242285833447383
+      ]
+    },
+    "mechanism": {
+      "mrr": 0.7248648086358144,
+      "recall5": 0.8571428571428571,
+      "ndcg": 0.7843383506024922,
+      "ci_vs_bm25_paper": [
+        -0.24502200475401217,
+        -0.09153640458417489
+      ],
+      "ci_vs_tfidf": [
+        -0.08937732715227141,
+        0.07512980271965729
+      ]
+    },
+    "finding": {
+      "mrr": 0.7087404972280551,
+      "recall5": 0.7922077922077922,
+      "ndcg": 0.7679258383891352,
+      "ci_vs_bm25_paper": [
+        -0.26909933843714984,
+        -0.10122097533305427
+      ],
+      "ci_vs_tfidf": [
+        -0.1098475732346036,
+        0.06141499637328085
+      ]
+    },
+    "bm25+context": {
+      "mrr": 0.8489871083678152,
+      "recall5": 0.9090909090909091,
+      "ndcg": 0.8805880534028954,
+      "ci_vs_bm25_paper": [
+        -0.10129414838035998,
+        0.011406967785068669
+      ],
+      "ci_vs_tfidf": [
+        0.06857872510600026,
+        0.16761064287042357
+      ]
+    },
+    "abstract+mechanism": {
+      "mrr": 0.7375311800195142,
+      "recall5": 0.8571428571428571,
+      "ndcg": 0.7953795337121661,
+      "ci_vs_bm25_paper": [
+        -0.2287697746973518,
+        -0.08205419741503907
+      ],
+      "ci_vs_tfidf": [
+        -0.07220763716236307,
+        0.08403418206844813
+      ]
+    }
+  },
+  "encode_seconds": {},
+  "total_seconds": 1.0115018799999689,
+  "peak_rss_kib": 366448,
+  "spans": [
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        0,
+        310
+      ],
+      "span": [
+        0,
+        118
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        0,
+        464
+      ],
+      "span": [
+        119,
+        310
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        119,
+        600
+      ],
+      "span": [
+        311,
+        464
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        311,
+        797
+      ],
+      "span": [
+        465,
+        600
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        465,
+        847
+      ],
+      "span": [
+        601,
+        797
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        601,
+        900
+      ],
+      "span": [
+        798,
+        847
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2950094258",
+      "version": "2e54bb5ac8627372a107899f121033c4b7f54758473f285e2ab0ccf3514bc898",
+      "section": "abstract",
+      "context": [
+        798,
+        900
+      ],
+      "span": [
+        848,
+        900
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        0,
+        346
+      ],
+      "span": [
+        0,
+        148
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        0,
+        379
+      ],
+      "span": [
+        149,
+        346
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        149,
+        468
+      ],
+      "span": [
+        347,
+        379
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        347,
+        518
+      ],
+      "span": [
+        380,
+        468
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        380,
+        675
+      ],
+      "span": [
+        469,
+        518
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        469,
+        682
+      ],
+      "span": [
+        519,
+        675
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W601157584",
+      "version": "37ee39730c6803c438044ff9ce159e2332d6f34464c7f77c1a723667b0fb908c",
+      "section": "abstract",
+      "context": [
+        519,
+        682
+      ],
+      "span": [
+        676,
+        682
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W47640828",
+      "version": "20a384f182861e0cce24345402f56478640f092e15e4f14e3ad691475fa8a2db",
+      "section": "abstract",
+      "context": [
+        0,
+        627
+      ],
+      "span": [
+        0,
+        446
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W47640828",
+      "version": "20a384f182861e0cce24345402f56478640f092e15e4f14e3ad691475fa8a2db",
+      "section": "abstract",
+      "context": [
+        0,
+        700
+      ],
+      "span": [
+        447,
+        627
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W47640828",
+      "version": "20a384f182861e0cce24345402f56478640f092e15e4f14e3ad691475fa8a2db",
+      "section": "abstract",
+      "context": [
+        447,
+        700
+      ],
+      "span": [
+        628,
+        700
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2349099221",
+      "version": "7e977c4741f20b8a864ecc80fc55c1cdbfe8c4aa1a3a553ac7ceba96c6ae8814",
+      "section": "abstract",
+      "context": [
+        0,
+        512
+      ],
+      "span": [
+        0,
+        96
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2349099221",
+      "version": "7e977c4741f20b8a864ecc80fc55c1cdbfe8c4aa1a3a553ac7ceba96c6ae8814",
+      "section": "abstract",
+      "context": [
+        0,
+        512
+      ],
+      "span": [
+        97,
+        512
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2972419514",
+      "version": "879ee1cb245b032fa2fdae982443a28964544feb710700d3e1d09970dec30909",
+      "section": "abstract",
+      "context": [
+        0,
+        291
+      ],
+      "span": [
+        0,
+        152
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2972419514",
+      "version": "879ee1cb245b032fa2fdae982443a28964544feb710700d3e1d09970dec30909",
+      "section": "abstract",
+      "context": [
+        0,
+        553
+      ],
+      "span": [
+        153,
+        291
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2972419514",
+      "version": "879ee1cb245b032fa2fdae982443a28964544feb710700d3e1d09970dec30909",
+      "section": "abstract",
+      "context": [
+        153,
+        700
+      ],
+      "span": [
+        292,
+        553
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2972419514",
+      "version": "879ee1cb245b032fa2fdae982443a28964544feb710700d3e1d09970dec30909",
+      "section": "abstract",
+      "context": [
+        292,
+        700
+      ],
+      "span": [
+        554,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2952711196",
+      "version": "1f90998cc3e7de557ae5339bf9c0122be09da2c2cb4d6992eb52de60656370a8",
+      "section": "abstract",
+      "context": [
+        0,
+        135
+      ],
+      "span": [
+        0,
+        50
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2952711196",
+      "version": "1f90998cc3e7de557ae5339bf9c0122be09da2c2cb4d6992eb52de60656370a8",
+      "section": "abstract",
+      "context": [
+        0,
+        396
+      ],
+      "span": [
+        51,
+        135
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2952711196",
+      "version": "1f90998cc3e7de557ae5339bf9c0122be09da2c2cb4d6992eb52de60656370a8",
+      "section": "abstract",
+      "context": [
+        51,
+        900
+      ],
+      "span": [
+        136,
+        396
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2952711196",
+      "version": "1f90998cc3e7de557ae5339bf9c0122be09da2c2cb4d6992eb52de60656370a8",
+      "section": "abstract",
+      "context": [
+        136,
+        900
+      ],
+      "span": [
+        397,
+        900
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2046652401",
+      "version": "27c4f6d9a2f198f75dbc30923b4981f40bf764c6254aebb302f26c60adff5527",
+      "section": "abstract",
+      "context": [
+        0,
+        290
+      ],
+      "span": [
+        0,
+        149
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W2046652401",
+      "version": "27c4f6d9a2f198f75dbc30923b4981f40bf764c6254aebb302f26c60adff5527",
+      "section": "abstract",
+      "context": [
+        0,
+        479
+      ],
+      "span": [
+        150,
+        290
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2046652401",
+      "version": "27c4f6d9a2f198f75dbc30923b4981f40bf764c6254aebb302f26c60adff5527",
+      "section": "abstract",
+      "context": [
+        150,
+        700
+      ],
+      "span": [
+        291,
+        479
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2046652401",
+      "version": "27c4f6d9a2f198f75dbc30923b4981f40bf764c6254aebb302f26c60adff5527",
+      "section": "abstract",
+      "context": [
+        291,
+        700
+      ],
+      "span": [
+        480,
+        700
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2362301962",
+      "version": "6a3f31093927e8cc10779b0ee2742df2ac4a45930216c8b55761c469e775506e",
+      "section": "abstract",
+      "context": [
+        0,
+        824
+      ],
+      "span": [
+        0,
+        824
+      ],
+      "inferred_facets": [
+        "method",
+        "mechanism",
+        "finding"
+      ]
+    },
+    {
+      "work": "W1926170287",
+      "version": "45b5b0987743deaaffce571b5d02b5ac0d70cf8af909bae81bc7068eebb9ca8c",
+      "section": "abstract",
+      "context": [
+        0,
+        351
+      ],
+      "span": [
+        0,
+        130
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1926170287",
+      "version": "45b5b0987743deaaffce571b5d02b5ac0d70cf8af909bae81bc7068eebb9ca8c",
+      "section": "abstract",
+      "context": [
+        0,
+        691
+      ],
+      "span": [
+        131,
+        351
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W1926170287",
+      "version": "45b5b0987743deaaffce571b5d02b5ac0d70cf8af909bae81bc7068eebb9ca8c",
+      "section": "abstract",
+      "context": [
+        131,
+        757
+      ],
+      "span": [
+        352,
+        691
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1926170287",
+      "version": "45b5b0987743deaaffce571b5d02b5ac0d70cf8af909bae81bc7068eebb9ca8c",
+      "section": "abstract",
+      "context": [
+        352,
+        757
+      ],
+      "span": [
+        692,
+        757
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2547039707",
+      "version": "b48a1feca7cc6af9100c126e39dc76d69c53e6484dbcb7c787bf9e5d39c79e71",
+      "section": "abstract",
+      "context": [
+        0,
+        319
+      ],
+      "span": [
+        0,
+        319
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2973198992",
+      "version": "a4beb83f5d681ba03bcb2c5111a9f331769fb89da182ba051271a7c60136b45b",
+      "section": "abstract",
+      "context": [
+        0,
+        292
+      ],
+      "span": [
+        0,
+        105
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2973198992",
+      "version": "a4beb83f5d681ba03bcb2c5111a9f331769fb89da182ba051271a7c60136b45b",
+      "section": "abstract",
+      "context": [
+        0,
+        480
+      ],
+      "span": [
+        106,
+        292
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W2973198992",
+      "version": "a4beb83f5d681ba03bcb2c5111a9f331769fb89da182ba051271a7c60136b45b",
+      "section": "abstract",
+      "context": [
+        106,
+        665
+      ],
+      "span": [
+        293,
+        480
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2973198992",
+      "version": "a4beb83f5d681ba03bcb2c5111a9f331769fb89da182ba051271a7c60136b45b",
+      "section": "abstract",
+      "context": [
+        293,
+        700
+      ],
+      "span": [
+        481,
+        665
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2973198992",
+      "version": "a4beb83f5d681ba03bcb2c5111a9f331769fb89da182ba051271a7c60136b45b",
+      "section": "abstract",
+      "context": [
+        481,
+        700
+      ],
+      "span": [
+        666,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        0,
+        194
+      ],
+      "span": [
+        0,
+        68
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        0,
+        294
+      ],
+      "span": [
+        69,
+        194
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        69,
+        458
+      ],
+      "span": [
+        195,
+        294
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        195,
+        645
+      ],
+      "span": [
+        295,
+        458
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        295,
+        819
+      ],
+      "span": [
+        459,
+        645
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        459,
+        900
+      ],
+      "span": [
+        646,
+        819
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W3199160724",
+      "version": "de6dd3e16fc2fb3e9caa6b9aac61391b8c312bb92f86f612cc8ad8502b6686c1",
+      "section": "abstract",
+      "context": [
+        646,
+        900
+      ],
+      "span": [
+        820,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2360250135",
+      "version": "be7744d3cad19f04778bdad9c905a70e210d724b6b936e8eb4afb69e9c9de9f4",
+      "section": "abstract",
+      "context": [
+        0,
+        546
+      ],
+      "span": [
+        0,
+        156
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2360250135",
+      "version": "be7744d3cad19f04778bdad9c905a70e210d724b6b936e8eb4afb69e9c9de9f4",
+      "section": "abstract",
+      "context": [
+        0,
+        747
+      ],
+      "span": [
+        157,
+        546
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2360250135",
+      "version": "be7744d3cad19f04778bdad9c905a70e210d724b6b936e8eb4afb69e9c9de9f4",
+      "section": "abstract",
+      "context": [
+        157,
+        747
+      ],
+      "span": [
+        547,
+        747
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2350487580",
+      "version": "8708880a3d2d521a95192da775dcb34422151ea65b687f923cbee0df551720d2",
+      "section": "abstract",
+      "context": [
+        0,
+        432
+      ],
+      "span": [
+        0,
+        432
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2783607255",
+      "version": "4310be6d10f0cb7cdcaebacb3c43d790fb8bd262958eabf8895b286fb3207b6b",
+      "section": "abstract",
+      "context": [
+        0,
+        367
+      ],
+      "span": [
+        0,
+        165
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2783607255",
+      "version": "4310be6d10f0cb7cdcaebacb3c43d790fb8bd262958eabf8895b286fb3207b6b",
+      "section": "abstract",
+      "context": [
+        0,
+        553
+      ],
+      "span": [
+        166,
+        367
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2783607255",
+      "version": "4310be6d10f0cb7cdcaebacb3c43d790fb8bd262958eabf8895b286fb3207b6b",
+      "section": "abstract",
+      "context": [
+        166,
+        742
+      ],
+      "span": [
+        368,
+        553
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2783607255",
+      "version": "4310be6d10f0cb7cdcaebacb3c43d790fb8bd262958eabf8895b286fb3207b6b",
+      "section": "abstract",
+      "context": [
+        368,
+        900
+      ],
+      "span": [
+        554,
+        742
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2783607255",
+      "version": "4310be6d10f0cb7cdcaebacb3c43d790fb8bd262958eabf8895b286fb3207b6b",
+      "section": "abstract",
+      "context": [
+        554,
+        900
+      ],
+      "span": [
+        743,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2353774010",
+      "version": "98993257364ef69d80ce8faf09e83c97c196dc9841a5ded2f9f7ce34365e619e",
+      "section": "abstract",
+      "context": [
+        0,
+        900
+      ],
+      "span": [
+        0,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W584723762",
+      "version": "7e2ca2b86598cbe22922f5ad3e0e6ec4b996d3bbe0ad554b584881bb92efe708",
+      "section": "abstract",
+      "context": [
+        0,
+        423
+      ],
+      "span": [
+        0,
+        179
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W584723762",
+      "version": "7e2ca2b86598cbe22922f5ad3e0e6ec4b996d3bbe0ad554b584881bb92efe708",
+      "section": "abstract",
+      "context": [
+        0,
+        519
+      ],
+      "span": [
+        180,
+        423
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W584723762",
+      "version": "7e2ca2b86598cbe22922f5ad3e0e6ec4b996d3bbe0ad554b584881bb92efe708",
+      "section": "abstract",
+      "context": [
+        180,
+        622
+      ],
+      "span": [
+        424,
+        519
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W584723762",
+      "version": "7e2ca2b86598cbe22922f5ad3e0e6ec4b996d3bbe0ad554b584881bb92efe708",
+      "section": "abstract",
+      "context": [
+        424,
+        666
+      ],
+      "span": [
+        520,
+        622
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W584723762",
+      "version": "7e2ca2b86598cbe22922f5ad3e0e6ec4b996d3bbe0ad554b584881bb92efe708",
+      "section": "abstract",
+      "context": [
+        520,
+        666
+      ],
+      "span": [
+        623,
+        666
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1569322158",
+      "version": "e6bf4b044cd3badc8c30c93215475f66e4d4f99b0433e410b47b3216101525d3",
+      "section": "abstract",
+      "context": [
+        0,
+        617
+      ],
+      "span": [
+        0,
+        273
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1569322158",
+      "version": "e6bf4b044cd3badc8c30c93215475f66e4d4f99b0433e410b47b3216101525d3",
+      "section": "abstract",
+      "context": [
+        0,
+        900
+      ],
+      "span": [
+        274,
+        617
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1569322158",
+      "version": "e6bf4b044cd3badc8c30c93215475f66e4d4f99b0433e410b47b3216101525d3",
+      "section": "abstract",
+      "context": [
+        274,
+        900
+      ],
+      "span": [
+        618,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3209913527",
+      "version": "95af8e3c5f1a02c340b3a30c359a638c2f94dfffa5e5a589e872e7531afc2d76",
+      "section": "abstract",
+      "context": [
+        0,
+        281
+      ],
+      "span": [
+        0,
+        124
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3209913527",
+      "version": "95af8e3c5f1a02c340b3a30c359a638c2f94dfffa5e5a589e872e7531afc2d76",
+      "section": "abstract",
+      "context": [
+        0,
+        360
+      ],
+      "span": [
+        125,
+        281
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3209913527",
+      "version": "95af8e3c5f1a02c340b3a30c359a638c2f94dfffa5e5a589e872e7531afc2d76",
+      "section": "abstract",
+      "context": [
+        125,
+        432
+      ],
+      "span": [
+        282,
+        360
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3209913527",
+      "version": "95af8e3c5f1a02c340b3a30c359a638c2f94dfffa5e5a589e872e7531afc2d76",
+      "section": "abstract",
+      "context": [
+        282,
+        633
+      ],
+      "span": [
+        361,
+        432
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3209913527",
+      "version": "95af8e3c5f1a02c340b3a30c359a638c2f94dfffa5e5a589e872e7531afc2d76",
+      "section": "abstract",
+      "context": [
+        361,
+        633
+      ],
+      "span": [
+        433,
+        633
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2033233794",
+      "version": "e8a1493c73528e6ef37a0420c55d4c466e60dbbf95f5e42432c347cafe364353",
+      "section": "abstract",
+      "context": [
+        0,
+        264
+      ],
+      "span": [
+        0,
+        204
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2033233794",
+      "version": "e8a1493c73528e6ef37a0420c55d4c466e60dbbf95f5e42432c347cafe364353",
+      "section": "abstract",
+      "context": [
+        0,
+        422
+      ],
+      "span": [
+        205,
+        264
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2033233794",
+      "version": "e8a1493c73528e6ef37a0420c55d4c466e60dbbf95f5e42432c347cafe364353",
+      "section": "abstract",
+      "context": [
+        205,
+        567
+      ],
+      "span": [
+        265,
+        422
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2033233794",
+      "version": "e8a1493c73528e6ef37a0420c55d4c466e60dbbf95f5e42432c347cafe364353",
+      "section": "abstract",
+      "context": [
+        265,
+        700
+      ],
+      "span": [
+        423,
+        567
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2033233794",
+      "version": "e8a1493c73528e6ef37a0420c55d4c466e60dbbf95f5e42432c347cafe364353",
+      "section": "abstract",
+      "context": [
+        423,
+        700
+      ],
+      "span": [
+        568,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W614613053",
+      "version": "1ac199c776a51d9f97cb5bbdd0ea7c1fe5e3cf1fe9bc4c976e9a3e9e13c33321",
+      "section": "abstract",
+      "context": [
+        0,
+        300
+      ],
+      "span": [
+        0,
+        132
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W614613053",
+      "version": "1ac199c776a51d9f97cb5bbdd0ea7c1fe5e3cf1fe9bc4c976e9a3e9e13c33321",
+      "section": "abstract",
+      "context": [
+        0,
+        300
+      ],
+      "span": [
+        133,
+        300
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2124889793",
+      "version": "b2d14b844c0b58563ee71b17e2a773d62a8862237f5db4e5a27586b3d9791774",
+      "section": "abstract",
+      "context": [
+        0,
+        519
+      ],
+      "span": [
+        0,
+        161
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2124889793",
+      "version": "b2d14b844c0b58563ee71b17e2a773d62a8862237f5db4e5a27586b3d9791774",
+      "section": "abstract",
+      "context": [
+        0,
+        694
+      ],
+      "span": [
+        162,
+        519
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2124889793",
+      "version": "b2d14b844c0b58563ee71b17e2a773d62a8862237f5db4e5a27586b3d9791774",
+      "section": "abstract",
+      "context": [
+        162,
+        700
+      ],
+      "span": [
+        520,
+        694
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2124889793",
+      "version": "b2d14b844c0b58563ee71b17e2a773d62a8862237f5db4e5a27586b3d9791774",
+      "section": "abstract",
+      "context": [
+        520,
+        700
+      ],
+      "span": [
+        695,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7137759831",
+      "version": "b71e22bd01e81435df8695b80eb86229dcc011c703c633ec0d195080f04ebd90",
+      "section": "abstract",
+      "context": [
+        0,
+        370
+      ],
+      "span": [
+        0,
+        370
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1529479418",
+      "version": "79af8b2a8f4341e973c0498f81ad914fd7f869753c353fe1188f144feff045fd",
+      "section": "abstract",
+      "context": [
+        0,
+        42
+      ],
+      "span": [
+        0,
+        42
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2373365920",
+      "version": "7efc3e71fbf7e74b3c9e59a6725bb75ee3d4a3c4abf7e8f1ad25fd104ba34ca9",
+      "section": "abstract",
+      "context": [
+        0,
+        700
+      ],
+      "span": [
+        0,
+        700
+      ],
+      "inferred_facets": [
+        "method",
+        "finding"
+      ]
+    },
+    {
+      "work": "W2127711997",
+      "version": "ec9fcf9d00ae6d0ae9cc2338c715689755fc1a63a7a91b1acd7a0dbaf3b19eed",
+      "section": "abstract",
+      "context": [
+        0,
+        386
+      ],
+      "span": [
+        0,
+        201
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2127711997",
+      "version": "ec9fcf9d00ae6d0ae9cc2338c715689755fc1a63a7a91b1acd7a0dbaf3b19eed",
+      "section": "abstract",
+      "context": [
+        0,
+        554
+      ],
+      "span": [
+        202,
+        386
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2127711997",
+      "version": "ec9fcf9d00ae6d0ae9cc2338c715689755fc1a63a7a91b1acd7a0dbaf3b19eed",
+      "section": "abstract",
+      "context": [
+        202,
+        554
+      ],
+      "span": [
+        387,
+        554
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2097300957",
+      "version": "d6ca7fc47d187a0e1065ad0b5e9241320883d092daa317828b5ad7e9457eb402",
+      "section": "abstract",
+      "context": [
+        0,
+        264
+      ],
+      "span": [
+        0,
+        150
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2097300957",
+      "version": "d6ca7fc47d187a0e1065ad0b5e9241320883d092daa317828b5ad7e9457eb402",
+      "section": "abstract",
+      "context": [
+        0,
+        503
+      ],
+      "span": [
+        151,
+        264
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2097300957",
+      "version": "d6ca7fc47d187a0e1065ad0b5e9241320883d092daa317828b5ad7e9457eb402",
+      "section": "abstract",
+      "context": [
+        151,
+        661
+      ],
+      "span": [
+        265,
+        503
+      ],
+      "inferred_facets": [
+        "method",
+        "finding"
+      ]
+    },
+    {
+      "work": "W2097300957",
+      "version": "d6ca7fc47d187a0e1065ad0b5e9241320883d092daa317828b5ad7e9457eb402",
+      "section": "abstract",
+      "context": [
+        265,
+        900
+      ],
+      "span": [
+        504,
+        661
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2097300957",
+      "version": "d6ca7fc47d187a0e1065ad0b5e9241320883d092daa317828b5ad7e9457eb402",
+      "section": "abstract",
+      "context": [
+        504,
+        900
+      ],
+      "span": [
+        662,
+        900
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W3123785636",
+      "version": "98c15020ed023f12b52e41941238918e61e163f6be5d4c91f6bd9919a0cef628",
+      "section": "abstract",
+      "context": [
+        0,
+        302
+      ],
+      "span": [
+        0,
+        105
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3123785636",
+      "version": "98c15020ed023f12b52e41941238918e61e163f6be5d4c91f6bd9919a0cef628",
+      "section": "abstract",
+      "context": [
+        0,
+        370
+      ],
+      "span": [
+        106,
+        302
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3123785636",
+      "version": "98c15020ed023f12b52e41941238918e61e163f6be5d4c91f6bd9919a0cef628",
+      "section": "abstract",
+      "context": [
+        106,
+        552
+      ],
+      "span": [
+        303,
+        370
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3123785636",
+      "version": "98c15020ed023f12b52e41941238918e61e163f6be5d4c91f6bd9919a0cef628",
+      "section": "abstract",
+      "context": [
+        303,
+        635
+      ],
+      "span": [
+        371,
+        552
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W3123785636",
+      "version": "98c15020ed023f12b52e41941238918e61e163f6be5d4c91f6bd9919a0cef628",
+      "section": "abstract",
+      "context": [
+        371,
+        635
+      ],
+      "span": [
+        553,
+        635
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W162044588",
+      "version": "0ae49cd6eaac3693a36b52e2128b95ca9149f1446fc7e950bc5d84465977d0e0",
+      "section": "abstract",
+      "context": [
+        0,
+        208
+      ],
+      "span": [
+        0,
+        86
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W162044588",
+      "version": "0ae49cd6eaac3693a36b52e2128b95ca9149f1446fc7e950bc5d84465977d0e0",
+      "section": "abstract",
+      "context": [
+        0,
+        311
+      ],
+      "span": [
+        87,
+        208
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W162044588",
+      "version": "0ae49cd6eaac3693a36b52e2128b95ca9149f1446fc7e950bc5d84465977d0e0",
+      "section": "abstract",
+      "context": [
+        87,
+        460
+      ],
+      "span": [
+        209,
+        311
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W162044588",
+      "version": "0ae49cd6eaac3693a36b52e2128b95ca9149f1446fc7e950bc5d84465977d0e0",
+      "section": "abstract",
+      "context": [
+        209,
+        548
+      ],
+      "span": [
+        312,
+        460
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W162044588",
+      "version": "0ae49cd6eaac3693a36b52e2128b95ca9149f1446fc7e950bc5d84465977d0e0",
+      "section": "abstract",
+      "context": [
+        312,
+        548
+      ],
+      "span": [
+        461,
+        548
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4403751274",
+      "version": "d15b47a89a854302567b6305fa0477bbc64e2bf35d6347909a6de84f33b4db24",
+      "section": "abstract",
+      "context": [
+        0,
+        277
+      ],
+      "span": [
+        0,
+        93
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4403751274",
+      "version": "d15b47a89a854302567b6305fa0477bbc64e2bf35d6347909a6de84f33b4db24",
+      "section": "abstract",
+      "context": [
+        0,
+        364
+      ],
+      "span": [
+        94,
+        277
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4403751274",
+      "version": "d15b47a89a854302567b6305fa0477bbc64e2bf35d6347909a6de84f33b4db24",
+      "section": "abstract",
+      "context": [
+        94,
+        481
+      ],
+      "span": [
+        278,
+        364
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4403751274",
+      "version": "d15b47a89a854302567b6305fa0477bbc64e2bf35d6347909a6de84f33b4db24",
+      "section": "abstract",
+      "context": [
+        278,
+        638
+      ],
+      "span": [
+        365,
+        481
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4403751274",
+      "version": "d15b47a89a854302567b6305fa0477bbc64e2bf35d6347909a6de84f33b4db24",
+      "section": "abstract",
+      "context": [
+        365,
+        638
+      ],
+      "span": [
+        482,
+        638
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1482349427",
+      "version": "56a048d83b8c15dd83765acdb5e813105222c5215f23a38baa897a8384f38e71",
+      "section": "abstract",
+      "context": [
+        0,
+        366
+      ],
+      "span": [
+        0,
+        230
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1482349427",
+      "version": "56a048d83b8c15dd83765acdb5e813105222c5215f23a38baa897a8384f38e71",
+      "section": "abstract",
+      "context": [
+        0,
+        687
+      ],
+      "span": [
+        231,
+        366
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1482349427",
+      "version": "56a048d83b8c15dd83765acdb5e813105222c5215f23a38baa897a8384f38e71",
+      "section": "abstract",
+      "context": [
+        231,
+        700
+      ],
+      "span": [
+        367,
+        687
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1482349427",
+      "version": "56a048d83b8c15dd83765acdb5e813105222c5215f23a38baa897a8384f38e71",
+      "section": "abstract",
+      "context": [
+        367,
+        700
+      ],
+      "span": [
+        688,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2817967585",
+      "version": "ee7e1e1412213d9d25ab8d5abae016e3c9c02ef71b60d951dbb23cc501c2709a",
+      "section": "abstract",
+      "context": [
+        0,
+        466
+      ],
+      "span": [
+        0,
+        248
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2817967585",
+      "version": "ee7e1e1412213d9d25ab8d5abae016e3c9c02ef71b60d951dbb23cc501c2709a",
+      "section": "abstract",
+      "context": [
+        0,
+        563
+      ],
+      "span": [
+        250,
+        466
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W2817967585",
+      "version": "ee7e1e1412213d9d25ab8d5abae016e3c9c02ef71b60d951dbb23cc501c2709a",
+      "section": "abstract",
+      "context": [
+        250,
+        700
+      ],
+      "span": [
+        468,
+        563
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2817967585",
+      "version": "ee7e1e1412213d9d25ab8d5abae016e3c9c02ef71b60d951dbb23cc501c2709a",
+      "section": "abstract",
+      "context": [
+        468,
+        700
+      ],
+      "span": [
+        564,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2805681858",
+      "version": "fe5f0057d5e1bf82202c806febf7be7ba64f3ca315038dcddd888925abe4b958",
+      "section": "abstract",
+      "context": [
+        0,
+        379
+      ],
+      "span": [
+        0,
+        142
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2805681858",
+      "version": "fe5f0057d5e1bf82202c806febf7be7ba64f3ca315038dcddd888925abe4b958",
+      "section": "abstract",
+      "context": [
+        0,
+        532
+      ],
+      "span": [
+        143,
+        379
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2805681858",
+      "version": "fe5f0057d5e1bf82202c806febf7be7ba64f3ca315038dcddd888925abe4b958",
+      "section": "abstract",
+      "context": [
+        143,
+        649
+      ],
+      "span": [
+        380,
+        532
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2805681858",
+      "version": "fe5f0057d5e1bf82202c806febf7be7ba64f3ca315038dcddd888925abe4b958",
+      "section": "abstract",
+      "context": [
+        380,
+        700
+      ],
+      "span": [
+        533,
+        649
+      ],
+      "inferred_facets": [
+        "mechanism",
+        "finding"
+      ]
+    },
+    {
+      "work": "W2805681858",
+      "version": "fe5f0057d5e1bf82202c806febf7be7ba64f3ca315038dcddd888925abe4b958",
+      "section": "abstract",
+      "context": [
+        533,
+        700
+      ],
+      "span": [
+        650,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2130305587",
+      "version": "c490f733b0bf83ad8760f939ee5a93661ac277151b9c07d64a98c2ebb9d8c1d1",
+      "section": "abstract",
+      "context": [
+        0,
+        301
+      ],
+      "span": [
+        0,
+        159
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2130305587",
+      "version": "c490f733b0bf83ad8760f939ee5a93661ac277151b9c07d64a98c2ebb9d8c1d1",
+      "section": "abstract",
+      "context": [
+        0,
+        426
+      ],
+      "span": [
+        160,
+        301
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2130305587",
+      "version": "c490f733b0bf83ad8760f939ee5a93661ac277151b9c07d64a98c2ebb9d8c1d1",
+      "section": "abstract",
+      "context": [
+        160,
+        573
+      ],
+      "span": [
+        302,
+        426
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2130305587",
+      "version": "c490f733b0bf83ad8760f939ee5a93661ac277151b9c07d64a98c2ebb9d8c1d1",
+      "section": "abstract",
+      "context": [
+        302,
+        696
+      ],
+      "span": [
+        427,
+        573
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2130305587",
+      "version": "c490f733b0bf83ad8760f939ee5a93661ac277151b9c07d64a98c2ebb9d8c1d1",
+      "section": "abstract",
+      "context": [
+        427,
+        696
+      ],
+      "span": [
+        574,
+        696
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        0,
+        309
+      ],
+      "span": [
+        0,
+        146
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        0,
+        400
+      ],
+      "span": [
+        147,
+        309
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        147,
+        500
+      ],
+      "span": [
+        310,
+        400
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        310,
+        571
+      ],
+      "span": [
+        401,
+        500
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        401,
+        625
+      ],
+      "span": [
+        501,
+        571
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        501,
+        750
+      ],
+      "span": [
+        572,
+        625
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        572,
+        900
+      ],
+      "span": [
+        626,
+        750
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W2793090850",
+      "version": "ce21aafa82c9f19190a4f7a8d5b06c23c03b435d3e40f4a01ab3b0302b6f05e5",
+      "section": "abstract",
+      "context": [
+        626,
+        900
+      ],
+      "span": [
+        751,
+        900
+      ],
+      "inferred_facets": [
+        "method",
+        "purpose"
+      ]
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        0,
+        213
+      ],
+      "span": [
+        0,
+        102
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        0,
+        291
+      ],
+      "span": [
+        103,
+        213
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        103,
+        376
+      ],
+      "span": [
+        214,
+        291
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        214,
+        483
+      ],
+      "span": [
+        292,
+        376
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        292,
+        650
+      ],
+      "span": [
+        377,
+        483
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        377,
+        760
+      ],
+      "span": [
+        484,
+        650
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        484,
+        900
+      ],
+      "span": [
+        651,
+        760
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W1527038541",
+      "version": "f175c3d60771578b2c81d9af29b8e0c020721f4bf924a3908950763b3a3cc1f4",
+      "section": "abstract",
+      "context": [
+        651,
+        900
+      ],
+      "span": [
+        761,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2369650735",
+      "version": "1ba7e93b508a11e7d00cbd3d32eea21a774fec672d24a1d02b18830914a06836",
+      "section": "abstract",
+      "context": [
+        0,
+        354
+      ],
+      "span": [
+        0,
+        354
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        0,
+        239
+      ],
+      "span": [
+        0,
+        119
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        0,
+        358
+      ],
+      "span": [
+        120,
+        239
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        120,
+        473
+      ],
+      "span": [
+        240,
+        358
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        240,
+        685
+      ],
+      "span": [
+        359,
+        473
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        359,
+        700
+      ],
+      "span": [
+        474,
+        685
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W2124404008",
+      "version": "c2b9e08d187180af189afcc8f886f896df7b2edb1a29e8d2f7659dc2238f0fb8",
+      "section": "abstract",
+      "context": [
+        474,
+        700
+      ],
+      "span": [
+        686,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        0,
+        284
+      ],
+      "span": [
+        0,
+        137
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        0,
+        500
+      ],
+      "span": [
+        138,
+        284
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        138,
+        643
+      ],
+      "span": [
+        285,
+        500
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        285,
+        771
+      ],
+      "span": [
+        501,
+        643
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        501,
+        900
+      ],
+      "span": [
+        644,
+        771
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042659290",
+      "version": "210d005f918d3abcf583bc5547ce0d35f47886b10170956e9d313b9ad7da986a",
+      "section": "abstract",
+      "context": [
+        644,
+        900
+      ],
+      "span": [
+        772,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2074609611",
+      "version": "1deadc839a536261bede2c11de3ac1a76c655825c4ceaceba9d9ae1071ab9e5b",
+      "section": "abstract",
+      "context": [
+        0,
+        497
+      ],
+      "span": [
+        0,
+        278
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2074609611",
+      "version": "1deadc839a536261bede2c11de3ac1a76c655825c4ceaceba9d9ae1071ab9e5b",
+      "section": "abstract",
+      "context": [
+        0,
+        586
+      ],
+      "span": [
+        279,
+        497
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2074609611",
+      "version": "1deadc839a536261bede2c11de3ac1a76c655825c4ceaceba9d9ae1071ab9e5b",
+      "section": "abstract",
+      "context": [
+        279,
+        700
+      ],
+      "span": [
+        498,
+        586
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2074609611",
+      "version": "1deadc839a536261bede2c11de3ac1a76c655825c4ceaceba9d9ae1071ab9e5b",
+      "section": "abstract",
+      "context": [
+        498,
+        700
+      ],
+      "span": [
+        587,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3122778373",
+      "version": "1b001df091f2be38e847e65cdc8f1742c7f199b981cdca942518ca8bcddf0ef1",
+      "section": "abstract",
+      "context": [
+        0,
+        321
+      ],
+      "span": [
+        0,
+        106
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3122778373",
+      "version": "1b001df091f2be38e847e65cdc8f1742c7f199b981cdca942518ca8bcddf0ef1",
+      "section": "abstract",
+      "context": [
+        0,
+        458
+      ],
+      "span": [
+        107,
+        321
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3122778373",
+      "version": "1b001df091f2be38e847e65cdc8f1742c7f199b981cdca942518ca8bcddf0ef1",
+      "section": "abstract",
+      "context": [
+        107,
+        529
+      ],
+      "span": [
+        322,
+        458
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3122778373",
+      "version": "1b001df091f2be38e847e65cdc8f1742c7f199b981cdca942518ca8bcddf0ef1",
+      "section": "abstract",
+      "context": [
+        322,
+        728
+      ],
+      "span": [
+        459,
+        529
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3122778373",
+      "version": "1b001df091f2be38e847e65cdc8f1742c7f199b981cdca942518ca8bcddf0ef1",
+      "section": "abstract",
+      "context": [
+        459,
+        728
+      ],
+      "span": [
+        530,
+        728
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2032830055",
+      "version": "9faab798a71e7fbd2332b8ebb2021495f19eca31a32e1fcade71e82d794531b6",
+      "section": "abstract",
+      "context": [
+        0,
+        372
+      ],
+      "span": [
+        0,
+        247
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2032830055",
+      "version": "9faab798a71e7fbd2332b8ebb2021495f19eca31a32e1fcade71e82d794531b6",
+      "section": "abstract",
+      "context": [
+        0,
+        438
+      ],
+      "span": [
+        248,
+        372
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W2032830055",
+      "version": "9faab798a71e7fbd2332b8ebb2021495f19eca31a32e1fcade71e82d794531b6",
+      "section": "abstract",
+      "context": [
+        248,
+        624
+      ],
+      "span": [
+        373,
+        438
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2032830055",
+      "version": "9faab798a71e7fbd2332b8ebb2021495f19eca31a32e1fcade71e82d794531b6",
+      "section": "abstract",
+      "context": [
+        373,
+        700
+      ],
+      "span": [
+        439,
+        624
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W2032830055",
+      "version": "9faab798a71e7fbd2332b8ebb2021495f19eca31a32e1fcade71e82d794531b6",
+      "section": "abstract",
+      "context": [
+        439,
+        700
+      ],
+      "span": [
+        625,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        0,
+        174
+      ],
+      "span": [
+        0,
+        88
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        0,
+        313
+      ],
+      "span": [
+        89,
+        174
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        89,
+        366
+      ],
+      "span": [
+        175,
+        313
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        175,
+        481
+      ],
+      "span": [
+        314,
+        366
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        314,
+        617
+      ],
+      "span": [
+        367,
+        481
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        367,
+        700
+      ],
+      "span": [
+        482,
+        617
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3165600456",
+      "version": "be0c578fc2f444b9450ddfdbb11a169ee5e23446539668d44e90088732aa8550",
+      "section": "abstract",
+      "context": [
+        482,
+        700
+      ],
+      "span": [
+        618,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3098768601",
+      "version": "b6185c14186191f1a5e85e82db146a52c992836c2bb6ad482ff8830f317ac11e",
+      "section": "abstract",
+      "context": [
+        0,
+        221
+      ],
+      "span": [
+        0,
+        145
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3098768601",
+      "version": "b6185c14186191f1a5e85e82db146a52c992836c2bb6ad482ff8830f317ac11e",
+      "section": "abstract",
+      "context": [
+        0,
+        517
+      ],
+      "span": [
+        146,
+        221
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3098768601",
+      "version": "b6185c14186191f1a5e85e82db146a52c992836c2bb6ad482ff8830f317ac11e",
+      "section": "abstract",
+      "context": [
+        146,
+        900
+      ],
+      "span": [
+        222,
+        517
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W3098768601",
+      "version": "b6185c14186191f1a5e85e82db146a52c992836c2bb6ad482ff8830f317ac11e",
+      "section": "abstract",
+      "context": [
+        222,
+        900
+      ],
+      "span": [
+        518,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3095663969",
+      "version": "fa651a17928d31c5d4a9a851f8b1e0098400d55b4ef804def184e00ef396a9a3",
+      "section": "abstract",
+      "context": [
+        0,
+        276
+      ],
+      "span": [
+        0,
+        122
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3095663969",
+      "version": "fa651a17928d31c5d4a9a851f8b1e0098400d55b4ef804def184e00ef396a9a3",
+      "section": "abstract",
+      "context": [
+        0,
+        349
+      ],
+      "span": [
+        123,
+        276
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W3095663969",
+      "version": "fa651a17928d31c5d4a9a851f8b1e0098400d55b4ef804def184e00ef396a9a3",
+      "section": "abstract",
+      "context": [
+        123,
+        349
+      ],
+      "span": [
+        277,
+        349
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4382562924",
+      "version": "06aa952d57df472ec4b1377b73d1b8e859bd83666024a53926454ec0d67f042e",
+      "section": "abstract",
+      "context": [
+        0,
+        285
+      ],
+      "span": [
+        0,
+        178
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4382562924",
+      "version": "06aa952d57df472ec4b1377b73d1b8e859bd83666024a53926454ec0d67f042e",
+      "section": "abstract",
+      "context": [
+        0,
+        470
+      ],
+      "span": [
+        179,
+        285
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4382562924",
+      "version": "06aa952d57df472ec4b1377b73d1b8e859bd83666024a53926454ec0d67f042e",
+      "section": "abstract",
+      "context": [
+        179,
+        666
+      ],
+      "span": [
+        286,
+        470
+      ],
+      "inferred_facets": [
+        "purpose",
+        "finding"
+      ]
+    },
+    {
+      "work": "W4382562924",
+      "version": "06aa952d57df472ec4b1377b73d1b8e859bd83666024a53926454ec0d67f042e",
+      "section": "abstract",
+      "context": [
+        286,
+        700
+      ],
+      "span": [
+        471,
+        666
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4382562924",
+      "version": "06aa952d57df472ec4b1377b73d1b8e859bd83666024a53926454ec0d67f042e",
+      "section": "abstract",
+      "context": [
+        471,
+        700
+      ],
+      "span": [
+        667,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4396679365",
+      "version": "e0d842f766053426a90e25fb179db171b346b7518ddb244ef38c55fee6d94c2a",
+      "section": "abstract",
+      "context": [
+        0,
+        424
+      ],
+      "span": [
+        0,
+        253
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4396679365",
+      "version": "e0d842f766053426a90e25fb179db171b346b7518ddb244ef38c55fee6d94c2a",
+      "section": "abstract",
+      "context": [
+        0,
+        575
+      ],
+      "span": [
+        254,
+        424
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4396679365",
+      "version": "e0d842f766053426a90e25fb179db171b346b7518ddb244ef38c55fee6d94c2a",
+      "section": "abstract",
+      "context": [
+        254,
+        900
+      ],
+      "span": [
+        425,
+        575
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4396679365",
+      "version": "e0d842f766053426a90e25fb179db171b346b7518ddb244ef38c55fee6d94c2a",
+      "section": "abstract",
+      "context": [
+        425,
+        900
+      ],
+      "span": [
+        576,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7233639392",
+      "version": "96475150dc1167f4eccab5eaaad4b75cc2de01db5ef93ec28d7fd76c44b991ce",
+      "section": "abstract",
+      "context": [
+        0,
+        253
+      ],
+      "span": [
+        0,
+        194
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7233639392",
+      "version": "96475150dc1167f4eccab5eaaad4b75cc2de01db5ef93ec28d7fd76c44b991ce",
+      "section": "abstract",
+      "context": [
+        0,
+        386
+      ],
+      "span": [
+        195,
+        253
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7233639392",
+      "version": "96475150dc1167f4eccab5eaaad4b75cc2de01db5ef93ec28d7fd76c44b991ce",
+      "section": "abstract",
+      "context": [
+        195,
+        491
+      ],
+      "span": [
+        254,
+        386
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7233639392",
+      "version": "96475150dc1167f4eccab5eaaad4b75cc2de01db5ef93ec28d7fd76c44b991ce",
+      "section": "abstract",
+      "context": [
+        254,
+        491
+      ],
+      "span": [
+        387,
+        491
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3041023190",
+      "version": "0ae14b7a6c32309243dd2cc3e0ba856ac9e6fb0b0ec23bbad06b1c9c70969bb4",
+      "section": "abstract",
+      "context": [
+        0,
+        328
+      ],
+      "span": [
+        0,
+        171
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3041023190",
+      "version": "0ae14b7a6c32309243dd2cc3e0ba856ac9e6fb0b0ec23bbad06b1c9c70969bb4",
+      "section": "abstract",
+      "context": [
+        0,
+        497
+      ],
+      "span": [
+        172,
+        328
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3041023190",
+      "version": "0ae14b7a6c32309243dd2cc3e0ba856ac9e6fb0b0ec23bbad06b1c9c70969bb4",
+      "section": "abstract",
+      "context": [
+        172,
+        622
+      ],
+      "span": [
+        329,
+        497
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3041023190",
+      "version": "0ae14b7a6c32309243dd2cc3e0ba856ac9e6fb0b0ec23bbad06b1c9c70969bb4",
+      "section": "abstract",
+      "context": [
+        329,
+        700
+      ],
+      "span": [
+        498,
+        622
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3041023190",
+      "version": "0ae14b7a6c32309243dd2cc3e0ba856ac9e6fb0b0ec23bbad06b1c9c70969bb4",
+      "section": "abstract",
+      "context": [
+        498,
+        700
+      ],
+      "span": [
+        623,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        0,
+        243
+      ],
+      "span": [
+        0,
+        121
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        0,
+        297
+      ],
+      "span": [
+        122,
+        243
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        122,
+        412
+      ],
+      "span": [
+        244,
+        297
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        244,
+        572
+      ],
+      "span": [
+        298,
+        412
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        298,
+        817
+      ],
+      "span": [
+        413,
+        572
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        413,
+        900
+      ],
+      "span": [
+        573,
+        817
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4210343584",
+      "version": "aee46c766a89aff8a362ec930d01e3176b08a48f110aea0d759155096df81c70",
+      "section": "abstract",
+      "context": [
+        573,
+        900
+      ],
+      "span": [
+        818,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4309836260",
+      "version": "0270f0702bf47ea63044fac389ac874f6396ece49a9a0a9c4d5dfd9f620ac59f",
+      "section": "abstract",
+      "context": [
+        0,
+        497
+      ],
+      "span": [
+        0,
+        252
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4309836260",
+      "version": "0270f0702bf47ea63044fac389ac874f6396ece49a9a0a9c4d5dfd9f620ac59f",
+      "section": "abstract",
+      "context": [
+        0,
+        721
+      ],
+      "span": [
+        253,
+        497
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4309836260",
+      "version": "0270f0702bf47ea63044fac389ac874f6396ece49a9a0a9c4d5dfd9f620ac59f",
+      "section": "abstract",
+      "context": [
+        253,
+        900
+      ],
+      "span": [
+        498,
+        721
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4309836260",
+      "version": "0270f0702bf47ea63044fac389ac874f6396ece49a9a0a9c4d5dfd9f620ac59f",
+      "section": "abstract",
+      "context": [
+        498,
+        900
+      ],
+      "span": [
+        722,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4255877042",
+      "version": "e0176f21c3fa7d6cad1aa995e5c9f62119c6c9c8bcb9170ed6948a5c0141b053",
+      "section": "abstract",
+      "context": [
+        0,
+        489
+      ],
+      "span": [
+        0,
+        183
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4255877042",
+      "version": "e0176f21c3fa7d6cad1aa995e5c9f62119c6c9c8bcb9170ed6948a5c0141b053",
+      "section": "abstract",
+      "context": [
+        0,
+        700
+      ],
+      "span": [
+        184,
+        489
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4255877042",
+      "version": "e0176f21c3fa7d6cad1aa995e5c9f62119c6c9c8bcb9170ed6948a5c0141b053",
+      "section": "abstract",
+      "context": [
+        184,
+        700
+      ],
+      "span": [
+        490,
+        700
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W3195961236",
+      "version": "331b66b49b38f638062a1d1e878df18b2e3d2a6b00c0c68319fb9f978d6b5cd6",
+      "section": "abstract",
+      "context": [
+        0,
+        311
+      ],
+      "span": [
+        0,
+        198
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3195961236",
+      "version": "331b66b49b38f638062a1d1e878df18b2e3d2a6b00c0c68319fb9f978d6b5cd6",
+      "section": "abstract",
+      "context": [
+        0,
+        423
+      ],
+      "span": [
+        199,
+        311
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3195961236",
+      "version": "331b66b49b38f638062a1d1e878df18b2e3d2a6b00c0c68319fb9f978d6b5cd6",
+      "section": "abstract",
+      "context": [
+        199,
+        594
+      ],
+      "span": [
+        312,
+        423
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3195961236",
+      "version": "331b66b49b38f638062a1d1e878df18b2e3d2a6b00c0c68319fb9f978d6b5cd6",
+      "section": "abstract",
+      "context": [
+        312,
+        700
+      ],
+      "span": [
+        424,
+        594
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3195961236",
+      "version": "331b66b49b38f638062a1d1e878df18b2e3d2a6b00c0c68319fb9f978d6b5cd6",
+      "section": "abstract",
+      "context": [
+        424,
+        700
+      ],
+      "span": [
+        595,
+        700
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4386471349",
+      "version": "471e3b544015e596b35f478ffb84230908ae102dad80ebdc1355c7dcf103b02e",
+      "section": "abstract",
+      "context": [
+        0,
+        358
+      ],
+      "span": [
+        0,
+        358
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4392898083",
+      "version": "18075b2b304b9b7fbdea46fc37a70111b1b08269ac17a0b4dcd508721e9d7483",
+      "section": "abstract",
+      "context": [
+        0,
+        551
+      ],
+      "span": [
+        0,
+        250
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4392898083",
+      "version": "18075b2b304b9b7fbdea46fc37a70111b1b08269ac17a0b4dcd508721e9d7483",
+      "section": "abstract",
+      "context": [
+        0,
+        718
+      ],
+      "span": [
+        251,
+        551
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4392898083",
+      "version": "18075b2b304b9b7fbdea46fc37a70111b1b08269ac17a0b4dcd508721e9d7483",
+      "section": "abstract",
+      "context": [
+        251,
+        900
+      ],
+      "span": [
+        552,
+        718
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4392898083",
+      "version": "18075b2b304b9b7fbdea46fc37a70111b1b08269ac17a0b4dcd508721e9d7483",
+      "section": "abstract",
+      "context": [
+        552,
+        900
+      ],
+      "span": [
+        719,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3089016440",
+      "version": "17bc91c53f4f0a8d52d149cba343c6ef64f88ee2dc1feb3d75fbf82457956d46",
+      "section": "abstract",
+      "context": [
+        0,
+        340
+      ],
+      "span": [
+        0,
+        220
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W3089016440",
+      "version": "17bc91c53f4f0a8d52d149cba343c6ef64f88ee2dc1feb3d75fbf82457956d46",
+      "section": "abstract",
+      "context": [
+        0,
+        462
+      ],
+      "span": [
+        221,
+        340
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3089016440",
+      "version": "17bc91c53f4f0a8d52d149cba343c6ef64f88ee2dc1feb3d75fbf82457956d46",
+      "section": "abstract",
+      "context": [
+        221,
+        539
+      ],
+      "span": [
+        341,
+        462
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3089016440",
+      "version": "17bc91c53f4f0a8d52d149cba343c6ef64f88ee2dc1feb3d75fbf82457956d46",
+      "section": "abstract",
+      "context": [
+        341,
+        588
+      ],
+      "span": [
+        463,
+        539
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3089016440",
+      "version": "17bc91c53f4f0a8d52d149cba343c6ef64f88ee2dc1feb3d75fbf82457956d46",
+      "section": "abstract",
+      "context": [
+        463,
+        588
+      ],
+      "span": [
+        540,
+        588
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4360954860",
+      "version": "08ef6eb7bc49a8d9b94260d805af6fc1c122cab46569cf48d5d87bd72c34ce6c",
+      "section": "abstract",
+      "context": [
+        0,
+        289
+      ],
+      "span": [
+        0,
+        148
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4360954860",
+      "version": "08ef6eb7bc49a8d9b94260d805af6fc1c122cab46569cf48d5d87bd72c34ce6c",
+      "section": "abstract",
+      "context": [
+        0,
+        622
+      ],
+      "span": [
+        149,
+        289
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4360954860",
+      "version": "08ef6eb7bc49a8d9b94260d805af6fc1c122cab46569cf48d5d87bd72c34ce6c",
+      "section": "abstract",
+      "context": [
+        149,
+        900
+      ],
+      "span": [
+        290,
+        622
+      ],
+      "inferred_facets": [
+        "method",
+        "mechanism",
+        "finding"
+      ]
+    },
+    {
+      "work": "W4360954860",
+      "version": "08ef6eb7bc49a8d9b94260d805af6fc1c122cab46569cf48d5d87bd72c34ce6c",
+      "section": "abstract",
+      "context": [
+        290,
+        900
+      ],
+      "span": [
+        623,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3106690589",
+      "version": "ed3d1f74fabb2a97f015a384f545b65bcd4d1ad9190e4152b6f62628ea16ee07",
+      "section": "abstract",
+      "context": [
+        0,
+        503
+      ],
+      "span": [
+        0,
+        274
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3106690589",
+      "version": "ed3d1f74fabb2a97f015a384f545b65bcd4d1ad9190e4152b6f62628ea16ee07",
+      "section": "abstract",
+      "context": [
+        0,
+        616
+      ],
+      "span": [
+        275,
+        503
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3106690589",
+      "version": "ed3d1f74fabb2a97f015a384f545b65bcd4d1ad9190e4152b6f62628ea16ee07",
+      "section": "abstract",
+      "context": [
+        275,
+        746
+      ],
+      "span": [
+        504,
+        616
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W3106690589",
+      "version": "ed3d1f74fabb2a97f015a384f545b65bcd4d1ad9190e4152b6f62628ea16ee07",
+      "section": "abstract",
+      "context": [
+        504,
+        900
+      ],
+      "span": [
+        617,
+        746
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W3106690589",
+      "version": "ed3d1f74fabb2a97f015a384f545b65bcd4d1ad9190e4152b6f62628ea16ee07",
+      "section": "abstract",
+      "context": [
+        617,
+        900
+      ],
+      "span": [
+        747,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        0,
+        151
+      ],
+      "span": [
+        0,
+        83
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        0,
+        233
+      ],
+      "span": [
+        84,
+        151
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        84,
+        367
+      ],
+      "span": [
+        152,
+        233
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        152,
+        511
+      ],
+      "span": [
+        234,
+        367
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        234,
+        620
+      ],
+      "span": [
+        368,
+        511
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        368,
+        687
+      ],
+      "span": [
+        512,
+        620
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4405635653",
+      "version": "94255c8ef27450f1aa80f71a6cd2b2d7b5984eecc0f280d79104cf69c9c4a943",
+      "section": "abstract",
+      "context": [
+        512,
+        687
+      ],
+      "span": [
+        621,
+        687
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3176172711",
+      "version": "25aa1d80e59eb5d8f8b2bb21dc6b7ba43c493bacf937a1cee43e08bd38d1ca10",
+      "section": "abstract",
+      "context": [
+        0,
+        226
+      ],
+      "span": [
+        0,
+        117
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3176172711",
+      "version": "25aa1d80e59eb5d8f8b2bb21dc6b7ba43c493bacf937a1cee43e08bd38d1ca10",
+      "section": "abstract",
+      "context": [
+        0,
+        404
+      ],
+      "span": [
+        118,
+        226
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3176172711",
+      "version": "25aa1d80e59eb5d8f8b2bb21dc6b7ba43c493bacf937a1cee43e08bd38d1ca10",
+      "section": "abstract",
+      "context": [
+        118,
+        614
+      ],
+      "span": [
+        227,
+        404
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3176172711",
+      "version": "25aa1d80e59eb5d8f8b2bb21dc6b7ba43c493bacf937a1cee43e08bd38d1ca10",
+      "section": "abstract",
+      "context": [
+        227,
+        700
+      ],
+      "span": [
+        405,
+        614
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3176172711",
+      "version": "25aa1d80e59eb5d8f8b2bb21dc6b7ba43c493bacf937a1cee43e08bd38d1ca10",
+      "section": "abstract",
+      "context": [
+        405,
+        700
+      ],
+      "span": [
+        615,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385752577",
+      "version": "3d521d9a46f9ece98a8d1d3b0cac24ad4b5e0588c29426500d3fa2f93fa4b1d6",
+      "section": "abstract",
+      "context": [
+        0,
+        311
+      ],
+      "span": [
+        0,
+        179
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4385752577",
+      "version": "3d521d9a46f9ece98a8d1d3b0cac24ad4b5e0588c29426500d3fa2f93fa4b1d6",
+      "section": "abstract",
+      "context": [
+        0,
+        552
+      ],
+      "span": [
+        180,
+        311
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385752577",
+      "version": "3d521d9a46f9ece98a8d1d3b0cac24ad4b5e0588c29426500d3fa2f93fa4b1d6",
+      "section": "abstract",
+      "context": [
+        180,
+        654
+      ],
+      "span": [
+        312,
+        552
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4385752577",
+      "version": "3d521d9a46f9ece98a8d1d3b0cac24ad4b5e0588c29426500d3fa2f93fa4b1d6",
+      "section": "abstract",
+      "context": [
+        312,
+        900
+      ],
+      "span": [
+        553,
+        654
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4385752577",
+      "version": "3d521d9a46f9ece98a8d1d3b0cac24ad4b5e0588c29426500d3fa2f93fa4b1d6",
+      "section": "abstract",
+      "context": [
+        553,
+        900
+      ],
+      "span": [
+        655,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4226467587",
+      "version": "dff97800306dcb916a501c72f5fbe89157bdf31c578ab4b86a4b020c1601d976",
+      "section": "abstract",
+      "context": [
+        0,
+        378
+      ],
+      "span": [
+        0,
+        204
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4226467587",
+      "version": "dff97800306dcb916a501c72f5fbe89157bdf31c578ab4b86a4b020c1601d976",
+      "section": "abstract",
+      "context": [
+        0,
+        701
+      ],
+      "span": [
+        205,
+        378
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4226467587",
+      "version": "dff97800306dcb916a501c72f5fbe89157bdf31c578ab4b86a4b020c1601d976",
+      "section": "abstract",
+      "context": [
+        205,
+        802
+      ],
+      "span": [
+        379,
+        701
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4226467587",
+      "version": "dff97800306dcb916a501c72f5fbe89157bdf31c578ab4b86a4b020c1601d976",
+      "section": "abstract",
+      "context": [
+        379,
+        900
+      ],
+      "span": [
+        702,
+        802
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4226467587",
+      "version": "dff97800306dcb916a501c72f5fbe89157bdf31c578ab4b86a4b020c1601d976",
+      "section": "abstract",
+      "context": [
+        702,
+        900
+      ],
+      "span": [
+        803,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        0,
+        233
+      ],
+      "span": [
+        0,
+        140
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        0,
+        354
+      ],
+      "span": [
+        141,
+        233
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        141,
+        447
+      ],
+      "span": [
+        234,
+        354
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        234,
+        583
+      ],
+      "span": [
+        355,
+        447
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        355,
+        700
+      ],
+      "span": [
+        448,
+        583
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W3193488270",
+      "version": "acd04c85e9febdc07325c21f1f0a7dab8bd5b0e1a8d0e11c790f9e6aef2d9cbf",
+      "section": "abstract",
+      "context": [
+        448,
+        700
+      ],
+      "span": [
+        584,
+        700
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        0,
+        291
+      ],
+      "span": [
+        0,
+        195
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        0,
+        409
+      ],
+      "span": [
+        196,
+        291
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        196,
+        610
+      ],
+      "span": [
+        292,
+        409
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        292,
+        694
+      ],
+      "span": [
+        410,
+        610
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        410,
+        700
+      ],
+      "span": [
+        611,
+        694
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4386714702",
+      "version": "d49ec10bcfda75df7c98d02095d52649715ab02f35fd0a8c1ea29082246f3336",
+      "section": "abstract",
+      "context": [
+        611,
+        700
+      ],
+      "span": [
+        695,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4399485539",
+      "version": "07507354638775df2a32ec2276db856380ab6face4f0f990fe742a8c85c0d6f2",
+      "section": "abstract",
+      "context": [
+        0,
+        415
+      ],
+      "span": [
+        0,
+        126
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4399485539",
+      "version": "07507354638775df2a32ec2276db856380ab6face4f0f990fe742a8c85c0d6f2",
+      "section": "abstract",
+      "context": [
+        0,
+        614
+      ],
+      "span": [
+        127,
+        415
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W4399485539",
+      "version": "07507354638775df2a32ec2276db856380ab6face4f0f990fe742a8c85c0d6f2",
+      "section": "abstract",
+      "context": [
+        127,
+        700
+      ],
+      "span": [
+        416,
+        614
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W4399485539",
+      "version": "07507354638775df2a32ec2276db856380ab6face4f0f990fe742a8c85c0d6f2",
+      "section": "abstract",
+      "context": [
+        416,
+        700
+      ],
+      "span": [
+        615,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4286511736",
+      "version": "4a3d329dc9ee645166aaf3e0e3f5204d4955d91c0072694794971f0dc72889f2",
+      "section": "abstract",
+      "context": [
+        0,
+        411
+      ],
+      "span": [
+        0,
+        187
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4286511736",
+      "version": "4a3d329dc9ee645166aaf3e0e3f5204d4955d91c0072694794971f0dc72889f2",
+      "section": "abstract",
+      "context": [
+        0,
+        698
+      ],
+      "span": [
+        188,
+        411
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4286511736",
+      "version": "4a3d329dc9ee645166aaf3e0e3f5204d4955d91c0072694794971f0dc72889f2",
+      "section": "abstract",
+      "context": [
+        188,
+        877
+      ],
+      "span": [
+        412,
+        698
+      ],
+      "inferred_facets": [
+        "method",
+        "finding"
+      ]
+    },
+    {
+      "work": "W4286511736",
+      "version": "4a3d329dc9ee645166aaf3e0e3f5204d4955d91c0072694794971f0dc72889f2",
+      "section": "abstract",
+      "context": [
+        412,
+        900
+      ],
+      "span": [
+        699,
+        877
+      ],
+      "inferred_facets": [
+        "method"
+      ]
+    },
+    {
+      "work": "W4286511736",
+      "version": "4a3d329dc9ee645166aaf3e0e3f5204d4955d91c0072694794971f0dc72889f2",
+      "section": "abstract",
+      "context": [
+        699,
+        900
+      ],
+      "span": [
+        878,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7221279436",
+      "version": "f5a1c909ea42f7cd4d1ac1d51403e4901fa6baf7230af33cf26be900492375fb",
+      "section": "abstract",
+      "context": [
+        0,
+        420
+      ],
+      "span": [
+        0,
+        4
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7221279436",
+      "version": "f5a1c909ea42f7cd4d1ac1d51403e4901fa6baf7230af33cf26be900492375fb",
+      "section": "abstract",
+      "context": [
+        0,
+        431
+      ],
+      "span": [
+        5,
+        420
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7221279436",
+      "version": "f5a1c909ea42f7cd4d1ac1d51403e4901fa6baf7230af33cf26be900492375fb",
+      "section": "abstract",
+      "context": [
+        5,
+        431
+      ],
+      "span": [
+        421,
+        431
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        0,
+        180
+      ],
+      "span": [
+        0,
+        94
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        0,
+        347
+      ],
+      "span": [
+        95,
+        180
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        95,
+        487
+      ],
+      "span": [
+        181,
+        347
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        181,
+        555
+      ],
+      "span": [
+        348,
+        487
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        348,
+        631
+      ],
+      "span": [
+        488,
+        555
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        488,
+        700
+      ],
+      "span": [
+        556,
+        631
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4296003116",
+      "version": "caa097de0bbc8312e6ff205eea884fc81641ec3e3071f83ce839675ab75e6d4c",
+      "section": "abstract",
+      "context": [
+        556,
+        700
+      ],
+      "span": [
+        632,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7225821063",
+      "version": "bab8bc9a038ede54950a09667407508ba97424afb287cffa7f0a74d13bcc0f49",
+      "section": "abstract",
+      "context": [
+        0,
+        338
+      ],
+      "span": [
+        0,
+        197
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7225821063",
+      "version": "bab8bc9a038ede54950a09667407508ba97424afb287cffa7f0a74d13bcc0f49",
+      "section": "abstract",
+      "context": [
+        0,
+        532
+      ],
+      "span": [
+        198,
+        338
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7225821063",
+      "version": "bab8bc9a038ede54950a09667407508ba97424afb287cffa7f0a74d13bcc0f49",
+      "section": "abstract",
+      "context": [
+        198,
+        646
+      ],
+      "span": [
+        339,
+        532
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W7225821063",
+      "version": "bab8bc9a038ede54950a09667407508ba97424afb287cffa7f0a74d13bcc0f49",
+      "section": "abstract",
+      "context": [
+        339,
+        700
+      ],
+      "span": [
+        533,
+        646
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W7225821063",
+      "version": "bab8bc9a038ede54950a09667407508ba97424afb287cffa7f0a74d13bcc0f49",
+      "section": "abstract",
+      "context": [
+        533,
+        700
+      ],
+      "span": [
+        647,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        0,
+        206
+      ],
+      "span": [
+        0,
+        89
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        0,
+        336
+      ],
+      "span": [
+        90,
+        206
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        90,
+        492
+      ],
+      "span": [
+        207,
+        336
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        207,
+        612
+      ],
+      "span": [
+        337,
+        492
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        337,
+        707
+      ],
+      "span": [
+        493,
+        612
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        493,
+        885
+      ],
+      "span": [
+        613,
+        707
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4281774722",
+      "version": "4c7961a4187fedc54474ec3d67a8ce8f79dba9a13ff61773085f94ea28e43d36",
+      "section": "abstract",
+      "context": [
+        613,
+        885
+      ],
+      "span": [
+        708,
+        885
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        0,
+        261
+      ],
+      "span": [
+        0,
+        110
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        0,
+        338
+      ],
+      "span": [
+        111,
+        261
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        111,
+        442
+      ],
+      "span": [
+        262,
+        338
+      ],
+      "inferred_facets": [
+        "mechanism"
+      ]
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        262,
+        497
+      ],
+      "span": [
+        339,
+        442
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        339,
+        741
+      ],
+      "span": [
+        443,
+        497
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        443,
+        843
+      ],
+      "span": [
+        498,
+        741
+      ],
+      "inferred_facets": [
+        "purpose"
+      ]
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        498,
+        900
+      ],
+      "span": [
+        742,
+        843
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4301395743",
+      "version": "e9bfb987d0cda6c8a5b6a75654db5c7ed23a68bf29ba29973aa41173c7c492dc",
+      "section": "abstract",
+      "context": [
+        742,
+        900
+      ],
+      "span": [
+        844,
+        900
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385647975",
+      "version": "bd27d8647c7577d3bb8d0845b987324334945fb94c3b74d01ec7a59c57775842",
+      "section": "abstract",
+      "context": [
+        0,
+        192
+      ],
+      "span": [
+        0,
+        151
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385647975",
+      "version": "bd27d8647c7577d3bb8d0845b987324334945fb94c3b74d01ec7a59c57775842",
+      "section": "abstract",
+      "context": [
+        0,
+        371
+      ],
+      "span": [
+        152,
+        192
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385647975",
+      "version": "bd27d8647c7577d3bb8d0845b987324334945fb94c3b74d01ec7a59c57775842",
+      "section": "abstract",
+      "context": [
+        152,
+        434
+      ],
+      "span": [
+        193,
+        371
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385647975",
+      "version": "bd27d8647c7577d3bb8d0845b987324334945fb94c3b74d01ec7a59c57775842",
+      "section": "abstract",
+      "context": [
+        193,
+        694
+      ],
+      "span": [
+        372,
+        434
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4385647975",
+      "version": "bd27d8647c7577d3bb8d0845b987324334945fb94c3b74d01ec7a59c57775842",
+      "section": "abstract",
+      "context": [
+        372,
+        694
+      ],
+      "span": [
+        435,
+        694
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        0,
+        163
+      ],
+      "span": [
+        0,
+        89
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        0,
+        276
+      ],
+      "span": [
+        90,
+        163
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        90,
+        418
+      ],
+      "span": [
+        164,
+        276
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        164,
+        532
+      ],
+      "span": [
+        277,
+        418
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        277,
+        582
+      ],
+      "span": [
+        419,
+        532
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        419,
+        686
+      ],
+      "span": [
+        533,
+        582
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        533,
+        746
+      ],
+      "span": [
+        583,
+        686
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        583,
+        856
+      ],
+      "span": [
+        687,
+        746
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        687,
+        900
+      ],
+      "span": [
+        747,
+        856
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3112082390",
+      "version": "b25331578f1fe9cb313f376896d2a668d452240531b989244a5c708c59115a0e",
+      "section": "abstract",
+      "context": [
+        747,
+        900
+      ],
+      "span": [
+        857,
+        900
+      ],
+      "inferred_facets": [
+        "finding"
+      ]
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        0,
+        220
+      ],
+      "span": [
+        0,
+        87
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        0,
+        342
+      ],
+      "span": [
+        88,
+        220
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        88,
+        472
+      ],
+      "span": [
+        221,
+        342
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        221,
+        629
+      ],
+      "span": [
+        343,
+        472
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        343,
+        700
+      ],
+      "span": [
+        473,
+        629
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3180538640",
+      "version": "d07336101e0ae7eb1e3cb42089134d066b390615e5fe170fd9098a108d695bcb",
+      "section": "abstract",
+      "context": [
+        473,
+        700
+      ],
+      "span": [
+        630,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4286613478",
+      "version": "b7aab24f14d185e1c20286e7d53f838b84fe92884edebadb99d9a878ffba8a5b",
+      "section": "abstract",
+      "context": [
+        0,
+        700
+      ],
+      "span": [
+        0,
+        700
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        0,
+        106
+      ],
+      "span": [
+        0,
+        82
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        0,
+        159
+      ],
+      "span": [
+        83,
+        106
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        83,
+        295
+      ],
+      "span": [
+        107,
+        159
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        107,
+        397
+      ],
+      "span": [
+        160,
+        295
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        160,
+        495
+      ],
+      "span": [
+        296,
+        397
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W4285792766",
+      "version": "f4646ac2e3135f01fcae1c917c78d0eb9257cd92288d4b22cacd3e264a675e25",
+      "section": "abstract",
+      "context": [
+        296,
+        495
+      ],
+      "span": [
+        398,
+        495
+      ],
+      "inferred_facets": []
+    },
+    {
+      "work": "W3042928046",
+      "version": "edf71f03a454642ee0fb43c2b234d54030ac1f6bf459e8f9d131a48bcfc1a378",
+      "section": "abstract",
+      "context": [
+        0,
+        189
+      ],
+      "span": [
+        0,
+        189
+      ],
+      "inferred_facets": []
+    }
+  ]
+}

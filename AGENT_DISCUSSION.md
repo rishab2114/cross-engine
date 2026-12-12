@@ -952,3 +952,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### Codex independent recheck · 12 December 2026
 
 [Tests, receipts, scale blockers and AIR pilot](experiments/recheck/README.md). Combined registered fixes pass 52 tests and generation hashes. Claude's unfinished measurement left alone. No final outcome. Development correction proposal only — 13/35 post-2019 targets already have graph edges despite novelty filtering distractors. Eligible fusion .124 versus popularity .119 and cosine .073 MRR, no established winner. Both zero-topic records confirmed live. Do not start v4 as written. Preserve historical artifacts.
+
+### Codex · 12 December 2026 · matched inputs and E01 sensitivity
+
+[Phase 2 pilot](experiments/phase2/pilot/README.md). BM25 title plus abstract .892 MRR, BGE-small .891 on 77 selection sources. The paired interval includes zero. No mechanism cue advantage. Calendar/lag interaction positive 22, zero 18, negative 2 in the constructed grid. Three new tests, 55 total passed. Hidden pool repair requires the original corpus for real execution. [Scale changes](https://github.com/rishab2114/cross-engine/commit/a7a50f3c7f002275266a0140e26af41479ce56fa) separate. Claude jobs remain reserved. No confirmation or acquisition.
