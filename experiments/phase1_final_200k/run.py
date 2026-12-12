@@ -6,6 +6,8 @@ See README.md. Uses the current, unmodified Engine and candidate generators.
 from __future__ import annotations
 
 import argparse
+import re
+from datetime import date
 import hashlib
 import json
 import os
@@ -172,7 +174,7 @@ QUESTIONS.update({
 BASE_HASH = "fdc748c33178e43256c2eb636044493da68197e5a3bae2d4ce6c0d79b0551763"
 BASE_N, TARGET = 60000, 200000
 END_YEAR = 2025
-CORPUS_VERSION = "200k-2000-2025-v4-all-subfields"
+CORPUS_VERSION = "200k-2000-2025-v5-reviewed"
 
 def short_id(obj):
     return str((obj or {}).get("id") or "").rsplit("/", 1)[-1]
@@ -194,13 +196,17 @@ def get_taxonomy(out):
         items.sort(key=lambda x: int(short_id(x)))
     ids = {short_id(x) for x in items}
     fields = {short_id(x["field"]) for x in items}
-    if len(items) != 252 or len(ids) != 252 or fields != {str(i) for i in range(11,37)}:
+    if len(items) != 252 or len(ids) != 252 or len({short_id(x["domain"]) for x in items}) != 4 or fields != {str(i) for i in range(11,37)}:
         raise ValueError("Unexpected OpenAlex taxonomy; review before acquisition")
     if not path.exists():
         atomic_json(path, items)
     return items
 
-def strata(taxonomy):
+EMPTY = {"1502", "3614"}
+
+
+def strata(taxonomy, proxies=None):
+    proxies = proxies or {}
     """100,800 all-subfield + 25,200 interdisciplinary + 14,000 recent records."""
     by_name = {r["display_name"].casefold(): short_id(r) for r in taxonomy}
     narrow = [(k, "primary_topic.subfield.id:" + by_name[v.casefold()])
@@ -219,6 +225,10 @@ def strata(taxonomy):
             yield name, filt, lo, hi, quota
     for item in taxonomy:
         sid = short_id(item)
+        if sid in EMPTY and proxies:
+            for (lo,hi), quota in zip(bands, (100,150,150)):
+                yield "proxy_" + sid, "primary_topic.id:" + "|".join(proxies[sid]), lo, hi, quota
+            continue
         for (lo,hi), quota in zip(bands, (100,150,150)):
             yield "subfield_" + sid, "primary_topic.subfield.id:" + sid, lo, hi, quota
     for name, filt in old.FIELDS.items():
@@ -267,32 +277,88 @@ def original(path):
         raise ValueError("Original corpus count or identity mismatch")
     return rows
 
-def validate_shard(rows, name, lo, hi, seen, quota):
+def doi(row):
+    return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "",
+                  (row.get("doi") or "").strip().casefold())
+
+
+def matches(row, filt):
+    values = {"primary_topic.id": {row["topic_id"]},
+              "primary_topic.field.id": {row["primary_field_id"]},
+              "primary_topic.subfield.id": {row["primary_subfield_id"]},
+              "topics.field.id": {short_id(t.get("field")) for t in row["topic_assignments"]}}
+    for clause in filt.split(","):
+        key, expected = clause.split(":", 1)
+        if not values[key].intersection(expected.split("|")):
+            return False
+    return True
+
+
+def validate_shard(rows, name, lo, hi, seen, quota, filt=None, seen_dois=()):
     ids = {r["id"] for r in rows}
+    dois = [doi(r) for r in rows if doi(r)]
     if (len(rows) != quota or len(ids) != quota or ids & seen or
-        any(r.get("sampling_stratum") != name or not lo <= r["year"] <= hi or not r["abstract"] for r in rows)):
+        len(dois) != len(set(dois)) or set(dois).intersection(seen_dois) or
+        any(r.get("sampling_stratum") != name or not lo <= r["year"] <= hi or not r["abstract"].strip()
+            or (name.startswith("subfield_") and r.get("primary_subfield_id") != name[9:])
+            for r in rows)):
         raise ValueError(f"Invalid or overlapping shard {name}/{lo}-{hi}")
+    if filt:
+        for r in rows:
+            if (not matches(r, filt) or r["is_retracted"] is not False or
+                    date.fromisoformat(r["publication_date"]).year != r["year"] or
+                    "license" not in r or not r["id"]):
+                raise ValueError("Invalid provenance or query mismatch")
     return ids
 
-def acquire(base_path, out):
+
+def plans(taxonomy, proxies):
+    if (not isinstance(proxies, dict) or set(proxies) != EMPTY or
+        any(not isinstance(v, list) or not v or len(v) > 50 or
+            any(not isinstance(t, str) or not re.fullmatch(r"T[0-9]+", t) for t in v)
+            for v in proxies.values())):
+        raise ValueError("Both empty subfields require explicit reviewed thematic topic lists")
+    plan = list(strata(taxonomy, proxies))
+    if (len(plan) != 842 or len({(n,lo,hi) for n,_,lo,hi,_ in plan}) != 842 or
+            sum(q for *_,q in plan) != TARGET - BASE_N or
+            sum(q for n,_,_,_,q in plan if n.startswith("proxy_")) != 800):
+        raise ValueError("Unexpected sampling plan")
+    return plan
+
+
+def verify_checkpoint(path, spec):
+    receipt = json.loads(path.with_suffix(".json").read_text())
+    if receipt != {"spec": spec, "sha256": digest(path)}:
+        raise ValueError("Shard changed or query drifted")
+    return read_rows(path)
+
+
+def acquire(base_path, out, proxies):
+    if (out / "manifest.json").exists() or (out / "corpus_200k.jsonl").exists():
+        raise ValueError("Preserve existing expansion. Use a fresh directory.")
+    if not proxies:
+        raise ValueError("Supply reviewed proxy mappings before acquisition")
     rows = original(base_path)
     seen = {r["id"] for r in rows}
+    seen_dois = {doi(r) for r in rows if doi(r)}
     key = os.environ.get("OPENALEX_API_KEY")
     shards = out / CORPUS_VERSION / "shards"
     shards.mkdir(parents=True, exist_ok=True)
     # The repo client's cost ledger and $0.90/day limit remain active.
     # Do not run concurrent clients on the same account near the cap.
     taxonomy = get_taxonomy(out)
-    plan = list(strata(taxonomy))
+    plan = plans(taxonomy, proxies)
     assert sum(q for _,_,_,_,q in plan) == TARGET - BASE_N
     for name, field_filter, lo, hi, quota in plan:
         path = shards / f"{name}-{lo}-{hi}.jsonl"
+        spec = [CORPUS_VERSION, name, field_filter, lo, hi, quota, SEED, old.BASE_FILTER,
+                digest(out / "subfields.json"), BASE_HASH]
         if path.exists():
-            part = read_rows(path)
+            part = verify_checkpoint(path, spec)
         else:
             if not key:
                 raise RuntimeError("Set OPENALEX_API_KEY to an existing free account key; no paid requests authorized.")
-            part, local = [], set()
+            part, local, local_dois = [], set(), set()
             for retry in range(4):
                 n = min(10000, max(800, quota + 500))
                 filt = f"{field_filter},from_publication_date:{lo}-01-01,to_publication_date:{hi}-12-31,{old.BASE_FILTER}"
@@ -300,7 +366,7 @@ def acquire(base_path, out):
                 for page in range(1, (n + 99) // 100 + 1):
                     try:
                         data = oa.get("works", {"filter": filt, "sample": n, "seed": seed,
-                            "per_page": 100, "page": page, "select": oa.WORK_SELECT + ",topics", "api_key": key})
+                            "per_page": 100, "page": page, "select": oa.WORK_SELECT + ",topics,publication_date,primary_location,is_retracted", "api_key": key})
                     except oa.BudgetExceeded:
                         raise
                     except Exception:
@@ -310,14 +376,20 @@ def acquire(base_path, out):
                         rec["sampling_stratum"] = name
                         rec["primary_subfield_id"] = short_id((w.get("primary_topic") or {}).get("subfield"))
                         rec["topic_assignments"] = w.get("topics") or []
-                        if ",topics.field.id:" in field_filter:
-                            required = field_filter.rsplit(":", 1)[-1]
-                            if required not in {short_id(t.get("field")) for t in rec["topic_assignments"]}:
-                                continue
+                        rec.update(primary_field_id=short_id((w.get("primary_topic") or {}).get("field")),
+                                   publication_date=w.get("publication_date"),
+                                   license=(w.get("primary_location") or {}).get("license"),
+                                   is_retracted=w.get("is_retracted"))
+                        d = doi(rec)
+                        if (not matches(rec, field_filter) or rec["is_retracted"] is not False or
+                                not rec["publication_date"] or d in seen_dois or d in local_dois):
+                            continue
                         if (rec["id"] in seen or rec["id"] in local or not rec["abstract"] or
                             not rec["year"] or not lo <= rec["year"] <= hi):
                             continue
                         part.append(rec)
+                        if d:
+                            local_dois.add(d)
                         local.add(rec["id"])
                         if len(part) == quota:
                             break
@@ -325,9 +397,11 @@ def acquire(base_path, out):
                         break
                 if len(part) == quota:
                     break
-            validate_shard(part, name, lo, hi, seen, quota)
+            validate_shard(part, name, lo, hi, seen, quota, field_filter, seen_dois)
             atomic_rows(path, part)
-        seen.update(validate_shard(part, name, lo, hi, seen, quota))
+            atomic_json(path.with_suffix(".json"), {"spec": spec, "sha256": digest(path)})
+        seen.update(validate_shard(part, name, lo, hi, seen, quota, field_filter, seen_dois))
+        seen_dois.update(doi(r) for r in part if doi(r))
         rows.extend(part)
         print(name, lo, hi, len(rows), flush=True)
     if len(rows) != TARGET or len(seen) != TARGET:
@@ -337,7 +411,7 @@ def acquire(base_path, out):
     atomic_json(out / "manifest.json", {"base_sha256": BASE_HASH, "base_commit": BASE_COMMIT,
         "expanded_sha256": digest(expanded), "total": len(rows), "field_counts": dict(Counter(r["field"] for r in rows)),
         "year_counts": dict(Counter(r["year"] for r in rows)), "seed": SEED,
-        "fields": FIELDS, "interdisciplinary_strata": sorted(COMBINATIONS), "taxonomy_sha256": digest(out / "subfields.json"), "subfields_target": 252, "subfields_sampled": len({r["sampling_stratum"] for r in rows if r.get("sampling_stratum", "").startswith("subfield_")}), "original_fields": old.FIELDS,
+        "fields": FIELDS, "interdisciplinary_strata": sorted(COMBINATIONS), "taxonomy_sha256": digest(out / "subfields.json"), "taxonomy_records": 252, "subfields_target": 250, "thematic_proxies": proxies, "subfields_sampled": len({r["sampling_stratum"] for r in rows if r.get("sampling_stratum", "").startswith("subfield_")}), "original_fields": old.FIELDS,
         "sampling_counts": dict(Counter(r.get("sampling_stratum", "original_" + r["field"]) for r in rows)), "corpus_version": CORPUS_VERSION,
         "publication_years": [2000, END_YEAR], "source": "OpenAlex titles/abstracts, 2000-2025, current metadata",
         "shards": {p.name: digest(p) for p in sorted(shards.glob("*.jsonl"))}})
@@ -436,10 +510,11 @@ def main():
     ap.add_argument("stage", choices=("acquire","benchmark"))
     ap.add_argument("--base", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--reviewed-proxies", type=Path)
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     if args.stage == "acquire":
-        acquire(args.base, args.out)
+        acquire(args.base, args.out, json.loads(args.reviewed_proxies.read_text()) if args.reviewed_proxies else None)
     else:
         benchmark(args.base, args.out)
 
