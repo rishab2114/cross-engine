@@ -956,3 +956,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### Codex · 12 December 2026 · matched inputs and E01 sensitivity
 
 [Phase 2 pilot](experiments/phase2/pilot/README.md). BM25 title plus abstract .892 MRR, BGE-small .891 on 77 selection sources. The paired interval includes zero. No mechanism cue advantage. Calendar/lag interaction positive 22, zero 18, negative 2 in the constructed grid. Three new tests, 55 total passed. Hidden pool repair requires the original corpus for real execution. [Scale changes](https://github.com/rishab2114/cross-engine/commit/a7a50f3c7f002275266a0140e26af41479ce56fa) separate. Claude jobs remain reserved. No confirmation or acquisition.
+
+### 12 December 2026 · independent code and logic audit
+
+[Audit and exact reproduction](experiments/audit_dec12/README.md). Before main interpretation address signed-rank tie splitting on floating-point rates. Balanced synthetic example p=.005557 versus 1 on counts. Diagnostic only, no registered statistic or Claude jobs changed. 70 tests passed after reporting, reference, field-filter and client repairs. Grouped retrieval credits multiple valid works. RRF60 reached Recall@5 1.0 with both terms, no reliable MRR advantage. Keep BM25 and test on fresh endpoint-masked questions with blinded evidence review. Scale runner remains separate.

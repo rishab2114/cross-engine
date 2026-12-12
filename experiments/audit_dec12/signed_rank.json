@@ -1,0 +1,49 @@
+{
+  "scipy": "1.17.0",
+  "seed": 20261212,
+  "draws": 10000,
+  "balanced": {
+    "current": {
+      "mean_a": 0.3,
+      "mean_b": 0.3,
+      "mean_diff": 2.7755575615628914e-17,
+      "ci95": [
+        -0.029999999999999978,
+        0.030000000000000034
+      ],
+      "p": 0.005557037211847924,
+      "rank_biserial": 0.4878048780487805,
+      "n_questions": 40,
+      "n_nonzero": 40,
+      "wins_a": 20,
+      "wins_b": 20,
+      "ties": 0
+    },
+    "counts": {
+      "p": 1.0,
+      "mean_diff": 0.0,
+      "rank_biserial": 0.0
+    }
+  },
+  "0.05": {
+    "rate_only": 2,
+    "count_only": 5,
+    "both": 463,
+    "rejection_rate_float": 0.0465,
+    "rejection_rate_count": 0.0468
+  },
+  "0.2": {
+    "rate_only": 45,
+    "count_only": 50,
+    "both": 435,
+    "rejection_rate_float": 0.048,
+    "rejection_rate_count": 0.0485
+  },
+  "0.5": {
+    "rate_only": 44,
+    "count_only": 40,
+    "both": 434,
+    "rejection_rate_float": 0.0478,
+    "rejection_rate_count": 0.0474
+  }
+}

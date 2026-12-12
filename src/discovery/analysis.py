@@ -137,9 +137,12 @@ def leakage(rows) -> dict | None:
             truth[r["pair_key"]] = (r["pre2020_match"], r["post2019_match"])
     res = {}
     for i, key in enumerate(["before_2020", "in_2020_2024"]):
-        tp = fp = fn = tn = unsure = 0
+        tp = fp = fn = tn = unsure = unknown = 0
         for k, t in truth.items():
             if k not in ans:
+                continue
+            if t[i] is None:
+                unknown += 1
                 continue
             g = ans[k][key]
             if g == "unsure":
@@ -148,7 +151,7 @@ def leakage(rows) -> dict | None:
             y, pred = t[i], g == "yes"
             tp += y and pred; fp += (not y) and pred; fn += y and not pred; tn += (not y) and not pred
         n = tp + fp + fn + tn
-        res[key] = {"n_answered": n, "n_unsure": unsure, "accuracy": (tp + tn) / n if n else None,
+        res[key] = {"n_answered": n, "n_unsure": unsure, "n_unknown_truth": unknown, "accuracy": (tp + tn) / n if n else None,
                     "recall_of_true_matches": tp / (tp + fn) if tp + fn else None,
                     "precision": tp / (tp + fp) if tp + fp else None,
                     "base_rate_true": (tp + fn) / n if n else None}
@@ -216,6 +219,22 @@ class IncompleteLabels(RuntimeError):
     pass
 
 
+def validate_labels(ideas, rows):
+    """A matching row count alone cannot bind a label to the generated idea."""
+    def key(row):
+        return row.get("qid"), row.get("method"), row.get("rank")
+
+    expected = {key(r): r for r in ideas}
+    if not ideas or len(expected) != len(ideas) or len(rows) != len(ideas):
+        raise IncompleteLabels("Invalid generation or label inventory")
+    for row in rows:
+        original = expected.pop(key(row), None)
+        if original is None or any(k not in row or row[k] != v for k, v in original.items()):
+            raise IncompleteLabels("Duplicate, unexpected or altered generated idea")
+        if type(row.get("hit")) is not bool:
+            raise IncompleteLabels("Final hit must be a boolean")
+
+
 def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict:
     """Final analysis. Refuses unjudged ideas (review finding C06) unless provisional=True, in which case
     the whole output is stamped provisional. Empty planned shortlist slots are not unjudged ideas."""
@@ -226,6 +245,7 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
         man = require_complete_generation()
         if len(rows) != man["n_ideas"]:
             raise IncompleteGeneration(f"labelled file has {len(rows)} ideas; the generation manifest has {man['n_ideas']}")
+        validate_labels(read_jsonl(DATA / "ideas_main.jsonl"), rows)
     qids = [q["qid"] for q in jload(DATA / "questions.json")[qset]]
     unjudged = sum(1 for r in rows if r.get("hit") is None)
     if unjudged and not provisional:
@@ -258,7 +278,7 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
                        for a, b in [PRIMARY, *KEY_SECONDARY]}
     out = {
         "qset": qset, "n_ideas": len(rows), "n_unjudged": unjudged,
-        "status": "PROVISIONAL: unjudged ideas present; rates count only judged hits" if unjudged else "complete",
+        "status": "PROVISIONAL: completeness not certified" if provisional else "complete",
         "outcome_note": ("Pair-level retrospective match: a later paper explicitly studies the A-B link. It does not "
                          "show that the generated hypothesis was tested; see the hypothesis-level analysis."),
         "mean_hit_rate": {m: float(arr[m].mean()) for m in METHODS},
@@ -278,10 +298,12 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
     if sa.exists():
         out["search_audit"] = jload(sa)
     RESULTS.mkdir(exist_ok=True)
-    name = f"analysis_{qset}{suffix}{'_PROVISIONAL' if unjudged else ''}.json"
+    name = f"analysis_{qset}{suffix}{'_PROVISIONAL' if provisional else ''}.json"
     (RESULTS / name).write_text(json.dumps(out, indent=1))
-    if qset == "main" and not unjudged:
-        figures(rates, qids, RESULTS)
+    if qset == "main" and not provisional:
+        destination = RESULTS / f"figures{suffix}" if suffix else RESULTS
+        destination.mkdir(exist_ok=True)
+        figures(rates, qids, destination)
     return out
 
 

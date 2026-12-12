@@ -38,13 +38,13 @@ def units(which: str) -> dict:
     if which == "selection":
         return jload(SELECTION_FILE)
     manifest.load()  # refuses a missing, edited or incomplete manifest (judge AND matcher required)
-    kept, _ = exclude_overlap(jload(HOLDOUT_FILE), jload(SELECTION_FILE))
+    kept, _ = exclude_overlap(*manifest.checked_references(HOLDOUT_FILE, SELECTION_FILE))
     return kept
 
 
 def excluded_holdout_uids() -> list[str]:
     manifest.load()
-    return exclude_overlap(jload(HOLDOUT_FILE), jload(SELECTION_FILE))[1]
+    return exclude_overlap(*manifest.checked_references(HOLDOUT_FILE, SELECTION_FILE))[1]
 
 
 def items(U: dict) -> list[dict]:

@@ -1,0 +1,18 @@
+Name                             Stmts   Miss  Cover
+----------------------------------------------------
+biomed/__init__.py                   0      0   100%
+biomed/__main__.py                  95     95     0%
+biomed/automatic.py                112     17    85%
+biomed/benchmark.py                148     13    91%
+biomed/challenge.py                 77      9    88%
+biomed/context_review.py            22     22     0%
+biomed/engine.py                   101      5    95%
+biomed/evidence.py                  50     14    72%
+biomed/evidence_expander.py         64     64     0%
+biomed/evidence_feedback.py         73      6    92%
+biomed/qualified_comparison.py      41     34    17%
+biomed/qualified_evidence.py        67     59    12%
+biomed/section_discovery.py        224     10    96%
+biomed/traversal.py                 43      0   100%
+----------------------------------------------------
+TOTAL                             1117    348    69%

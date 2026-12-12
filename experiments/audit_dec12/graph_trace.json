@@ -1,0 +1,21 @@
+{
+  "trace": "trc_801ec4e9ff4a995b",
+  "fingerprint": "43ea93df341c5ed6",
+  "certificate": {
+    "status": "optimal",
+    "certified_optimal": true,
+    "makespan": 56,
+    "recomputed_makespan": 56,
+    "independent_verifier": "ok",
+    "solver_stack": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "networkx": "3.7",
+      "highs": "scipy-bundled",
+      "first_stage_s": 30.0,
+      "second_stage_s": 300.0,
+      "seeds": 20
+    }
+  }
+}

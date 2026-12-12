@@ -1,0 +1,2762 @@
+{
+  "cross_engine": {
+    "files": {
+      "experiments/audit_dec12/graph_trace.py": {
+        "sha256": "8a74a99ba7b8d71715e005fee1e26ad3c2a75c10fc293756d0d8ce052b0b47e0",
+        "lines": 31,
+        "functions": 1
+      },
+      "experiments/audit_dec12/inventory.py": {
+        "sha256": "02bc0ba0bb28212b3a09ac748334d2cabdbd11e78b80551dfcebe27c69afb2e1",
+        "lines": 32,
+        "functions": 2
+      },
+      "experiments/audit_dec12/retrieval_logic.py": {
+        "sha256": "8bad7fc95be91565db422b8c7e29d152e6529d7d5ca763ee26f67d55d9f9ab18",
+        "lines": 89,
+        "functions": 4
+      },
+      "experiments/audit_dec12/signed_rank.py": {
+        "sha256": "2ca4b12f90034465542f4405dee25aa421af0c13d9859b0c7aaa1ead61b36328",
+        "lines": 44,
+        "functions": 2
+      },
+      "experiments/audit_dec12/test_logic.py": {
+        "sha256": "f84a4e6f6ad5339c54731fedcb09dce0ef4204f2ed9773bcc88951692570f54f",
+        "lines": 19,
+        "functions": 2
+      },
+      "experiments/phase2/ablation/ablation.py": {
+        "sha256": "f7dbe2495dd44286fed06b64e6010c2107b5a6f915cb3715e7d4d671cda1e974",
+        "lines": 106,
+        "functions": 6
+      },
+      "experiments/phase2/e01/e01_trace.py": {
+        "sha256": "c500c2adf747f7c056def57b180733ef144da586c92764548571988d63f32ec3",
+        "lines": 206,
+        "functions": 5
+      },
+      "experiments/phase2/factorial/factorial.py": {
+        "sha256": "f0b41a0514137319cccac961983bb89895bd5ef5cfe75f6a374b936737e869bb",
+        "lines": 137,
+        "functions": 5
+      },
+      "experiments/phase2/pilot/benchmark.py": {
+        "sha256": "34f30a81037f1ef768ddd8811cdf527fe69f288fffba62c792952bb4a6613792",
+        "lines": 123,
+        "functions": 4
+      },
+      "experiments/phase2/pilot/composition.py": {
+        "sha256": "66b94ccc6ae9ad615ebf2c812b20dd872698c0732f5f54f60f2286f6d450c426",
+        "lines": 44,
+        "functions": 1
+      },
+      "experiments/phase2/pilot/hidden.py": {
+        "sha256": "b6a3546d51d949c2dead3ef3aaa7dd54b9bc4282599dd8700b23a1bcd3c561fe",
+        "lines": 64,
+        "functions": 3
+      },
+      "experiments/phase2/pilot/interaction.py": {
+        "sha256": "2bd918a0bb09b1894004c4fc35de03092370994236ac7ce8bd6136e0dd3c1460",
+        "lines": 40,
+        "functions": 1
+      },
+      "experiments/phase2/pilot/literature.py": {
+        "sha256": "6948a39b089888378f139fc59fdce5306989e5b8a9e9a414b5592aeb4165a1d6",
+        "lines": 25,
+        "functions": 2
+      },
+      "experiments/phase2/pilot/symbolic.py": {
+        "sha256": "569076210103d6ed05c83fd373992f21f5ebb4b0d7f0058ead642ccf37ad7c91",
+        "lines": 35,
+        "functions": 1
+      },
+      "experiments/phase2/pilot/test_pilot.py": {
+        "sha256": "679142093e9e9619f28cd7e3302cdef941fa242212e195b6fac5cdc1fa047f31",
+        "lines": 32,
+        "functions": 5
+      },
+      "experiments/phase2/trace/trace.py": {
+        "sha256": "b136ccc4e25f9eb9a208552145bf17796b548518b5d2f2b08935dbeba8b016da",
+        "lines": 168,
+        "functions": 10
+      },
+      "experiments/recheck/passages.py": {
+        "sha256": "6cdc0eed9ac934fa32d7dd983e81eace0e94f2bf85a16cddfa798433564bf0a7",
+        "lines": 57,
+        "functions": 1
+      },
+      "experiments/recheck/preflight.py": {
+        "sha256": "5b51b0522625a1e7066ea5efb9526a63f84c6aaf2b1136f919bbdab9fc8c9d56",
+        "lines": 34,
+        "functions": 0
+      },
+      "experiments/recheck/quantities.py": {
+        "sha256": "79c38d9d40214e38b92f3458cac90d9cb62b561349aab037c539bed1c765e590",
+        "lines": 54,
+        "functions": 2
+      },
+      "experiments/recheck/replay.py": {
+        "sha256": "2d59fd27bb6c98918b98db6c5d73a846966f3a955d0bee21cd1225e2ca559cc9",
+        "lines": 118,
+        "functions": 9
+      },
+      "src/discovery/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/analysis.py": {
+        "sha256": "23b3c46d03c712e11f2a8338df30c0619c4f9fef7a85e6b2f8bf02e582734b9d",
+        "lines": 317,
+        "functions": 13
+      },
+      "src/discovery/budget.py": {
+        "sha256": "730165df24e0d421235c363081c19bdf3d776294b8f11ec0ca99481b89aebb56",
+        "lines": 47,
+        "functions": 6
+      },
+      "src/discovery/cli.py": {
+        "sha256": "2a6411310d2a2de26aa4a49a4f97408123699647a8c914383c9c6491ba4e0b44",
+        "lines": 122,
+        "functions": 4
+      },
+      "src/discovery/contracts.py": {
+        "sha256": "eea29b2ef474411ee92a57548a4f4d015215bd31fd02d1128e04b6f12fd6eb46",
+        "lines": 126,
+        "functions": 6
+      },
+      "src/discovery/controls.py": {
+        "sha256": "d1f835a9b3f6f9ced8397e4b2aa336a3c3645930a339533ba58a77097b64ff83",
+        "lines": 144,
+        "functions": 5
+      },
+      "src/discovery/corpus.py": {
+        "sha256": "804cf477e798e9bdbf96bd0c49b0e488618e329958b57666e33b54dd675aca31",
+        "lines": 105,
+        "functions": 4
+      },
+      "src/discovery/deploy_sample.py": {
+        "sha256": "e73789a6ae802c5e029156903175547c0f79634bb837f8e0cd2609eadf094e82",
+        "lines": 294,
+        "functions": 13
+      },
+      "src/discovery/engine.py": {
+        "sha256": "16e2871ec58968bc71956b3a061b4eed8e813f31480f9a355a8de25a4c1af2e6",
+        "lines": 80,
+        "functions": 7
+      },
+      "src/discovery/graph.py": {
+        "sha256": "865129f6ec3b60b14be694f9df45cd4c0f4bde37b4cdf7226b3d13412088fab5",
+        "lines": 109,
+        "functions": 9
+      },
+      "src/discovery/judge_eval.py": {
+        "sha256": "90ae5425d40b39dbea66d4080ec7577d16eb1e9e3097c7bd38e70c20753b020a",
+        "lines": 180,
+        "functions": 8
+      },
+      "src/discovery/link_detector.py": {
+        "sha256": "34d0b651711023cf835fc3b705b262416dee9bc0a3cd86aee620886e40199235",
+        "lines": 232,
+        "functions": 13
+      },
+      "src/discovery/llm.py": {
+        "sha256": "336f0cf3f98ed5d02496b2716f2203add679e08145e4e4b7959df8cf9381f07e",
+        "lines": 164,
+        "functions": 14
+      },
+      "src/discovery/main_run.py": {
+        "sha256": "e00b2bf4b49f48d7b10a9f00e18c652958905509ad5141c5ec3ea4e0db70b1b6",
+        "lines": 622,
+        "functions": 27
+      },
+      "src/discovery/manifest.py": {
+        "sha256": "184e837115feb1b10fa74a8543eb512dcc51eba8fab6b28585180f1aa7dc5e9e",
+        "lines": 135,
+        "functions": 8
+      },
+      "src/discovery/matcher_eval.py": {
+        "sha256": "b0fdfb9f5139f3bd46d2933d9bd2d26eb48cbe564e79079874a8827366e55ea6",
+        "lines": 174,
+        "functions": 7
+      },
+      "src/discovery/matchers.py": {
+        "sha256": "de1029e83a31077d8678d3cfbb91a88f1f7a5d4cba0e3e69d24fddbc0fb2c6a1",
+        "lines": 261,
+        "functions": 14
+      },
+      "src/discovery/methods/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/methods/candidates.py": {
+        "sha256": "96c5db87cb5e7197c187212e1c4d3f4ed1abbeb32345b196e09adb7710dd6281",
+        "lines": 123,
+        "functions": 9
+      },
+      "src/discovery/openalex.py": {
+        "sha256": "d3c3fbb45150e5bc6a58c7890e1aef6a08e6846a902d884e03c879ad558962a5",
+        "lines": 150,
+        "functions": 9
+      },
+      "src/discovery/power.py": {
+        "sha256": "109621a7683062e692e4304f80d088befc1bc2d710c87f1da9c8f38376618c8e",
+        "lines": 64,
+        "functions": 3
+      },
+      "src/discovery/retrieval.py": {
+        "sha256": "10dff1dd0c2693a757f255e9dd9cff306824e8d05032d22ca4544b2720a98958",
+        "lines": 53,
+        "functions": 4
+      },
+      "src/discovery/retrieval_v2.py": {
+        "sha256": "e6b736bb92f14f6ee32e49414c088de1eab58ad5263e838a4a7087b43f96562f",
+        "lines": 332,
+        "functions": 14
+      },
+      "src/discovery/scenarios.py": {
+        "sha256": "22e5d09550f8857caa0f43e0707f0619244132521348bb29ea0ddbea6eb74313",
+        "lines": 206,
+        "functions": 7
+      },
+      "src/discovery/search_audit.py": {
+        "sha256": "5730311b818ec98fd7915871d9f86d46229065250858a5bcd673562a1969946d",
+        "lines": 130,
+        "functions": 2
+      },
+      "src/discovery/sensitivity.py": {
+        "sha256": "4c6181534cc42b6ce04ac4b2bcb17fec5fa987f8acd1d7651268da97a4d9aa4a",
+        "lines": 186,
+        "functions": 8
+      },
+      "src/discovery/study.py": {
+        "sha256": "37abf59dea0d69e2baf29d6f03a180348de1e513d627ae52c86aa0afee1f0ecd",
+        "lines": 620,
+        "functions": 39
+      },
+      "src/discovery/units.py": {
+        "sha256": "c8def16c41138f50d1af9a44d3507aeb03e1614ccc3cd6a7a050194afe6e4305",
+        "lines": 218,
+        "functions": 7
+      },
+      "src/discovery/units_v2.py": {
+        "sha256": "be3db94317ed023cc9578d1d015011a4e14f723c6279616d1fd780d281edb928",
+        "lines": 231,
+        "functions": 9
+      },
+      "tests/test_contracts.py": {
+        "sha256": "87d87df51eeab5e84c9603d40b2fce48babbe2142852b26abbd81cda8f86f3e3",
+        "lines": 314,
+        "functions": 24
+      },
+      "tests/test_core.py": {
+        "sha256": "7d0efd4c2a19003930f8bf0f94d7f8d9b683c7efdc18e96d36c1fbc9754e7f43",
+        "lines": 143,
+        "functions": 14
+      },
+      "tests/test_dec12_audit.py": {
+        "sha256": "45cc8c7e5c4cd3c271f84b8ec79ce215ee8286983997a03ba690973c91ff5a90",
+        "lines": 114,
+        "functions": 9
+      },
+      "tests/test_graph_determinism.py": {
+        "sha256": "d359f536a7631026142fde4f2797ead440109a844daee7cc9936dddf68459374",
+        "lines": 35,
+        "functions": 2
+      },
+      "tests/test_main_run.py": {
+        "sha256": "22729551a3b38eae248ac1f0df93224e88d0129a66e1d2901ce77840ee3916e1",
+        "lines": 166,
+        "functions": 16
+      },
+      "tests/test_main_run_e2e.py": {
+        "sha256": "479878e8657b08dc95032b8d6b8135ec10ca520eccaf785c1bf2a356570dcc96",
+        "lines": 214,
+        "functions": 16
+      }
+    },
+    "findings": [
+      [
+        "experiments/phase2/factorial/factorial.py",
+        27,
+        "F401"
+      ],
+      [
+        "experiments/phase2/pilot/benchmark.py",
+        82,
+        "B905"
+      ],
+      [
+        "experiments/phase2/trace/trace.py",
+        147,
+        "B905"
+      ],
+      [
+        "experiments/recheck/passages.py",
+        54,
+        "B905"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        67,
+        "B023"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        68,
+        "B023"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        69,
+        "B023"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        74,
+        "B023"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        78,
+        "B023"
+      ],
+      [
+        "experiments/recheck/replay.py",
+        101,
+        "B905"
+      ],
+      [
+        "src/discovery/analysis.py",
+        269,
+        "B905"
+      ],
+      [
+        "src/discovery/corpus.py",
+        79,
+        "DTZ011"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        195,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        203,
+        "B023"
+      ],
+      [
+        "src/discovery/engine.py",
+        46,
+        "B905"
+      ],
+      [
+        "src/discovery/graph.py",
+        106,
+        "B905"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        74,
+        "F841"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        84,
+        "B905"
+      ],
+      [
+        "src/discovery/main_run.py",
+        256,
+        "F841"
+      ],
+      [
+        "src/discovery/matchers.py",
+        132,
+        "B905"
+      ],
+      [
+        "src/discovery/power.py",
+        32,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        15,
+        "F401"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/study.py",
+        581,
+        "B905"
+      ],
+      [
+        "src/discovery/units.py",
+        9,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        18,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        187,
+        "B007"
+      ],
+      [
+        "tests/test_main_run.py",
+        2,
+        "F401"
+      ],
+      [
+        "tests/test_main_run.py",
+        6,
+        "F401"
+      ]
+    ]
+  },
+  "scale": {
+    "files": {
+      "experiments/phase1_final_200k/run.py": {
+        "sha256": "01e380e9003e3b434bda9894ad492fd114586094a6ef7e6991d6589c93c1d2c4",
+        "lines": 522,
+        "functions": 21
+      },
+      "experiments/phase1_final_200k/test_scale.py": {
+        "sha256": "0a78f0878c0ca491e6b35546a77a3187b1fe0dab1704b85e703e145c7405cfdd",
+        "lines": 58,
+        "functions": 5
+      },
+      "experiments/phase2/ablation/ablation.py": {
+        "sha256": "f7dbe2495dd44286fed06b64e6010c2107b5a6f915cb3715e7d4d671cda1e974",
+        "lines": 106,
+        "functions": 6
+      },
+      "experiments/phase2/e01/e01_trace.py": {
+        "sha256": "c500c2adf747f7c056def57b180733ef144da586c92764548571988d63f32ec3",
+        "lines": 206,
+        "functions": 5
+      },
+      "experiments/phase2/trace/trace.py": {
+        "sha256": "b136ccc4e25f9eb9a208552145bf17796b548518b5d2f2b08935dbeba8b016da",
+        "lines": 168,
+        "functions": 10
+      },
+      "src/discovery/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/analysis.py": {
+        "sha256": "0c607f4b62abf5868673a2533b25ab81178e2106e41a4b9c19b35a0f908485dd",
+        "lines": 295,
+        "functions": 11
+      },
+      "src/discovery/budget.py": {
+        "sha256": "730165df24e0d421235c363081c19bdf3d776294b8f11ec0ca99481b89aebb56",
+        "lines": 47,
+        "functions": 6
+      },
+      "src/discovery/cli.py": {
+        "sha256": "2a6411310d2a2de26aa4a49a4f97408123699647a8c914383c9c6491ba4e0b44",
+        "lines": 122,
+        "functions": 4
+      },
+      "src/discovery/contracts.py": {
+        "sha256": "eea29b2ef474411ee92a57548a4f4d015215bd31fd02d1128e04b6f12fd6eb46",
+        "lines": 126,
+        "functions": 6
+      },
+      "src/discovery/controls.py": {
+        "sha256": "d1f835a9b3f6f9ced8397e4b2aa336a3c3645930a339533ba58a77097b64ff83",
+        "lines": 144,
+        "functions": 5
+      },
+      "src/discovery/corpus.py": {
+        "sha256": "804cf477e798e9bdbf96bd0c49b0e488618e329958b57666e33b54dd675aca31",
+        "lines": 105,
+        "functions": 4
+      },
+      "src/discovery/deploy_sample.py": {
+        "sha256": "e73789a6ae802c5e029156903175547c0f79634bb837f8e0cd2609eadf094e82",
+        "lines": 294,
+        "functions": 13
+      },
+      "src/discovery/engine.py": {
+        "sha256": "16e2871ec58968bc71956b3a061b4eed8e813f31480f9a355a8de25a4c1af2e6",
+        "lines": 80,
+        "functions": 7
+      },
+      "src/discovery/graph.py": {
+        "sha256": "865129f6ec3b60b14be694f9df45cd4c0f4bde37b4cdf7226b3d13412088fab5",
+        "lines": 109,
+        "functions": 9
+      },
+      "src/discovery/judge_eval.py": {
+        "sha256": "9f9b2f45cbb618acd05991dde8ac6151a8e75ab756e5e03c4781e1015e677c5c",
+        "lines": 180,
+        "functions": 8
+      },
+      "src/discovery/link_detector.py": {
+        "sha256": "34d0b651711023cf835fc3b705b262416dee9bc0a3cd86aee620886e40199235",
+        "lines": 232,
+        "functions": 13
+      },
+      "src/discovery/llm.py": {
+        "sha256": "336f0cf3f98ed5d02496b2716f2203add679e08145e4e4b7959df8cf9381f07e",
+        "lines": 164,
+        "functions": 14
+      },
+      "src/discovery/main_run.py": {
+        "sha256": "e00b2bf4b49f48d7b10a9f00e18c652958905509ad5141c5ec3ea4e0db70b1b6",
+        "lines": 622,
+        "functions": 27
+      },
+      "src/discovery/manifest.py": {
+        "sha256": "ced4fc1503c7411c2a5b5c8f30d6df1b1f5e8513435e4c8a78abb5d5d6c6fb74",
+        "lines": 121,
+        "functions": 7
+      },
+      "src/discovery/matcher_eval.py": {
+        "sha256": "b0fdfb9f5139f3bd46d2933d9bd2d26eb48cbe564e79079874a8827366e55ea6",
+        "lines": 174,
+        "functions": 7
+      },
+      "src/discovery/matchers.py": {
+        "sha256": "de1029e83a31077d8678d3cfbb91a88f1f7a5d4cba0e3e69d24fddbc0fb2c6a1",
+        "lines": 261,
+        "functions": 14
+      },
+      "src/discovery/methods/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/methods/candidates.py": {
+        "sha256": "96c5db87cb5e7197c187212e1c4d3f4ed1abbeb32345b196e09adb7710dd6281",
+        "lines": 123,
+        "functions": 9
+      },
+      "src/discovery/openalex.py": {
+        "sha256": "8e652cd6eac606ebbfd2cbdbdbf4de874f254f24d7d9fbd271b99972c4c2fa73",
+        "lines": 150,
+        "functions": 9
+      },
+      "src/discovery/power.py": {
+        "sha256": "109621a7683062e692e4304f80d088befc1bc2d710c87f1da9c8f38376618c8e",
+        "lines": 64,
+        "functions": 3
+      },
+      "src/discovery/retrieval.py": {
+        "sha256": "863c4cf91ee0b658c486ff04937e400df3912e393d1e8a5ed8c1704e950dfe31",
+        "lines": 52,
+        "functions": 4
+      },
+      "src/discovery/retrieval_v2.py": {
+        "sha256": "5aa96912bdb5ce7b0ef966fe0541a7b408c61e51966d26a556090f204351ef32",
+        "lines": 332,
+        "functions": 14
+      },
+      "src/discovery/scenarios.py": {
+        "sha256": "22e5d09550f8857caa0f43e0707f0619244132521348bb29ea0ddbea6eb74313",
+        "lines": 206,
+        "functions": 7
+      },
+      "src/discovery/search_audit.py": {
+        "sha256": "5730311b818ec98fd7915871d9f86d46229065250858a5bcd673562a1969946d",
+        "lines": 130,
+        "functions": 2
+      },
+      "src/discovery/sensitivity.py": {
+        "sha256": "4c6181534cc42b6ce04ac4b2bcb17fec5fa987f8acd1d7651268da97a4d9aa4a",
+        "lines": 186,
+        "functions": 8
+      },
+      "src/discovery/study.py": {
+        "sha256": "37abf59dea0d69e2baf29d6f03a180348de1e513d627ae52c86aa0afee1f0ecd",
+        "lines": 620,
+        "functions": 39
+      },
+      "src/discovery/units.py": {
+        "sha256": "c8def16c41138f50d1af9a44d3507aeb03e1614ccc3cd6a7a050194afe6e4305",
+        "lines": 218,
+        "functions": 7
+      },
+      "src/discovery/units_v2.py": {
+        "sha256": "be3db94317ed023cc9578d1d015011a4e14f723c6279616d1fd780d281edb928",
+        "lines": 231,
+        "functions": 9
+      },
+      "tests/test_contracts.py": {
+        "sha256": "87d87df51eeab5e84c9603d40b2fce48babbe2142852b26abbd81cda8f86f3e3",
+        "lines": 314,
+        "functions": 24
+      },
+      "tests/test_core.py": {
+        "sha256": "7d0efd4c2a19003930f8bf0f94d7f8d9b683c7efdc18e96d36c1fbc9754e7f43",
+        "lines": 143,
+        "functions": 14
+      },
+      "tests/test_graph_determinism.py": {
+        "sha256": "d359f536a7631026142fde4f2797ead440109a844daee7cc9936dddf68459374",
+        "lines": 35,
+        "functions": 2
+      },
+      "tests/test_main_run.py": {
+        "sha256": "22729551a3b38eae248ac1f0df93224e88d0129a66e1d2901ce77840ee3916e1",
+        "lines": 166,
+        "functions": 16
+      },
+      "tests/test_main_run_e2e.py": {
+        "sha256": "479878e8657b08dc95032b8d6b8135ec10ca520eccaf785c1bf2a356570dcc96",
+        "lines": 214,
+        "functions": 16
+      }
+    },
+    "findings": [
+      [
+        "experiments/phase1_final_200k/run.py",
+        224,
+        "B905"
+      ],
+      [
+        "experiments/phase1_final_200k/run.py",
+        229,
+        "B905"
+      ],
+      [
+        "experiments/phase1_final_200k/run.py",
+        232,
+        "B905"
+      ],
+      [
+        "experiments/phase1_final_200k/run.py",
+        421,
+        "F841"
+      ],
+      [
+        "experiments/phase1_final_200k/run.py",
+        496,
+        "B905"
+      ],
+      [
+        "experiments/phase2/trace/trace.py",
+        147,
+        "B905"
+      ],
+      [
+        "src/discovery/analysis.py",
+        249,
+        "B905"
+      ],
+      [
+        "src/discovery/corpus.py",
+        79,
+        "DTZ011"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        195,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        203,
+        "B023"
+      ],
+      [
+        "src/discovery/engine.py",
+        46,
+        "B905"
+      ],
+      [
+        "src/discovery/graph.py",
+        106,
+        "B905"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        74,
+        "F841"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        84,
+        "B905"
+      ],
+      [
+        "src/discovery/main_run.py",
+        256,
+        "F841"
+      ],
+      [
+        "src/discovery/matchers.py",
+        132,
+        "B905"
+      ],
+      [
+        "src/discovery/power.py",
+        32,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        15,
+        "F401"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/study.py",
+        581,
+        "B905"
+      ],
+      [
+        "src/discovery/units.py",
+        9,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        18,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        187,
+        "B007"
+      ],
+      [
+        "tests/test_main_run.py",
+        2,
+        "F401"
+      ],
+      [
+        "tests/test_main_run.py",
+        6,
+        "F401"
+      ]
+    ]
+  },
+  "dashboard": {
+    "files": {
+      "experiments/phase2/ablation/ablation.py": {
+        "sha256": "f7dbe2495dd44286fed06b64e6010c2107b5a6f915cb3715e7d4d671cda1e974",
+        "lines": 106,
+        "functions": 6
+      },
+      "experiments/phase2/e01/e01_trace.py": {
+        "sha256": "c500c2adf747f7c056def57b180733ef144da586c92764548571988d63f32ec3",
+        "lines": 206,
+        "functions": 5
+      },
+      "experiments/phase2/trace/trace.py": {
+        "sha256": "b136ccc4e25f9eb9a208552145bf17796b548518b5d2f2b08935dbeba8b016da",
+        "lines": 168,
+        "functions": 10
+      },
+      "src/discovery/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/analysis.py": {
+        "sha256": "0c607f4b62abf5868673a2533b25ab81178e2106e41a4b9c19b35a0f908485dd",
+        "lines": 295,
+        "functions": 11
+      },
+      "src/discovery/budget.py": {
+        "sha256": "730165df24e0d421235c363081c19bdf3d776294b8f11ec0ca99481b89aebb56",
+        "lines": 47,
+        "functions": 6
+      },
+      "src/discovery/cli.py": {
+        "sha256": "2a6411310d2a2de26aa4a49a4f97408123699647a8c914383c9c6491ba4e0b44",
+        "lines": 122,
+        "functions": 4
+      },
+      "src/discovery/contracts.py": {
+        "sha256": "eea29b2ef474411ee92a57548a4f4d015215bd31fd02d1128e04b6f12fd6eb46",
+        "lines": 126,
+        "functions": 6
+      },
+      "src/discovery/controls.py": {
+        "sha256": "d1f835a9b3f6f9ced8397e4b2aa336a3c3645930a339533ba58a77097b64ff83",
+        "lines": 144,
+        "functions": 5
+      },
+      "src/discovery/corpus.py": {
+        "sha256": "804cf477e798e9bdbf96bd0c49b0e488618e329958b57666e33b54dd675aca31",
+        "lines": 105,
+        "functions": 4
+      },
+      "src/discovery/dashboard.py": {
+        "sha256": "104ec370f1aa55204b492cff6cca0ed65462b25724ba951d8c416f6e4998997e",
+        "lines": 225,
+        "functions": 12
+      },
+      "src/discovery/deploy_sample.py": {
+        "sha256": "e73789a6ae802c5e029156903175547c0f79634bb837f8e0cd2609eadf094e82",
+        "lines": 294,
+        "functions": 13
+      },
+      "src/discovery/engine.py": {
+        "sha256": "16e2871ec58968bc71956b3a061b4eed8e813f31480f9a355a8de25a4c1af2e6",
+        "lines": 80,
+        "functions": 7
+      },
+      "src/discovery/graph.py": {
+        "sha256": "865129f6ec3b60b14be694f9df45cd4c0f4bde37b4cdf7226b3d13412088fab5",
+        "lines": 109,
+        "functions": 9
+      },
+      "src/discovery/judge_eval.py": {
+        "sha256": "9f9b2f45cbb618acd05991dde8ac6151a8e75ab756e5e03c4781e1015e677c5c",
+        "lines": 180,
+        "functions": 8
+      },
+      "src/discovery/link_detector.py": {
+        "sha256": "34d0b651711023cf835fc3b705b262416dee9bc0a3cd86aee620886e40199235",
+        "lines": 232,
+        "functions": 13
+      },
+      "src/discovery/llm.py": {
+        "sha256": "336f0cf3f98ed5d02496b2716f2203add679e08145e4e4b7959df8cf9381f07e",
+        "lines": 164,
+        "functions": 14
+      },
+      "src/discovery/main_run.py": {
+        "sha256": "e00b2bf4b49f48d7b10a9f00e18c652958905509ad5141c5ec3ea4e0db70b1b6",
+        "lines": 622,
+        "functions": 27
+      },
+      "src/discovery/manifest.py": {
+        "sha256": "ced4fc1503c7411c2a5b5c8f30d6df1b1f5e8513435e4c8a78abb5d5d6c6fb74",
+        "lines": 121,
+        "functions": 7
+      },
+      "src/discovery/matcher_eval.py": {
+        "sha256": "b0fdfb9f5139f3bd46d2933d9bd2d26eb48cbe564e79079874a8827366e55ea6",
+        "lines": 174,
+        "functions": 7
+      },
+      "src/discovery/matchers.py": {
+        "sha256": "de1029e83a31077d8678d3cfbb91a88f1f7a5d4cba0e3e69d24fddbc0fb2c6a1",
+        "lines": 261,
+        "functions": 14
+      },
+      "src/discovery/methods/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/discovery/methods/candidates.py": {
+        "sha256": "96c5db87cb5e7197c187212e1c4d3f4ed1abbeb32345b196e09adb7710dd6281",
+        "lines": 123,
+        "functions": 9
+      },
+      "src/discovery/openalex.py": {
+        "sha256": "8e652cd6eac606ebbfd2cbdbdbf4de874f254f24d7d9fbd271b99972c4c2fa73",
+        "lines": 150,
+        "functions": 9
+      },
+      "src/discovery/power.py": {
+        "sha256": "109621a7683062e692e4304f80d088befc1bc2d710c87f1da9c8f38376618c8e",
+        "lines": 64,
+        "functions": 3
+      },
+      "src/discovery/retrieval.py": {
+        "sha256": "863c4cf91ee0b658c486ff04937e400df3912e393d1e8a5ed8c1704e950dfe31",
+        "lines": 52,
+        "functions": 4
+      },
+      "src/discovery/retrieval_v2.py": {
+        "sha256": "5aa96912bdb5ce7b0ef966fe0541a7b408c61e51966d26a556090f204351ef32",
+        "lines": 332,
+        "functions": 14
+      },
+      "src/discovery/scenarios.py": {
+        "sha256": "22e5d09550f8857caa0f43e0707f0619244132521348bb29ea0ddbea6eb74313",
+        "lines": 206,
+        "functions": 7
+      },
+      "src/discovery/search_audit.py": {
+        "sha256": "5730311b818ec98fd7915871d9f86d46229065250858a5bcd673562a1969946d",
+        "lines": 130,
+        "functions": 2
+      },
+      "src/discovery/sensitivity.py": {
+        "sha256": "4c6181534cc42b6ce04ac4b2bcb17fec5fa987f8acd1d7651268da97a4d9aa4a",
+        "lines": 186,
+        "functions": 8
+      },
+      "src/discovery/study.py": {
+        "sha256": "37abf59dea0d69e2baf29d6f03a180348de1e513d627ae52c86aa0afee1f0ecd",
+        "lines": 620,
+        "functions": 39
+      },
+      "src/discovery/units.py": {
+        "sha256": "c8def16c41138f50d1af9a44d3507aeb03e1614ccc3cd6a7a050194afe6e4305",
+        "lines": 218,
+        "functions": 7
+      },
+      "src/discovery/units_v2.py": {
+        "sha256": "be3db94317ed023cc9578d1d015011a4e14f723c6279616d1fd780d281edb928",
+        "lines": 231,
+        "functions": 9
+      },
+      "tests/test_contracts.py": {
+        "sha256": "87d87df51eeab5e84c9603d40b2fce48babbe2142852b26abbd81cda8f86f3e3",
+        "lines": 314,
+        "functions": 24
+      },
+      "tests/test_core.py": {
+        "sha256": "7d0efd4c2a19003930f8bf0f94d7f8d9b683c7efdc18e96d36c1fbc9754e7f43",
+        "lines": 143,
+        "functions": 14
+      },
+      "tests/test_graph_determinism.py": {
+        "sha256": "d359f536a7631026142fde4f2797ead440109a844daee7cc9936dddf68459374",
+        "lines": 35,
+        "functions": 2
+      },
+      "tests/test_main_run.py": {
+        "sha256": "22729551a3b38eae248ac1f0df93224e88d0129a66e1d2901ce77840ee3916e1",
+        "lines": 166,
+        "functions": 16
+      },
+      "tests/test_main_run_e2e.py": {
+        "sha256": "479878e8657b08dc95032b8d6b8135ec10ca520eccaf785c1bf2a356570dcc96",
+        "lines": 214,
+        "functions": 16
+      }
+    },
+    "findings": [
+      [
+        "experiments/phase2/trace/trace.py",
+        147,
+        "B905"
+      ],
+      [
+        "src/discovery/analysis.py",
+        249,
+        "B905"
+      ],
+      [
+        "src/discovery/corpus.py",
+        79,
+        "DTZ011"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        195,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        202,
+        "B023"
+      ],
+      [
+        "src/discovery/deploy_sample.py",
+        203,
+        "B023"
+      ],
+      [
+        "src/discovery/engine.py",
+        46,
+        "B905"
+      ],
+      [
+        "src/discovery/graph.py",
+        106,
+        "B905"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        74,
+        "F841"
+      ],
+      [
+        "src/discovery/link_detector.py",
+        84,
+        "B905"
+      ],
+      [
+        "src/discovery/main_run.py",
+        256,
+        "F841"
+      ],
+      [
+        "src/discovery/matchers.py",
+        132,
+        "B905"
+      ],
+      [
+        "src/discovery/power.py",
+        32,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        15,
+        "F401"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/scenarios.py",
+        135,
+        "B023"
+      ],
+      [
+        "src/discovery/study.py",
+        581,
+        "B905"
+      ],
+      [
+        "src/discovery/units.py",
+        9,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        18,
+        "F401"
+      ],
+      [
+        "src/discovery/units.py",
+        187,
+        "B007"
+      ],
+      [
+        "tests/test_main_run.py",
+        2,
+        "F401"
+      ],
+      [
+        "tests/test_main_run.py",
+        6,
+        "F401"
+      ]
+    ]
+  },
+  "GRAPH": {
+    "files": {
+      "reports/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "reports/build_report.py": {
+        "sha256": "ee010fe5ab4bc19cac98486498aae783a4f52e4c075262af5599cad052c5edb7",
+        "lines": 57,
+        "functions": 3
+      },
+      "scripts/control_seed_check.py": {
+        "sha256": "7d4dc28fb7f5b37821b3f0accee4e34ae55c8e32cf01eff8a37f49c683fcddfa",
+        "lines": 30,
+        "functions": 0
+      },
+      "scripts/hashseed_check.py": {
+        "sha256": "5c8330d4835ad694252d07dfd9fd0dc6017e5faea4b3b79f5ac194470768af37",
+        "lines": 40,
+        "functions": 1
+      },
+      "src/gffs/__init__.py": {
+        "sha256": "663d3000d968d6ff762ec435f06f7a4b10eac5524eb2ebb96a548b63eb1acfcd",
+        "lines": 1,
+        "functions": 0
+      },
+      "src/gffs/alien_s4.py": {
+        "sha256": "81fb5ff95caa2f532b1c606f8eefe5f8dab10cd5f36717d7766e5eb371fc73da",
+        "lines": 298,
+        "functions": 17
+      },
+      "src/gffs/aml_vocab.py": {
+        "sha256": "70dcc5398245bffc0a162e84cdc7d786091c882473d63dfac9faa03753fd4ba6",
+        "lines": 87,
+        "functions": 5
+      },
+      "src/gffs/attack.py": {
+        "sha256": "c25d199ea79d65679f72c9891fcee7596ab6746974f62c4acab005106a36019e",
+        "lines": 60,
+        "functions": 5
+      },
+      "src/gffs/baselines.py": {
+        "sha256": "5124e38063ccfcbaecef531de292593a27ed56496e217eb8366ffadc005c227f",
+        "lines": 15,
+        "functions": 2
+      },
+      "src/gffs/concept_control.py": {
+        "sha256": "24ae136e0361eea1f48a363771447eb620584864648c19b3bc15b4e6f0c9ded9",
+        "lines": 191,
+        "functions": 8
+      },
+      "src/gffs/e05/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lines": 0,
+        "functions": 0
+      },
+      "src/gffs/e05/corpus_text.py": {
+        "sha256": "3efdc449432ae41bdc8c0e9e0e87a33d42b5a272dd1e8de31bc605c49f0894fa",
+        "lines": 92,
+        "functions": 6
+      },
+      "src/gffs/e1.py": {
+        "sha256": "70870d3c9c8f2067fcd23fb2e5fa155b346ca30b181db165685d86f99e5cd3f6",
+        "lines": 72,
+        "functions": 3
+      },
+      "src/gffs/e3e4.py": {
+        "sha256": "d5b54ec77a3debbb9ce715454d0f92f85395535c6fd705ce9aca0b644ae0d6cb",
+        "lines": 197,
+        "functions": 8
+      },
+      "src/gffs/e3e4_reanalysis.py": {
+        "sha256": "ac4c2d3368e7db0d29f43190921dd5978442b16ff3e8f91f211329ffba7c4fe7",
+        "lines": 204,
+        "functions": 8
+      },
+      "src/gffs/elliptic.py": {
+        "sha256": "b4609966513dd356336336672bbdb65819f8ef5fd9fe3fc679fbc3ff0ccd96db",
+        "lines": 116,
+        "functions": 6
+      },
+      "src/gffs/ethereum.py": {
+        "sha256": "eaef70c8a874d617a4aaee3249451a6944786827b1375c1759ca90341e7fbde7",
+        "lines": 75,
+        "functions": 9
+      },
+      "src/gffs/evaluate.py": {
+        "sha256": "9209ea29926aa011293eb539b9a024915dd80bf7a6aa437a3efc8d25ef9eb91a",
+        "lines": 19,
+        "functions": 1
+      },
+      "src/gffs/features.py": {
+        "sha256": "0cf6d2def411b70019cb4cf843b56c463e359aa7fca41344f4fdb609b3fb3343",
+        "lines": 35,
+        "functions": 1
+      },
+      "src/gffs/fetch.py": {
+        "sha256": "73d497ed3d633289a04ac46555952b28f18841f1863d7ff187abb13f2ea3dbcd",
+        "lines": 28,
+        "functions": 2
+      },
+      "src/gffs/forecaster.py": {
+        "sha256": "26df3a77ae7e7e1cfe30aef31c384d740fcd385236511ce87c1b9ad6d9d21ff3",
+        "lines": 34,
+        "functions": 2
+      },
+      "src/gffs/graph.py": {
+        "sha256": "69468db3fd0db504dd542cf04c4fd716150b218f73f424adec72a7817d967f8c",
+        "lines": 41,
+        "functions": 3
+      },
+      "src/gffs/literature.py": {
+        "sha256": "d837eeeb0da625887cdcc15f5c19777fa3909fe9e6836d5fad16bad312a17f21",
+        "lines": 211,
+        "functions": 15
+      },
+      "src/gffs/literature_v2.py": {
+        "sha256": "2501441de66d686a276b1b8f13ae9f539aa60cc0f8667ddf687ed945418975c8",
+        "lines": 171,
+        "functions": 9
+      },
+      "src/gffs/literature_v2_reanalysis.py": {
+        "sha256": "c0a2fbad166d7375bc13e744013587ab861c5f3fc847062b33cc881374b7e76f",
+        "lines": 39,
+        "functions": 1
+      },
+      "src/gffs/mechanism.py": {
+        "sha256": "7264de88b26b84538518f445d4cb1c6db21a24d619d99d599ce7d3b317031fe8",
+        "lines": 67,
+        "functions": 4
+      },
+      "src/gffs/models.py": {
+        "sha256": "89488f17e28f594c55024ceded287c40e53b3f1a1b275d64257d0a62c5176ee1",
+        "lines": 65,
+        "functions": 7
+      },
+      "src/gffs/motifs.py": {
+        "sha256": "2589711a42f61a94161e2d6ce5a25858ae2e8bb5abb8c00fd812510e2eceeb24",
+        "lines": 150,
+        "functions": 7
+      },
+      "src/gffs/phase0.py": {
+        "sha256": "f1bbcd1722a57d5e4f13a68acfabafc4349569a47c4e450136449153dd7cbb54",
+        "lines": 75,
+        "functions": 3
+      },
+      "src/gffs/scenarios.py": {
+        "sha256": "bc389d356535d282e312f71879cc04e16487c50e28233c87cf0be2995432bdd4",
+        "lines": 106,
+        "functions": 5
+      },
+      "src/gffs/sched/__init__.py": {
+        "sha256": "cae200de69e2375070b81517006b61a2f4115c1c59486d97fc5f350f040ee99d",
+        "lines": 6,
+        "functions": 0
+      },
+      "src/gffs/sched/atoms.py": {
+        "sha256": "3c867a1db9b7f1c55d1ca035960d651600f3586b0ced14e0e56b07d63ccd4338",
+        "lines": 27,
+        "functions": 0
+      },
+      "src/gffs/sched/certify.py": {
+        "sha256": "b6879073727240941da88efea9e5eb5dbd555342c962a6349aa4f7c6fd3312ae",
+        "lines": 87,
+        "functions": 3
+      },
+      "src/gffs/sched/dataset.py": {
+        "sha256": "308101d03eb5968d60c6e6421976aa1477892e777ff15233e05d64f6592198c0",
+        "lines": 143,
+        "functions": 6
+      },
+      "src/gffs/sched/generate.py": {
+        "sha256": "ece4c8614fc6360f2a3a59da64e0c5b0612d49d8da68e3940d0f3bca3b84e9ee",
+        "lines": 121,
+        "functions": 6
+      },
+      "src/gffs/sched/heuristic.py": {
+        "sha256": "6eb649ed80f00d676336ecd317862a1bf188795662bfa56f5f621f47546e7d01",
+        "lines": 29,
+        "functions": 1
+      },
+      "src/gffs/sched/kreter_trace.py": {
+        "sha256": "6166bc1eef2201c3915ea5d52be2759b2582b665f1875fbf81f20cc00747719a",
+        "lines": 109,
+        "functions": 2
+      },
+      "src/gffs/sched/learn.py": {
+        "sha256": "8d8d75c5322a6ef49f104e2c75b754cf8019aff511615de9db6a49ffae0f1cb9",
+        "lines": 186,
+        "functions": 9
+      },
+      "src/gffs/sched/learn_v1.py": {
+        "sha256": "d7b81553c7fddef76fb2603552a2bf50d512c45331cbb7db69c20dce8c8cd94e",
+        "lines": 173,
+        "functions": 10
+      },
+      "src/gffs/sched/records.py": {
+        "sha256": "a2e046c995ef09ef90f2b07b674acce923a161cee357069bcb2d4bfe93831568",
+        "lines": 62,
+        "functions": 5
+      },
+      "src/gffs/sched/solve.py": {
+        "sha256": "4cb70c5e0059712e825b5a7264c1009588efb535ab4f0c7c6621295e2ede5a68",
+        "lines": 91,
+        "functions": 4
+      },
+      "src/gffs/sched/spec.py": {
+        "sha256": "18d9319493c11a853e2f0a9c921d9a71eab952290002fa67638d2b7bb780f420",
+        "lines": 166,
+        "functions": 12
+      },
+      "src/gffs/sched/trace.py": {
+        "sha256": "16772948e35f402af65eba9de53fce788f1ca59c4904bf8bca2dae25d1d7fc6d",
+        "lines": 85,
+        "functions": 3
+      },
+      "src/gffs/sched/verify.py": {
+        "sha256": "a219722079c8d437c473afe60314f9cb1d272421332ed51949e669db7fdb61bf",
+        "lines": 44,
+        "functions": 1
+      },
+      "src/gffs/stats.py": {
+        "sha256": "43735ffbfad7454b1af855cb13ddc5054cacebfcc62f15bed370637590ba675e",
+        "lines": 50,
+        "functions": 3
+      },
+      "src/gffs/study.py": {
+        "sha256": "7a4c34ad56054aae08602907cb7d0690d664b09303361f4158e10a408839d1e2",
+        "lines": 140,
+        "functions": 6
+      },
+      "src/gffs/synthworld.py": {
+        "sha256": "47a37b61b5c1cb885349e29cfc225a1a340a58f0086533f468d35e937de622cc",
+        "lines": 77,
+        "functions": 4
+      },
+      "src/gffs/tornado_aux.py": {
+        "sha256": "b1c86e699155a088d2c1302d2c77b2d6508db02ae304285c90e7f9afc4a9df2e",
+        "lines": 181,
+        "functions": 7
+      },
+      "src/gffs/tornado_feasibility.py": {
+        "sha256": "863afe5327b2535dd00761a7cba8104e5c787bd61ed5f85d56bd8985915309b3",
+        "lines": 178,
+        "functions": 6
+      },
+      "src/gffs/tornado_features.py": {
+        "sha256": "c32734844f9d3a41e5559e3d67606cf902f41693e176a0268449f7a927087e8c",
+        "lines": 112,
+        "functions": 4
+      },
+      "src/gffs/tornado_pilot.py": {
+        "sha256": "6410e5bb34569ea9788d0b419b634b14e1ccbe54223ef9a5d5a89e8ad7991798",
+        "lines": 113,
+        "functions": 6
+      },
+      "src/gffs/tornado_pilot_summary.py": {
+        "sha256": "1ffacf1cbe4656b0e302deedc549faae7c5258a80cc9d62b26b344e56ce27385",
+        "lines": 19,
+        "functions": 1
+      },
+      "src/gffs/tornado_power.py": {
+        "sha256": "f68a9f271d17a0bc9a73d38e99fb3d35ec76cdde5517f1a5438e790372135106",
+        "lines": 95,
+        "functions": 5
+      },
+      "src/gffs/tornado_study.py": {
+        "sha256": "3d97b196defafc833bd77899e3f307771ee3b9d0fb6ffdb1e5c9143a8645839b",
+        "lines": 754,
+        "functions": 51
+      },
+      "src/gffs/tornado_study_data.py": {
+        "sha256": "42e445955455ef91357a8e29a48fe8f02386e69fab9f40ba1c47b0f05127d98c",
+        "lines": 258,
+        "functions": 17
+      },
+      "tests/conftest.py": {
+        "sha256": "ed03a8858acb06c90937062a60a82dcceecfbd4bc9d282cdd83d78dd10739fbd",
+        "lines": 36,
+        "functions": 2
+      },
+      "tests/test_alien_s4.py": {
+        "sha256": "6bdf66c34cc6dbb2ac8b9b44ee75fced4b6ebf4e8f367166baec174293cbcf92",
+        "lines": 57,
+        "functions": 9
+      },
+      "tests/test_aml_vocab.py": {
+        "sha256": "0e7e9c63bf1bcb04c996b91ad6a3cf15ee3f5a7492c070a56fdc618978feb478",
+        "lines": 46,
+        "functions": 6
+      },
+      "tests/test_attack.py": {
+        "sha256": "a38c061705613292ec13eb34cb1e1b741e3511504ab5bb69c3fe587f69ad053a",
+        "lines": 32,
+        "functions": 5
+      },
+      "tests/test_concept_control.py": {
+        "sha256": "6fe45ced3bda0620cc0aeaefe65a8bb09d63fa6ca79895357def14770270803a",
+        "lines": 94,
+        "functions": 9
+      },
+      "tests/test_e05_corpus_text.py": {
+        "sha256": "b06968ed2e1a04bb3a111c4f54ebd706ad5d6427412dda8a08ccc72e24d16611",
+        "lines": 29,
+        "functions": 4
+      },
+      "tests/test_e1.py": {
+        "sha256": "69b97dd48470ec7ef6899d721115837a0efbe7a9aa56d3936320ca416e41cca9",
+        "lines": 12,
+        "functions": 1
+      },
+      "tests/test_e3e4.py": {
+        "sha256": "75070850c81f9a4ee4162a86fbeff0376af80ce420289aea71946747cf153b6d",
+        "lines": 54,
+        "functions": 5
+      },
+      "tests/test_e3e4_reanalysis.py": {
+        "sha256": "2d5081c9a6cc6b59f67c33a4e89e18fef531527ef58af268eea163d3780ba583",
+        "lines": 35,
+        "functions": 3
+      },
+      "tests/test_elliptic.py": {
+        "sha256": "decfdf81566ceb0513dd3ec233a66d5473d36d050ea30452f3007db842e85311",
+        "lines": 74,
+        "functions": 8
+      },
+      "tests/test_elliptic_real.py": {
+        "sha256": "2cc8eacd89483ecdf9a7f45bc74ea21d4371b9fa7de92ed264784eef7f96957a",
+        "lines": 17,
+        "functions": 1
+      },
+      "tests/test_ethereum.py": {
+        "sha256": "ba94f20fc18457c3133dbfaed637486798f5f0f1bf7cd0df11ed93d87caf8978",
+        "lines": 38,
+        "functions": 6
+      },
+      "tests/test_features.py": {
+        "sha256": "2a7fa116cf5aceaa6df14353d4c454a0d3d7aa95a62bb593df6bbb762c58d105",
+        "lines": 32,
+        "functions": 4
+      },
+      "tests/test_fetch.py": {
+        "sha256": "29fe285af3c36a699586b18417ff19a5f546bd72106f01f782f9ef5340d92050",
+        "lines": 16,
+        "functions": 3
+      },
+      "tests/test_forecaster.py": {
+        "sha256": "7be658e5074516c2d18fc900d6b7fd8757342bb007a4f91a055829e22eeed17e",
+        "lines": 28,
+        "functions": 3
+      },
+      "tests/test_graph.py": {
+        "sha256": "8a875ee22b283fa9a74781cae8c26bb530ffb013cdc847fd208cef0ee65ae886",
+        "lines": 23,
+        "functions": 4
+      },
+      "tests/test_literature.py": {
+        "sha256": "81d08c19eb7c6e3d3fd732ccf8bd718947cf30d7efd2ca70612c282da403444a",
+        "lines": 117,
+        "functions": 16
+      },
+      "tests/test_literature_v2.py": {
+        "sha256": "1b8ef6e5621700ae7c121487b85f5dce13a3edcef553c3aa9fcab76b2ddc0549",
+        "lines": 91,
+        "functions": 10
+      },
+      "tests/test_mechanism.py": {
+        "sha256": "067ac4602a5cf12f8ffe48660939cd290e54b80688c7bb59b99dcee92163365f",
+        "lines": 13,
+        "functions": 2
+      },
+      "tests/test_models.py": {
+        "sha256": "86ea622bf89012f744313144f2cbf4bc6be8d912d1989ed4324ebdc00e19311c",
+        "lines": 43,
+        "functions": 5
+      },
+      "tests/test_motifs.py": {
+        "sha256": "5d164f505f9109510891b738a56ba1dfc5c073c5c15993b0faa73934f95322f2",
+        "lines": 43,
+        "functions": 5
+      },
+      "tests/test_report.py": {
+        "sha256": "1005342f70a61619570ec8bcb96e6e41a3fb8e75242e596d831ef5b4d0a10533",
+        "lines": 17,
+        "functions": 2
+      },
+      "tests/test_scenarios.py": {
+        "sha256": "5bd8f221c27add76abd1a7af619ec7947a348710ed01cda89bd295e8aad3ad7b",
+        "lines": 54,
+        "functions": 5
+      },
+      "tests/test_sched_core.py": {
+        "sha256": "a303c473267892556d6251edeae3870cf4a6b6f5bfd21ea763209fe0c14c76d1",
+        "lines": 81,
+        "functions": 7
+      },
+      "tests/test_sched_ext.py": {
+        "sha256": "f4d45ec8f4b6fceb68fd08c347e8e2d3825d5144a3d2e69b9509b4a44dc1cc56",
+        "lines": 67,
+        "functions": 5
+      },
+      "tests/test_sched_generate.py": {
+        "sha256": "156305cc295da93b68a3638f139823d3d02b187ecd355622f60ac318dea00ccb",
+        "lines": 41,
+        "functions": 4
+      },
+      "tests/test_sched_hardening.py": {
+        "sha256": "1be144017154ee6b8b98d431068c6f626b8671a26c658ec0cf6d6fd9fd6e2008",
+        "lines": 78,
+        "functions": 9
+      },
+      "tests/test_sched_kreter_trace.py": {
+        "sha256": "0db29c060d045cbafdbc11ba7bfa48b476b5d0c639480ae7f95bfb37fa5c035d",
+        "lines": 16,
+        "functions": 2
+      },
+      "tests/test_sched_learn.py": {
+        "sha256": "0303b8003838077cb0e88fd4e1c5a0642ff07fee8e292290e62ff19cfa26a601",
+        "lines": 28,
+        "functions": 3
+      },
+      "tests/test_sched_learn_eval.py": {
+        "sha256": "e106531f7c7f2bf886b8e7b1e840cbdfd4f3d57906f4725c5e74c877280112e5",
+        "lines": 39,
+        "functions": 4
+      },
+      "tests/test_sched_learn_v1.py": {
+        "sha256": "5531c02734dbe958efeb05112fe62c73bdb826a69f3f5bb2184ee7b913fa4313",
+        "lines": 43,
+        "functions": 4
+      },
+      "tests/test_stats.py": {
+        "sha256": "886ddc709083f2f744393f3d53037d3ebb9554e5c0d9fa2925b41afd04277e4f",
+        "lines": 44,
+        "functions": 6
+      },
+      "tests/test_study.py": {
+        "sha256": "5edf8c5568baa78cf884b8d01c0bdc8a73e42023739f3ef3d98f1d8a4dee74a2",
+        "lines": 40,
+        "functions": 5
+      },
+      "tests/test_synthworld.py": {
+        "sha256": "6f35e3ed43a158fb138a69ce16c285f00520ea46960c2aa61636392ee4d95dbb",
+        "lines": 58,
+        "functions": 8
+      },
+      "tests/test_tornado_aux.py": {
+        "sha256": "b89456e36ea5c30b41043b66a064532260bd3ba676403b4b1b9ea761d240c5ec",
+        "lines": 42,
+        "functions": 4
+      },
+      "tests/test_tornado_feasibility.py": {
+        "sha256": "89581c564ea7bb2f006b786d0a143b0e26a759349bcf39e21bdf4804a35c8490",
+        "lines": 28,
+        "functions": 3
+      },
+      "tests/test_tornado_features.py": {
+        "sha256": "2632720a60e47fb79b2b9eb0726e4964e6ff1c45994cc794791d577990daa978",
+        "lines": 38,
+        "functions": 5
+      },
+      "tests/test_tornado_pilot.py": {
+        "sha256": "c85823b74bedeade400b3a24b3479cc148eb9e739b0f0c96b2f9354546f9552d",
+        "lines": 32,
+        "functions": 2
+      },
+      "tests/test_tornado_pilot_summary.py": {
+        "sha256": "3bbb43bc782fecd61c127b696833dfe9bf28771f46559e62a21887ecec826810",
+        "lines": 8,
+        "functions": 1
+      },
+      "tests/test_tornado_power.py": {
+        "sha256": "16fdbbc47a89492d152fd8d985e857c26f55dedd361285eac03d35e9b2797b1e",
+        "lines": 22,
+        "functions": 2
+      },
+      "tests/test_tornado_study.py": {
+        "sha256": "5744776be2528de6c5a86ba56c1e49a4470e213d0c42f6a4805c58c5e3bc0103",
+        "lines": 249,
+        "functions": 23
+      },
+      "tests/test_tornado_study_data.py": {
+        "sha256": "75724d2221f22e47180f33682814cb472ee7f531271ad36504ce3335fb17a9d8",
+        "lines": 108,
+        "functions": 11
+      }
+    },
+    "findings": [
+      [
+        "reports/build_report.py",
+        37,
+        "DTZ011"
+      ],
+      [
+        "scripts/control_seed_check.py",
+        21,
+        "B905"
+      ],
+      [
+        "src/gffs/concept_control.py",
+        54,
+        "B905"
+      ],
+      [
+        "src/gffs/concept_control.py",
+        147,
+        "B905"
+      ],
+      [
+        "src/gffs/e1.py",
+        61,
+        "B905"
+      ],
+      [
+        "src/gffs/e3e4.py",
+        67,
+        "B905"
+      ],
+      [
+        "src/gffs/e3e4.py",
+        67,
+        "B905"
+      ],
+      [
+        "src/gffs/e3e4.py",
+        93,
+        "B905"
+      ],
+      [
+        "src/gffs/e3e4_reanalysis.py",
+        149,
+        "B007"
+      ],
+      [
+        "src/gffs/e3e4_reanalysis.py",
+        173,
+        "B905"
+      ],
+      [
+        "src/gffs/e3e4_reanalysis.py",
+        174,
+        "B905"
+      ],
+      [
+        "src/gffs/literature.py",
+        19,
+        "F401"
+      ],
+      [
+        "src/gffs/literature.py",
+        121,
+        "DTZ011"
+      ],
+      [
+        "src/gffs/literature_v2.py",
+        147,
+        "F841"
+      ],
+      [
+        "src/gffs/motifs.py",
+        132,
+        "B905"
+      ],
+      [
+        "src/gffs/scenarios.py",
+        27,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/dataset.py",
+        19,
+        "F401"
+      ],
+      [
+        "src/gffs/sched/dataset.py",
+        72,
+        "B007"
+      ],
+      [
+        "src/gffs/sched/generate.py",
+        24,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/generate.py",
+        68,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/learn.py",
+        61,
+        "F841"
+      ],
+      [
+        "src/gffs/sched/learn.py",
+        68,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/learn.py",
+        151,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/learn.py",
+        169,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/learn_v1.py",
+        125,
+        "B905"
+      ],
+      [
+        "src/gffs/sched/learn_v1.py",
+        153,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_aux.py",
+        99,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_aux.py",
+        100,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_aux.py",
+        110,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_aux.py",
+        116,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_feasibility.py",
+        135,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_pilot.py",
+        47,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_pilot.py",
+        48,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_pilot.py",
+        49,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_pilot.py",
+        54,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_power.py",
+        52,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_power.py",
+        52,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        272,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        399,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        551,
+        "B007"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        565,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        565,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        566,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        567,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        567,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        567,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        567,
+        "B023"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        580,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        733,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study.py",
+        733,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        141,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        146,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        162,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        166,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        169,
+        "B905"
+      ],
+      [
+        "src/gffs/tornado_study_data.py",
+        178,
+        "B905"
+      ],
+      [
+        "tests/test_concept_control.py",
+        33,
+        "B905"
+      ],
+      [
+        "tests/test_concept_control.py",
+        48,
+        "B905"
+      ],
+      [
+        "tests/test_concept_control.py",
+        49,
+        "B905"
+      ],
+      [
+        "tests/test_concept_control.py",
+        53,
+        "F841"
+      ],
+      [
+        "tests/test_e05_corpus_text.py",
+        2,
+        "F401"
+      ],
+      [
+        "tests/test_ethereum.py",
+        1,
+        "F401"
+      ],
+      [
+        "tests/test_literature_v2.py",
+        1,
+        "F401"
+      ],
+      [
+        "tests/test_motifs.py",
+        3,
+        "F401"
+      ],
+      [
+        "tests/test_sched_core.py",
+        59,
+        "B905"
+      ],
+      [
+        "tests/test_sched_core.py",
+        61,
+        "B905"
+      ],
+      [
+        "tests/test_sched_ext.py",
+        41,
+        "B905"
+      ],
+      [
+        "tests/test_sched_ext.py",
+        44,
+        "B905"
+      ],
+      [
+        "tests/test_sched_hardening.py",
+        31,
+        "F401"
+      ],
+      [
+        "tests/test_sched_learn_v1.py",
+        24,
+        "B008"
+      ],
+      [
+        "tests/test_sched_learn_v1.py",
+        24,
+        "B023"
+      ],
+      [
+        "tests/test_sched_learn_v1.py",
+        26,
+        "B023"
+      ],
+      [
+        "tests/test_synthworld.py",
+        2,
+        "F401"
+      ],
+      [
+        "tests/test_synthworld.py",
+        34,
+        "B905"
+      ],
+      [
+        "tests/test_tornado_study.py",
+        88,
+        "B905"
+      ],
+      [
+        "tests/test_tornado_study_data.py",
+        49,
+        "F811"
+      ]
+    ]
+  },
+  "Biomed": {
+    "files": {
+      "biomed/__init__.py": {
+        "sha256": "ad4d6938cbd43b1ac7365bdc2c6974dacab93acad245df6629301a66ccc83942",
+        "lines": 1,
+        "functions": 0
+      },
+      "biomed/__main__.py": {
+        "sha256": "94f17a7c899c10a5a854903ce8bf081eceb9e841c95bb748b24a3634de814a74",
+        "lines": 120,
+        "functions": 2
+      },
+      "biomed/automatic.py": {
+        "sha256": "d404600ac88c9419e0679d6c15eefdec8551851f8732db9efed715ada0db0bcc",
+        "lines": 175,
+        "functions": 6
+      },
+      "biomed/benchmark.py": {
+        "sha256": "50424a4b7b4ca0718173cb731aa3a67eb18a7e2d8e9c20a9f302a9cccb0f5eec",
+        "lines": 192,
+        "functions": 9
+      },
+      "biomed/challenge.py": {
+        "sha256": "8818e071136ab26218ee1dff381f1a309500acd37f1f35c4c4473805f304ee07",
+        "lines": 113,
+        "functions": 3
+      },
+      "biomed/context_review.py": {
+        "sha256": "0c5615d9d2255259eefc6425757cd488467e95fecf4569401c90502951af7eb4",
+        "lines": 36,
+        "functions": 1
+      },
+      "biomed/engine.py": {
+        "sha256": "312270bd6c31701e0d65135b182483e13bd636c633a4d88627923276fc59b236",
+        "lines": 178,
+        "functions": 10
+      },
+      "biomed/evidence.py": {
+        "sha256": "69c73a56166441546d7c7764ecf8de4a80315e8ec25278ebfcaeef7a61d111bf",
+        "lines": 72,
+        "functions": 1
+      },
+      "biomed/evidence_expander.py": {
+        "sha256": "82b9b7e3a8f253b4bccfa49d095685081b09a7680307c8927c948deea13aef41",
+        "lines": 97,
+        "functions": 3
+      },
+      "biomed/evidence_feedback.py": {
+        "sha256": "d77223297c1b16ea6c286970aef2f1453aa7e43fae73b87627fb4a4e583edc64",
+        "lines": 91,
+        "functions": 4
+      },
+      "biomed/qualified_comparison.py": {
+        "sha256": "9b6debd163eb2fed37f08333243d1907e0e09b31e7614821b3c5e5cebc7e36da",
+        "lines": 61,
+        "functions": 2
+      },
+      "biomed/qualified_evidence.py": {
+        "sha256": "22f44b8ea93386cd7631ec3f87fb03936338315e6a48ffd053c4ef3cdc61f1dd",
+        "lines": 95,
+        "functions": 5
+      },
+      "biomed/section_discovery.py": {
+        "sha256": "311079bef92a05d2bb1b38b24ef92cceed1cb2dcfb5875d8f299f2adfb1ef47e",
+        "lines": 325,
+        "functions": 17
+      },
+      "biomed/traversal.py": {
+        "sha256": "a008b3ec4d842a69bca57054a198595adcbc1d1ed40830eb32f86da4094e5d1e",
+        "lines": 57,
+        "functions": 1
+      },
+      "mvp/build.py": {
+        "sha256": "b1930b744760176d32157078b4a11cd3f1cf6cfd85178001c976d76bf3de403d",
+        "lines": 257,
+        "functions": 10
+      },
+      "mvp/validation/__init__.py": {
+        "sha256": "1d3824951adf6525ea28bf1b9718c6432fcf14b222ab1c1c54f787280aaa2993",
+        "lines": 1,
+        "functions": 0
+      },
+      "mvp/validation/build.py": {
+        "sha256": "3a4c7137bd42a3ad2d3edb08f189d5f805e6645bc4d9219e476da7eb3ad23c86",
+        "lines": 93,
+        "functions": 3
+      },
+      "mvp/validation/score.py": {
+        "sha256": "c19643ea6290bd9b9e3881508b7302751a7bf171601b62886ecca067f488c33c",
+        "lines": 99,
+        "functions": 2
+      },
+      "research/audit_evidence_feedback.py": {
+        "sha256": "325b74952d759fb0015f9e3563ce90676069769fb20aa4b8c8c69c22773b8125",
+        "lines": 88,
+        "functions": 5
+      },
+      "research/audit_hg002_discordance.py": {
+        "sha256": "5809c2abeeaacbcbe4dd1107b50235055c88a08968e39bae2c0f5cbfc4940a79",
+        "lines": 89,
+        "functions": 4
+      },
+      "research/audit_phase2_card.py": {
+        "sha256": "02b021206ed1d175fa5ec6b9a5784c370432d91e38e006daa92265c4aa54fd3a",
+        "lines": 51,
+        "functions": 1
+      },
+      "research/audit_scierc_schema.py": {
+        "sha256": "2a176601666593221426c11711756f183e3cfce6590eb1079d2a7b77161f7faf",
+        "lines": 54,
+        "functions": 1
+      },
+      "research/build_alternate_corpus.py": {
+        "sha256": "1ea7953fc121753aa5d4a8a5c0615caa43403e861e839831cc0babeef2764ec9",
+        "lines": 133,
+        "functions": 5
+      },
+      "research/build_contextual_neighbors.py": {
+        "sha256": "0e5c8a85e327ed8e976d393e37e71b15c13cbf979b5c8984876dec4a037093d1",
+        "lines": 149,
+        "functions": 4
+      },
+      "research/build_fulltext_corpus.py": {
+        "sha256": "a969f9d4f4083e17d904c771091babc05efa0896c80d76e18f0d4f8ed6f3d16d",
+        "lines": 270,
+        "functions": 14
+      },
+      "research/build_geometric_corpora.py": {
+        "sha256": "7cc22aa952fbf73d4d762f6fddd41ff12778b2250f30a46d3305ce97c63c7c9b",
+        "lines": 107,
+        "functions": 3
+      },
+      "research/build_mvp_catalog.py": {
+        "sha256": "dfab08872d3483da6fcb5b5aab69bcbf5ad531da0ee35b863c547f08dce96201",
+        "lines": 127,
+        "functions": 4
+      },
+      "research/build_qualified_evidence_graph.py": {
+        "sha256": "98aa825f3ef60d16f556831f754580d8e558749e7f00440718b3632fb4d6ff25",
+        "lines": 44,
+        "functions": 1
+      },
+      "research/build_random_expansion.py": {
+        "sha256": "ff3affec0f7166ab8a1a191499cde5c8e145d116ea967cea03319dd1e67417bc",
+        "lines": 82,
+        "functions": 1
+      },
+      "research/build_synthetic_audit_traces.py": {
+        "sha256": "68c98a54831384f9982987dde76ae4a869e7d513477722117261ed0c203f8b79",
+        "lines": 110,
+        "functions": 2
+      },
+      "research/check_passage_verifier.py": {
+        "sha256": "6e2126ac4b25e8236bc89264eda86316633077545e93aeacd809de8a3eaf9d1f",
+        "lines": 40,
+        "functions": 1
+      },
+      "research/collect_catalog_doubling.py": {
+        "sha256": "f84beffe49d65ebf57fed54ff31f57bcc11d5794bcf23f2bbe07afef71e2180e",
+        "lines": 123,
+        "functions": 2
+      },
+      "research/collect_geometric_catalog.py": {
+        "sha256": "a686a758f503ad1fdacd1bcb731e86280198ea2c1c7e18365251cc84b6f3740f",
+        "lines": 91,
+        "functions": 3
+      },
+      "research/compare_hg002_scorers.py": {
+        "sha256": "29c138020ddbf9b7e0ca67f3bace9ffdfd58aacdff7d9e4da47e5dd9725936f6",
+        "lines": 109,
+        "functions": 4
+      },
+      "research/compare_release_masks.py": {
+        "sha256": "8a61c42c2d312ab4a5fdb792b8a640bb5f39ad01d19cc83007b3518fdba22c1c",
+        "lines": 87,
+        "functions": 2
+      },
+      "research/compare_verifier_context.py": {
+        "sha256": "7d1de1313b2674c051013c01419ae3cbfde8a943fbcf80dfea4272f511d542be",
+        "lines": 122,
+        "functions": 4
+      },
+      "research/encode_litsearch.py": {
+        "sha256": "fca86295c39501161cd8f3d586a107d4ba835c6b694b6136211d1aa346a38d64",
+        "lines": 74,
+        "functions": 4
+      },
+      "research/encode_scifact_graph.py": {
+        "sha256": "6e0e74418711cf7d5f5fbe169bcf15961c306c8d0d741c5220b87bf615c8f660",
+        "lines": 79,
+        "functions": 4
+      },
+      "research/evaluate_bge_m3.py": {
+        "sha256": "232d7daaaf3537504ec36d53cf10afd711e329b5e57d253446d672aa46fe1502",
+        "lines": 295,
+        "functions": 13
+      },
+      "research/evaluate_cross_encoder.py": {
+        "sha256": "da1e29efd0cd15d3610425fa53aac1ed3ed826aa83e02087c95a4f0a58593da5",
+        "lines": 117,
+        "functions": 3
+      },
+      "research/evaluate_graph_attention.py": {
+        "sha256": "bff91657375db489cbf773643da17dcdee6ee8e93af070456826e5de243c741b",
+        "lines": 257,
+        "functions": 11
+      },
+      "research/evaluate_hybrid_retrieval.py": {
+        "sha256": "0f518caa8bd2054470431caec492aa046ebceb6b901429f58beccec2be4d3667",
+        "lines": 236,
+        "functions": 13
+      },
+      "research/evaluate_litsearch_confirmation.py": {
+        "sha256": "30e480469f3b367ac75604c7912c2bdc7410ae715878501e3d2f7a252bd4d3bd",
+        "lines": 176,
+        "functions": 7
+      },
+      "research/evaluate_nfcorpus_ablations.py": {
+        "sha256": "379e32cdd195c9000984ca23ff05bbe006d88f72122ca0a45993ece84cf4fda1",
+        "lines": 182,
+        "functions": 6
+      },
+      "research/evaluate_nfcorpus_holdout.py": {
+        "sha256": "917f7c79f9b03b50d2edf07622944c987243e53c6263d911d232fd1d629d0b4d",
+        "lines": 193,
+        "functions": 7
+      },
+      "research/evaluate_open_verifier.py": {
+        "sha256": "a9d612741aef8f320be3f6931bc127b1904551edaa2c7e05b7246b2a199b52cb",
+        "lines": 292,
+        "functions": 14
+      },
+      "research/evaluate_pool.py": {
+        "sha256": "33c6c26928845eef7ad81bbaec206d09a29102de9b301c63151bd7ab8daf4faa",
+        "lines": 79,
+        "functions": 1
+      },
+      "research/evaluate_release_gap_verifier.py": {
+        "sha256": "5eb359e9c40e1ce184959ffb785fc4faa9ea2889d1d026cb3056cd96d6ca6746",
+        "lines": 54,
+        "functions": 1
+      },
+      "research/evaluate_scifact_open_pool.py": {
+        "sha256": "8dedde7f44251d72c2cb4b2dc0cc548f343b526eaba3b98f9f9184b33db14801",
+        "lines": 152,
+        "functions": 4
+      },
+      "research/evaluate_support_agreement.py": {
+        "sha256": "5c7faa5fabb014f4ffc5aa867336cd336ff37371af1d0dad80cf15ccb1f15029",
+        "lines": 50,
+        "functions": 1
+      },
+      "research/expand_context_250.py": {
+        "sha256": "e3a2759b490c54259bfb6d82d39aa42ac668a6146c4338b5efae3fbfe696beb1",
+        "lines": 95,
+        "functions": 3
+      },
+      "research/expand_mvp_catalog.py": {
+        "sha256": "42a97c7de792c92fe67c23967147917918cf379e065c5383166decb9a659f507",
+        "lines": 203,
+        "functions": 6
+      },
+      "research/fetch_section_citation_snapshot.py": {
+        "sha256": "bfbe51dbe6308fd657cc982e085d00abd8d0e35a520af5bb5afee08a5d3678d4",
+        "lines": 74,
+        "functions": 6
+      },
+      "research/index_fulltext_graph.py": {
+        "sha256": "90b7d884e1c10beaac9932b99a1e7cb9478f4c928f81f8e5e1d7bad3cf980aad",
+        "lines": 174,
+        "functions": 7
+      },
+      "research/plan_graph_confirmation.py": {
+        "sha256": "7d86dbb76f90350af140a418e7afcfcf9148dc91db9e3085f988fccf072d4385",
+        "lines": 93,
+        "functions": 7
+      },
+      "research/record_catalog_round.py": {
+        "sha256": "10d4e8a97a249d1ea1a2083cad7a2a57cb0d4599f62722ad65a2324079a3d444",
+        "lines": 41,
+        "functions": 1
+      },
+      "research/run_audit_fixtures.py": {
+        "sha256": "05822afadce4ebfec117e123cfb189110bd7acfc9f86442a6e59e731dcec3600",
+        "lines": 110,
+        "functions": 4
+      },
+      "research/run_contextual_graph.py": {
+        "sha256": "064d02726c2ea6313339cea95f85c37a9e9c9bb3d2b63592032bdf7906b0506e",
+        "lines": 202,
+        "functions": 6
+      },
+      "research/run_discovery_benchmark.py": {
+        "sha256": "1a375b72298d1ca1109dd1c69ada237eab62a0ce2f4bbf3c491b5897639e3100",
+        "lines": 244,
+        "functions": 11
+      },
+      "research/run_evidence_feedback.py": {
+        "sha256": "9ea8a46f74f583d6ed70e8ef02d161b0483b5de6001f5cacbf87cdfb46f4e7b3",
+        "lines": 204,
+        "functions": 13
+      },
+      "research/run_evidence_retrieval.py": {
+        "sha256": "a3382443d371bf4232e8f5e1b7ed037091c335a0d54e99c82eeb9bf86154095f",
+        "lines": 308,
+        "functions": 15
+      },
+      "research/run_external_100.py": {
+        "sha256": "332e2eae9851711e409c42544d204cab78153b6eda59ada39e4dc9b41eeaf3e4",
+        "lines": 123,
+        "functions": 4
+      },
+      "research/run_fulltext_graph_audit.py": {
+        "sha256": "a5da8626f3d58c656c789f55d9bd20e8fbb99e5db7ceaa110cf153899e3efdc5",
+        "lines": 351,
+        "functions": 15
+      },
+      "research/run_graph_source_audit.py": {
+        "sha256": "9c7bceaaa12103b42431a47ccddc4c44bbcc96aebefb701248649b732e600160",
+        "lines": 129,
+        "functions": 5
+      },
+      "research/run_graph_supplement.py": {
+        "sha256": "055a3ea87fd4990ef967f9637e9831ec56d5ed6a4d0db23d7fa1ed1e7e8f0667",
+        "lines": 138,
+        "functions": 3
+      },
+      "research/run_hg002_release.py": {
+        "sha256": "8e8e48c73cfc2102b57381708f78d3dbd24bcab2c9ba2a46ab3639477fe4955b",
+        "lines": 230,
+        "functions": 10
+      },
+      "research/run_historical_reconstruction.py": {
+        "sha256": "9c0850831907f31898c9cfe8afaef3cd90a4cdcd52ed5c601d28fec16496a8e7",
+        "lines": 100,
+        "functions": 2
+      },
+      "research/run_open_discovery.py": {
+        "sha256": "13f69b92fef61526939b98762607890d7ccca15e11aebe1366c5e157c38feee3",
+        "lines": 291,
+        "functions": 13
+      },
+      "research/run_phase2.py": {
+        "sha256": "32bb6a75f8698b2cc440efd76b3191a93cbfc09f0c6db60855ef4a119370e7d1",
+        "lines": 230,
+        "functions": 9
+      },
+      "research/run_phase2_proposal_screen.py": {
+        "sha256": "38671f142bc2f05e8d78b186a0040b91a7227a143ed7633d072f686cedc42260",
+        "lines": 71,
+        "functions": 2
+      },
+      "research/run_phase2_retrieval.py": {
+        "sha256": "bbc413e1443538b1342bac8414167e688a3fda98ca6295e5392fee26769cddec",
+        "lines": 231,
+        "functions": 5
+      },
+      "research/run_prospective_execution.py": {
+        "sha256": "9fcc7c7c1f624d345beca9da9df6d06321b045c9f7e1bdd300c01b57e4df8191",
+        "lines": 176,
+        "functions": 7
+      },
+      "research/run_release_replication.py": {
+        "sha256": "60b6b2e0fb70953bc628f3868430c673c7fa8967c09313559237160b6f453353",
+        "lines": 226,
+        "functions": 12
+      },
+      "research/run_reverse_evidence.py": {
+        "sha256": "0f691f6e42c4743f6dc96f19d9cb00e900328fa5d6b2f040cf305b5d6746af39",
+        "lines": 96,
+        "functions": 3
+      },
+      "research/run_scorer_controls.py": {
+        "sha256": "84bcf32737ac23365b0d8db98708a87085e93cc47f3472fea2e85e4e26f06e29",
+        "lines": 61,
+        "functions": 1
+      },
+      "research/run_scorer_sensitivity.py": {
+        "sha256": "97cf22e9601d283171064e8613908bd9fecbd6fbdcc3b8dea356e7fdcd4c1b27",
+        "lines": 128,
+        "functions": 3
+      },
+      "research/run_section_citation_benchmark.py": {
+        "sha256": "fc0f366fa513f831f3457ffe9bb7666d628817eb119654b1f69f0d4b3dd654c9",
+        "lines": 278,
+        "functions": 12
+      },
+      "research/run_section_scale.py": {
+        "sha256": "c2071d28d36ea5560741d906475223a97f4ad0c7932e7c5d668b6a17eb7b5cb6",
+        "lines": 147,
+        "functions": 6
+      },
+      "research/stress_receipt_verifier.py": {
+        "sha256": "fdc3d6df505e498ffde0825110f223276fdf1b7b1a9a3281c51206a31106dec9",
+        "lines": 67,
+        "functions": 1
+      },
+      "research/summarize_graph_review.py": {
+        "sha256": "814d13f5948be59cff4e0f7038d066ea6cf64a0ee02eda41dc37a7b0db59d922",
+        "lines": 105,
+        "functions": 4
+      },
+      "research/summarize_phase2_proposals.py": {
+        "sha256": "8abb270e742822754f646022f363fe25e09707cd48cc4cba8b76d34e58a3445b",
+        "lines": 81,
+        "functions": 3
+      },
+      "research/summarize_scale.py": {
+        "sha256": "1eeafb3b9ab063c74abefd88902c0b7e6b5a8ab12f04d60503167f8c72dbee86",
+        "lines": 93,
+        "functions": 3
+      },
+      "research/sweep_reverse_budget.py": {
+        "sha256": "de109314abb6ba59b5cd64c20af10f6063f6a3715491d5f63ba9baa7a20346fc",
+        "lines": 133,
+        "functions": 4
+      },
+      "research/trace_hg002_result.py": {
+        "sha256": "f20d3410f31f2b1c5d692410f4106252e2ce125f026ae63da325d43827ac1c45",
+        "lines": 49,
+        "functions": 1
+      },
+      "research/train_passage_verifier.py": {
+        "sha256": "b7c2dd91f695e14e9c2dff273f176f8f7f6342f034cf2b6ed24476fd913e940e",
+        "lines": 137,
+        "functions": 10
+      },
+      "research/verify_fulltext_graph_audit.py": {
+        "sha256": "33a47511c56668d22859bbf67a2104c0f4e6f3dbddec3eae344c79d3980eaadb",
+        "lines": 179,
+        "functions": 2
+      },
+      "research/verify_phase2_reference.py": {
+        "sha256": "3ee323c8049ef563bef79f281f4a152d2038939854a8fc35aad07a5ab0b97c25",
+        "lines": 83,
+        "functions": 4
+      },
+      "tests/test_audit_regressions.py": {
+        "sha256": "fa671cb94255632586a21faf3cdb1df81ae55cc52fef465ad952946586d56eb5",
+        "lines": 46,
+        "functions": 4
+      },
+      "tests/test_automatic.py": {
+        "sha256": "17cd9fc101c67ef6a296c9afcf9ce6c9aeb8f21652fd4c513fb0b64ba8b9eeaf",
+        "lines": 51,
+        "functions": 2
+      },
+      "tests/test_challenge.py": {
+        "sha256": "fd7f68d91d4ee18b6a385cdffe87a4b1c9779efb76806b203fafbe92c78029f8",
+        "lines": 51,
+        "functions": 2
+      },
+      "tests/test_discovery_benchmark.py": {
+        "sha256": "795e0b13bb22aff173f5aa9dd48995856085c1a7d0e519252f058e1d5ebe6be5",
+        "lines": 65,
+        "functions": 5
+      },
+      "tests/test_engine.py": {
+        "sha256": "6e58510c67a3099146fa0351f0d378d3d9f74175a6ada6154e850400f5e95d6a",
+        "lines": 69,
+        "functions": 7
+      },
+      "tests/test_evidence_feedback.py": {
+        "sha256": "87e32030fc2f8ed0280be78d45a319d426b7528f303ce1b4bfd51df98e7e531d",
+        "lines": 58,
+        "functions": 7
+      },
+      "tests/test_evidence_retrieval.py": {
+        "sha256": "63deb8c16974cb8a94589f968efa98a51a5c860a3927430f4a51fd7afc642104",
+        "lines": 99,
+        "functions": 6
+      },
+      "tests/test_fulltext_corpus.py": {
+        "sha256": "168dadfb5e2a3fd2efbf37f78497d187f2802de705ae6cd784c403573f21c899",
+        "lines": 61,
+        "functions": 4
+      },
+      "tests/test_fulltext_graph_audit.py": {
+        "sha256": "cd182fa78f2a1b9ff46a5707a5c93a61e14825b36795ed3a415d4bb8f4cf7d33",
+        "lines": 56,
+        "functions": 4
+      },
+      "tests/test_phase2.py": {
+        "sha256": "8e696377cd872e1b0f09abfe901edbbe49cef3bf930a5488bfe497fd803816f1",
+        "lines": 87,
+        "functions": 7
+      },
+      "tests/test_prospective_execution.py": {
+        "sha256": "a0b045fe3fe7895bc91c86efaad5de39c5560a347f5263a40b3cab705a6871b5",
+        "lines": 45,
+        "functions": 4
+      },
+      "tests/test_section_citation_benchmark.py": {
+        "sha256": "5d73cd1950726a223c755bb3f0733657d1aba0a55760ac46a73e024bdc46ef84",
+        "lines": 64,
+        "functions": 3
+      },
+      "tests/test_section_discovery.py": {
+        "sha256": "c4053a199627351e4264d9d15bc8025f7c3730f950c038d481467978522ffb0b",
+        "lines": 147,
+        "functions": 9
+      },
+      "tests/test_traversal.py": {
+        "sha256": "04bad58c97a98c19556bda71978aeb3bdbdbb3ee7a32c89e31b410a90068e4a9",
+        "lines": 45,
+        "functions": 5
+      },
+      "verify.py": {
+        "sha256": "46f437dd9733b945db0941ee3545f2d63126e2e241562b419554b4c7adb8113c",
+        "lines": 39,
+        "functions": 1
+      }
+    },
+    "findings": [
+      [
+        "biomed/automatic.py",
+        70,
+        "B905"
+      ],
+      [
+        "biomed/automatic.py",
+        149,
+        "B905"
+      ],
+      [
+        "biomed/automatic.py",
+        164,
+        "B905"
+      ],
+      [
+        "biomed/benchmark.py",
+        8,
+        "F401"
+      ],
+      [
+        "biomed/benchmark.py",
+        174,
+        "B905"
+      ],
+      [
+        "biomed/challenge.py",
+        69,
+        "B905"
+      ],
+      [
+        "biomed/engine.py",
+        123,
+        "B905"
+      ],
+      [
+        "biomed/qualified_comparison.py",
+        20,
+        "B905"
+      ],
+      [
+        "biomed/qualified_evidence.py",
+        68,
+        "B905"
+      ],
+      [
+        "mvp/build.py",
+        168,
+        "B905"
+      ],
+      [
+        "mvp/build.py",
+        181,
+        "B905"
+      ],
+      [
+        "mvp/build.py",
+        193,
+        "B905"
+      ],
+      [
+        "mvp/build.py",
+        195,
+        "B905"
+      ],
+      [
+        "mvp/validation/score.py",
+        31,
+        "B905"
+      ],
+      [
+        "research/audit_evidence_feedback.py",
+        45,
+        "B023"
+      ],
+      [
+        "research/audit_evidence_feedback.py",
+        45,
+        "B023"
+      ],
+      [
+        "research/build_mvp_catalog.py",
+        74,
+        "B905"
+      ],
+      [
+        "research/build_mvp_catalog.py",
+        77,
+        "B905"
+      ],
+      [
+        "research/build_mvp_catalog.py",
+        88,
+        "B905"
+      ],
+      [
+        "research/build_mvp_catalog.py",
+        99,
+        "B905"
+      ],
+      [
+        "research/build_mvp_catalog.py",
+        102,
+        "B905"
+      ],
+      [
+        "research/check_passage_verifier.py",
+        27,
+        "B905"
+      ],
+      [
+        "research/collect_catalog_doubling.py",
+        89,
+        "B905"
+      ],
+      [
+        "research/collect_geometric_catalog.py",
+        31,
+        "B905"
+      ],
+      [
+        "research/compare_verifier_context.py",
+        70,
+        "B905"
+      ],
+      [
+        "research/compare_verifier_context.py",
+        74,
+        "B905"
+      ],
+      [
+        "research/compare_verifier_context.py",
+        103,
+        "B905"
+      ],
+      [
+        "research/evaluate_cross_encoder.py",
+        54,
+        "B905"
+      ],
+      [
+        "research/evaluate_cross_encoder.py",
+        83,
+        "B905"
+      ],
+      [
+        "research/evaluate_nfcorpus_ablations.py",
+        17,
+        "F401"
+      ],
+      [
+        "research/evaluate_open_verifier.py",
+        125,
+        "B905"
+      ],
+      [
+        "research/evaluate_open_verifier.py",
+        246,
+        "B905"
+      ],
+      [
+        "research/evaluate_scifact_open_pool.py",
+        88,
+        "B905"
+      ],
+      [
+        "research/evaluate_scifact_open_pool.py",
+        109,
+        "B905"
+      ],
+      [
+        "research/expand_mvp_catalog.py",
+        99,
+        "B905"
+      ],
+      [
+        "research/expand_mvp_catalog.py",
+        101,
+        "B905"
+      ],
+      [
+        "research/expand_mvp_catalog.py",
+        116,
+        "B905"
+      ],
+      [
+        "research/expand_mvp_catalog.py",
+        175,
+        "B905"
+      ],
+      [
+        "research/run_contextual_graph.py",
+        120,
+        "F401"
+      ],
+      [
+        "research/run_contextual_graph.py",
+        152,
+        "B905"
+      ],
+      [
+        "research/run_contextual_graph.py",
+        155,
+        "B905"
+      ],
+      [
+        "research/run_external_100.py",
+        88,
+        "B905"
+      ],
+      [
+        "research/run_graph_supplement.py",
+        47,
+        "B905"
+      ],
+      [
+        "research/run_historical_reconstruction.py",
+        31,
+        "B905"
+      ],
+      [
+        "research/run_historical_reconstruction.py",
+        34,
+        "B905"
+      ],
+      [
+        "research/run_phase2_retrieval.py",
+        66,
+        "B905"
+      ],
+      [
+        "research/run_phase2_retrieval.py",
+        76,
+        "B905"
+      ],
+      [
+        "research/run_phase2_retrieval.py",
+        106,
+        "B905"
+      ],
+      [
+        "research/stress_receipt_verifier.py",
+        34,
+        "B023"
+      ],
+      [
+        "research/stress_receipt_verifier.py",
+        34,
+        "B023"
+      ],
+      [
+        "research/summarize_phase2_proposals.py",
+        28,
+        "B905"
+      ],
+      [
+        "research/train_passage_verifier.py",
+        75,
+        "B905"
+      ],
+      [
+        "research/train_passage_verifier.py",
+        106,
+        "B905"
+      ],
+      [
+        "tests/test_challenge.py",
+        18,
+        "B905"
+      ],
+      [
+        "tests/test_traversal.py",
+        20,
+        "B905"
+      ],
+      [
+        "tests/test_traversal.py",
+        30,
+        "B905"
+      ]
+    ]
+  }
+}

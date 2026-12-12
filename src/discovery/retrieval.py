@@ -48,5 +48,6 @@ class Retriever:
             ranks[order] = np.arange(len(order))
             rrf += 1.0 / (60 + ranks)
         rrf[~mask] = -np.inf
-        top = np.argsort(-rrf)[:k]
+        order = np.argsort(-rrf)
+        top = order[mask[order]][:k]
         return [self.docs[i] for i in top]

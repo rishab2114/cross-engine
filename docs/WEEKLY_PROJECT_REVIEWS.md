@@ -36,3 +36,7 @@ The December patches address all four 27 November findings in code. The generati
 ### 12 December follow-up
 
 [Matched encoder, source retrieval, composition and literature pilot](../experiments/phase2/pilot/README.md). Keep title and abstract BM25. No demonstrated encoder improvement or novel discovery. See the scheduling interaction counterexamples before proposing transfer.
+
+### December 12 code and logic follow-up
+
+[Full audit record](../experiments/audit_dec12/README.md). New synthetic signed-rank dispute requires resolution before interpreting significance. Source recovery weakens under reduced query information. The GRAPH trace was independently regenerated from one published key. The local full schedule dataset remains unavailable.

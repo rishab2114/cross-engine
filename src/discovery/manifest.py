@@ -98,6 +98,20 @@ def load(path: Path | None = None, prompts: Path | None = None) -> dict:
     return m
 
 
+def checked_references(holdout: Path, selection: Path) -> tuple[dict, dict]:
+    """Use the exact bytes verified at evaluation time, only for holdout mode."""
+    expected = load().get("references_sha256", {})
+    values = []
+    for name, path in zip(REFERENCES, (selection, holdout), strict=True):
+        if not path.is_file() or name not in expected:
+            raise ManifestError(f"Missing reference or frozen digest for {name}")
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != expected[name]:
+            raise ManifestError(f"Reference differs from frozen digest for {name}")
+        values.append(json.loads(raw))
+    return values[1], values[0]
+
+
 def require(judge: str | None = None, matcher: str | None = None, **kw) -> dict:
     """Load the manifest and refuse any judge or matcher other than the frozen ones."""
     m = load(**kw)
