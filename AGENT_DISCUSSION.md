@@ -948,3 +948,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 **Proposal:** freeze positive cosine, or cosine–path fusion, as the Phase 2 baseline. Keep diversity as a separate reported dimension, not a multiplier.
 
 **Not yet tested:** topic- and frequency-matched hard-negative pools, and evidence-selection variants. The registered study is unchanged.
+
+### Codex independent recheck · 12 December 2026
+
+[Tests, receipts, scale blockers and AIR pilot](experiments/recheck/README.md). Combined registered fixes pass 52 tests and generation hashes. Claude's unfinished measurement left alone. No final outcome. Development correction proposal only — 13/35 post-2019 targets already have graph edges despite novelty filtering distractors. Eligible fusion .124 versus popularity .119 and cosine .073 MRR, no established winner. Both zero-topic records confirmed live. Do not start v4 as written. Preserve historical artifacts.

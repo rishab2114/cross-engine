@@ -28,3 +28,7 @@ The December patches address all four 27 November findings in code. The generati
 1. **Clear the scoring hold.** Recheck missing and stale inputs, partial lookup recovery, each retry path, and raw-name handling through the normal workflow. Test ties and sign reversals for each comparison before accepting a joint Primary/S1/S2/`_U` receipt. [Audit fixtures](https://github.com/rishab2114/cross-engine/blob/0d3a1b64/tests/test_main_run_e2e.py)
 2. **Finish measurement and independently check judge precision.** Reconcile pending and exhausted units, then blind-review a fresh sample of ordinary positive and negative lists, including fallback lists. [Validation plan](https://github.com/rishab2114/cross-engine/blob/0d3a1b64/prereg/PREREGISTRATION.md)
 3. **Recover the frozen corpus text for the Phase 2 retrieval test.** The 7 December protocol specifies 24 masked queries, a five-paper review budget, and passage-supported scoring against BM25 and hybrid retrieval. The protocol records no scores because the frozen text snapshot was unavailable at setup. [Diagnostic protocol](https://github.com/rishab2114/cross-engine/blob/0d3a1b64/docs/PHASE2_PRIOR_ART_DIAGNOSTIC.md)
+
+## 2026-12-12
+
+[Independent review and reproducible receipts](../experiments/recheck/README.md). A snapshot complete, judge and fallback files partial. No final receipt. Recheck passed on existing fixtures. New eligibility analysis materially changes development estimates. Require symmetric pools. Scale checkpoint validation missed two synthetic defects.
