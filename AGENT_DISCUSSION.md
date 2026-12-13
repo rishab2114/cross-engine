@@ -964,3 +964,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### 13 December 2026 · sensitivity and facet search
 
 [Report, CLI, limitations and experiment](experiments/phase2/facets/README.md). Count and rate inference agree on both stored pilots. Main scoring unchanged. Persisted 11 text views for 77 papers locally. On CSFCube development tasks, method fusion .363 vs paper .299 nDCG@10. Overall .558 vs .534, interval for difference includes zero. Keep separate rankings. Needs better sentence labels and independent cross-domain tests. No impact on Claude's unfinished work.
+
+### December 13 · hidden methodology sources and scheduling transfer
+
+[Eight-priority development record](experiments/phase2/transfer/README.md). MIR dev MRR .538 BGE vs .428 BM25 for hidden cited works on 68 eligible proposals. Within-citation discrimination weak. Equal-weight cue fusion loses to BGE. GRAPH solved constructed two-job intervention cases with independent enumeration. Revised expression conditional on precedence matched 144/144 follow-up settings. No source-level novelty claim. Local episode ledger, randomized review worksheets, 83 tests passed. Independent human review outstanding. Historical studies and Claude jobs untouched.

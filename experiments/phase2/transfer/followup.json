@@ -1,0 +1,2763 @@
+{
+ "summary": {
+  "additive": {
+   "exact": 96,
+   "n": 144,
+   "mae": 1.7291666666666667
+  },
+  "original": {
+   "exact": 54,
+   "n": 144,
+   "mae": 3.2152777777777777
+  },
+  "independent": {
+   "exact": 96,
+   "n": 144,
+   "mae": 1.7291666666666667
+  },
+  "typed": {
+   "exact": 144,
+   "n": 144,
+   "mae": 0.0
+  }
+ },
+ "unique_solves": 288,
+ "rows": [
+  {
+   "a": 7,
+   "b": 2,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    7,
+    9,
+    7
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    7,
+    9,
+    7
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    7,
+    9,
+    7
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    9,
+    9,
+    9,
+    7
+   ],
+   "observed": 2
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    12,
+    12,
+    9,
+    7
+   ],
+   "observed": 2
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    12,
+    12,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    16,
+    16,
+    9,
+    7
+   ],
+   "observed": 2
+  },
+  {
+   "a": 7,
+   "b": 2,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    9,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    14,
+    7,
+    14,
+    7
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    14,
+    8,
+    14,
+    7
+   ],
+   "observed": 1
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    14,
+    11,
+    14,
+    7
+   ],
+   "observed": 4
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    14,
+    14,
+    14,
+    7
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    17,
+    17,
+    14,
+    7
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    21,
+    21,
+    14,
+    7
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 7,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    14,
+    14
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    10,
+    17,
+    10
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    17,
+    11,
+    17,
+    10
+   ],
+   "observed": 1
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    17,
+    14,
+    17,
+    10
+   ],
+   "observed": 4
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    17,
+    17,
+    17,
+    10
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    20,
+    20,
+    17,
+    10
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    24,
+    24,
+    17,
+    10
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 10,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    17,
+    17
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    13,
+    20,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    20,
+    14,
+    20,
+    13
+   ],
+   "observed": 1
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    20,
+    17,
+    20,
+    13
+   ],
+   "observed": 4
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    20,
+    20,
+    20,
+    13
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    23,
+    23,
+    20,
+    13
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    23,
+    23,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    27,
+    27,
+    20,
+    13
+   ],
+   "observed": 7
+  },
+  {
+   "a": 7,
+   "b": 13,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    27,
+    27,
+    20,
+    20
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    9,
+    11,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    9,
+    11,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    9,
+    11,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    9,
+    11,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    12,
+    12,
+    11,
+    9
+   ],
+   "observed": 2
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    12,
+    12,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    16,
+    16,
+    11,
+    9
+   ],
+   "observed": 2
+  },
+  {
+   "a": 9,
+   "b": 2,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    11,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    9,
+    16,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    9,
+    16,
+    9
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    16,
+    11,
+    16,
+    9
+   ],
+   "observed": 2
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 5,
+    "typed": 5
+   },
+   "makespans": [
+    16,
+    14,
+    16,
+    9
+   ],
+   "observed": 5
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 5,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    17,
+    17,
+    16,
+    9
+   ],
+   "observed": 7
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    17,
+    17,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    21,
+    21,
+    16,
+    9
+   ],
+   "observed": 7
+  },
+  {
+   "a": 9,
+   "b": 7,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    16,
+    16
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    19,
+    10,
+    19,
+    10
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    19,
+    19,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    19,
+    11,
+    19,
+    10
+   ],
+   "observed": 1
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    19,
+    19,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    19,
+    14,
+    19,
+    10
+   ],
+   "observed": 4
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    19,
+    19,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    19,
+    17,
+    19,
+    10
+   ],
+   "observed": 7
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    19,
+    19,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 9
+   },
+   "makespans": [
+    20,
+    20,
+    19,
+    10
+   ],
+   "observed": 9
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 0
+   },
+   "makespans": [
+    20,
+    20,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 9
+   },
+   "makespans": [
+    24,
+    24,
+    19,
+    10
+   ],
+   "observed": 9
+  },
+  {
+   "a": 9,
+   "b": 10,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    19,
+    19
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    22,
+    13,
+    22,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    22,
+    14,
+    22,
+    13
+   ],
+   "observed": 1
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    22,
+    17,
+    22,
+    13
+   ],
+   "observed": 4
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    22,
+    20,
+    22,
+    13
+   ],
+   "observed": 7
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 9
+   },
+   "makespans": [
+    23,
+    23,
+    22,
+    13
+   ],
+   "observed": 9
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 0
+   },
+   "makespans": [
+    23,
+    23,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 9
+   },
+   "makespans": [
+    27,
+    27,
+    22,
+    13
+   ],
+   "observed": 9
+  },
+  {
+   "a": 9,
+   "b": 13,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 9,
+    "independent": 9,
+    "typed": 0
+   },
+   "makespans": [
+    27,
+    27,
+    22,
+    22
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    11,
+    13,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    11,
+    13,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    11,
+    13,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    11,
+    13,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    13,
+    12,
+    13,
+    11
+   ],
+   "observed": 1
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    13,
+    13,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 2,
+    "typed": 2
+   },
+   "makespans": [
+    16,
+    16,
+    13,
+    11
+   ],
+   "observed": 2
+  },
+  {
+   "a": 11,
+   "b": 2,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 2,
+    "typed": 0
+   },
+   "makespans": [
+    16,
+    16,
+    13,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    11,
+    18,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    11,
+    18,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    11,
+    18,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 3,
+    "typed": 3
+   },
+   "makespans": [
+    18,
+    14,
+    18,
+    11
+   ],
+   "observed": 3
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 3,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 6,
+    "typed": 6
+   },
+   "makespans": [
+    18,
+    17,
+    18,
+    11
+   ],
+   "observed": 6
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 6,
+    "typed": 0
+   },
+   "makespans": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    21,
+    21,
+    18,
+    11
+   ],
+   "observed": 7
+  },
+  {
+   "a": 11,
+   "b": 7,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    18,
+    18
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    11,
+    21,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    11,
+    21,
+    11
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 3,
+    "typed": 3
+   },
+   "makespans": [
+    21,
+    14,
+    21,
+    11
+   ],
+   "observed": 3
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 3,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 6,
+    "typed": 6
+   },
+   "makespans": [
+    21,
+    17,
+    21,
+    11
+   ],
+   "observed": 6
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 6,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 9,
+    "typed": 9
+   },
+   "makespans": [
+    21,
+    20,
+    21,
+    11
+   ],
+   "observed": 9
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 9,
+    "typed": 0
+   },
+   "makespans": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 10,
+    "typed": 10
+   },
+   "makespans": [
+    24,
+    24,
+    21,
+    11
+   ],
+   "observed": 10
+  },
+  {
+   "a": 11,
+   "b": 10,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 10,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    21,
+    21
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 0,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    13,
+    24,
+    13
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 0,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 0,
+    "independent": 0,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 1,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 1
+   },
+   "makespans": [
+    24,
+    14,
+    24,
+    13
+   ],
+   "observed": 1
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 1,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 1,
+    "independent": 1,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 4,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 4
+   },
+   "makespans": [
+    24,
+    17,
+    24,
+    13
+   ],
+   "observed": 4
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 4,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 4,
+    "independent": 4,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 7,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 7
+   },
+   "makespans": [
+    24,
+    20,
+    24,
+    13
+   ],
+   "observed": 7
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 7,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 7,
+    "independent": 7,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 10,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 10,
+    "typed": 10
+   },
+   "makespans": [
+    24,
+    23,
+    24,
+    13
+   ],
+   "observed": 10
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 10,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 10,
+    "independent": 10,
+    "typed": 0
+   },
+   "makespans": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "observed": 0
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 14,
+   "ordered": false,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 11,
+    "typed": 11
+   },
+   "makespans": [
+    27,
+    27,
+    24,
+    13
+   ],
+   "observed": 11
+  },
+  {
+   "a": 11,
+   "b": 13,
+   "r": 14,
+   "ordered": true,
+   "predictions": {
+    "additive": 0,
+    "original": 11,
+    "independent": 11,
+    "typed": 0
+   },
+   "makespans": [
+    27,
+    27,
+    24,
+    24
+   ],
+   "observed": 0
+  }
+ ]
+}

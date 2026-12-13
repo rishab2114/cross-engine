@@ -1,0 +1,11 @@
+# Development plan · 13 December 2026
+
+Use MIR dev only. No exposure of cited IDs, citation text, citing abstract or intent labels to the rankers. Use first proposal sentence only and all 179 candidate abstracts. Macro Recall@5, MRR and nDCG@10 with binary labels. A cited work can have multiple intents. Primary credit for any positive. Sensitivity uses pure positives only and removes mixed pairs from that query's candidates. Exclude proposals without a positive from macro scores and report their count. Report paired percentile intervals over proposals. Hard contrast within proposal against cited works with exclusively negative intents. Non-cited work is unjudged. No temporal superiority claims.
+
+Compare BM25, BGE-small, their reciprocal rank fusion, mechanism cue matching and structure matching. Use fixed equal RRF60. No training. No hard topic gate.
+
+Scheduling hypothesis from two constraints. If two equal-duration independent tasks of length d compete for one resource and the second is released at r, jointly adding one slot and releasing it at zero improves optimal makespan by min(d,r) beyond additive savings. Try d=1..6 and r=0..8. Test breaking assumptions by imposing precedence and by unequal lengths. Use GRAPH MILP, verify witnesses and enumerate all feasible starts independently. This constructed development task has no novelty or real-world claim. Keep negative episodes as evidence. Do not activate autonomous memory or self-training.
+
+## Follow-up after the initial grid
+
+Initial formula failed for 40/45 shorter-second cases and 48/54 precedence cases. Freeze a separate derivation before running a new grid. For durations a,b and release r, one-slot makespan is max(a,r)+b. Running A first attains the work bound when r<=a and the ready-time bound otherwise. Two-slot makespan is max(a,r+b). For early release these become a+b and max(a,b). Subtract separate savings from joint savings. Prediction is max(0,min(a,r)-max(0,a-b)). A mandatory A-before-B dependency makes extra savings zero. Test both on disjoint durations a in {7,9,11}, b in {2,7,10,13}, r in {0,1,4,7,10,14}. Compare zero interaction, the original rule, generalized rule without precedence, and generalized rule with the typed dependence. These equations are constructed from the model, with no claim of literature novelty.

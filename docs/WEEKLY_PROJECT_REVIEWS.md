@@ -44,3 +44,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 2026-12-13
 
 [Faceted retrieval and audit follow-up](../experiments/phase2/facets/README.md). Both historical pilot sensitivity checks finished. External development test shows a possible method retrieval improvement, weaker background performance and no established overall superiority. Local prototype only.
+
+### 13 December · transfer pilot
+
+[Experiments and limitations](../experiments/phase2/transfer/README.md). Prioritize candidate verification on same-topic citations. Preserve counterexamples from the first grid separately from the revised scheduling identity. No Phase 3 activation.
