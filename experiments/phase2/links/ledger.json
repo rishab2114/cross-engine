@@ -1,0 +1,100 @@
+[
+  {
+    "sources": [
+      [
+        "3-17:1:30:36",
+        "83f8e57023112551ecd4a0283566c62509560d95a6cbca6a1050ab313d7431ed"
+      ],
+      [
+        "2-18:2:42:47",
+        "4fda59aa8d0d2e3413492d2332044ae5c75aadd29a7b22c32f2dc615922bcce1"
+      ]
+    ],
+    "issue": "Analysis is not an acquisition input.",
+    "retry": "Specify a serialized evidence item and demonstrate downstream acceptance."
+  },
+  {
+    "sources": [
+      [
+        "3-1:0:4:5",
+        "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+      ],
+      [
+        "2-1:0:2:6",
+        "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+      ]
+    ],
+    "issue": "Scientific progress is not an executable consumer.",
+    "retry": "Identify an actual component and input schema."
+  },
+  {
+    "sources": [
+      [
+        "3-0:0:4:5",
+        "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+      ],
+      [
+        "2-1:0:2:6",
+        "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+      ]
+    ],
+    "issue": "Scientific progress is not an executable consumer.",
+    "retry": "Identify an actual component and input schema."
+  },
+  {
+    "sources": [
+      [
+        "3-1:0:4:5",
+        "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+      ],
+      [
+        "3-16:1:39:45",
+        "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+      ]
+    ],
+    "issue": "A statement about existing benchmarks names no usable test.",
+    "retry": "Supply an accessible protocol, split and labels."
+  },
+  {
+    "sources": [
+      [
+        "3-0:0:4:5",
+        "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+      ],
+      [
+        "3-16:1:39:45",
+        "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+      ]
+    ],
+    "issue": "A statement about existing benchmarks names no usable test.",
+    "retry": "Supply an accessible protocol, split and labels."
+  },
+  {
+    "sources": [
+      [
+        "0-12:0:23:26",
+        "8b542c5d58a8758d877270d3f7b43ba0b4df6cd79311eb06282b2b7f2b796e95"
+      ],
+      [
+        "1-19:0:20:22",
+        "957ecdf0c96883bb167cac73bff1d173598aa62afe033754b48bd5fb11a26c6b"
+      ]
+    ],
+    "issue": "Heat island intensity and total overheating differ.",
+    "retry": "Measure the local contribution under matched weather and separate changes in shade."
+  },
+  {
+    "sources": [
+      [
+        "1-0:0:3:6",
+        "0f2ed426f4110aab2b0922f1fc9b9cded85dcdfb7141a6e5ea25f1f207205fee"
+      ],
+      [
+        "1-2:0:5:7",
+        "7a62409291fd637e030ca1ff5a571f8e9df8f84ebafee03594787c2e8a37146a"
+      ]
+    ],
+    "issue": "Need lacks an operational definition.",
+    "retry": "Specify the outcome, units and measurement context."
+  }
+]

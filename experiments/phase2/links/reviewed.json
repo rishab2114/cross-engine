@@ -1,0 +1,552 @@
+{
+  "self": {
+    "nodes": {
+      "2-18:2:42:47": {
+        "id": "2-18:2:42:47",
+        "work": "2-18",
+        "source": "system",
+        "verb": "combine",
+        "target": "multi source evidence acquisition",
+        "kind": "use",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          248,
+          429
+        ],
+        "url": "https://scispace.com/papers/b-meddiscovery-a-hybrid-symbolic-neural-system-for-cross-edar6uowkj84",
+        "raw_sha256": "4fda59aa8d0d2e3413492d2332044ae5c75aadd29a7b22c32f2dc615922bcce1",
+        "actor_from_title": false
+      },
+      "2-1:0:2:6": {
+        "id": "2-1:0:2:6",
+        "work": "2-1",
+        "source": "scientific progress",
+        "verb": "rely",
+        "target": "hypothesis generation",
+        "kind": "use",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          0,
+          152
+        ],
+        "url": "https://scispace.com/papers/scihypo-a-deep-learning-framework-for-data-driven-scientific-208z3q8vffbk",
+        "raw_sha256": "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717",
+        "actor_from_title": false
+      },
+      "3-0:0:4:5": {
+        "id": "3-0:0:4:5",
+        "work": "3-0",
+        "source": "autonomous research agent",
+        "verb": "generate",
+        "target": "hypothesis",
+        "kind": "make",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          0,
+          233
+        ],
+        "url": "https://scispace.com/papers/evigraph-evidence-guided-autonomous-research-agents-m4crnqztr7qx",
+        "raw_sha256": "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799",
+        "actor_from_title": false
+      },
+      "3-16:1:39:45": {
+        "id": "3-16:1:39:45",
+        "work": "3-16",
+        "source": "existing benchmark",
+        "verb": "assess",
+        "target": "hypothesis generation",
+        "kind": "check",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          249,
+          428
+        ],
+        "url": "https://scispace.com/papers/discern-can-ai-agents-work-like-scientists-and-guide-r4kr0q9gejkh",
+        "raw_sha256": "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae",
+        "actor_from_title": false
+      },
+      "3-17:1:30:36": {
+        "id": "3-17:1:30:36",
+        "work": "3-17",
+        "source": "SCIRIGOR:Evaluating Open-Ended Scientific Analysis Beyond Final Scores",
+        "verb": "formulate",
+        "target": "evidence ground multimodal scientific analysis",
+        "kind": "make",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          194,
+          374
+        ],
+        "url": "https://scispace.com/papers/scirigor-evaluating-open-ended-scientific-analysis-beyond-67wjoim49nhx",
+        "raw_sha256": "83f8e57023112551ecd4a0283566c62509560d95a6cbca6a1050ab313d7431ed",
+        "actor_from_title": true
+      },
+      "3-1:0:4:5": {
+        "id": "3-1:0:4:5",
+        "work": "3-1",
+        "source": "scientific ai system",
+        "verb": "generate",
+        "target": "hypothesis",
+        "kind": "make",
+        "sign": 0,
+        "flags": [],
+        "offset": [
+          0,
+          119
+        ],
+        "url": "https://scispace.com/papers/automated-scientific-discovery-via-causal-falsification-and-az4ayqbmzfwi",
+        "raw_sha256": "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da",
+        "actor_from_title": false
+      }
+    },
+    "paths": [
+      {
+        "ids": [
+          "3-17:1:30:36",
+          "2-18:2:42:47"
+        ],
+        "links": [
+          {
+            "left": "evidence ground multimodal scientific analysis",
+            "right": "multi source evidence acquisition",
+            "mapping": "suggested",
+            "cosine": 0.8358824253082275,
+            "role": "use"
+          }
+        ],
+        "claim": "Route evidence ground multimodal scientific analysis from SCIRIGOR:Evaluating Open-Ended Scientific Analysis Beyond Final Scores to system (combine multi source evidence acquisition)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.7221531271934509,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-17:1:30:36",
+                "83f8e57023112551ecd4a0283566c62509560d95a6cbca6a1050ab313d7431ed"
+              ],
+              [
+                "2-18:2:42:47",
+                "4fda59aa8d0d2e3413492d2332044ae5c75aadd29a7b22c32f2dc615922bcce1"
+              ]
+            ],
+            "issue": "Analysis is not an acquisition input.",
+            "retry": "Specify a serialized evidence item and demonstrate downstream acceptance."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-1:0:4:5",
+          "2-1:0:2:6"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "use"
+          }
+        ],
+        "claim": "Route hypothesis from scientific ai system to scientific progress (rely hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.6785470545291901,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-1:0:4:5",
+                "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+              ],
+              [
+                "2-1:0:2:6",
+                "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+              ]
+            ],
+            "issue": "Scientific progress is not an executable consumer.",
+            "retry": "Identify an actual component and input schema."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-0:0:4:5",
+          "2-1:0:2:6"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "use"
+          }
+        ],
+        "claim": "Route hypothesis from autonomous research agent to scientific progress (rely hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.6682084798812866,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-0:0:4:5",
+                "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+              ],
+              [
+                "2-1:0:2:6",
+                "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+              ]
+            ],
+            "issue": "Scientific progress is not an executable consumer.",
+            "retry": "Identify an actual component and input schema."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-1:0:4:5",
+          "3-16:1:39:45"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "check"
+          }
+        ],
+        "claim": "Route hypothesis from scientific ai system to existing benchmark (assess hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.6519915163516998,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-1:0:4:5",
+                "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+              ],
+              [
+                "3-16:1:39:45",
+                "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+              ]
+            ],
+            "issue": "A statement about existing benchmarks names no usable test.",
+            "retry": "Supply an accessible protocol, split and labels."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-1:0:4:5",
+          "2-1:0:2:6",
+          "3-16:1:39:45"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "use"
+          },
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "check"
+          }
+        ],
+        "claim": "Route hypothesis from scientific ai system to scientific progress (rely hypothesis generation) and existing benchmark (assess hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.6458436846733093,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-1:0:4:5",
+                "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+              ],
+              [
+                "2-1:0:2:6",
+                "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+              ]
+            ],
+            "issue": "Scientific progress is not an executable consumer.",
+            "retry": "Identify an actual component and input schema."
+          },
+          {
+            "sources": [
+              [
+                "3-1:0:4:5",
+                "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+              ],
+              [
+                "3-16:1:39:45",
+                "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+              ]
+            ],
+            "issue": "A statement about existing benchmarks names no usable test.",
+            "retry": "Supply an accessible protocol, split and labels."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-0:0:4:5",
+          "3-16:1:39:45"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "check"
+          }
+        ],
+        "claim": "Route hypothesis from autonomous research agent to existing benchmark (assess hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.6416529417037964,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-0:0:4:5",
+                "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+              ],
+              [
+                "3-16:1:39:45",
+                "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+              ]
+            ],
+            "issue": "A statement about existing benchmarks names no usable test.",
+            "retry": "Supply an accessible protocol, split and labels."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "3-0:0:4:5",
+          "2-1:0:2:6",
+          "3-16:1:39:45"
+        ],
+        "links": [
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "use"
+          },
+          {
+            "left": "hypothesis",
+            "right": "hypothesis generation",
+            "mapping": "suggested",
+            "cosine": 0.8322329521179199,
+            "role": "check"
+          }
+        ],
+        "claim": "Route hypothesis from autonomous research agent to scientific progress (rely hypothesis generation) and existing benchmark (assess hypothesis generation)",
+        "sign": null,
+        "counterexamples": [],
+        "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+        "relevance": 0.638951301574707,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "3-0:0:4:5",
+                "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+              ],
+              [
+                "2-1:0:2:6",
+                "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+              ]
+            ],
+            "issue": "Scientific progress is not an executable consumer.",
+            "retry": "Identify an actual component and input schema."
+          },
+          {
+            "sources": [
+              [
+                "3-0:0:4:5",
+                "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+              ],
+              [
+                "3-16:1:39:45",
+                "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+              ]
+            ],
+            "issue": "A statement about existing benchmarks names no usable test.",
+            "retry": "Supply an accessible protocol, split and labels."
+          }
+        ]
+      }
+    ]
+  },
+  "heat": {
+    "nodes": {
+      "0-12:0:23:26": {
+        "id": "0-12:0:23:26",
+        "work": "0-12",
+        "source": "rational arrangement of tree",
+        "verb": "reduce",
+        "target": "urban heat island",
+        "kind": "effect",
+        "sign": -1,
+        "flags": [],
+        "offset": [
+          0,
+          168
+        ],
+        "url": "https://scispace.com/papers/a-canopy-shading-based-approach-to-heat-exposure-risk-2kky3yzj",
+        "raw_sha256": "8b542c5d58a8758d877270d3f7b43ba0b4df6cd79311eb06282b2b7f2b796e95",
+        "actor_from_title": false
+      },
+      "1-0:0:3:6": {
+        "id": "1-0:0:3:6",
+        "work": "1-0",
+        "source": "global warming",
+        "verb": "increase",
+        "target": "extreme heat condition",
+        "kind": "effect",
+        "sign": 1,
+        "flags": [],
+        "offset": [
+          0,
+          177
+        ],
+        "url": "https://scispace.com/papers/resilient-cooling-pathway-for-extremely-hot-climates-in-b4lnvkjbb1bd",
+        "raw_sha256": "0f2ed426f4110aab2b0922f1fc9b9cded85dcdfb7141a6e5ea25f1f207205fee",
+        "actor_from_title": false
+      },
+      "1-19:0:20:22": {
+        "id": "1-19:0:20:22",
+        "work": "1-19",
+        "source": "urban overheating",
+        "verb": "increase",
+        "target": "energy consumption of building",
+        "kind": "effect",
+        "sign": 1,
+        "flags": [],
+        "offset": [
+          0,
+          181
+        ],
+        "url": "https://scispace.com/papers/the-impact-of-heat-mitigation-on-energy-demand-1bmh0w759h",
+        "raw_sha256": "957ecdf0c96883bb167cac73bff1d173598aa62afe033754b48bd5fb11a26c6b",
+        "actor_from_title": false
+      },
+      "1-2:0:5:7": {
+        "id": "1-2:0:5:7",
+        "work": "1-2",
+        "source": "intensification of thermal extreme",
+        "verb": "increase",
+        "target": "need",
+        "kind": "effect",
+        "sign": 1,
+        "flags": [],
+        "offset": [
+          0,
+          149
+        ],
+        "url": "https://scispace.com/papers/comparative-analysis-of-passive-thermal-solutions-for-rb0xwj6krn5w",
+        "raw_sha256": "7a62409291fd637e030ca1ff5a571f8e9df8f84ebafee03594787c2e8a37146a",
+        "actor_from_title": false
+      }
+    },
+    "paths": [
+      {
+        "ids": [
+          "0-12:0:23:26",
+          "1-19:0:20:22"
+        ],
+        "links": [
+          {
+            "left": "urban heat island",
+            "right": "urban overheating",
+            "mapping": "suggested",
+            "cosine": 0.8512113094329834,
+            "role": "effect"
+          }
+        ],
+        "claim": "If the effects transfer, rational arrangement of tree would decrease energy consumption of building.",
+        "sign": -1,
+        "counterexamples": [],
+        "test": "Compare endpoint change with control, then hold each mediator fixed in turn.",
+        "relevance": 0.7724327743053436,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "0-12:0:23:26",
+                "8b542c5d58a8758d877270d3f7b43ba0b4df6cd79311eb06282b2b7f2b796e95"
+              ],
+              [
+                "1-19:0:20:22",
+                "957ecdf0c96883bb167cac73bff1d173598aa62afe033754b48bd5fb11a26c6b"
+              ]
+            ],
+            "issue": "Heat island intensity and total overheating differ.",
+            "retry": "Measure the local contribution under matched weather and separate changes in shade."
+          }
+        ]
+      },
+      {
+        "ids": [
+          "1-0:0:3:6",
+          "1-2:0:5:7"
+        ],
+        "links": [
+          {
+            "left": "extreme heat condition",
+            "right": "intensification of thermal extreme",
+            "mapping": "suggested",
+            "cosine": 0.8461836576461792,
+            "role": "effect"
+          }
+        ],
+        "claim": "If the effects transfer, global warming would increase need.",
+        "sign": 1,
+        "counterexamples": [],
+        "test": "Compare endpoint change with control, then hold each mediator fixed in turn.",
+        "relevance": 0.7432968318462372,
+        "prior_reviews": [
+          {
+            "sources": [
+              [
+                "1-0:0:3:6",
+                "0f2ed426f4110aab2b0922f1fc9b9cded85dcdfb7141a6e5ea25f1f207205fee"
+              ],
+              [
+                "1-2:0:5:7",
+                "7a62409291fd637e030ca1ff5a571f8e9df8f84ebafee03594787c2e8a37146a"
+              ]
+            ],
+            "issue": "Need lacks an operational definition.",
+            "retry": "Specify the outcome, units and measurement context."
+          }
+        ]
+      }
+    ]
+  }
+}

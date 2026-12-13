@@ -1,0 +1,220 @@
+{
+  "self": {
+    "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+    "excluded": {
+      "2-5": "2-4",
+      "3-15": "3-14",
+      "4-14": "4-11"
+    },
+    "documents": 57,
+    "model": [
+      "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "parser": "3.8.0",
+    "roles": {
+      "use": 22,
+      "make": 27,
+      "check": 4,
+      "effect": 3
+    },
+    "retained": 39,
+    "relations": 56,
+    "comparisons": [
+      {
+        "ids": [
+          "3-1:0:4:5",
+          "3-0:0:4:5",
+          "3-16:1:39:45"
+        ],
+        "output": "hypothesis",
+        "arms": [
+          "scientific ai system",
+          "autonomous research agent"
+        ],
+        "evaluation": "hypothesis generation",
+        "warning": "Shared output only. Confirm distinct implementations, compatible data and a usable evaluation.",
+        "design": "Blind the source labels and compare at matched input and output budgets on unseen tasks."
+      }
+    ],
+    "None": {
+      "counts": {},
+      "top": [
+        null,
+        null,
+        null
+      ]
+    },
+    "0.8": {
+      "counts": {
+        "2": 5,
+        "3": 2
+      },
+      "top": [
+        {
+          "ids": [
+            "3-17:1:30:36",
+            "2-18:2:42:47"
+          ],
+          "links": [
+            {
+              "left": "evidence ground multimodal scientific analysis",
+              "right": "multi source evidence acquisition",
+              "mapping": "suggested",
+              "cosine": 0.8358824253082275,
+              "role": "use"
+            }
+          ],
+          "claim": "Route evidence ground multimodal scientific analysis from SCIRIGOR:Evaluating Open-Ended Scientific Analysis Beyond Final Scores to system (combine multi source evidence acquisition)",
+          "sign": null,
+          "counterexamples": [],
+          "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+          "relevance": 0.7221531271934509
+        },
+        {
+          "ids": [
+            "3-1:0:4:5",
+            "2-1:0:2:6",
+            "3-16:1:39:45"
+          ],
+          "links": [
+            {
+              "left": "hypothesis",
+              "right": "hypothesis generation",
+              "mapping": "suggested",
+              "cosine": 0.8322329521179199,
+              "role": "use"
+            },
+            {
+              "left": "hypothesis",
+              "right": "hypothesis generation",
+              "mapping": "suggested",
+              "cosine": 0.8322329521179199,
+              "role": "check"
+            }
+          ],
+          "claim": "Route hypothesis from scientific ai system to scientific progress (rely hypothesis generation) and existing benchmark (assess hypothesis generation)",
+          "sign": null,
+          "counterexamples": [],
+          "test": "Compare against the original inputs at equal cost. Hold out sources and measure invalid outputs.",
+          "relevance": 0.6458436846733093
+        },
+        null
+      ]
+    },
+    "0.85": {
+      "counts": {},
+      "top": [
+        null,
+        null,
+        null
+      ]
+    },
+    "0.9": {
+      "counts": {},
+      "top": [
+        null,
+        null,
+        null
+      ]
+    },
+    "seconds": 7.10566381299941
+  },
+  "heat": {
+    "question": "Reduce urban heat exposure while reducing building energy demand",
+    "excluded": {
+      "0-2": "0-1",
+      "1-1": "1-0"
+    },
+    "documents": 38,
+    "model": [
+      "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "parser": "3.8.0",
+    "roles": {
+      "check": 9,
+      "effect": 20,
+      "make": 5,
+      "use": 12
+    },
+    "retained": 37,
+    "relations": 46,
+    "comparisons": [],
+    "None": {
+      "counts": {},
+      "top": [
+        null,
+        null,
+        null
+      ]
+    },
+    "0.8": {
+      "counts": {
+        "2": 2
+      },
+      "top": [
+        {
+          "ids": [
+            "0-12:0:23:26",
+            "1-19:0:20:22"
+          ],
+          "links": [
+            {
+              "left": "urban heat island",
+              "right": "urban overheating",
+              "mapping": "suggested",
+              "cosine": 0.8512113094329834,
+              "role": "effect"
+            }
+          ],
+          "claim": "If the effects transfer, rational arrangement of tree would decrease energy consumption of building.",
+          "sign": -1,
+          "counterexamples": [],
+          "test": "Compare endpoint change with control, then hold each mediator fixed in turn.",
+          "relevance": 0.7724327743053436
+        },
+        null,
+        null
+      ]
+    },
+    "0.85": {
+      "counts": {
+        "2": 1
+      },
+      "top": [
+        {
+          "ids": [
+            "0-12:0:23:26",
+            "1-19:0:20:22"
+          ],
+          "links": [
+            {
+              "left": "urban heat island",
+              "right": "urban overheating",
+              "mapping": "suggested",
+              "cosine": 0.8512113094329834,
+              "role": "effect"
+            }
+          ],
+          "claim": "If the effects transfer, rational arrangement of tree would decrease energy consumption of building.",
+          "sign": -1,
+          "counterexamples": [],
+          "test": "Compare endpoint change with control, then hold each mediator fixed in turn.",
+          "relevance": 0.7724327743053436
+        },
+        null,
+        null
+      ]
+    },
+    "0.9": {
+      "counts": {},
+      "top": [
+        null,
+        null,
+        null
+      ]
+    },
+    "seconds": 6.39798485099891
+  }
+}

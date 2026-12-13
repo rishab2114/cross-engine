@@ -1,0 +1,182 @@
+{
+  "correct": 16,
+  "total": 16,
+  "cases": [
+    {
+      "text": "Cooling reduces demand.",
+      "expected": [
+        "cooling",
+        -1,
+        "demand"
+      ],
+      "actual": [
+        [
+          "cooling",
+          -1,
+          "demand"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "Demand was reduced by cooling.",
+      "expected": [
+        "cooling",
+        -1,
+        "demand"
+      ],
+      "actual": [
+        [
+          "cooling",
+          -1,
+          "demand"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "Higher traffic increases congestion.",
+      "expected": [
+        "high traffic",
+        1,
+        "congestion"
+      ],
+      "actual": [
+        [
+          "high traffic",
+          1,
+          "congestion"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "Shading may reduce temperature.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "Shading did not reduce temperature.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "Researchers found no evidence that shading reduces temperature.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "The tool generates hypotheses.",
+      "expected": [
+        "tool",
+        0,
+        "hypothesis"
+      ],
+      "actual": [
+        [
+          "tool",
+          0,
+          "hypothesis"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "The model evaluates hypotheses.",
+      "expected": [
+        "model",
+        0,
+        "hypothesis"
+      ],
+      "actual": [
+        [
+          "model",
+          0,
+          "hypothesis"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "Energy demand decreases as insulation improves.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "If cooling reduces demand, costs will fall.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "Cooling reduces peak demand in summer.",
+      "expected": [
+        "cooling",
+        -1,
+        "peak demand"
+      ],
+      "actual": [
+        [
+          "cooling",
+          -1,
+          "peak demand"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "We measured heat exposure.",
+      "expected": [
+        "Diagnostic",
+        0,
+        "heat exposure"
+      ],
+      "actual": [
+        [
+          "Diagnostic",
+          0,
+          "heat exposure"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "The authors speculate that heat increases demand.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "Heat increases demand but does not increase supply.",
+      "expected": [
+        "heat",
+        1,
+        "demand"
+      ],
+      "actual": [
+        [
+          "heat",
+          1,
+          "demand"
+        ]
+      ],
+      "match": true
+    },
+    {
+      "text": "The model failed to generate predictions.",
+      "expected": null,
+      "actual": [],
+      "match": true
+    },
+    {
+      "text": "Does warming increase demand?",
+      "expected": null,
+      "actual": [],
+      "match": true
+    }
+  ]
+}
