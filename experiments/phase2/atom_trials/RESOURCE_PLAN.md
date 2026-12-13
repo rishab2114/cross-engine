@@ -1,0 +1,5 @@
+# Resource transfer development test, 13 December 2026
+
+Before looking at the key rankings, keep the output-to-input edge exact. Use distinct works for need, producer and consumer. Relax only need-to-output. Compare positive unigram/bigram TF-IDF cosine, BGE-small phrase cosine and BGE-small contextual sentence cosine. Score contextual triples by the need sentence versus producer sentence. Only the best eligible path per need can enter a ranking. Review the top five per arm by score, with stable ID ties. Keep original sentence IDs. Separate interpretation of resource identity, whether it really is produced, and whether the target could consume it. No minimum cosine implying acceptance. The previous links branch used a different corpus and relaxed both edges. No ranking comparison across branches.
+
+Use a separate fixed challenge with ten paraphrases and ten near misses to test sensitivity to changed qualifiers under forced choice. No retuning or superiority claims. Reused corpora and authored checks are development data. Do not treat plausible matches as scientific validation.

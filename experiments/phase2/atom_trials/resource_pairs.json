@@ -1,0 +1,12 @@
+[
+ ["daily rainfall totals","precipitation summed over each day","monthly rainfall totals"],
+ ["electricity demand forecasts","predictions of future power demand","observed electricity demand"],
+ ["individual travel times","journey durations per traveller","mean travel times"],
+ ["human annotated labels","manual class assignments","machine annotated labels"],
+ ["annual household income","yearly earnings of a household","annual household expenditure"],
+ ["directed graph edges","oriented links between nodes","undirected graph edges"],
+ ["word sense labels","annotations of lexical meanings","word frequency labels"],
+ ["hourly air temperature","ambient temperature each hour","hourly surface temperature"],
+ ["uncertainty intervals","bounds expressing uncertainty","point estimates without uncertainty intervals"],
+ ["out of sample predictions","forecasts on unseen data","in sample predictions"]
+]

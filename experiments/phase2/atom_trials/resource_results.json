@@ -1,0 +1,5745 @@
+{
+ "encoder": [
+  "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+  "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+ ],
+ "challenge": {
+  "tfidf": [
+   {
+    "need": "daily rainfall totals",
+    "paraphrase": 0.0,
+    "near_miss": 0.5438904703914206
+   },
+   {
+    "need": "electricity demand forecasts",
+    "paraphrase": 0.11738174254031884,
+    "near_miss": 0.5430697573584453
+   },
+   {
+    "need": "individual travel times",
+    "paraphrase": 0.0,
+    "near_miss": 0.5438904703914206
+   },
+   {
+    "need": "human annotated labels",
+    "paraphrase": 0.0,
+    "near_miss": 0.5192368865975349
+   },
+   {
+    "need": "annual household income",
+    "paraphrase": 0.1288969414148354,
+    "near_miss": 0.5298200445292909
+   },
+   {
+    "need": "directed graph edges",
+    "paraphrase": 0.0,
+    "near_miss": 0.5438904703914206
+   },
+   {
+    "need": "word sense labels",
+    "paraphrase": 0.0,
+    "near_miss": 0.3127277467520627
+   },
+   {
+    "need": "hourly air temperature",
+    "paraphrase": 0.12368749554683975,
+    "near_miss": 0.327161146547809
+   },
+   {
+    "need": "uncertainty intervals",
+    "paraphrase": 0.20473372199292023,
+    "near_miss": 0.5225442170220622
+   },
+   {
+    "need": "out of sample predictions",
+    "paraphrase": 0.0,
+    "near_miss": 0.45280166557084983
+   }
+  ],
+  "phrase": [
+   {
+    "need": "daily rainfall totals",
+    "paraphrase": 0.8751424551010132,
+    "near_miss": 0.925246000289917
+   },
+   {
+    "need": "electricity demand forecasts",
+    "paraphrase": 0.8916037082672119,
+    "near_miss": 0.8862636089324951
+   },
+   {
+    "need": "individual travel times",
+    "paraphrase": 0.8336431980133057,
+    "near_miss": 0.8643298149108887
+   },
+   {
+    "need": "human annotated labels",
+    "paraphrase": 0.6387926340103149,
+    "near_miss": 0.9319947957992554
+   },
+   {
+    "need": "annual household income",
+    "paraphrase": 0.9465216398239136,
+    "near_miss": 0.9252200126647949
+   },
+   {
+    "need": "directed graph edges",
+    "paraphrase": 0.7517393827438354,
+    "near_miss": 0.8596264719963074
+   },
+   {
+    "need": "word sense labels",
+    "paraphrase": 0.7783708572387695,
+    "near_miss": 0.8560600280761719
+   },
+   {
+    "need": "hourly air temperature",
+    "paraphrase": 0.8813955783843994,
+    "near_miss": 0.924901008605957
+   },
+   {
+    "need": "uncertainty intervals",
+    "paraphrase": 0.867058277130127,
+    "near_miss": 0.8553088903427124
+   },
+   {
+    "need": "out of sample predictions",
+    "paraphrase": 0.7510849237442017,
+    "near_miss": 0.8936949372291565
+   }
+  ]
+ },
+ "history": {
+  "paths": 12131,
+  "digest": "dd06995f8ef5f654771f85750319cbe965b256e0591521d4ab65cf1e9ddb7c29",
+  "arms": {
+   "tfidf": [
+    {
+     "score": 0.7497526974944152,
+     "path": [
+      11860,
+      17169,
+      6201
+     ],
+     "need": "different structural feature",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "52213711",
+       4
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.7384371311761079,
+     "path": [
+      1423,
+      2838,
+      20075
+     ],
+     "need": "lexical semantic information",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "1282",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.5687880531453312,
+     "path": [
+      11409,
+      1813,
+      3771
+     ],
+     "need": "user - annotated training datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1962889",
+       0
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.496737556921393,
+     "path": [
+      14161,
+      1813,
+      3771
+     ],
+     "need": "tremendous labeled domain training datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "61605406",
+       2
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.3061795627868034,
+     "path": [
+      11933,
+      18798,
+      17308
+     ],
+     "need": "good measure",
+     "resource": "similarity measure",
+     "sources": [
+      [
+       "32204587",
+       3
+      ],
+      [
+       "9984860",
+       4
+      ],
+      [
+       "14168099",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.29794155938037575,
+     "path": [
+      1380,
+      4606,
+      2344
+     ],
+     "need": "syntactic decision",
+     "resource": "decision tree",
+     "sources": [
+      [
+       "143681547",
+       4
+      ],
+      [
+       "440787",
+       1
+      ],
+      [
+       "16897092",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.2904098438049499,
+     "path": [
+      5177,
+      1813,
+      3771
+     ],
+     "need": "supervised datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "669616",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.2731189389933,
+     "path": [
+      8015,
+      16468,
+      16641
+     ],
+     "need": "labeled corpora",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "6884774",
+       2
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.26551293701335943,
+     "path": [
+      1107,
+      5218,
+      6347
+     ],
+     "need": "additional resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "141021179",
+       11
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.2525805717662819,
+     "path": [
+      16265,
+      86,
+      9408
+     ],
+     "need": "language engineer",
+     "resource": "natural language",
+     "sources": [
+      [
+       "5999738",
+       3
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.2485401176098333,
+     "path": [
+      5178,
+      5218,
+      6347
+     ],
+     "need": "such resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "669616",
+       2
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.22185945155058595,
+     "path": [
+      6516,
+      2838,
+      20075
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "529375",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.22185945155058595,
+     "path": [
+      18785,
+      2838,
+      20075
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "80895",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.21082700750484612,
+     "path": [
+      17717,
+      18160,
+      12196
+     ],
+     "need": "large labeled training dataset",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "8317437",
+       1
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.20624699656502443,
+     "path": [
+      17930,
+      17169,
+      6201
+     ],
+     "need": "relational feature engineering",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "11277176",
+       4
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.20579294587862684,
+     "path": [
+      12689,
+      19776,
+      20058
+     ],
+     "need": "sentiment lexicon",
+     "resource": "sentiment - specific word embedding",
+     "sources": [
+      [
+       "694536",
+       1
+      ],
+      [
+       "18133407",
+       0
+      ],
+      [
+       "163811",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.19537291874137527,
+     "path": [
+      18331,
+      2838,
+      20075
+     ],
+     "need": "how much information",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "4189528",
+       5
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.19245164847432797,
+     "path": [
+      18538,
+      5218,
+      6347
+     ],
+     "need": "less linguistic resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "6493812",
+       5
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.18493929003859408,
+     "path": [
+      13049,
+      2838,
+      20075
+     ],
+     "need": "semantically rich information",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "1361675",
+       1
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.1727045184204548,
+     "path": [
+      5130,
+      1813,
+      3771
+     ],
+     "need": "minimal training supervision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "61476379",
+       3
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.1697952604210855,
+     "path": [
+      19170,
+      17169,
+      6201
+     ],
+     "need": "hand - crafted surface feature",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "17065535",
+       5
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.16628588434396482,
+     "path": [
+      15452,
+      86,
+      9408
+     ],
+     "need": "substantial language - specific post",
+     "resource": "natural language",
+     "sources": [
+      [
+       "216772",
+       0
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.16475547202964036,
+     "path": [
+      2265,
+      1813,
+      3771
+     ],
+     "need": "dynamic training strategy",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2810210",
+       2
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.16268582997553138,
+     "path": [
+      11388,
+      16468,
+      16641
+     ],
+     "need": "how many labeled example",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "16911166",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.16268582997553138,
+     "path": [
+      12710,
+      16468,
+      16641
+     ],
+     "need": "how many labeled example",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "6644438",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.16175379966485845,
+     "path": [
+      4894,
+      86,
+      9408
+     ],
+     "need": "source - language dependency parser",
+     "resource": "natural language",
+     "sources": [
+      [
+       "8806211",
+       1
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.15212928526682143,
+     "path": [
+      17459,
+      1813,
+      3771
+     ],
+     "need": "much more training time",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8353882",
+       4
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.15108024429377237,
+     "path": [
+      7787,
+      1813,
+      3771
+     ],
+     "need": "much less training time",
+     "resource": "training datum",
+     "sources": [
+      [
+       "18431463",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.14294468901395865,
+     "path": [
+      12147,
+      19776,
+      20058
+     ],
+     "need": "task - specific engineering",
+     "resource": "sentiment - specific word embedding",
+     "sources": [
+      [
+       "5958681",
+       1
+      ],
+      [
+       "18133407",
+       0
+      ],
+      [
+       "163811",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.1292141038819637,
+     "path": [
+      13006,
+      5218,
+      6347
+     ],
+     "need": "richer supervised training and evaluation resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "990233",
+       1
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    }
+   ],
+   "phrase": [
+    {
+     "score": 0.9348745346069336,
+     "path": [
+      1423,
+      11305,
+      1899
+     ],
+     "need": "lexical semantic information",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "1282",
+       0
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.9322181344032288,
+     "path": [
+      11860,
+      17169,
+      6201
+     ],
+     "need": "different structural feature",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "52213711",
+       4
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.9143940210342407,
+     "path": [
+      11409,
+      1813,
+      3771
+     ],
+     "need": "user - annotated training datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1962889",
+       0
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.8973171710968018,
+     "path": [
+      13049,
+      2838,
+      20075
+     ],
+     "need": "semantically rich information",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "1361675",
+       1
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.883369505405426,
+     "path": [
+      5177,
+      1813,
+      3771
+     ],
+     "need": "supervised datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "669616",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.8654084205627441,
+     "path": [
+      14161,
+      1813,
+      3771
+     ],
+     "need": "tremendous labeled domain training datum",
+     "resource": "training datum",
+     "sources": [
+      [
+       "61605406",
+       2
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.8506885766983032,
+     "path": [
+      6516,
+      2838,
+      20075
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "529375",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.8506885766983032,
+     "path": [
+      18785,
+      2838,
+      20075
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "80895",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.840238094329834,
+     "path": [
+      12689,
+      19776,
+      20058
+     ],
+     "need": "sentiment lexicon",
+     "resource": "sentiment - specific word embedding",
+     "sources": [
+      [
+       "694536",
+       1
+      ],
+      [
+       "18133407",
+       0
+      ],
+      [
+       "163811",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.8326135873794556,
+     "path": [
+      20275,
+      19941,
+      15423
+     ],
+     "need": "substantial parallel corpus",
+     "resource": "distributed word representation",
+     "sources": [
+      [
+       "39527059",
+       0
+      ],
+      [
+       "564727",
+       4
+      ],
+      [
+       "14219425",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.8071377873420715,
+     "path": [
+      17717,
+      18160,
+      12196
+     ],
+     "need": "large labeled training dataset",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "8317437",
+       1
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.7989389896392822,
+     "path": [
+      20283,
+      19941,
+      15423
+     ],
+     "need": "parallel corpora",
+     "resource": "distributed word representation",
+     "sources": [
+      [
+       "39527059",
+       8
+      ],
+      [
+       "564727",
+       4
+      ],
+      [
+       "14219425",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7975530028343201,
+     "path": [
+      7042,
+      14642,
+      10571
+     ],
+     "need": "distinct nlp algorithm",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "7898033",
+       0
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7887098789215088,
+     "path": [
+      16514,
+      19941,
+      15423
+     ],
+     "need": "large - scale annotated corpora",
+     "resource": "distributed word representation",
+     "sources": [
+      [
+       "24855552",
+       4
+      ],
+      [
+       "564727",
+       4
+      ],
+      [
+       "14219425",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7872955203056335,
+     "path": [
+      13006,
+      18160,
+      12196
+     ],
+     "need": "richer supervised training and evaluation resource",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "990233",
+       1
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.7863965034484863,
+     "path": [
+      7478,
+      14642,
+      10571
+     ],
+     "need": "large bilingual corpora",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "2383221",
+       0
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7809224128723145,
+     "path": [
+      8015,
+      86,
+      9408
+     ],
+     "need": "labeled corpora",
+     "resource": "natural language",
+     "sources": [
+      [
+       "6884774",
+       2
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7752707004547119,
+     "path": [
+      2265,
+      1813,
+      3771
+     ],
+     "need": "dynamic training strategy",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2810210",
+       2
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7732639312744141,
+     "path": [
+      5178,
+      5218,
+      6347
+     ],
+     "need": "such resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "669616",
+       2
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7667708396911621,
+     "path": [
+      15452,
+      86,
+      9408
+     ],
+     "need": "substantial language - specific post",
+     "resource": "natural language",
+     "sources": [
+      [
+       "216772",
+       0
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7643013000488281,
+     "path": [
+      1380,
+      4606,
+      2344
+     ],
+     "need": "syntactic decision",
+     "resource": "decision tree",
+     "sources": [
+      [
+       "143681547",
+       4
+      ],
+      [
+       "440787",
+       1
+      ],
+      [
+       "16897092",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7605068683624268,
+     "path": [
+      18538,
+      5218,
+      6347
+     ],
+     "need": "less linguistic resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "6493812",
+       5
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7604445219039917,
+     "path": [
+      10591,
+      13472,
+      18251
+     ],
+     "need": "automatic classification system",
+     "resource": "discriminative model",
+     "sources": [
+      [
+       "2172502",
+       2
+      ],
+      [
+       "6859542",
+       3
+      ],
+      [
+       "8755918",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7573392391204834,
+     "path": [
+      17930,
+      20370,
+      16037
+     ],
+     "need": "relational feature engineering",
+     "resource": "vector representation",
+     "sources": [
+      [
+       "11277176",
+       4
+      ],
+      [
+       "12552516",
+       4
+      ],
+      [
+       "15390595",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7571440935134888,
+     "path": [
+      4466,
+      18798,
+      17308
+     ],
+     "need": "comparable skill",
+     "resource": "similarity measure",
+     "sources": [
+      [
+       "29045129",
+       0
+      ],
+      [
+       "9984860",
+       4
+      ],
+      [
+       "14168099",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7562479972839355,
+     "path": [
+      16724,
+      5218,
+      6347
+     ],
+     "need": "bilingual dictionary",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "15767190",
+       1
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7547897100448608,
+     "path": [
+      5130,
+      1813,
+      3771
+     ],
+     "need": "minimal training supervision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "61476379",
+       3
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7517695426940918,
+     "path": [
+      13583,
+      19941,
+      15423
+     ],
+     "need": "spontaneous micro - expression database",
+     "resource": "distributed word representation",
+     "sources": [
+      [
+       "5491258",
+       3
+      ],
+      [
+       "564727",
+       4
+      ],
+      [
+       "14219425",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7515028715133667,
+     "path": [
+      1107,
+      5218,
+      6347
+     ],
+     "need": "additional resource",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "141021179",
+       11
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7508991956710815,
+     "path": [
+      18331,
+      11305,
+      1899
+     ],
+     "need": "how much information",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "4189528",
+       5
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7491999864578247,
+     "path": [
+      16264,
+      2838,
+      20075
+     ],
+     "need": "conceptual and technical knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "5999738",
+       2
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7474086284637451,
+     "path": [
+      6708,
+      12025,
+      17187
+     ],
+     "need": "different synonym expansion method",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "12137139",
+       6
+      ],
+      [
+       "372093",
+       3
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7460181713104248,
+     "path": [
+      13824,
+      5218,
+      6347
+     ],
+     "need": "manual annotation",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "2687019",
+       1
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7446239590644836,
+     "path": [
+      18119,
+      5218,
+      6347
+     ],
+     "need": "comprehensive name - entity dictionary",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "16755592",
+       1
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7443357706069946,
+     "path": [
+      2898,
+      7461,
+      18459
+     ],
+     "need": "second - order statistic",
+     "resource": "logistic regression",
+     "sources": [
+      [
+       "8736393",
+       3
+      ],
+      [
+       "15697654",
+       7
+      ],
+      [
+       "3104165",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.7377263307571411,
+     "path": [
+      16265,
+      86,
+      9408
+     ],
+     "need": "language engineer",
+     "resource": "natural language",
+     "sources": [
+      [
+       "5999738",
+       3
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7358257174491882,
+     "path": [
+      13961,
+      2838,
+      20075
+     ],
+     "need": "programming knowledge",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "13004424",
+       0
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7310097217559814,
+     "path": [
+      4894,
+      5218,
+      6347
+     ],
+     "need": "source - language dependency parser",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "8806211",
+       1
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7243225574493408,
+     "path": [
+      12511,
+      18798,
+      17308
+     ],
+     "need": "graph pattern matching",
+     "resource": "similarity measure",
+     "sources": [
+      [
+       "8203079",
+       2
+      ],
+      [
+       "9984860",
+       4
+      ],
+      [
+       "14168099",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7224817276000977,
+     "path": [
+      12957,
+      86,
+      9408
+     ],
+     "need": "authentic interaction",
+     "resource": "natural language",
+     "sources": [
+      [
+       "5327471",
+       1
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7184556126594543,
+     "path": [
+      10338,
+      15582,
+      19216
+     ],
+     "need": "general parser generator",
+     "resource": "sentence vector",
+     "sources": [
+      [
+       "6674405",
+       1
+      ],
+      [
+       "890889",
+       1
+      ],
+      [
+       "6771196",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7158365845680237,
+     "path": [
+      17459,
+      1813,
+      3771
+     ],
+     "need": "much more training time",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8353882",
+       4
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7153820991516113,
+     "path": [
+      16286,
+      5218,
+      6347
+     ],
+     "need": "almost negligible manual annotation effort",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "14971828",
+       8
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7104364633560181,
+     "path": [
+      12147,
+      2838,
+      20075
+     ],
+     "need": "task - specific engineering",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "5958681",
+       1
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7075216174125671,
+     "path": [
+      19170,
+      17169,
+      6201
+     ],
+     "need": "hand - crafted surface feature",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "17065535",
+       5
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.7059513330459595,
+     "path": [
+      8793,
+      13472,
+      18251
+     ],
+     "need": "fewer convolution",
+     "resource": "discriminative model",
+     "sources": [
+      [
+       "8496802",
+       3
+      ],
+      [
+       "6859542",
+       3
+      ],
+      [
+       "8755918",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7054011821746826,
+     "path": [
+      14699,
+      86,
+      9408
+     ],
+     "need": "proper substantiation",
+     "resource": "natural language",
+     "sources": [
+      [
+       "14764893",
+       0
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7046485543251038,
+     "path": [
+      10647,
+      14642,
+      10571
+     ],
+     "need": "abstractresolving polysemy",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "1796933",
+       0
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6995604038238525,
+     "path": [
+      17773,
+      5218,
+      6347
+     ],
+     "need": "additional annotation expressivity",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "8778603",
+       3
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6982899308204651,
+     "path": [
+      6579,
+      1813,
+      3771
+     ],
+     "need": "cognitive skill",
+     "resource": "training datum",
+     "sources": [
+      [
+       "14357036",
+       5
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6964893341064453,
+     "path": [
+      1601,
+      4367,
+      4603
+     ],
+     "need": "optimum concatenation",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "31731936",
+       2
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6923753023147583,
+     "path": [
+      1860,
+      17169,
+      6201
+     ],
+     "need": "chunk level",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "7363293",
+       7
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.6906181573867798,
+     "path": [
+      10541,
+      2838,
+      20075
+     ],
+     "need": "theoretical understanding",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "8441637",
+       1
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6899812817573547,
+     "path": [
+      1174,
+      1813,
+      3771
+     ],
+     "need": "substantial programming effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "14524541",
+       0
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6896620988845825,
+     "path": [
+      11388,
+      16468,
+      16641
+     ],
+     "need": "how many labeled example",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "16911166",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6896620988845825,
+     "path": [
+      12710,
+      16468,
+      16641
+     ],
+     "need": "how many labeled example",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "6644438",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6864330768585205,
+     "path": [
+      16908,
+      1813,
+      3771
+     ],
+     "need": "much stronger supervision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "7880109",
+       4
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6844073534011841,
+     "path": [
+      15719,
+      10593,
+      19109
+     ],
+     "need": "more than one graph",
+     "resource": "data set",
+     "sources": [
+      [
+       "2554708",
+       2
+      ],
+      [
+       "2172502",
+       4
+      ],
+      [
+       "378229",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.6843041181564331,
+     "path": [
+      18640,
+      15660,
+      11171
+     ],
+     "need": "ai agent",
+     "resource": "neural network",
+     "sources": [
+      [
+       "1820614",
+       0
+      ],
+      [
+       "16342015",
+       3
+      ],
+      [
+       "8608051",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.6823306083679199,
+     "path": [
+      14087,
+      17169,
+      6201
+     ],
+     "need": "certain span",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "13174124",
+       1
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.682183027267456,
+     "path": [
+      7787,
+      1813,
+      3771
+     ],
+     "need": "much less training time",
+     "resource": "training datum",
+     "sources": [
+      [
+       "18431463",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6821306943893433,
+     "path": [
+      16452,
+      20370,
+      16037
+     ],
+     "need": "minimal preprocessing",
+     "resource": "vector representation",
+     "sources": [
+      [
+       "3356807",
+       7
+      ],
+      [
+       "12552516",
+       4
+      ],
+      [
+       "15390595",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6814765930175781,
+     "path": [
+      7995,
+      19941,
+      15423
+     ],
+     "need": "parallel algorithm",
+     "resource": "distributed word representation",
+     "sources": [
+      [
+       "6909069",
+       0
+      ],
+      [
+       "564727",
+       4
+      ],
+      [
+       "14219425",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.677266001701355,
+     "path": [
+      11933,
+      18798,
+      17308
+     ],
+     "need": "good measure",
+     "resource": "similarity measure",
+     "sources": [
+      [
+       "32204587",
+       3
+      ],
+      [
+       "9984860",
+       4
+      ],
+      [
+       "14168099",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.67653489112854,
+     "path": [
+      7862,
+      20370,
+      16037
+     ],
+     "need": "simple matrix operation",
+     "resource": "vector representation",
+     "sources": [
+      [
+       "13058297",
+       2
+      ],
+      [
+       "12552516",
+       4
+      ],
+      [
+       "15390595",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6727415919303894,
+     "path": [
+      8905,
+      1813,
+      3771
+     ],
+     "need": "heavy supervision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1473515",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6699641942977905,
+     "path": [
+      1664,
+      11305,
+      1899
+     ],
+     "need": "-ed - suffixation rule",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "981612",
+       2
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6692365407943726,
+     "path": [
+      17769,
+      18160,
+      12196
+     ],
+     "need": "reasonable memory",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "1264229",
+       3
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.6650199890136719,
+     "path": [
+      14858,
+      1813,
+      3771
+     ],
+     "need": "human effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8781666",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6619119048118591,
+     "path": [
+      11206,
+      1813,
+      3771
+     ],
+     "need": "extensive manual work",
+     "resource": "training datum",
+     "sources": [
+      [
+       "9491703",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6605157852172852,
+     "path": [
+      10122,
+      1813,
+      3771
+     ],
+     "need": "practice exercise",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2387668",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6573707461357117,
+     "path": [
+      9725,
+      15582,
+      19216
+     ],
+     "need": "writing program",
+     "resource": "sentence vector",
+     "sources": [
+      [
+       "7643679",
+       6
+      ],
+      [
+       "890889",
+       1
+      ],
+      [
+       "6771196",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6565369367599487,
+     "path": [
+      18814,
+      4367,
+      4603
+     ],
+     "need": "the expertise in transferring found code",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "14475079",
+       4
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6494826078414917,
+     "path": [
+      11287,
+      9157,
+      6446
+     ],
+     "need": "fewer question",
+     "resource": "topic model",
+     "sources": [
+      [
+       "1008215",
+       2
+      ],
+      [
+       "63761091",
+       7
+      ],
+      [
+       "7335851",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6490673422813416,
+     "path": [
+      4538,
+      14642,
+      10571
+     ],
+     "need": "continuing research",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "51778818",
+       6
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.646579384803772,
+     "path": [
+      19988,
+      7382,
+      11905
+     ],
+     "need": "linear time",
+     "resource": "latent variable",
+     "sources": [
+      [
+       "14722146",
+       4
+      ],
+      [
+       "6527359",
+       3
+      ],
+      [
+       "14483066",
+       9
+      ]
+     ]
+    },
+    {
+     "score": 0.645103394985199,
+     "path": [
+      8674,
+      10593,
+      19109
+     ],
+     "need": "file sample",
+     "resource": "data set",
+     "sources": [
+      [
+       "776035",
+       3
+      ],
+      [
+       "2172502",
+       4
+      ],
+      [
+       "378229",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.6447283029556274,
+     "path": [
+      9207,
+      14257,
+      13469
+     ],
+     "need": "scientific explanation",
+     "resource": "contextual information",
+     "sources": [
+      [
+       "15073871",
+       1
+      ],
+      [
+       "18178267",
+       5
+      ],
+      [
+       "6859542",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6409578323364258,
+     "path": [
+      8563,
+      4367,
+      4603
+     ],
+     "need": "rigorous runtime guarantee",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "186025",
+       3
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6407172679901123,
+     "path": [
+      13536,
+      11305,
+      1899
+     ],
+     "need": "only logarithmic space and time cost",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "2091942",
+       10
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6407172679901123,
+     "path": [
+      17810,
+      11305,
+      1899
+     ],
+     "need": "only logarithmic space and time cost",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "385116",
+       8
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6380832195281982,
+     "path": [
+      13654,
+      1813,
+      3771
+     ],
+     "need": "extensive human effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "680978",
+       1
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6316694021224976,
+     "path": [
+      12854,
+      7382,
+      11905
+     ],
+     "need": "o(n4 t",
+     "resource": "latent variable",
+     "sources": [
+      [
+       "11279854",
+       3
+      ],
+      [
+       "6527359",
+       3
+      ],
+      [
+       "14483066",
+       9
+      ]
+     ]
+    },
+    {
+     "score": 0.6256301403045654,
+     "path": [
+      3445,
+      1813,
+      3771
+     ],
+     "need": "new tool",
+     "resource": "training datum",
+     "sources": [
+      [
+       "11450495",
+       4
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6256164312362671,
+     "path": [
+      19036,
+      18160,
+      12196
+     ],
+     "need": "very high computational cost",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "16975738",
+       2
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.6240946054458618,
+     "path": [
+      11357,
+      4367,
+      4603
+     ],
+     "need": "5 ) time",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "12675146",
+       1
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6227692365646362,
+     "path": [
+      18709,
+      16468,
+      16641
+     ],
+     "need": "further confirmation",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "8897969",
+       6
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6224104166030884,
+     "path": [
+      18512,
+      9157,
+      6446
+     ],
+     "need": "more attention",
+     "resource": "topic model",
+     "sources": [
+      [
+       "3117752",
+       3
+      ],
+      [
+       "63761091",
+       7
+      ],
+      [
+       "7335851",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6115748286247253,
+     "path": [
+      10601,
+      86,
+      9408
+     ],
+     "need": "fresh sample",
+     "resource": "natural language",
+     "sources": [
+      [
+       "1037247",
+       3
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6111242771148682,
+     "path": [
+      7287,
+      9157,
+      6446
+     ],
+     "need": "only about 10 page",
+     "resource": "topic model",
+     "sources": [
+      [
+       "6494947",
+       5
+      ],
+      [
+       "63761091",
+       7
+      ],
+      [
+       "7335851",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6073996424674988,
+     "path": [
+      14087,
+      17169,
+      6201
+     ],
+     "need": "certain arc",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "13174124",
+       1
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.6073479652404785,
+     "path": [
+      14812,
+      4367,
+      4603
+     ],
+     "need": "exponential time",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "9894130",
+       0
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6049402952194214,
+     "path": [
+      13059,
+      5218,
+      6347
+     ],
+     "need": "community - based effort",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "1361675",
+       11
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6000568866729736,
+     "path": [
+      14111,
+      1813,
+      3771
+     ],
+     "need": "other technique",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8742108",
+       6
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5972731709480286,
+     "path": [
+      5043,
+      15660,
+      11171
+     ],
+     "need": "new theory",
+     "resource": "neural network",
+     "sources": [
+      [
+       "55668777",
+       5
+      ],
+      [
+       "16342015",
+       3
+      ],
+      [
+       "8608051",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.595535159111023,
+     "path": [
+      2313,
+      7382,
+      11905
+     ],
+     "need": "additional safety net",
+     "resource": "latent variable",
+     "sources": [
+      [
+       "6649691",
+       3
+      ],
+      [
+       "6527359",
+       3
+      ],
+      [
+       "14483066",
+       9
+      ]
+     ]
+    },
+    {
+     "score": 0.59454345703125,
+     "path": [
+      405,
+      18160,
+      12196
+     ],
+     "need": "less computing power",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "8893652",
+       3
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.580087423324585,
+     "path": [
+      11051,
+      1813,
+      3771
+     ],
+     "need": "additional testing",
+     "resource": "training datum",
+     "sources": [
+      [
+       "15425134",
+       3
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5789097547531128,
+     "path": [
+      4789,
+      1813,
+      3771
+     ],
+     "need": "laborious effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "7622169",
+       3
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5691040754318237,
+     "path": [
+      5278,
+      7382,
+      11905
+     ],
+     "need": "little tuning",
+     "resource": "latent variable",
+     "sources": [
+      [
+       "16373719",
+       7
+      ],
+      [
+       "6527359",
+       3
+      ],
+      [
+       "14483066",
+       9
+      ]
+     ]
+    },
+    {
+     "score": 0.5490057468414307,
+     "path": [
+      19508,
+      1813,
+      3771
+     ],
+     "need": "more than 2 day",
+     "resource": "training datum",
+     "sources": [
+      [
+       "17525632",
+       11
+      ],
+      [
+       "13012140",
+       0
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5372079610824585,
+     "path": [
+      17197,
+      16468,
+      16641
+     ],
+     "need": "only a few addition",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "60477834",
+       4
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    }
+   ],
+   "context": [
+    {
+     "score": 0.8528046607971191,
+     "path": [
+      10647,
+      17102,
+      17187
+     ],
+     "need": "abstractresolving polysemy",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "1796933",
+       0
+      ],
+      [
+       "6828753",
+       2
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.837078332901001,
+     "path": [
+      18785,
+      19477,
+      17187
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "80895",
+       0
+      ],
+      [
+       "15814448",
+       3
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.8305259943008423,
+     "path": [
+      16286,
+      18160,
+      12196
+     ],
+     "need": "almost negligible manual annotation effort",
+     "resource": "benchmark dataset",
+     "sources": [
+      [
+       "14971828",
+       8
+      ],
+      [
+       "18941379",
+       6
+      ],
+      [
+       "16508014",
+       11
+      ]
+     ]
+    },
+    {
+     "score": 0.8259249329566956,
+     "path": [
+      1423,
+      19477,
+      17187
+     ],
+     "need": "lexical semantic information",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "1282",
+       0
+      ],
+      [
+       "15814448",
+       3
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.8254520893096924,
+     "path": [
+      16908,
+      17169,
+      6201
+     ],
+     "need": "much stronger supervision",
+     "resource": "structural feature",
+     "sources": [
+      [
+       "7880109",
+       4
+      ],
+      [
+       "10728540",
+       2
+      ],
+      [
+       "14941047",
+       5
+      ]
+     ]
+    },
+    {
+     "score": 0.795489490032196,
+     "path": [
+      20283,
+      12420,
+      4603
+     ],
+     "need": "parallel corpora",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "39527059",
+       8
+      ],
+      [
+       "3818592",
+       5
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7850078344345093,
+     "path": [
+      15452,
+      19477,
+      17187
+     ],
+     "need": "substantial language - specific post",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "216772",
+       0
+      ],
+      [
+       "15814448",
+       3
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7807309627532959,
+     "path": [
+      17717,
+      3233,
+      3771
+     ],
+     "need": "large labeled training dataset",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8317437",
+       1
+      ],
+      [
+       "6764656",
+       1
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7806532382965088,
+     "path": [
+      17773,
+      20726,
+      16641
+     ],
+     "need": "additional annotation expressivity",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "8778603",
+       3
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7794774770736694,
+     "path": [
+      18538,
+      19477,
+      17187
+     ],
+     "need": "less linguistic resource",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "6493812",
+       5
+      ],
+      [
+       "15814448",
+       3
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7774478197097778,
+     "path": [
+      13006,
+      19776,
+      20058
+     ],
+     "need": "richer supervised training and evaluation resource",
+     "resource": "sentiment - specific word embedding",
+     "sources": [
+      [
+       "990233",
+       1
+      ],
+      [
+       "18133407",
+       0
+      ],
+      [
+       "163811",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.7745205163955688,
+     "path": [
+      15719,
+      2838,
+      20075
+     ],
+     "need": "more than one graph",
+     "resource": "semantic information",
+     "sources": [
+      [
+       "2554708",
+       2
+      ],
+      [
+       "13121800",
+       0
+      ],
+      [
+       "15240372",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7728304862976074,
+     "path": [
+      18640,
+      1825,
+      3771
+     ],
+     "need": "ai agent",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1820614",
+       0
+      ],
+      [
+       "13012140",
+       12
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.770990252494812,
+     "path": [
+      8015,
+      14642,
+      10571
+     ],
+     "need": "labeled corpora",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "6884774",
+       2
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7668801546096802,
+     "path": [
+      5177,
+      16468,
+      16641
+     ],
+     "need": "supervised datum",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "669616",
+       1
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7659989595413208,
+     "path": [
+      6708,
+      13916,
+      19726
+     ],
+     "need": "different synonym expansion method",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "12137139",
+       6
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7604074478149414,
+     "path": [
+      13049,
+      20726,
+      16641
+     ],
+     "need": "semantically rich information",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "1361675",
+       1
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7573833465576172,
+     "path": [
+      17930,
+      20726,
+      16641
+     ],
+     "need": "relational feature engineering",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "11277176",
+       4
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7475935220718384,
+     "path": [
+      2265,
+      16285,
+      3771
+     ],
+     "need": "dynamic training strategy",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2810210",
+       2
+      ],
+      [
+       "14971828",
+       7
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7474457621574402,
+     "path": [
+      14087,
+      20726,
+      16641
+     ],
+     "need": "certain span",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "13174124",
+       1
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7474457621574402,
+     "path": [
+      14087,
+      20726,
+      16641
+     ],
+     "need": "certain arc",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "13174124",
+       1
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7438249588012695,
+     "path": [
+      11287,
+      16285,
+      3771
+     ],
+     "need": "fewer question",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1008215",
+       2
+      ],
+      [
+       "14971828",
+       7
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.743327260017395,
+     "path": [
+      7478,
+      14642,
+      10571
+     ],
+     "need": "large bilingual corpora",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "2383221",
+       0
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7398735880851746,
+     "path": [
+      14161,
+      14642,
+      10571
+     ],
+     "need": "tremendous labeled domain training datum",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "61605406",
+       2
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7391868829727173,
+     "path": [
+      12689,
+      14642,
+      10571
+     ],
+     "need": "sentiment lexicon",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "694536",
+       1
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7379022836685181,
+     "path": [
+      13824,
+      13916,
+      19726
+     ],
+     "need": "manual annotation",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "2687019",
+       1
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7360875606536865,
+     "path": [
+      10338,
+      86,
+      9408
+     ],
+     "need": "general parser generator",
+     "resource": "natural language",
+     "sources": [
+      [
+       "6674405",
+       1
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.7350319623947144,
+     "path": [
+      7042,
+      11305,
+      1899
+     ],
+     "need": "distinct nlp algorithm",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "7898033",
+       0
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7343959808349609,
+     "path": [
+      17459,
+      15660,
+      11171
+     ],
+     "need": "much more training time",
+     "resource": "neural network",
+     "sources": [
+      [
+       "8353882",
+       4
+      ],
+      [
+       "16342015",
+       3
+      ],
+      [
+       "8608051",
+       1
+      ]
+     ]
+    },
+    {
+     "score": 0.7321836948394775,
+     "path": [
+      11388,
+      9328,
+      7383
+     ],
+     "need": "how many labeled example",
+     "resource": "hidden markov model",
+     "sources": [
+      [
+       "16911166",
+       0
+      ],
+      [
+       "17629956",
+       6
+      ],
+      [
+       "6527359",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.7321836948394775,
+     "path": [
+      12710,
+      9328,
+      7383
+     ],
+     "need": "how many labeled example",
+     "resource": "hidden markov model",
+     "sources": [
+      [
+       "6644438",
+       0
+      ],
+      [
+       "17629956",
+       6
+      ],
+      [
+       "6527359",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.7309005260467529,
+     "path": [
+      19170,
+      11305,
+      1899
+     ],
+     "need": "hand - crafted surface feature",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "17065535",
+       5
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7284440398216248,
+     "path": [
+      11409,
+      16468,
+      16641
+     ],
+     "need": "user - annotated training datum",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "1962889",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7274890542030334,
+     "path": [
+      2898,
+      12420,
+      4603
+     ],
+     "need": "second - order statistic",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "8736393",
+       3
+      ],
+      [
+       "3818592",
+       5
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7242368459701538,
+     "path": [
+      20275,
+      12420,
+      4603
+     ],
+     "need": "substantial parallel corpus",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "39527059",
+       0
+      ],
+      [
+       "3818592",
+       5
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7232129573822021,
+     "path": [
+      13654,
+      7575,
+      3771
+     ],
+     "need": "extensive human effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "680978",
+       1
+      ],
+      [
+       "8634113",
+       4
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7225323915481567,
+     "path": [
+      14812,
+      9328,
+      7383
+     ],
+     "need": "exponential time",
+     "resource": "hidden markov model",
+     "sources": [
+      [
+       "9894130",
+       0
+      ],
+      [
+       "17629956",
+       6
+      ],
+      [
+       "6527359",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.7224997282028198,
+     "path": [
+      12854,
+      18798,
+      17308
+     ],
+     "need": "o(n4 t",
+     "resource": "similarity measure",
+     "sources": [
+      [
+       "11279854",
+       3
+      ],
+      [
+       "9984860",
+       4
+      ],
+      [
+       "14168099",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7223092317581177,
+     "path": [
+      16514,
+      16468,
+      16641
+     ],
+     "need": "large - scale annotated corpora",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "24855552",
+       4
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.721204400062561,
+     "path": [
+      6516,
+      7575,
+      3771
+     ],
+     "need": "deep semantic knowledge",
+     "resource": "training datum",
+     "sources": [
+      [
+       "529375",
+       0
+      ],
+      [
+       "8634113",
+       4
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7207895517349243,
+     "path": [
+      14858,
+      3233,
+      3771
+     ],
+     "need": "human effort",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8781666",
+       1
+      ],
+      [
+       "6764656",
+       1
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7161234617233276,
+     "path": [
+      7995,
+      16468,
+      16641
+     ],
+     "need": "parallel algorithm",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "6909069",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7134890556335449,
+     "path": [
+      1380,
+      1825,
+      3771
+     ],
+     "need": "syntactic decision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "143681547",
+       4
+      ],
+      [
+       "13012140",
+       12
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7086249589920044,
+     "path": [
+      4894,
+      14362,
+      17187
+     ],
+     "need": "source - language dependency parser",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "8806211",
+       1
+      ],
+      [
+       "14099256",
+       6
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7078149318695068,
+     "path": [
+      5278,
+      16468,
+      16641
+     ],
+     "need": "little tuning",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "16373719",
+       7
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.707427978515625,
+     "path": [
+      18119,
+      14642,
+      10571
+     ],
+     "need": "comprehensive name - entity dictionary",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "16755592",
+       1
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.7062798738479614,
+     "path": [
+      11860,
+      13916,
+      19726
+     ],
+     "need": "different structural feature",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "52213711",
+       4
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.7022438049316406,
+     "path": [
+      8905,
+      3233,
+      3771
+     ],
+     "need": "heavy supervision",
+     "resource": "training datum",
+     "sources": [
+      [
+       "1473515",
+       1
+      ],
+      [
+       "6764656",
+       1
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.7020880579948425,
+     "path": [
+      18709,
+      16468,
+      16641
+     ],
+     "need": "further confirmation",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "8897969",
+       6
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.7012729048728943,
+     "path": [
+      12511,
+      20726,
+      16641
+     ],
+     "need": "graph pattern matching",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "8203079",
+       2
+      ],
+      [
+       "1724837",
+       3
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6943085789680481,
+     "path": [
+      16264,
+      86,
+      9408
+     ],
+     "need": "conceptual and technical knowledge",
+     "resource": "natural language",
+     "sources": [
+      [
+       "5999738",
+       2
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6941600441932678,
+     "path": [
+      16724,
+      4367,
+      4603
+     ],
+     "need": "bilingual dictionary",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "15767190",
+       1
+      ],
+      [
+       "815795",
+       1
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6940547227859497,
+     "path": [
+      17769,
+      7461,
+      18459
+     ],
+     "need": "reasonable memory",
+     "resource": "logistic regression",
+     "sources": [
+      [
+       "1264229",
+       3
+      ],
+      [
+       "15697654",
+       7
+      ],
+      [
+       "3104165",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.6921473741531372,
+     "path": [
+      7787,
+      16468,
+      16641
+     ],
+     "need": "much less training time",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "18431463",
+       1
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6911935806274414,
+     "path": [
+      7862,
+      15671,
+      3771
+     ],
+     "need": "simple matrix operation",
+     "resource": "training datum",
+     "sources": [
+      [
+       "13058297",
+       2
+      ],
+      [
+       "14651385",
+       6
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6905333995819092,
+     "path": [
+      18512,
+      13916,
+      19726
+     ],
+     "need": "more attention",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "3117752",
+       3
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6888753175735474,
+     "path": [
+      1174,
+      16468,
+      16641
+     ],
+     "need": "substantial programming effort",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "14524541",
+       0
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.687993049621582,
+     "path": [
+      3445,
+      16468,
+      16641
+     ],
+     "need": "new tool",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "11450495",
+       4
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.686439037322998,
+     "path": [
+      19036,
+      14642,
+      10571
+     ],
+     "need": "very high computational cost",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "16975738",
+       2
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6853453516960144,
+     "path": [
+      13583,
+      14642,
+      10571
+     ],
+     "need": "spontaneous micro - expression database",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "5491258",
+       3
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6838498115539551,
+     "path": [
+      19508,
+      12420,
+      4603
+     ],
+     "need": "more than 2 day",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "17525632",
+       11
+      ],
+      [
+       "3818592",
+       5
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6818457245826721,
+     "path": [
+      18331,
+      4606,
+      2344
+     ],
+     "need": "how much information",
+     "resource": "decision tree",
+     "sources": [
+      [
+       "4189528",
+       5
+      ],
+      [
+       "440787",
+       1
+      ],
+      [
+       "16897092",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6807202100753784,
+     "path": [
+      16452,
+      14642,
+      10571
+     ],
+     "need": "minimal preprocessing",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "3356807",
+       7
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6805148720741272,
+     "path": [
+      8793,
+      16468,
+      16641
+     ],
+     "need": "fewer convolution",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "8496802",
+       3
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.677521288394928,
+     "path": [
+      1601,
+      13916,
+      19726
+     ],
+     "need": "optimum concatenation",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "31731936",
+       2
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6770776510238647,
+     "path": [
+      5043,
+      86,
+      9408
+     ],
+     "need": "new theory",
+     "resource": "natural language",
+     "sources": [
+      [
+       "55668777",
+       5
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6756880283355713,
+     "path": [
+      9725,
+      13916,
+      19726
+     ],
+     "need": "writing program",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "7643679",
+       6
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6741735935211182,
+     "path": [
+      10591,
+      13916,
+      19726
+     ],
+     "need": "automatic classification system",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "2172502",
+       2
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6711126565933228,
+     "path": [
+      2313,
+      11305,
+      1899
+     ],
+     "need": "additional safety net",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "6649691",
+       3
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6700136661529541,
+     "path": [
+      16265,
+      12420,
+      4603
+     ],
+     "need": "language engineer",
+     "resource": "translation probability",
+     "sources": [
+      [
+       "5999738",
+       3
+      ],
+      [
+       "3818592",
+       5
+      ],
+      [
+       "15728911",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6696665287017822,
+     "path": [
+      13536,
+      15671,
+      3771
+     ],
+     "need": "only logarithmic space and time cost",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2091942",
+       10
+      ],
+      [
+       "14651385",
+       6
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6696665287017822,
+     "path": [
+      17810,
+      15671,
+      3771
+     ],
+     "need": "only logarithmic space and time cost",
+     "resource": "training datum",
+     "sources": [
+      [
+       "385116",
+       8
+      ],
+      [
+       "14651385",
+       6
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.669005274772644,
+     "path": [
+      10541,
+      13916,
+      19726
+     ],
+     "need": "theoretical understanding",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "8441637",
+       1
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6679617166519165,
+     "path": [
+      9207,
+      13916,
+      19726
+     ],
+     "need": "scientific explanation",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "15073871",
+       1
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6668642163276672,
+     "path": [
+      5130,
+      14642,
+      10571
+     ],
+     "need": "minimal training supervision",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "61476379",
+       3
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6649519801139832,
+     "path": [
+      19988,
+      16046,
+      17187
+     ],
+     "need": "linear time",
+     "resource": "word embedding",
+     "sources": [
+      [
+       "14722146",
+       4
+      ],
+      [
+       "15390595",
+       9
+      ],
+      [
+       "17751128",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6647429466247559,
+     "path": [
+      11206,
+      86,
+      9408
+     ],
+     "need": "extensive manual work",
+     "resource": "natural language",
+     "sources": [
+      [
+       "9491703",
+       1
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6630818247795105,
+     "path": [
+      6579,
+      16285,
+      3771
+     ],
+     "need": "cognitive skill",
+     "resource": "training datum",
+     "sources": [
+      [
+       "14357036",
+       5
+      ],
+      [
+       "14971828",
+       7
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6624653339385986,
+     "path": [
+      13961,
+      10593,
+      19109
+     ],
+     "need": "programming knowledge",
+     "resource": "data set",
+     "sources": [
+      [
+       "13004424",
+       0
+      ],
+      [
+       "2172502",
+       4
+      ],
+      [
+       "378229",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.6538755893707275,
+     "path": [
+      5178,
+      14642,
+      10571
+     ],
+     "need": "such resource",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "669616",
+       2
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6534197330474854,
+     "path": [
+      14699,
+      86,
+      9408
+     ],
+     "need": "proper substantiation",
+     "resource": "natural language",
+     "sources": [
+      [
+       "14764893",
+       0
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6449325084686279,
+     "path": [
+      1107,
+      13916,
+      19726
+     ],
+     "need": "additional resource",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "141021179",
+       11
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6430377960205078,
+     "path": [
+      4789,
+      13916,
+      19726
+     ],
+     "need": "laborious effort",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "7622169",
+       3
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6416864395141602,
+     "path": [
+      4466,
+      11305,
+      1899
+     ],
+     "need": "comparable skill",
+     "resource": "lexical information",
+     "sources": [
+      [
+       "29045129",
+       0
+      ],
+      [
+       "806709",
+       0
+      ],
+      [
+       "60946181",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6387253999710083,
+     "path": [
+      14111,
+      86,
+      9408
+     ],
+     "need": "other technique",
+     "resource": "natural language",
+     "sources": [
+      [
+       "8742108",
+       6
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6379975080490112,
+     "path": [
+      18814,
+      86,
+      9408
+     ],
+     "need": "the expertise in transferring found code",
+     "resource": "natural language",
+     "sources": [
+      [
+       "14475079",
+       4
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.637401282787323,
+     "path": [
+      10601,
+      16468,
+      16641
+     ],
+     "need": "fresh sample",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "1037247",
+       3
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6336256265640259,
+     "path": [
+      11357,
+      13916,
+      19726
+     ],
+     "need": "5 ) time",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "12675146",
+       1
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6293294429779053,
+     "path": [
+      17197,
+      13916,
+      19726
+     ],
+     "need": "only a few addition",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "60477834",
+       4
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.6278183460235596,
+     "path": [
+      8563,
+      16468,
+      16641
+     ],
+     "need": "rigorous runtime guarantee",
+     "resource": "labeled datum",
+     "sources": [
+      [
+       "186025",
+       3
+      ],
+      [
+       "2197983",
+       2
+      ],
+      [
+       "2286247",
+       10
+      ]
+     ]
+    },
+    {
+     "score": 0.6187384128570557,
+     "path": [
+      1664,
+      86,
+      9408
+     ],
+     "need": "-ed - suffixation rule",
+     "resource": "natural language",
+     "sources": [
+      [
+       "981612",
+       2
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.6109101176261902,
+     "path": [
+      11933,
+      5218,
+      6347
+     ],
+     "need": "good measure",
+     "resource": "lexical resource",
+     "sources": [
+      [
+       "32204587",
+       3
+      ],
+      [
+       "2837736",
+       6
+      ],
+      [
+       "126584",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.6096415519714355,
+     "path": [
+      10122,
+      16285,
+      3771
+     ],
+     "need": "practice exercise",
+     "resource": "training datum",
+     "sources": [
+      [
+       "2387668",
+       1
+      ],
+      [
+       "14971828",
+       7
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.6020398139953613,
+     "path": [
+      12147,
+      14642,
+      10571
+     ],
+     "need": "task - specific engineering",
+     "resource": "continuous word representation",
+     "sources": [
+      [
+       "5958681",
+       1
+      ],
+      [
+       "886027",
+       1
+      ],
+      [
+       "14828669",
+       3
+      ]
+     ]
+    },
+    {
+     "score": 0.5949109792709351,
+     "path": [
+      1860,
+      15671,
+      3771
+     ],
+     "need": "chunk level",
+     "resource": "training datum",
+     "sources": [
+      [
+       "7363293",
+       7
+      ],
+      [
+       "14651385",
+       6
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5941029787063599,
+     "path": [
+      405,
+      15671,
+      3771
+     ],
+     "need": "less computing power",
+     "resource": "training datum",
+     "sources": [
+      [
+       "8893652",
+       3
+      ],
+      [
+       "14651385",
+       6
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.593726396560669,
+     "path": [
+      13059,
+      86,
+      9408
+     ],
+     "need": "community - based effort",
+     "resource": "natural language",
+     "sources": [
+      [
+       "1361675",
+       11
+      ],
+      [
+       "58822924",
+       0
+      ],
+      [
+       "2975249",
+       2
+      ]
+     ]
+    },
+    {
+     "score": 0.5931888222694397,
+     "path": [
+      4538,
+      16285,
+      3771
+     ],
+     "need": "continuing research",
+     "resource": "training datum",
+     "sources": [
+      [
+       "51778818",
+       6
+      ],
+      [
+       "14971828",
+       7
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.5841494798660278,
+     "path": [
+      8674,
+      10593,
+      19109
+     ],
+     "need": "file sample",
+     "resource": "data set",
+     "sources": [
+      [
+       "776035",
+       3
+      ],
+      [
+       "2172502",
+       4
+      ],
+      [
+       "378229",
+       4
+      ]
+     ]
+    },
+    {
+     "score": 0.5819532871246338,
+     "path": [
+      7287,
+      13916,
+      19726
+     ],
+     "need": "only about 10 page",
+     "resource": "semantic similarity",
+     "sources": [
+      [
+       "6494947",
+       5
+      ],
+      [
+       "17017087",
+       1
+      ],
+      [
+       "196147469",
+       0
+      ]
+     ]
+    },
+    {
+     "score": 0.5751039385795593,
+     "path": [
+      11051,
+      3233,
+      3771
+     ],
+     "need": "additional testing",
+     "resource": "training datum",
+     "sources": [
+      [
+       "15425134",
+       3
+      ],
+      [
+       "6764656",
+       1
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    },
+    {
+     "score": 0.564670979976654,
+     "path": [
+      12957,
+      3233,
+      3771
+     ],
+     "need": "authentic interaction",
+     "resource": "training datum",
+     "sources": [
+      [
+       "5327471",
+       1
+      ],
+      [
+       "6764656",
+       1
+      ],
+      [
+       "14823403",
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "self": {
+  "paths": 0,
+  "digest": "68d197293b0b7bee336575de8130986974650a82d5adb3901d7260d0b5fa1546",
+  "arms": {}
+ }
+}
