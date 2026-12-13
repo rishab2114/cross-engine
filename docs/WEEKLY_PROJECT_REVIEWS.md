@@ -64,3 +64,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 13 December 2026 · Semantic matching follow-up
 
 [Results and source-level audit](../experiments/phase2/atom_trials/RESOURCE_TRANSFER.md). Phrase and sentence embeddings filled all 102 historical needs but no reviewed triple demonstrated a working transfer. Added advisory warnings and a reproducible review export. Retain the simpler baselines and require a matched composition ablation before expanding depth. Open decisions in AGENT_DISCUSSION.md. No change to registered tests.
+
+## 13 December 2026 · Full methods evidence
+
+[Scoped transfer trial](../experiments/phase2/method_evidence/README.md). Full methods distinguish a flexible vector width from required word-level access and additional dictionary resources. Implemented and exercised two similarity features on a public fixture. 111 tests passed. Quantitative benefit and external validity remain unknown. Next assess independent methods and variant attribution.

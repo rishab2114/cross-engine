@@ -1,0 +1,632 @@
+{
+  "chen": {
+    "pdf_hash": "e607d753d3d61834d2e0b8add15d1f8faac5778d6335b57c41cf9925b8915cac",
+    "text_hash": "a6564180990f9e9f896393f57e9431957d6ad2eea882c52e6361d7755276a3d3",
+    "abstract": {
+      "evidence": {
+        "word_output": [
+          {
+            "section": "abstract",
+            "nearby_methods": [],
+            "span": [
+              453,
+              474
+            ],
+            "evidence_hash": "3ed9733c4589735bc6554bcac8e5e6902231d73dc97af2323586db9816496e67"
+          }
+        ]
+      },
+      "missing": [
+        "definition_assumption",
+        "dictionary_input",
+        "passes=3",
+        "window=8"
+      ]
+    },
+    "methods": {
+      "evidence": {
+        "word_output": [
+          {
+            "section": "3 Joint model",
+            "nearby_methods": [],
+            "span": [
+              39,
+              65
+            ],
+            "evidence_hash": "b2884025cf85a5fa1e839c7d9d2479a8b2a05192374517a827cd11ae9963c9d4"
+          },
+          {
+            "section": "5.2 Training",
+            "nearby_methods": [
+              "word2vec"
+            ],
+            "span": [
+              94,
+              115
+            ],
+            "evidence_hash": "3ed9733c4589735bc6554bcac8e5e6902231d73dc97af2323586db9816496e67"
+          },
+          {
+            "section": "5.2 Training",
+            "nearby_methods": [
+              "cbow"
+            ],
+            "span": [
+              2016,
+              2044
+            ],
+            "evidence_hash": "856ba63a1451ff860e3096616733f0f2a4ed39e9123e2ab1a1ceb30fa8a61830"
+          },
+          {
+            "section": "5.2 Training",
+            "nearby_methods": [
+              "cbow"
+            ],
+            "span": [
+              2580,
+              2602
+            ],
+            "evidence_hash": "54076c066f11f0b65fa7a43e3755b1ff1563bbb5180dc90a77ef69590fecdd5d"
+          }
+        ],
+        "dictionary_input": [
+          {
+            "section": "4 Extraction",
+            "nearby_methods": [],
+            "span": [
+              2416,
+              2513
+            ],
+            "evidence_hash": "bd079800954b691130adf891da1643bdf0f41893182aa6ea1fe756dc390d3d9f"
+          }
+        ],
+        "definition_assumption": [
+          {
+            "section": "4 Extraction",
+            "nearby_methods": [],
+            "span": [
+              1584,
+              1688
+            ],
+            "evidence_hash": "fb6344ad5bdcf927886e82383b8b7486041920adcb361b163a24d6b4fc8fdc1e"
+          }
+        ],
+        "window=8": [
+          {
+            "section": "5.2 Training",
+            "nearby_methods": [
+              "cbow",
+              "skip-gram",
+              "word2vec"
+            ],
+            "span": [
+              799,
+              840
+            ],
+            "evidence_hash": "e0c4c9be50809eeca2bde05671f1433a0ecdcd377080ed95a477dc8347f58476"
+          }
+        ],
+        "passes=3": [
+          {
+            "section": "5.2 Training",
+            "nearby_methods": [
+              "cbow",
+              "skip-gram"
+            ],
+            "span": [
+              856,
+              869
+            ],
+            "evidence_hash": "fb45a208fee95044d6eed580622758df12f4a548fb824e7183fd9d66f35ae5b8"
+          }
+        ]
+      },
+      "missing": []
+    },
+    "transfer": {
+      "interface": "candidate word interface",
+      "extra_resource_review": true,
+      "dimension_rule": "separate vector spaces allowed",
+      "outcome": "unverified"
+    }
+  },
+  "kenter": {
+    "pdf_hash": "4da1850dbfdeef7e383394bd4321173f836682107c3edc93608c78aac5364975",
+    "text_hash": "36d37d3ef7a138974650b5e5f76685667a7978fab228ff1ce9b3271ff216d3dc",
+    "abstract": {
+      "evidence": {
+        "word_input": [
+          {
+            "section": "abstract",
+            "nearby_methods": [],
+            "span": [
+              1013,
+              1032
+            ],
+            "evidence_hash": "d276fdca896276ff77748f36d387a91f559dac43ed80d4265394fe75a29e4b26"
+          }
+        ],
+        "pair_labels": [
+          {
+            "section": "abstract",
+            "nearby_methods": [],
+            "span": [
+              1671,
+              1696
+            ],
+            "evidence_hash": "df033a1e10541cd88aeb6c6c2e7e01ebf4117574885d9f0dca9932418cdfbbdc"
+          }
+        ]
+      },
+      "missing": [
+        "cosine",
+        "euclidean",
+        "flexible_dimensions",
+        "mean_terms",
+        "oov_random",
+        "resource_control",
+        "svc"
+      ]
+    },
+    "methods": {
+      "evidence": {
+        "word_input": [
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              371,
+              394
+            ],
+            "evidence_hash": "7ba1b0d29c7c5438fc904059464882e918a5a237f87cd889e4a954b7ad682ad6"
+          },
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              646,
+              675
+            ],
+            "evidence_hash": "de9907ea3cb9ddd161aaffe1d0056b98e3fd95fa5d4d42e769e6fab4a9281cae"
+          },
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              862,
+              885
+            ],
+            "evidence_hash": "7ba1b0d29c7c5438fc904059464882e918a5a237f87cd889e4a954b7ad682ad6"
+          },
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              1626,
+              1649
+            ],
+            "evidence_hash": "7ba1b0d29c7c5438fc904059464882e918a5a237f87cd889e4a954b7ad682ad6"
+          },
+          {
+            "section": "4 Setup",
+            "nearby_methods": [],
+            "span": [
+              885,
+              908
+            ],
+            "evidence_hash": "7ba1b0d29c7c5438fc904059464882e918a5a237f87cd889e4a954b7ad682ad6"
+          },
+          {
+            "section": "4 Setup",
+            "nearby_methods": [],
+            "span": [
+              2190,
+              2213
+            ],
+            "evidence_hash": "7ba1b0d29c7c5438fc904059464882e918a5a237f87cd889e4a954b7ad682ad6"
+          }
+        ],
+        "pair_labels": [
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              259,
+              295
+            ],
+            "evidence_hash": "fdf39aaebe52a0842daebc481ba1aa5f1f6425f06850c747f0c109b51dcc8de6"
+          },
+          {
+            "section": "4.3-6 Evaluation",
+            "nearby_methods": [],
+            "span": [
+              2453,
+              2498
+            ],
+            "evidence_hash": "e70689f8e785bb642ebbc3e19d4c1d2e24d7b10dcbdc959caf74560a17a85995"
+          }
+        ],
+        "flexible_dimensions": [
+          {
+            "section": "3 Approach",
+            "nearby_methods": [],
+            "span": [
+              1667,
+              1719
+            ],
+            "evidence_hash": "1fad97da3019c92b9b681712dc1359b665fc153b46333d43aca8df9981d3a6d7"
+          }
+        ],
+        "cosine": [
+          {
+            "section": "3.1 Term features",
+            "nearby_methods": [],
+            "span": [
+              2970,
+              2987
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          },
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              310,
+              327
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          },
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              445,
+              462
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          },
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              688,
+              705
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          },
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              841,
+              858
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          }
+        ],
+        "mean_terms": [
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              189,
+              224
+            ],
+            "evidence_hash": "9c9881b4367ee0f5d2d28ee76da2d00adcb696c8425a10327fb1525a216e1806"
+          }
+        ],
+        "euclidean": [
+          {
+            "section": "3.2 Text features",
+            "nearby_methods": [],
+            "span": [
+              336,
+              354
+            ],
+            "evidence_hash": "c63d22cf284b428f6639ad71e15fcd372feffcdb22ff61231bfa72db3b3de7ef"
+          }
+        ],
+        "svc": [
+          {
+            "section": "4.1 Learner",
+            "nearby_methods": [
+              "svc"
+            ],
+            "span": [
+              341,
+              366
+            ],
+            "evidence_hash": "fd951d11d37bd1caea0259d5af553cd3b1a7ab19d0e3f954dec496d50955647d"
+          }
+        ],
+        "oov_random": [
+          {
+            "section": "4.2 Embeddings",
+            "nearby_methods": [],
+            "span": [
+              974,
+              1005
+            ],
+            "evidence_hash": "69cb78d7ac9f4934a33e8cc2ef35ad12409e238bd99509910992df3c41f4ed5a"
+          }
+        ],
+        "glove_use": [
+          {
+            "section": "4.2.1-2 Public vectors",
+            "nearby_methods": [
+              "glove",
+              "word2vec"
+            ],
+            "span": [
+              1039,
+              1090
+            ],
+            "evidence_hash": "3f9e977abd5f5e93eec3e35c6a1e1db1fdfbdf61739f60158090591def422936"
+          }
+        ],
+        "word_output": [
+          {
+            "section": "4.2.3 Auxiliary vectors",
+            "nearby_methods": [
+              "glove",
+              "word2vec"
+            ],
+            "span": [
+              252,
+              273
+            ],
+            "evidence_hash": "3ed9733c4589735bc6554bcac8e5e6902231d73dc97af2323586db9816496e67"
+          }
+        ],
+        "window=5": [
+          {
+            "section": "4.2.3 Auxiliary vectors",
+            "nearby_methods": [
+              "glove"
+            ],
+            "span": [
+              677,
+              694
+            ],
+            "evidence_hash": "856a3e2e0583703717a810ecc35a122b41239926dd139a6c84c8f346d23d18d8"
+          }
+        ],
+        "resource_control": [
+          {
+            "section": "4.3-6 Evaluation",
+            "nearby_methods": [],
+            "span": [
+              1941,
+              2004
+            ],
+            "evidence_hash": "f8279f6134912d7d843f7d2e852f86953c63494139ba6b9442727c05b1d16761"
+          }
+        ]
+      },
+      "missing": []
+    }
+  },
+  "glove": {
+    "pdf_hash": "6631a1719122a89b3941d851a55ecf38c55971c36b30ae9c0cec617124056adf",
+    "text_hash": "72c79872bc990339217653d306a6fbc7ff3a083d1ffbd021446a091d206f3e9a",
+    "abstract": {
+      "evidence": {},
+      "missing": [
+        "cooccurrence_input",
+        "word_output"
+      ]
+    },
+    "methods": {
+      "evidence": {
+        "cooccurrence_input": [
+          {
+            "section": "3 Model",
+            "nearby_methods": [
+              "glove"
+            ],
+            "span": [
+              642,
+              682
+            ],
+            "evidence_hash": "cb1a1762335f23fff71e87a44f034a44f8f2f22452c8754c7a202332b0b8ce9d"
+          }
+        ],
+        "word_output": [
+          {
+            "section": "4.2 Corpora and training",
+            "nearby_methods": [],
+            "span": [
+              1644,
+              1678
+            ],
+            "evidence_hash": "bf3a1ccd5d44f283a94ed0bebb557d0cca1d819df5d9dbbb750ba0b4cda40aaa"
+          }
+        ],
+        "cosine": [
+          {
+            "section": "4.2 Corpora and training",
+            "nearby_methods": [],
+            "span": [
+              406,
+              423
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          }
+        ],
+        "window=10": [
+          {
+            "section": "4.2 Corpora and training",
+            "nearby_methods": [
+              "cbow",
+              "skip-gram"
+            ],
+            "span": [
+              3024,
+              3041
+            ],
+            "evidence_hash": "41c2462fd4df07cdd76fd8bd8fea03c466e2d203c251f5723d798a3bf2013c6b"
+          }
+        ]
+      },
+      "missing": []
+    },
+    "transfer": {
+      "interface": "candidate word interface",
+      "extra_resource_review": false,
+      "dimension_rule": "separate vector spaces allowed",
+      "outcome": "unverified"
+    }
+  },
+  "sbert": {
+    "pdf_hash": "e2703128039850ba7e098bfc6c7d9f3f3e75e6318815c5dd90af71085b1d384e",
+    "text_hash": "bc39f54c4f9ebd515ddb605d8629876a2167eaf28e5d30bbda61afc82bfb9361",
+    "abstract": {
+      "evidence": {
+        "sentence_output": [
+          {
+            "section": "abstract",
+            "nearby_methods": [
+              "bert",
+              "sbert"
+            ],
+            "span": [
+              706,
+              756
+            ],
+            "evidence_hash": "9fc5ae5a40dcedb8088f465b8ebb14b5ce0954de1bfcab37a9cc9ef1f297428a"
+          }
+        ],
+        "cosine": [
+          {
+            "section": "abstract",
+            "nearby_methods": [
+              "bert",
+              "sbert"
+            ],
+            "span": [
+              784,
+              801
+            ],
+            "evidence_hash": "314fe34f4caae3f3f3024ea6aa285a4a1143c696361050fe2d2144190d0684b5"
+          }
+        ]
+      },
+      "missing": [
+        "batch=16",
+        "pooling=MEAN",
+        "snli"
+      ]
+    },
+    "methods": {
+      "evidence": {
+        "sentence_output": [
+          {
+            "section": "3 Model",
+            "nearby_methods": [
+              "bert",
+              "roberta",
+              "sbert"
+            ],
+            "span": [
+              74,
+              113
+            ],
+            "evidence_hash": "4db16b26fd3a1e09542e7c6cda661057e7953c64a7a27579735b60b397740021"
+          }
+        ],
+        "cosine": [
+          {
+            "section": "3 Model",
+            "nearby_methods": [
+              "bert",
+              "roberta"
+            ],
+            "span": [
+              573,
+              590
+            ],
+            "evidence_hash": "314fe34f4caae3f3f3024ea6aa285a4a1143c696361050fe2d2144190d0684b5"
+          },
+          {
+            "section": "3.1 Training details",
+            "nearby_methods": [],
+            "span": [
+              824,
+              841
+            ],
+            "evidence_hash": "46ff84b64cc52baf164ac442527b9e110db0663a8a3703516edbda96ad888810"
+          }
+        ],
+        "euclidean": [
+          {
+            "section": "3 Model",
+            "nearby_methods": [],
+            "span": [
+              1899,
+              1917
+            ],
+            "evidence_hash": "c63d22cf284b428f6639ad71e15fcd372feffcdb22ff61231bfa72db3b3de7ef"
+          }
+        ],
+        "pooling=MEAN": [
+          {
+            "section": "3 Model",
+            "nearby_methods": [
+              "bert",
+              "roberta"
+            ],
+            "span": [
+              324,
+              353
+            ],
+            "evidence_hash": "f30e63320dfdbdf8b43e28b928c40eacb017a514cce778d5e6ce86d10b53aaed"
+          },
+          {
+            "section": "3.1 Training details",
+            "nearby_methods": [
+              "sbert"
+            ],
+            "span": [
+              1541,
+              1573
+            ],
+            "evidence_hash": "f7c53c86be3c6f29d8be4b7e6483d1a312b4917ee45e4114c47ec635b04a189f"
+          }
+        ],
+        "batch=16": [
+          {
+            "section": "3.1 Training details",
+            "nearby_methods": [
+              "sbert"
+            ],
+            "span": [
+              1413,
+              1429
+            ],
+            "evidence_hash": "902a3ddf4aa13ad86a3fb05a444555ee5d843c4e863b1f7ebab5d59c7d1fe08c"
+          }
+        ],
+        "snli": [
+          {
+            "section": "3.1 Training details",
+            "nearby_methods": [
+              "sbert"
+            ],
+            "span": [
+              24,
+              66
+            ],
+            "evidence_hash": "113fde137926cb6a4f7cdfab9e2452f95976a91799d4fc8445d8d01e4fcd7557"
+          }
+        ]
+      },
+      "missing": []
+    },
+    "transfer": {
+      "interface": "sentence output needs a different interface",
+      "extra_resource_review": false,
+      "dimension_rule": "separate vector spaces allowed",
+      "outcome": "unverified"
+    }
+  }
+}

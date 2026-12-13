@@ -1,0 +1,110 @@
+{
+  "chen": {
+    "url": "https://aclanthology.org/W15-1523.pdf",
+    "abstract": [
+      17,
+      25
+    ],
+    "sections": {
+      "3 Joint model": [
+        137,
+        213
+      ],
+      "4 Extraction": [
+        214,
+        330
+      ],
+      "5.1 Data": [
+        331,
+        356
+      ],
+      "5.2 Training": [
+        357,
+        467
+      ]
+    },
+    "text_sha256": "a6564180990f9e9f896393f57e9431957d6ad2eea882c52e6361d7755276a3d3"
+  },
+  "kenter": {
+    "url": "https://staff.fnwi.uva.nl/m.derijke/wp-content/papercite-data/pdf/kenter-short-2015.pdf",
+    "abstract": [
+      14,
+      35
+    ],
+    "sections": {
+      "3 Approach": [
+        287,
+        314
+      ],
+      "3.1 Term features": [
+        315,
+        442
+      ],
+      "3.2 Text features": [
+        443,
+        470
+      ],
+      "4 Setup": [
+        471,
+        509
+      ],
+      "4.1 Learner": [
+        510,
+        520
+      ],
+      "4.2 Embeddings": [
+        521,
+        543
+      ],
+      "4.2.1-2 Public vectors": [
+        544,
+        571
+      ],
+      "4.2.3 Auxiliary vectors": [
+        572,
+        592
+      ],
+      "4.3-6 Evaluation": [
+        593,
+        679
+      ]
+    },
+    "text_sha256": "36d37d3ef7a138974650b5e5f76685667a7978fab228ff1ce9b3271ff216d3dc"
+  },
+  "glove": {
+    "url": "https://aclanthology.org/D14-1162.pdf",
+    "abstract": [
+      7,
+      23
+    ],
+    "sections": {
+      "3 Model": [
+        134,
+        649
+      ],
+      "4.2 Corpora and training": [
+        905,
+        977
+      ]
+    },
+    "text_sha256": "72c79872bc990339217653d306a6fbc7ff3a083d1ffbd021446a091d206f3e9a"
+  },
+  "sbert": {
+    "url": "https://aclanthology.org/D19-1410.pdf",
+    "abstract": [
+      8,
+      23
+    ],
+    "sections": {
+      "3 Model": [
+        220,
+        259
+      ],
+      "3.1 Training details": [
+        260,
+        379
+      ]
+    },
+    "text_sha256": "bc39f54c4f9ebd515ddb605d8629876a2167eaf28e5d30bbda61afc82bfb9361"
+  }
+}

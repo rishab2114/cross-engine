@@ -1,0 +1,29 @@
+{
+  "fixture": "642a1e03aae552ab19135a16cb9f713f48933860fd093cc555b6e87351512c62",
+  "keys": 76,
+  "width": 50,
+  "left": [
+    "one",
+    "year",
+    "after"
+  ],
+  "columns": [
+    "cosine",
+    "euclidean"
+  ],
+  "tests": {
+    "one year after": [
+      0.9999999999999999,
+      0.0
+    ],
+    "two people said": [
+      0.8449999808452804,
+      2.69185330314946
+    ],
+    "after one year": [
+      0.9999999999999999,
+      9.437916079723832e-17
+    ],
+    "one unseen_token": "missing vocabulary"
+  }
+}
