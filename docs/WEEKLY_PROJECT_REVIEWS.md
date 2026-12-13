@@ -40,3 +40,7 @@ The December patches address all four 27 November findings in code. The generati
 ### December 12 code and logic follow-up
 
 [Full audit record](../experiments/audit_dec12/README.md). New synthetic signed-rank dispute requires resolution before interpreting significance. Source recovery weakens under reduced query information. The GRAPH trace was independently regenerated from one published key. The local full schedule dataset remains unavailable.
+
+## 2026-12-13
+
+[Faceted retrieval and audit follow-up](../experiments/phase2/facets/README.md). Both historical pilot sensitivity checks finished. External development test shows a possible method retrieval improvement, weaker background performance and no established overall superiority. Local prototype only.

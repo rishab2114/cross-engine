@@ -960,3 +960,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### 12 December 2026 · independent code and logic audit
 
 [Audit and exact reproduction](experiments/audit_dec12/README.md). Before main interpretation address signed-rank tie splitting on floating-point rates. Balanced synthetic example p=.005557 versus 1 on counts. Diagnostic only, no registered statistic or Claude jobs changed. 70 tests passed after reporting, reference, field-filter and client repairs. Grouped retrieval credits multiple valid works. RRF60 reached Recall@5 1.0 with both terms, no reliable MRR advantage. Keep BM25 and test on fresh endpoint-masked questions with blinded evidence review. Scale runner remains separate.
+
+### 13 December 2026 · sensitivity and facet search
+
+[Report, CLI, limitations and experiment](experiments/phase2/facets/README.md). Count and rate inference agree on both stored pilots. Main scoring unchanged. Persisted 11 text views for 77 papers locally. On CSFCube development tasks, method fusion .363 vs paper .299 nDCG@10. Overall .558 vs .534, interval for difference includes zero. Keep separate rankings. Needs better sentence labels and independent cross-domain tests. No impact on Claude's unfinished work.

@@ -70,6 +70,11 @@ def verdict(t: dict, a: str, b: str) -> str:
     return "no detectable difference"
 
 
+def _complete_mean(rows, key):
+    values = [r.get(key) for r in rows]
+    return float(np.mean(values)) if values and None not in values else None
+
+
 def descriptives(rows, engine_df=None):
     out = {}
     for m in METHODS:
@@ -102,8 +107,8 @@ def descriptives(rows, engine_df=None):
             "hit_rate_cross_field": (sum(1 for r in cross if r.get("hit")) / len(cross)) if cross else None,
             "hit_rate_within_field": (sum(1 for r in within if r.get("hit")) / len(within)) if within else None,
             "distinct_concepts_per_idea": len(set(concepts)) / max(1, n),
-            "mean_post2019_comention_count": float(np.mean([r.get("post2019_count", 0) for r in rs])),
-            "mean_pre2020_comention_count": float(np.mean([r.get("pre2020_count", 0) for r in rs])),
+            "mean_post2019_comention_count": _complete_mean(rs, "post2019_count"),
+            "mean_pre2020_comention_count": _complete_mean(rs, "pre2020_count"),
         }
     return out
 
@@ -284,18 +289,18 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
         "mean_hit_rate": {m: float(arr[m].mean()) for m in METHODS},
         "outcome_name": "retrospective match rate", "primary_G_vs_R": primary, "key_secondary": key, "other_secondary": others,
         "by_field": by_field, "descriptives": descriptives(rows, df),
-        "judge_agreement": judge_agreement(), "leakage": leakage(rows),
+        "judge_agreement": judge_agreement() if qset == "pilot" else None, "leakage": leakage(rows),
         "citation_accuracy": citation_accuracy(), "cost": cost(),
         "per_question": {m: rates[m] for m in METHODS},
     }
     try:
         from . import controls
-        if (DATA / "controls.json").exists():
+        if qset == "pilot" and (DATA / "controls.json").exists():
             out["control_recall"] = controls.recall(collect_judgments("judge"))
     except Exception as exc:  # controls exist only for the pilot
         out["control_recall_error"] = str(exc)
     sa = RESULTS / "search_audit.json"
-    if sa.exists():
+    if qset == "pilot" and sa.exists():
         out["search_audit"] = jload(sa)
     RESULTS.mkdir(exist_ok=True)
     name = f"analysis_{qset}{suffix}{'_PROVISIONAL' if provisional else ''}.json"

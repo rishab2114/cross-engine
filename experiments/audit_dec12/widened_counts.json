@@ -1,0 +1,89 @@
+{
+  "sha256": "2bf1572887120387c5f0fc3d55ca92866f4ecaaaa46e1b4036518cf4ccbb1594",
+  "sensitivity": {
+    "G_vs_R": {
+      "count": {
+        "p": 1.0,
+        "mean_diff": -0.05,
+        "rank_biserial": -0.3333333333333333
+      },
+      "rate": {
+        "p": 1.0,
+        "mean_diff": -0.04999999999999999,
+        "rank_biserial": -0.3333333333333333
+      },
+      "decision_changed": false
+    },
+    "G_vs_P": {
+      "count": {
+        "p": 0.5,
+        "mean_diff": 0.1,
+        "rank_biserial": 1.0
+      },
+      "rate": {
+        "p": 0.5,
+        "mean_diff": 0.1,
+        "rank_biserial": 1.0
+      },
+      "decision_changed": false
+    },
+    "G_vs_RN": {
+      "count": {
+        "p": 0.5,
+        "mean_diff": 0.1,
+        "rank_biserial": 1.0
+      },
+      "rate": {
+        "p": 0.5,
+        "mean_diff": 0.1,
+        "rank_biserial": 1.0
+      },
+      "decision_changed": false
+    },
+    "G_vs_B": {
+      "count": {
+        "p": 1.0,
+        "mean_diff": 0.05,
+        "rank_biserial": 1.0,
+        "p_holm": 1.0
+      },
+      "rate": {
+        "p": 1.0,
+        "mean_diff": 0.05,
+        "rank_biserial": 1.0,
+        "p_holm": 1.0
+      },
+      "decision_changed": false
+    },
+    "R_vs_B": {
+      "count": {
+        "p": 1.0,
+        "mean_diff": 0.1,
+        "rank_biserial": 1.0,
+        "p_holm": 1.0
+      },
+      "rate": {
+        "p": 1.0,
+        "mean_diff": 0.09999999999999999,
+        "rank_biserial": 1.0,
+        "p_holm": 1.0
+      },
+      "decision_changed": false
+    },
+    "RN_vs_B": {
+      "count": {
+        "p": 1.0,
+        "mean_diff": -0.05,
+        "rank_biserial": -1.0,
+        "p_holm": 1.0
+      },
+      "rate": {
+        "p": 1.0,
+        "mean_diff": -0.05,
+        "rank_biserial": -1.0,
+        "p_holm": 1.0
+      },
+      "decision_changed": false
+    }
+  }
+}

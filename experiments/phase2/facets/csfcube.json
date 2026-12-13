@@ -1,0 +1,620 @@
+{
+  "source": "9d2d9414574b6e91d2487d3396d3256577149dad859e9f6eb231b95c2ba5577c",
+  "papers": 4207,
+  "summary": {
+    "background": {
+      "n": 8,
+      "missing_queries": 0,
+      "missing_candidates": 6,
+      "candidates": 782,
+      "distinct_queries": 8,
+      "paper": {
+        "ndcg10": 0.6826339764640322,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "paper_no_self": {
+        "ndcg10": 0.6826339764640322,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "facet": {
+        "ndcg10": 0.6350194078195708,
+        "delta_ci": [
+          -0.1602501474252043,
+          0.04422811453015402
+        ]
+      },
+      "facet_no_self": {
+        "ndcg10": 0.6350194078195708,
+        "delta_ci": [
+          -0.1602501474252043,
+          0.04422811453015402
+        ]
+      },
+      "fallback": {
+        "ndcg10": 0.6313985499563637,
+        "delta_ci": [
+          -0.16928636183931206,
+          0.04422811453015402
+        ]
+      },
+      "fallback_no_self": {
+        "ndcg10": 0.6313985499563637,
+        "delta_ci": [
+          -0.16928636183931206,
+          0.04422811453015402
+        ]
+      },
+      "fusion": {
+        "ndcg10": 0.6579367183420833,
+        "delta_ci": [
+          -0.12899579797710944,
+          0.059154344822818276
+        ]
+      },
+      "fusion_no_self": {
+        "ndcg10": 0.6579367183420833,
+        "delta_ci": [
+          -0.12899579797710944,
+          0.059154344822818276
+        ]
+      }
+    },
+    "method": {
+      "n": 8,
+      "missing_queries": 0,
+      "missing_candidates": 59,
+      "candidates": 956,
+      "distinct_queries": 8,
+      "paper": {
+        "ndcg10": 0.29865805378040466,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "paper_no_self": {
+        "ndcg10": 0.29865805378040466,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "facet": {
+        "ndcg10": 0.3302388320937578,
+        "delta_ci": [
+          -0.09391363485571232,
+          0.16934203734617298
+        ]
+      },
+      "facet_no_self": {
+        "ndcg10": 0.3302388320937578,
+        "delta_ci": [
+          -0.09391363485571232,
+          0.16934203734617298
+        ]
+      },
+      "fallback": {
+        "ndcg10": 0.2521752686786244,
+        "delta_ci": [
+          -0.12851847922234091,
+          0.034772827439587164
+        ]
+      },
+      "fallback_no_self": {
+        "ndcg10": 0.2521752686786244,
+        "delta_ci": [
+          -0.12851847922234091,
+          0.034772827439587164
+        ]
+      },
+      "fusion": {
+        "ndcg10": 0.3632034156679885,
+        "delta_ci": [
+          -0.03028434864340058,
+          0.19355136695593317
+        ]
+      },
+      "fusion_no_self": {
+        "ndcg10": 0.3632034156679885,
+        "delta_ci": [
+          -0.03028434864340058,
+          0.19355136695593317
+        ]
+      }
+    },
+    "result": {
+      "n": 8,
+      "missing_queries": 0,
+      "missing_candidates": 59,
+      "candidates": 811,
+      "distinct_queries": 8,
+      "paper": {
+        "ndcg10": 0.6207534091317801,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "paper_no_self": {
+        "ndcg10": 0.5904334605244159,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "facet": {
+        "ndcg10": 0.6037505270577164,
+        "delta_ci": [
+          -0.10509045861847194,
+          0.050194308704110666
+        ]
+      },
+      "facet_no_self": {
+        "ndcg10": 0.5802068125227569,
+        "delta_ci": [
+          -0.10342875619483964,
+          0.0614693985001222
+        ]
+      },
+      "fallback": {
+        "ndcg10": 0.5432989306892316,
+        "delta_ci": [
+          -0.1409275475049918,
+          -0.009324221261493917
+        ]
+      },
+      "fallback_no_self": {
+        "ndcg10": 0.5263392295052749,
+        "delta_ci": [
+          -0.13749939981552892,
+          0.012820782541145527
+        ]
+      },
+      "fusion": {
+        "ndcg10": 0.651915426237807,
+        "delta_ci": [
+          -0.027155640363279537,
+          0.08804896880534416
+        ]
+      },
+      "fusion_no_self": {
+        "ndcg10": 0.6192746012254202,
+        "delta_ci": [
+          -0.028772668755140732,
+          0.08671226521483599
+        ]
+      }
+    },
+    "all": {
+      "n": 24,
+      "missing_queries": 0,
+      "missing_candidates": 124,
+      "candidates": 2549,
+      "distinct_queries": 19,
+      "paper": {
+        "ndcg10": 0.534015146458739,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "paper_no_self": {
+        "ndcg10": 0.5239084969229509,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "facet": {
+        "ndcg10": 0.5230029223236816,
+        "delta_ci": [
+          -0.08072664292395224,
+          0.0604236986022298
+        ]
+      },
+      "facet_no_self": {
+        "ndcg10": 0.5151550174786951,
+        "delta_ci": [
+          -0.07895204284986115,
+          0.06319863209798603
+        ]
+      },
+      "fallback": {
+        "ndcg10": 0.47562424977474,
+        "delta_ci": [
+          -0.11193628192616631,
+          -0.0051359692079096355
+        ]
+      },
+      "fallback_no_self": {
+        "ndcg10": 0.46997101604675434,
+        "delta_ci": [
+          -0.1084904614794813,
+          0.0014155539321967113
+        ]
+      },
+      "fusion": {
+        "ndcg10": 0.557685186749293,
+        "delta_ci": [
+          -0.028885097393529503,
+          0.07986480002690821
+        ]
+      },
+      "fusion_no_self": {
+        "ndcg10": 0.5468049117451641,
+        "delta_ci": [
+          -0.029736002196940146,
+          0.07910874464312238
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "query": "3264891_background",
+      "task": "background",
+      "n": 88,
+      "missing": 0,
+      "empty": false,
+      "paper": 0.49519922066817795,
+      "paper_no_self": 0.49519922066817795,
+      "facet": 0.5108690376996596,
+      "facet_no_self": 0.5108690376996596,
+      "fallback": 0.5108690376996596,
+      "fallback_no_self": 0.5108690376996596,
+      "fusion": 0.47897284601006823,
+      "fusion_no_self": 0.47897284601006823
+    },
+    {
+      "query": "1936997_background",
+      "task": "background",
+      "n": 103,
+      "missing": 0,
+      "empty": false,
+      "paper": 0.400932275536815,
+      "paper_no_self": 0.400932275536815,
+      "facet": 0.400876548793599,
+      "facet_no_self": 0.400876548793599,
+      "fallback": 0.400876548793599,
+      "fallback_no_self": 0.400876548793599,
+      "fusion": 0.3700654935570974,
+      "fusion_no_self": 0.3700654935570974
+    },
+    {
+      "query": "11844559_background",
+      "task": "background",
+      "n": 122,
+      "missing": 3,
+      "empty": false,
+      "paper": 0.8492360339718866,
+      "paper_no_self": 0.8492360339718866,
+      "facet": 0.6258918323877065,
+      "facet_no_self": 0.6258918323877065,
+      "fallback": 0.6258918323877065,
+      "fallback_no_self": 0.6258918323877065,
+      "fusion": 0.7027907260850668,
+      "fusion_no_self": 0.7027907260850668
+    },
+    {
+      "query": "52194540_background",
+      "task": "background",
+      "n": 101,
+      "missing": 0,
+      "empty": false,
+      "paper": 0.8586241398292688,
+      "paper_no_self": 0.8586241398292688,
+      "facet": 0.8655175666934384,
+      "facet_no_self": 0.8655175666934384,
+      "fallback": 0.8655175666934384,
+      "fallback_no_self": 0.8655175666934384,
+      "fusion": 0.8731775997716293,
+      "fusion_no_self": 0.8731775997716293
+    },
+    {
+      "query": "1791179_background",
+      "task": "background",
+      "n": 92,
+      "missing": 0,
+      "empty": false,
+      "paper": 0.5252757064853116,
+      "paper_no_self": 0.5252757064853116,
+      "facet": 0.6161959904040141,
+      "facet_no_self": 0.6161959904040141,
+      "fallback": 0.6161959904040141,
+      "fallback_no_self": 0.6161959904040141,
+      "fusion": 0.6449285489207629,
+      "fusion_no_self": 0.6449285489207629
+    },
+    {
+      "query": "6431039_background",
+      "task": "background",
+      "n": 90,
+      "missing": 1,
+      "empty": false,
+      "paper": 0.6976247930894233,
+      "paper_no_self": 0.6976247930894233,
+      "facet": 0.7859930642510687,
+      "facet_no_self": 0.7859930642510687,
+      "fallback": 0.7859930642510687,
+      "fallback_no_self": 0.7859930642510687,
+      "fusion": 0.7796806227609269,
+      "fusion_no_self": 0.7796806227609269
+    },
+    {
+      "query": "6173686_background",
+      "task": "background",
+      "n": 89,
+      "missing": 0,
+      "empty": false,
+      "paper": 0.8444374835986447,
+      "paper_no_self": 0.8444374835986447,
+      "facet": 0.838642536578436,
+      "facet_no_self": 0.838642536578436,
+      "fallback": 0.838642536578436,
+      "fallback_no_self": 0.838642536578436,
+      "fusion": 0.9399522652244046,
+      "fusion_no_self": 0.9399522652244046
+    },
+    {
+      "query": "7898033_background",
+      "task": "background",
+      "n": 97,
+      "missing": 2,
+      "empty": false,
+      "paper": 0.7897421585327299,
+      "paper_no_self": 0.7897421585327299,
+      "facet": 0.43616868574864315,
+      "facet_no_self": 0.43616868574864315,
+      "fallback": 0.4072018228429868,
+      "fallback_no_self": 0.4072018228429868,
+      "fusion": 0.4739256444067106,
+      "fusion_no_self": 0.4739256444067106
+    },
+    {
+      "query": "189897839_method",
+      "task": "method",
+      "n": 119,
+      "missing": 6,
+      "empty": false,
+      "paper": 0.11132837047723466,
+      "paper_no_self": 0.11132837047723466,
+      "facet": 0.2448404349076592,
+      "facet_no_self": 0.2448404349076592,
+      "fallback": 0.09325030741737927,
+      "fallback_no_self": 0.09325030741737927,
+      "fusion": 0.2002005304811573,
+      "fusion_no_self": 0.2002005304811573
+    },
+    {
+      "query": "1791179_method",
+      "task": "method",
+      "n": 92,
+      "missing": 2,
+      "empty": false,
+      "paper": 0.3491240122787273,
+      "paper_no_self": 0.3491240122787273,
+      "facet": 0.1718502615908999,
+      "facet_no_self": 0.1718502615908999,
+      "fallback": 0.12948249558740288,
+      "fallback_no_self": 0.12948249558740288,
+      "fusion": 0.23002466227633778,
+      "fusion_no_self": 0.23002466227633778
+    },
+    {
+      "query": "11310392_method",
+      "task": "method",
+      "n": 251,
+      "missing": 9,
+      "empty": false,
+      "paper": 0.38539048669244513,
+      "paper_no_self": 0.38539048669244513,
+      "facet": 0.2711788827862038,
+      "facet_no_self": 0.2711788827862038,
+      "fallback": 0.2711788827862038,
+      "fallback_no_self": 0.2711788827862038,
+      "fusion": 0.36479940838257374,
+      "fusion_no_self": 0.36479940838257374
+    },
+    {
+      "query": "2468783_method",
+      "task": "method",
+      "n": 102,
+      "missing": 9,
+      "empty": false,
+      "paper": 0.8262047058165712,
+      "paper_no_self": 0.8262047058165712,
+      "facet": 0.6331716693671631,
+      "facet_no_self": 0.6331716693671631,
+      "fallback": 0.6259737409858785,
+      "fallback_no_self": 0.6259737409858785,
+      "fusion": 0.7755090649824151,
+      "fusion_no_self": 0.7755090649824151
+    },
+    {
+      "query": "13949438_method",
+      "task": "method",
+      "n": 90,
+      "missing": 3,
+      "empty": false,
+      "paper": 0.4121755086516248,
+      "paper_no_self": 0.4121755086516248,
+      "facet": 0.4702739087892698,
+      "facet_no_self": 0.4702739087892698,
+      "fallback": 0.4702739087892698,
+      "fallback_no_self": 0.4702739087892698,
+      "fusion": 0.47486536436072513,
+      "fusion_no_self": 0.47486536436072513
+    },
+    {
+      "query": "5270848_method",
+      "task": "method",
+      "n": 96,
+      "missing": 8,
+      "empty": false,
+      "paper": 0.0,
+      "paper_no_self": 0.0,
+      "facet": 0.26153381200804565,
+      "facet_no_self": 0.26153381200804565,
+      "fallback": 0.12983380180421736,
+      "fallback_no_self": 0.12983380180421736,
+      "fusion": 0.10644692083071636,
+      "fusion_no_self": 0.10644692083071636
+    },
+    {
+      "query": "52194540_method",
+      "task": "method",
+      "n": 101,
+      "missing": 11,
+      "empty": false,
+      "paper": 0.23484391638417923,
+      "paper_no_self": 0.23484391638417923,
+      "facet": 0.5890616873008214,
+      "facet_no_self": 0.5890616873008214,
+      "fallback": 0.2974090120586434,
+      "fallback_no_self": 0.2974090120586434,
+      "fusion": 0.6929065503471491,
+      "fusion_no_self": 0.6929065503471491
+    },
+    {
+      "query": "929877_method",
+      "task": "method",
+      "n": 105,
+      "missing": 11,
+      "empty": false,
+      "paper": 0.0701974299424552,
+      "paper_no_self": 0.0701974299424552,
+      "facet": 0.0,
+      "facet_no_self": 0.0,
+      "fallback": 0.0,
+      "fallback_no_self": 0.0,
+      "fusion": 0.06087482368283368,
+      "fusion_no_self": 0.06087482368283368
+    },
+    {
+      "query": "2090262_result",
+      "task": "result",
+      "n": 88,
+      "missing": 7,
+      "empty": false,
+      "paper": 0.823049928925595,
+      "paper_no_self": 0.823049928925595,
+      "facet": 0.8287360688260228,
+      "facet_no_self": 0.8287360688260228,
+      "fallback": 0.6204940293210169,
+      "fallback_no_self": 0.6204940293210169,
+      "fusion": 0.8912697344792383,
+      "fusion_no_self": 0.8912697344792383
+    },
+    {
+      "query": "174799296_result",
+      "task": "result",
+      "n": 100,
+      "missing": 9,
+      "empty": false,
+      "paper": 0.4878704891140815,
+      "paper_no_self": 0.4878704891140815,
+      "facet": 0.5635700304389805,
+      "facet_no_self": 0.5635700304389805,
+      "fallback": 0.4047140083912248,
+      "fallback_no_self": 0.4047140083912248,
+      "fusion": 0.6784316505720263,
+      "fusion_no_self": 0.6784316505720263
+    },
+    {
+      "query": "11844559_result",
+      "task": "result",
+      "n": 122,
+      "missing": 7,
+      "empty": false,
+      "paper": 0.72924664174138,
+      "paper_no_self": 0.72924664174138,
+      "facet": 0.44428419393275764,
+      "facet_no_self": 0.44428419393275764,
+      "fallback": 0.5707242118144006,
+      "fallback_no_self": 0.5707242118144006,
+      "fusion": 0.7570454109949748,
+      "fusion_no_self": 0.7570454109949748
+    },
+    {
+      "query": "2468783_result",
+      "task": "result",
+      "n": 102,
+      "missing": 7,
+      "empty": false,
+      "paper": 0.9465695386809102,
+      "paper_no_self": 0.9465695386809102,
+      "facet": 0.8344212907876851,
+      "facet_no_self": 0.8344212907876851,
+      "fallback": 0.7729616489944702,
+      "fallback_no_self": 0.7729616489944702,
+      "fusion": 0.818008841107552,
+      "fusion_no_self": 0.818008841107552
+    },
+    {
+      "query": "1306065_result",
+      "task": "result",
+      "n": 112,
+      "missing": 1,
+      "empty": false,
+      "paper": 0.5006684305293674,
+      "paper_no_self": 0.5006684305293674,
+      "facet": 0.5532021511639879,
+      "facet_no_self": 0.5532021511639879,
+      "fallback": 0.5532021511639879,
+      "fallback_no_self": 0.5532021511639879,
+      "fusion": 0.5271554014253527,
+      "fusion_no_self": 0.5271554014253527
+    },
+    {
+      "query": "5052952_result",
+      "task": "result",
+      "n": 98,
+      "missing": 7,
+      "empty": false,
+      "paper": 0.6188584966656213,
+      "paper_no_self": 0.6188584966656213,
+      "facet": 0.6828600794800685,
+      "facet_no_self": 0.6828600794800685,
+      "fallback": 0.6828600794800685,
+      "fallback_no_self": 0.6828600794800685,
+      "fusion": 0.6737887004105495,
+      "fusion_no_self": 0.6737887004105495
+    },
+    {
+      "query": "3264891_result",
+      "task": "result",
+      "n": 88,
+      "missing": 7,
+      "empty": false,
+      "paper": 0.3762420731690035,
+      "paper_no_self": 0.3762420731690035,
+      "facet": 0.38116250668522883,
+      "facet_no_self": 0.38116250668522883,
+      "fallback": 0.27725929595508114,
+      "fallback_no_self": 0.27725929595508114,
+      "fusion": 0.3710014147251037,
+      "fusion_no_self": 0.3710014147251037
+    },
+    {
+      "query": "8781666_result",
+      "task": "result",
+      "n": 101,
+      "missing": 14,
+      "empty": false,
+      "paper": 0.4835216742282824,
+      "paper_no_self": 0.2409620853693684,
+      "facet": 0.5417678951469993,
+      "facet_no_self": 0.3534181788673237,
+      "fallback": 0.4641760203936033,
+      "fallback_no_self": 0.3284984109219488,
+      "fusion": 0.4986222561876588,
+      "fusion_no_self": 0.2374956560885654
+    }
+  ]
+}

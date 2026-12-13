@@ -1,0 +1,5 @@
+# December 13 development comparison
+
+Before scoring, use CSFCube fold1_dev for diagnostics only. Leave fold1_test unscored. Relevance frequencies and field names already inspected. Use the original candidate pools and adjudicated grades. Report mean nDCG@10 with linear gains and tie averaging, paired query bootstrap intervals with seed 20261213. Compare full title and abstract TF-IDF, facet TF-IDF, and equal reciprocal rank fusion (60). Use shared unigram/bigram IDF. Map background to background plus objective, method to method, result to result. Use supplied predicted sentence labels, never candidate judgments, for indexing. For missing facets report coverage and a separate explicit full-text-field fallback using title and abstract. Assess retrieval alone. No model fitting on relevance or claims of independent confirmation.
+
+The first run stopped on the self-match assertion before summary scoring. Query 8781666_result includes itself at grade 3. Report original pools and remove only that self-match in a sensitivity run. Resample by query work to account for repeated papers across tasks.
