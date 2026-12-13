@@ -1,0 +1,1219 @@
+{
+  "1602.03837": {
+    "pdf_sha256": "e5e864c23d015b69be17e5b5d51b5b462d2829353a867513414b6728f54589c4",
+    "frozen": {
+      "sentences": 40,
+      "targets": [
+        {
+          "term": "35\u2013350 Hz",
+          "description": "detector bandpass",
+          "found": []
+        },
+        {
+          "term": "modified dispersion relation",
+          "description": "graviton bound conditional on dispersion",
+          "found": [
+            {
+              "page": 8,
+              "selection": "sentence",
+              "sha": "35a36e69d40a1ad4d835e0b696e1b3469d0634f3516dab5482016693574a5ab0",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "1013",
+                  "unit": "km",
+                  "span": [
+                    156,
+                    163
+                  ]
+                },
+                {
+                  "value": "22",
+                  "unit": "eV",
+                  "span": [
+                    238,
+                    243
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass"
+              ],
+              "uncertainty": true
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "measurement": 11,
+        "parameter": 19,
+        "output": 12,
+        "input": 10,
+        "assumption": 4
+      },
+      "review": [
+        {
+          "index": 0,
+          "sha": "165d4ca2c63ae7dd29f2a4db1027322fc7b3e020c40722855e08c80cb5d65c57",
+          "page": 1,
+          "tags": [
+            "measurement",
+            "parameter"
+          ],
+          "supported": [
+            "measurement",
+            "parameter"
+          ]
+        },
+        {
+          "index": 1,
+          "sha": "ac56afbf6e1a2a113cc46105b443fbc2192ccd092d0e3ca1e01230b689c87b37",
+          "page": 1,
+          "tags": [
+            "output"
+          ],
+          "supported": [
+            "output"
+          ]
+        },
+        {
+          "index": 2,
+          "sha": "c95f04fd8a6eaf27873139573dc07a6bec49334d34d3f62ee19eae278d3ffdc8",
+          "page": 1,
+          "tags": [
+            "measurement",
+            "parameter"
+          ],
+          "supported": [
+            "parameter"
+          ]
+        },
+        {
+          "index": 6,
+          "sha": "1f194a5a4bc6a4a8a8d0442042d25c73aa5993b1375458296e3b336331bf710d",
+          "page": 3,
+          "tags": [
+            "input"
+          ],
+          "supported": []
+        },
+        {
+          "index": 9,
+          "sha": "e3729008003b0171745307736d97f679e6e303fe85d9e6a791382232144033b6",
+          "page": 3,
+          "tags": [
+            "output"
+          ],
+          "supported": []
+        },
+        {
+          "index": 11,
+          "sha": "376ccb1f053eece12318e080879383c499af8b2c4da4e039e69ece85ce614f61",
+          "page": 3,
+          "tags": [
+            "input"
+          ],
+          "supported": []
+        },
+        {
+          "index": 27,
+          "sha": "475cde340d648bd13c3f6cac9cdfafe5ef230facab2514661e81e0ca14193d43",
+          "page": 5,
+          "tags": [
+            "assumption"
+          ],
+          "supported": []
+        },
+        {
+          "index": 32,
+          "sha": "3809194dc670071626bf05e24263ca168e52946d5b5e5609e0262b4bd5c919f7",
+          "page": 7,
+          "tags": [
+            "assumption"
+          ],
+          "supported": [
+            "assumption"
+          ]
+        }
+      ]
+    },
+    "revised": {
+      "sentences": 44,
+      "targets": [
+        {
+          "term": "35\u2013350 Hz",
+          "description": "detector bandpass",
+          "found": [
+            {
+              "page": 2,
+              "sha": "a8929415cf1aaf6b24c05a4b409910420bc5acbb37da8120cb8a3e668225094d",
+              "tags": [
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "35\u2013350",
+                  "unit": "Hz",
+                  "span": [
+                    55,
+                    64
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "frequency"
+              ],
+              "uncertainty": false,
+              "scope": [
+                "visualization",
+                "preprocessing"
+              ],
+              "owner": "visualization only",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "modified dispersion relation",
+          "description": "graviton bound conditional on dispersion",
+          "found": [
+            {
+              "page": 8,
+              "sha": "35a36e69d40a1ad4d835e0b696e1b3469d0634f3516dab5482016693574a5ab0",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "mass"
+              ],
+              "uncertainty": true,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": true,
+              "condition_cues": [
+                "assuming"
+              ]
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "measurement": 13,
+        "parameter": 22,
+        "output": 12,
+        "input": 12,
+        "assumption": 4
+      }
+    }
+  },
+  "1706.03762": {
+    "pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "frozen": {
+      "sentences": 74,
+      "targets": [
+        {
+          "term": "100,000 steps",
+          "description": "base model",
+          "found": [
+            {
+              "page": 7,
+              "selection": "heading",
+              "sha": "aef78f4e45255844dca9d1ee432b24fa8b1d5190a2567cb762ccee463a5ed185",
+              "tags": [
+                "measurement"
+              ],
+              "attribution": "author",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "100,000",
+                  "unit": "steps",
+                  "span": [
+                    42,
+                    55
+                  ]
+                },
+                {
+                  "value": "12",
+                  "unit": "hours",
+                  "span": [
+                    59,
+                    67
+                  ]
+                }
+              ],
+              "parameter_terms": [],
+              "uncertainty": false
+            }
+          ]
+        },
+        {
+          "term": "300,000 steps",
+          "description": "big model",
+          "found": [
+            {
+              "page": 7,
+              "selection": "heading",
+              "sha": "bfef51847ee55adc48a9309f966069e8d66d15c25d22c59afba9f859da77643b",
+              "tags": [
+                "measurement"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "300,000",
+                  "unit": "steps",
+                  "span": [
+                    32,
+                    45
+                  ]
+                },
+                {
+                  "value": "3.5",
+                  "unit": "days",
+                  "span": [
+                    47,
+                    55
+                  ]
+                }
+              ],
+              "parameter_terms": [],
+              "uncertainty": false
+            }
+          ]
+        },
+        {
+          "term": "8 parallel attention layers",
+          "description": "attention heads",
+          "found": [
+            {
+              "page": 5,
+              "selection": "heading",
+              "sha": "ea986cba0199d5f4b74ec4bf8b9957d124c54ed8eee2ec4515a45acfa99ab837",
+              "tags": [
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "layers",
+                "heads"
+              ],
+              "uncertainty": false
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "input": 28,
+        "output": 38,
+        "parameter": 27,
+        "assumption": 1,
+        "measurement": 7
+      },
+      "review": [
+        {
+          "index": 40,
+          "sha": "1423263d8235a8eb26f10aa91af83dc4b6bdba32235deada04bb0ca8a1336dc6",
+          "page": 2,
+          "tags": [
+            "input"
+          ],
+          "supported": [
+            "input"
+          ]
+        },
+        {
+          "index": 41,
+          "sha": "1d59b876d12d08dc82351d47837fb354b5289930d7d8818a33550281843065d0",
+          "page": 2,
+          "tags": [
+            "input",
+            "output"
+          ],
+          "supported": [
+            "input",
+            "output"
+          ]
+        },
+        {
+          "index": 42,
+          "sha": "0d4500b4da8cca9d8a4e13e8c4380054181b28442b2e054fe5e0483a66abcd1b",
+          "page": 2,
+          "tags": [
+            "output"
+          ],
+          "supported": [
+            "output"
+          ]
+        },
+        {
+          "index": 43,
+          "sha": "bb21c62b23aeec6d1a96fc4b09d21879fb6d1ae7d2e44335f7ee9b7794d0e0f3",
+          "page": 3,
+          "tags": [
+            "parameter"
+          ],
+          "supported": []
+        },
+        {
+          "index": 44,
+          "sha": "3e040b0bc56212aa38316e9093aade9a79fc7940cc8b094efade039b3700ff52",
+          "page": 3,
+          "tags": [
+            "parameter"
+          ],
+          "supported": [
+            "parameter"
+          ]
+        },
+        {
+          "index": 68,
+          "sha": "c89ae822b904fc6b45aa87a9020ce041821b63b0a916de0dc0363efc331d47d1",
+          "page": 4,
+          "tags": [
+            "assumption"
+          ],
+          "supported": [
+            "assumption"
+          ]
+        },
+        {
+          "index": 99,
+          "sha": "63d3eaa44358f0e61d3fa9f5bc0b2854db10e22d1948f7d78c312be25967f9bf",
+          "page": 7,
+          "tags": [
+            "measurement"
+          ],
+          "supported": [
+            "measurement"
+          ]
+        },
+        {
+          "index": 100,
+          "sha": "0cd78c521b9f17e2c78cfc0ebdf226c9bcfd2c8c90b1157a8ab66fb04df9d820",
+          "page": 7,
+          "tags": [
+            "measurement"
+          ],
+          "supported": [
+            "measurement"
+          ]
+        }
+      ]
+    },
+    "revised": {
+      "sentences": 75,
+      "targets": [
+        {
+          "term": "100,000 steps",
+          "description": "base model",
+          "found": [
+            {
+              "page": 7,
+              "sha": "aef78f4e45255844dca9d1ee432b24fa8b1d5190a2567cb762ccee463a5ed185",
+              "tags": [
+                "measurement"
+              ],
+              "attribution": "author",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "100,000",
+                  "unit": "steps",
+                  "span": [
+                    42,
+                    55
+                  ]
+                },
+                {
+                  "value": "12",
+                  "unit": "hours",
+                  "span": [
+                    59,
+                    67
+                  ]
+                }
+              ],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [
+                "training"
+              ],
+              "owner": "base models",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "300,000 steps",
+          "description": "big model",
+          "found": [
+            {
+              "page": 7,
+              "sha": "bfef51847ee55adc48a9309f966069e8d66d15c25d22c59afba9f859da77643b",
+              "tags": [
+                "measurement"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "300,000",
+                  "unit": "steps",
+                  "span": [
+                    32,
+                    45
+                  ]
+                },
+                {
+                  "value": "3.5",
+                  "unit": "days",
+                  "span": [
+                    47,
+                    55
+                  ]
+                }
+              ],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [
+                "training"
+              ],
+              "owner": "big models",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "8 parallel attention layers",
+          "description": "attention heads",
+          "found": [
+            {
+              "page": 5,
+              "sha": "ea986cba0199d5f4b74ec4bf8b9957d124c54ed8eee2ec4515a45acfa99ab837",
+              "tags": [
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "layers",
+                "heads"
+              ],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "input": 28,
+        "output": 38,
+        "parameter": 28,
+        "assumption": 1,
+        "measurement": 7
+      }
+    }
+  },
+  "1807.06209": {
+    "pdf_sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+    "frozen": {
+      "sentences": 438,
+      "targets": [
+        {
+          "term": "purely adiabatic scalar",
+          "description": "baseline \u039bCDM",
+          "found": [
+            {
+              "page": 4,
+              "selection": "heading",
+              "sha": "6b12533ba4775cb1b643356f7da62f48c08b07ae3d6ce79e2a5968d61acc0f54",
+              "tags": [
+                "assumption"
+              ],
+              "attribution": "comparison",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "baseline"
+              ],
+              "uncertainty": false
+            }
+          ]
+        },
+        {
+          "term": "0.06 eV",
+          "description": "single massive neutrino",
+          "found": [
+            {
+              "page": 4,
+              "selection": "heading",
+              "sha": "3c70ea9ff504501d01bcef8f4d55a62e3cbdbd4c16772a2bf553f19f62b1ac21",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "author",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    114,
+                    121
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass"
+              ],
+              "uncertainty": false
+            },
+            {
+              "page": 30,
+              "selection": "heading",
+              "sha": "149fff5a4aa75ac83aae3860a95a871f89b6cfc17362035a9e4530bc0190de58",
+              "tags": [
+                "measurement",
+                "parameter",
+                "input"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    128,
+                    135
+                  ]
+                },
+                {
+                  "value": "68",
+                  "unit": "%",
+                  "span": [
+                    189,
+                    193
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "parameter"
+              ],
+              "uncertainty": true
+            },
+            {
+              "page": 47,
+              "selection": "heading",
+              "sha": "8c122bcf154913b153b351d28de7fb48ab157a40ba16f336b9e7f51c4e571ebc",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    61,
+                    68
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass",
+                "mass"
+              ],
+              "uncertainty": false
+            },
+            {
+              "page": 47,
+              "selection": "heading",
+              "sha": "f32ea8961a46607c194e61657438ff7920410fb8228a0a890cee02c456890411",
+              "tags": [
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    119,
+                    126
+                  ]
+                },
+                {
+                  "value": "0.1",
+                  "unit": "eV",
+                  "span": [
+                    246,
+                    252
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass",
+                "mass",
+                "mass"
+              ],
+              "uncertainty": false
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "assumption": 107,
+        "measurement": 113,
+        "parameter": 199,
+        "input": 132,
+        "output": 80
+      },
+      "review": [
+        {
+          "index": 114,
+          "sha": "46440e838a25a8b432f343cd58508215b2335c76483774329f65fde151efa012",
+          "page": 1,
+          "tags": [
+            "assumption",
+            "measurement",
+            "parameter"
+          ],
+          "supported": [
+            "assumption",
+            "parameter"
+          ]
+        },
+        {
+          "index": 115,
+          "sha": "b13c687835899da54396d4531d05625728987ca4161d5afd766acf80e94c4bfa",
+          "page": 2,
+          "tags": [
+            "parameter"
+          ],
+          "supported": []
+        },
+        {
+          "index": 117,
+          "sha": "62d098cc7814c926bc9f24de049923891ec19d9668b3298daf1308f12d3963f8",
+          "page": 2,
+          "tags": [
+            "input"
+          ],
+          "supported": [
+            "input"
+          ]
+        },
+        {
+          "index": 118,
+          "sha": "9ce92beca659dbbb99c8f3ad04cda5cb5147f388af987b341a1d96a120c14594",
+          "page": 2,
+          "tags": [
+            "assumption"
+          ],
+          "supported": [
+            "assumption"
+          ]
+        },
+        {
+          "index": 120,
+          "sha": "918d7bb6f0a1846a6a43035bb4f9b0635446870ee847dc38cccacc64dd9b6473",
+          "page": 3,
+          "tags": [
+            "output"
+          ],
+          "supported": []
+        },
+        {
+          "index": 122,
+          "sha": "335f02f303a11521a807fda3ef4bf6dec5c26dcff9a25e6e31e187c39899d009",
+          "page": 3,
+          "tags": [
+            "input"
+          ],
+          "supported": [
+            "input"
+          ]
+        },
+        {
+          "index": 123,
+          "sha": "bdebdd8833bdbac7463bef9641936092298632f9b1602359f16b8622fd1f0e34",
+          "page": 3,
+          "tags": [
+            "output"
+          ],
+          "supported": [
+            "output"
+          ]
+        },
+        {
+          "index": 137,
+          "sha": "3c70ea9ff504501d01bcef8f4d55a62e3cbdbd4c16772a2bf553f19f62b1ac21",
+          "page": 4,
+          "tags": [
+            "measurement"
+          ],
+          "supported": [
+            "measurement"
+          ]
+        }
+      ]
+    },
+    "revised": {
+      "sentences": 447,
+      "targets": [
+        {
+          "term": "purely adiabatic scalar",
+          "description": "baseline \u039bCDM",
+          "found": [
+            {
+              "page": 4,
+              "sha": "6b12533ba4775cb1b643356f7da62f48c08b07ae3d6ce79e2a5968d61acc0f54",
+              "tags": [
+                "assumption"
+              ],
+              "attribution": "comparison",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "baseline"
+              ],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "\u039bCDM",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "0.06 eV",
+          "description": "single massive neutrino",
+          "found": [
+            {
+              "page": 4,
+              "sha": "3c70ea9ff504501d01bcef8f4d55a62e3cbdbd4c16772a2bf553f19f62b1ac21",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "author",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    114,
+                    121
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass"
+              ],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": []
+            },
+            {
+              "page": 30,
+              "sha": "149fff5a4aa75ac83aae3860a95a871f89b6cfc17362035a9e4530bc0190de58",
+              "tags": [
+                "measurement",
+                "parameter",
+                "input"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [
+                "parameter"
+              ],
+              "uncertainty": true,
+              "scope": [],
+              "owner": "\u039bCDM",
+              "review_notation": true,
+              "condition_cues": []
+            },
+            {
+              "page": 47,
+              "sha": "8c122bcf154913b153b351d28de7fb48ab157a40ba16f336b9e7f51c4e571ebc",
+              "tags": [
+                "assumption",
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    61,
+                    68
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass",
+                "mass"
+              ],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": []
+            },
+            {
+              "page": 47,
+              "sha": "f32ea8961a46607c194e61657438ff7920410fb8228a0a890cee02c456890411",
+              "tags": [
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "0.06",
+                  "unit": "eV",
+                  "span": [
+                    119,
+                    126
+                  ]
+                },
+                {
+                  "value": "0.1",
+                  "unit": "eV",
+                  "span": [
+                    246,
+                    252
+                  ]
+                }
+              ],
+              "parameter_terms": [
+                "mass",
+                "mass",
+                "mass"
+              ],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "assumption": 105,
+        "measurement": 113,
+        "parameter": 208,
+        "input": 143,
+        "output": 79
+      }
+    }
+  },
+  "2004.04759": {
+    "pdf_sha256": "4a9d3419f3b7d969333c40b3d4dff8afdbb0f5dd18789107f6789632856284cf",
+    "frozen": {
+      "sentences": 5,
+      "targets": [
+        {
+          "term": "650 eV",
+          "description": "plane-wave cutoff",
+          "found": []
+        },
+        {
+          "term": "12 \u00d7 12 \u00d7 3",
+          "description": "k-point grid",
+          "found": []
+        },
+        {
+          "term": "fluctuations are small",
+          "description": "interaction approximation",
+          "found": [
+            {
+              "page": 8,
+              "selection": "sentence",
+              "sha": "9f0e24d60dc83d946c99357bacfacd68e23185d9fa1690e34be2b6780da60241",
+              "tags": [
+                "assumption"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [],
+              "uncertainty": false
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "measurement": 1,
+        "input": 3,
+        "assumption": 3,
+        "parameter": 1
+      },
+      "review": [
+        {
+          "index": 552,
+          "sha": "43b578a52b750b410030b5ebeec4fff804fddfd39e0d5fa1b2c61a79e88f4e63",
+          "page": 3,
+          "tags": [
+            "measurement",
+            "input"
+          ],
+          "supported": [
+            "input"
+          ]
+        },
+        {
+          "index": 553,
+          "sha": "c092d41a70c64c8f91261330a49ba491badb627396d54782346475296224127c",
+          "page": 4,
+          "tags": [
+            "input"
+          ],
+          "supported": []
+        },
+        {
+          "index": 554,
+          "sha": "6b2980d1103e8d2aa2f2cdc5c1a53ccb91c0cd336bdedbe1262647b432177f52",
+          "page": 6,
+          "tags": [
+            "assumption",
+            "parameter"
+          ],
+          "supported": [
+            "assumption"
+          ]
+        },
+        {
+          "index": 555,
+          "sha": "9f0e24d60dc83d946c99357bacfacd68e23185d9fa1690e34be2b6780da60241",
+          "page": 8,
+          "tags": [
+            "assumption"
+          ],
+          "supported": [
+            "assumption"
+          ]
+        }
+      ]
+    },
+    "revised": {
+      "sentences": 8,
+      "targets": [
+        {
+          "term": "650 eV",
+          "description": "plane-wave cutoff",
+          "found": [
+            {
+              "page": 3,
+              "sha": "6fb53f00097e04aa4367f68fc9b25f382c3e88b0e5c1cb9daf06340f9255ec89",
+              "tags": [
+                "measurement",
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [
+                {
+                  "value": "650",
+                  "unit": "eV",
+                  "span": [
+                    40,
+                    46
+                  ]
+                }
+              ],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "VASP",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "12 \u00d7 12 \u00d7 3",
+          "description": "k-point grid",
+          "found": [
+            {
+              "page": 3,
+              "sha": "f952b75354914e15492df0a88a4b492b3f743ff308b2dee28743ab2590ba4461",
+              "tags": [
+                "parameter"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": true,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "fluctuations are small",
+          "description": "interaction approximation",
+          "found": [
+            {
+              "page": 8,
+              "sha": "9f0e24d60dc83d946c99357bacfacd68e23185d9fa1690e34be2b6780da60241",
+              "tags": [
+                "assumption"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": [
+                "assuming"
+              ]
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "measurement": 2,
+        "parameter": 5,
+        "input": 3,
+        "assumption": 3,
+        "output": 1
+      }
+    }
+  },
+  "fairness": {
+    "pdf_sha256": "84717b186a4a1d3154c677a013519f702136862d6c1389a6887b53a40f98ceee",
+    "revised": {
+      "sentences": 50,
+      "targets": [
+        {
+          "term": "this map is bijective",
+          "description": "construct to observed space",
+          "found": []
+        },
+        {
+          "term": "such a metric is given",
+          "description": "task-specific similarity metric",
+          "found": [
+            {
+              "page": 13,
+              "sha": "650d372764664e9d6d458dee3ae046263ff53ffa85e8609f012c328195e729e6",
+              "tags": [
+                "assumption",
+                "input"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [],
+              "uncertainty": false,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": [
+                "given"
+              ]
+            }
+          ]
+        }
+      ],
+      "roles": {
+        "assumption": 50,
+        "input": 9,
+        "output": 2
+      }
+    }
+  },
+  "econometrics": {
+    "pdf_sha256": "3186133dacb9f4a31c004a00150627de1e5cf26e203d1522a25a5444c7dbdf78",
+    "revised": {
+      "sentences": 153,
+      "targets": [
+        {
+          "term": "observations are independent",
+          "description": "illustrative derivation",
+          "found": [
+            {
+              "page": 5,
+              "sha": "52bea183fca33555178f1a0280c39ea9b9dfd6e881fd66fdc6935efc296a08a5",
+              "tags": [
+                "assumption",
+                "input"
+              ],
+              "attribution": "unresolved",
+              "negation_cue": false,
+              "quantities": [],
+              "parameter_terms": [],
+              "uncertainty": true,
+              "scope": [],
+              "owner": "unresolved",
+              "review_notation": false,
+              "condition_cues": []
+            }
+          ]
+        },
+        {
+          "term": "1000 trees",
+          "description": "random forest setting",
+          "found": []
+        }
+      ],
+      "roles": {
+        "assumption": 77,
+        "input": 66,
+        "parameter": 41,
+        "output": 25,
+        "measurement": 3
+      }
+    }
+  }
+}
