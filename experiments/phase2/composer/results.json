@@ -1,0 +1,2068 @@
+{
+  "atoms": [
+    {
+      "action": "water feature",
+      "hash": "eaab69a4995c9ace0fa63d99d6f5c2f6a04b482fbc894a68e36bd230b3463640",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "review, mean air temperature, multiple sites",
+      "sign": -1,
+      "source": "f00",
+      "span": [
+        0,
+        48
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "reduce",
+      "variable": "air"
+    },
+    {
+      "action": "canopy",
+      "hash": "0938b020be8a10d5e84ce75ea795a32e93d067afdb8eb42a8497492d586f0e07",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "heatwave, peak air temperature vs paved zones",
+      "sign": -1,
+      "source": "f35",
+      "span": [
+        11,
+        60
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "reduced",
+      "variable": "air"
+    },
+    {
+      "action": "canopy",
+      "hash": "96789cbb99c42b2c4b7f834234761001f91a35d4032e30c8ff652de53986629a",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "street canyon, longitudinal component in Lecce",
+      "sign": -1,
+      "source": "f36",
+      "span": [
+        0,
+        53
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "reduce",
+      "variable": "wind"
+    },
+    {
+      "action": "canopy",
+      "hash": "e182f2f2b93ca1cb59b2e00478bafbd370e0f2b7ed835980f068edf3c3fe300e",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "scaled canyon, above-canopy air vs below-canopy surfaces",
+      "sign": 1,
+      "source": "f34",
+      "span": [
+        6,
+        130
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "raise",
+      "variable": "air"
+    },
+    {
+      "action": "canopy",
+      "hash": "1d0fa2927424c8eedd7f65e78837e735b414616e8c242721eb5dcc794adb5e69",
+      "paths": [],
+      "scope": "simulated annual building irradiation in Munich",
+      "sign": -1,
+      "source": "f30",
+      "span": [
+        0,
+        52
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "reduced",
+      "variable": "annual"
+    },
+    {
+      "action": "wind catcher",
+      "hash": "d2f14bb62855f72b570d6a2a0ae6a3837736c233f3856acb877a2e89022099f6",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "target canyon, pedestrian height",
+      "sign": 1,
+      "source": "f47",
+      "span": [
+        2,
+        51
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "enhances",
+      "variable": "wind"
+    },
+    {
+      "action": "void deck",
+      "hash": "61db29fa0e2445ed37a5320512b9af528a0977fd29917a23fe8f1ab35bd2c1f9",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ],
+      "scope": "CFD, smooth upwind conditions with some local reversals",
+      "sign": 1,
+      "source": "f41",
+      "span": [
+        0,
+        76
+      ],
+      "status": "inferred from selected excerpt",
+      "trigger": "enhance",
+      "variable": "wind"
+    }
+  ],
+  "baseline": 284.5663702171665,
+  "by_advantage_over_single": [
+    "6f2e8dc5ab85",
+    "29d66fc1630d",
+    "7576460494d1",
+    "3096949732dc",
+    "6882b7a2e572",
+    "32937810ecef",
+    "67b0fb33758b",
+    "4dc3b40af0f5",
+    "8243606506ed"
+  ],
+  "by_interaction": [
+    "3096949732dc",
+    "4dc3b40af0f5",
+    "67b0fb33758b",
+    "6882b7a2e572"
+  ],
+  "by_nominal_gain": [
+    "6f2e8dc5ab85",
+    "29d66fc1630d",
+    "7576460494d1",
+    "3096949732dc",
+    "6882b7a2e572",
+    "32937810ecef",
+    "b2f232832781",
+    "946157367230",
+    "67b0fb33758b",
+    "4dc3b40af0f5",
+    "26260f0004a9",
+    "0f250a9f1608",
+    "8243606506ed",
+    "8b996653e6fd"
+  ],
+  "by_rescue": [
+    "3096949732dc",
+    "32937810ecef",
+    "4dc3b40af0f5",
+    "67b0fb33758b",
+    "6882b7a2e572",
+    "8243606506ed"
+  ],
+  "config": "22f3767f236e2b8194acb0c1d80ee373f52216fd6e8f7140f1f20213f96822b3",
+  "goal": {
+    "direction": 1,
+    "label": "instantaneous DC output at fixed nameplate rating",
+    "variable": "dc"
+  },
+  "models": [
+    {
+      "condition": "steady state, open-rack coefficients may require local recalibration",
+      "expression": [
+        "+",
+        "air",
+        [
+          "/",
+          "flux",
+          [
+            "+",
+            "u0",
+            [
+              "*",
+              "u1",
+              "wind"
+            ]
+          ]
+        ]
+      ],
+      "id": "thermal",
+      "out": "module",
+      "source": "Faiman 2008, doi:10.1002/pip.813, pvlib 0.13.1 temperature.faiman"
+    },
+    {
+      "condition": "cell and module temperature are approximated as equal",
+      "expression": "module",
+      "id": "proxy",
+      "out": "cell",
+      "source": "explicit modeling assumption"
+    },
+    {
+      "condition": "effective irradiance equals plane-of-array irradiance, constant coefficient, no clipping, no partial shading mismatch",
+      "expression": [
+        "*",
+        [
+          "*",
+          [
+            "/",
+            "flux",
+            "ref_flux"
+          ],
+          "rated"
+        ],
+        [
+          "+",
+          "one",
+          [
+            "*",
+            "gamma",
+            [
+              "-",
+              "cell",
+              "ref_temp"
+            ]
+          ]
+        ]
+      ],
+      "id": "electric",
+      "out": "dc",
+      "source": "Dobos 2014 PVWatts V5, pvlib 0.13.1 pvsystem.pvwatts_dc"
+    }
+  ],
+  "proposals": [
+    {
+      "actions": [
+        "canopy"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          }
+        ],
+        "gain": 1.5893759234853064,
+        "interaction": 0.0,
+        "isolated": [
+          1.5893759234853064
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -4.911545177002211
+      },
+      "counterevidence": [
+        "f34",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          }
+        ],
+        "gain": 1.5893759234853064,
+        "interaction": 0.0,
+        "isolated": [
+          1.5893759234853064
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy"
+      ],
+      "gain_range": [
+        -30.104621473447878,
+        1.5893759234853064
+      ],
+      "grid_size": 36,
+      "hypothesis": "If the mapped changes hold for canopy (air -2 degC, wind -0.2 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +1.589 W relative to control.",
+      "id": "0f250a9f1608",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "negative_interaction": 0,
+      "nominal_count": 9,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "air": -1,
+          "wind": -1
+        }
+      ],
+      "sources": [
+        "f35",
+        "f36"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          }
+        ],
+        "gain": -24.556215843238533,
+        "interaction": null,
+        "isolated": [
+          1.5893759234853064
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          }
+        ],
+        "gain": -1.6106240765146822,
+        "interaction": 0.0,
+        "isolated": [
+          -1.6106240765146822
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": null
+      },
+      "counterevidence": [
+        "f35",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          }
+        ],
+        "gain": -1.6106240765146822,
+        "interaction": 0.0,
+        "isolated": [
+          -1.6106240765146822
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy"
+      ],
+      "gain_range": [
+        -32.98462147344787,
+        -1.6106240765146822
+      ],
+      "grid_size": 36,
+      "hypothesis": "If the mapped changes hold for canopy (air +0.5 degC, wind -0.2 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of -1.611 W relative to control.",
+      "id": "8b996653e6fd",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "negative_interaction": 0,
+      "nominal_count": 9,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "air": 1,
+          "wind": -1
+        }
+      ],
+      "sources": [
+        "f34",
+        "f36"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          }
+        ],
+        "gain": -27.43621584323853,
+        "interaction": null,
+        "isolated": [
+          -1.6106240765146822
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "void deck"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 3.9780234559442533,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -11.9467014937631
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 3.9780234559442533,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "void deck"
+      ],
+      "gain_range": [
+        -25.34151684121764,
+        3.9780234559442533
+      ],
+      "grid_size": 12,
+      "hypothesis": "If the mapped changes hold for void deck (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +3.978 W relative to control.",
+      "id": "b2f232832781",
+      "inputs": [
+        "wind"
+      ],
+      "negative_interaction": 0,
+      "nominal_count": 3,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f41"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -22.851811341946814,
+        "interaction": null,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "void deck"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "water feature"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2
+          }
+        ],
+        "gain": 2.5600000000000023,
+        "interaction": 0.0,
+        "isolated": [
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -7.849375023707864
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "air": -2
+          }
+        ],
+        "gain": 2.5600000000000023,
+        "interaction": 0.0,
+        "isolated": [
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "water feature"
+      ],
+      "gain_range": [
+        -25.498010341261647,
+        2.5600000000000023
+      ],
+      "grid_size": 12,
+      "hypothesis": "If the mapped changes hold for water feature (air -2 degC), the model predicts a change in instantaneous DC output at fixed nameplate rating of +2.560 W relative to control.",
+      "id": "26260f0004a9",
+      "inputs": [
+        "air"
+      ],
+      "negative_interaction": 0,
+      "nominal_count": 3,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "air": -1
+        }
+      ],
+      "sources": [
+        "f00"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2
+          }
+        ],
+        "gain": -23.77001034126164,
+        "interaction": null,
+        "isolated": [
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "water feature"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "wind catcher"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 3.9780234559442533,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -11.9467014937631
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 3.9780234559442533,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "wind catcher"
+      ],
+      "gain_range": [
+        -25.34151684121764,
+        3.9780234559442533
+      ],
+      "grid_size": 12,
+      "hypothesis": "If the mapped changes hold for wind catcher (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +3.978 W relative to control.",
+      "id": "946157367230",
+      "inputs": [
+        "wind"
+      ],
+      "negative_interaction": 0,
+      "nominal_count": 3,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f47"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -22.851811341946814,
+        "interaction": null,
+        "isolated": [
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "wind catcher"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "void deck"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 9,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 5.841022426428367,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          1.5893759234853064,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -14.199982118153743
+      },
+      "break_even_vs_single": {
+        "flux": -2.211343328585201
+      },
+      "counterevidence": [
+        "f34",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 4.710589402786013,
+        "interaction": 0.740342857144924,
+        "isolated": [
+          -0.007776910303164186,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "void deck",
+        "joint"
+      ],
+      "gain_range": [
+        -29.031484165612653,
+        5.841022426428367
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air -2 degC, wind -0.5 m/s) and void deck (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +4.711 W relative to control. Goal-directed margin over the stronger intervention alone: +0.733 W.",
+      "id": "3096949732dc",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": 0.7325659468417598,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [
+        "wind"
+      ],
+      "positive_interaction": 27,
+      "rescue_count": 13,
+      "roles": [
+        {
+          "air": -1,
+          "wind": -1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f35",
+        "f36",
+        "f41"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -22.028032925004936,
+        "interaction": null,
+        "isolated": [
+          -0.007776910303164186,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "void deck",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "void deck"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 2.6410224264283784,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -7.995630080719534
+      },
+      "break_even_vs_single": {
+        "flux": null
+      },
+      "counterevidence": [
+        "f35",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 2.6410224264283784,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "void deck",
+        "joint"
+      ],
+      "gain_range": [
+        -31.91148416561262,
+        2.6410224264283784
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air +0.5 degC, wind -0.2 m/s) and void deck (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +2.641 W relative to control. Goal-directed margin over the stronger intervention alone: -1.337 W.",
+      "id": "67b0fb33758b",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": -1.337001029515875,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [
+        "wind"
+      ],
+      "positive_interaction": 27,
+      "rescue_count": 7,
+      "roles": [
+        {
+          "air": 1,
+          "wind": -1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f34",
+        "f36",
+        "f41"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -23.99238217585463,
+        "interaction": null,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "void deck",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "water feature"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 6,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 4.1493759234853655,
+        "interaction": 5.684341886080802e-14,
+        "isolated": [
+          1.5893759234853064,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -7.902718354728052
+      },
+      "break_even_vs_single": {
+        "flux": null
+      },
+      "counterevidence": [
+        "f34",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 2.552223089696838,
+        "interaction": 0.0,
+        "isolated": [
+          -0.007776910303164186,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "water feature",
+        "joint"
+      ],
+      "gain_range": [
+        -29.528621473447885,
+        4.1493759234853655
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air -2 degC, wind -0.5 m/s) and water feature (air -2 degC), the model predicts a change in instantaneous DC output at fixed nameplate rating of +2.552 W relative to control. Goal-directed margin over the stronger intervention alone: -0.008 W.",
+      "id": "32937810ecef",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": -0.007776910303164186,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 8,
+      "roles": [
+        {
+          "air": -1,
+          "wind": -1
+        },
+        {
+          "air": -1
+        }
+      ],
+      "sources": [
+        "f00",
+        "f35",
+        "f36"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": -23.545909638607213,
+        "interaction": null,
+        "isolated": [
+          -0.007776910303164186,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "water feature",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "water feature"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 0.9493759234853201,
+        "interaction": 0.0,
+        "isolated": [
+          -1.6106240765146822,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -2.9418353817235934
+      },
+      "break_even_vs_single": {
+        "flux": null
+      },
+      "counterevidence": [
+        "f35",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 0.9493759234853201,
+        "interaction": 0.0,
+        "isolated": [
+          -1.6106240765146822,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "water feature",
+        "joint"
+      ],
+      "gain_range": [
+        -32.40862147344788,
+        0.9493759234853201
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air +0.5 degC, wind -0.2 m/s) and water feature (air -2 degC), the model predicts a change in instantaneous DC output at fixed nameplate rating of +0.949 W relative to control. Goal-directed margin over the stronger intervention alone: -1.611 W.",
+      "id": "8243606506ed",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": -1.6106240765146822,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [
+        "air"
+      ],
+      "positive_interaction": 0,
+      "rescue_count": 2,
+      "roles": [
+        {
+          "air": 1,
+          "wind": -1
+        },
+        {
+          "air": -1
+        }
+      ],
+      "sources": [
+        "f00",
+        "f34",
+        "f36"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": -25.132215843238555,
+        "interaction": null,
+        "isolated": [
+          -1.6106240765146822,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "water feature",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "wind catcher"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 9,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 5.841022426428367,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          1.5893759234853064,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -14.199982118153743
+      },
+      "break_even_vs_single": {
+        "flux": -2.211343328585201
+      },
+      "counterevidence": [
+        "f34",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 4.710589402786013,
+        "interaction": 0.740342857144924,
+        "isolated": [
+          -0.007776910303164186,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "wind catcher",
+        "joint"
+      ],
+      "gain_range": [
+        -29.031484165612653,
+        5.841022426428367
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air -2 degC, wind -0.5 m/s) and wind catcher (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +4.711 W relative to control. Goal-directed margin over the stronger intervention alone: +0.733 W.",
+      "id": "6882b7a2e572",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": 0.7325659468417598,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [
+        "wind"
+      ],
+      "positive_interaction": 27,
+      "rescue_count": 13,
+      "roles": [
+        {
+          "air": -1,
+          "wind": -1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f35",
+        "f36",
+        "f47"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2,
+            "wind": -0.5
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -22.028032925004936,
+        "interaction": null,
+        "isolated": [
+          -0.007776910303164186,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "wind catcher",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "canopy",
+        "wind catcher"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 0,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 2.6410224264283784,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -7.995630080719534
+      },
+      "break_even_vs_single": {
+        "flux": null
+      },
+      "counterevidence": [
+        "f35",
+        "f30"
+      ],
+      "example": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 2.6410224264283784,
+        "interaction": 0.27362304699880724,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "canopy",
+        "wind catcher",
+        "joint"
+      ],
+      "gain_range": [
+        -31.91148416561262,
+        2.6410224264283784
+      ],
+      "grid_size": 108,
+      "hypothesis": "If the mapped changes hold for canopy (air +0.5 degC, wind -0.2 m/s) and wind catcher (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +2.641 W relative to control. Goal-directed margin over the stronger intervention alone: -1.337 W.",
+      "id": "4dc3b40af0f5",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": -1.337001029515875,
+      "negative_interaction": 0,
+      "nominal_count": 27,
+      "opposing_inputs": [
+        "wind"
+      ],
+      "positive_interaction": 27,
+      "rescue_count": 7,
+      "roles": [
+        {
+          "air": 1,
+          "wind": -1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f34",
+        "f36",
+        "f47"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": 0.5,
+            "wind": -0.2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -23.99238217585463,
+        "interaction": null,
+        "isolated": [
+          -1.6106240765146822,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "canopy",
+          "wind catcher",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "void deck",
+        "water feature"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 9,
+      "best_nominal": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 6.538023455944256,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -19.432722313251986
+      },
+      "break_even_vs_single": {
+        "flux": -7.618395382500181
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": 6.538023455944256,
+        "interaction": 0.0,
+        "isolated": [
+          3.9780234559442533,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "void deck",
+        "water feature",
+        "joint"
+      ],
+      "gain_range": [
+        -24.765516841217618,
+        6.538023455944256
+      ],
+      "grid_size": 36,
+      "hypothesis": "If the mapped changes hold for void deck (wind +1 m/s) and water feature (air -2 degC), the model predicts a change in instantaneous DC output at fixed nameplate rating of +6.538 W relative to control. Goal-directed margin over the stronger intervention alone: +2.560 W.",
+      "id": "29d66fc1630d",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": 2.5600000000000023,
+      "negative_interaction": 0,
+      "nominal_count": 9,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "wind": 1
+        },
+        {
+          "air": -1
+        }
+      ],
+      "sources": [
+        "f00",
+        "f41"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "air": -2
+          }
+        ],
+        "gain": -20.547811341946783,
+        "interaction": null,
+        "isolated": [
+          3.9780234559442533,
+          2.5600000000000023
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "void deck",
+          "water feature",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "void deck",
+        "wind catcher"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 9,
+      "best_nominal": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 6.916716108272794,
+        "interaction": -1.0393308036157123,
+        "isolated": [
+          3.9780234559442533,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -20.311716192105166
+      },
+      "break_even_vs_single": {
+        "flux": -8.63885108790879
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 6.916716108272794,
+        "interaction": -1.0393308036157123,
+        "isolated": [
+          3.9780234559442533,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "void deck",
+        "wind catcher",
+        "joint"
+      ],
+      "gain_range": [
+        -24.65741290598237,
+        6.916716108272794
+      ],
+      "grid_size": 36,
+      "hypothesis": "If the mapped changes hold for void deck (wind +1 m/s) and wind catcher (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +6.917 W relative to control. Goal-directed margin over the stronger intervention alone: +2.939 W.",
+      "id": "6f2e8dc5ab85",
+      "inputs": [
+        "wind"
+      ],
+      "margin_over_best_single": 2.938692652328541,
+      "negative_interaction": 9,
+      "nominal_count": 9,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "wind": 1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f41",
+        "f47"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "wind": 1
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -20.471470293560685,
+        "interaction": null,
+        "isolated": [
+          3.9780234559442533,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "void deck",
+          "wind catcher",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    },
+    {
+      "actions": [
+        "water feature",
+        "wind catcher"
+      ],
+      "assumptions": [
+        "Action effects add on the modeled inputs.",
+        "The excerpts transfer to these measurement conditions. Verify each with local observations.",
+        "dry bulb at module height",
+        "speed at calibrated module height"
+      ],
+      "beats_each_count": 9,
+      "best_nominal": {
+        "actions": [
+          {
+            "air": -2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 6.538023455944256,
+        "interaction": 0.0,
+        "isolated": [
+          2.5600000000000023,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "break_even": {
+        "flux": -19.432722313251986
+      },
+      "break_even_vs_single": {
+        "flux": -7.618395382500181
+      },
+      "counterevidence": [],
+      "example": {
+        "actions": [
+          {
+            "air": -2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": 6.538023455944256,
+        "interaction": 0.0,
+        "isolated": [
+          2.5600000000000023,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": 0
+        }
+      },
+      "experimental_arms": [
+        "control",
+        "water feature",
+        "wind catcher",
+        "joint"
+      ],
+      "gain_range": [
+        -24.765516841217618,
+        6.538023455944256
+      ],
+      "grid_size": 36,
+      "hypothesis": "If the mapped changes hold for water feature (air -2 degC) and wind catcher (wind +1 m/s), the model predicts a change in instantaneous DC output at fixed nameplate rating of +6.538 W relative to control. Goal-directed margin over the stronger intervention alone: +2.560 W.",
+      "id": "7576460494d1",
+      "inputs": [
+        "air",
+        "wind"
+      ],
+      "margin_over_best_single": 2.5600000000000023,
+      "negative_interaction": 0,
+      "nominal_count": 9,
+      "opposing_inputs": [],
+      "positive_interaction": 0,
+      "rescue_count": 0,
+      "roles": [
+        {
+          "air": -1
+        },
+        {
+          "wind": 1
+        }
+      ],
+      "sources": [
+        "f00",
+        "f47"
+      ],
+      "stress_contrast": {
+        "actions": [
+          {
+            "air": -2
+          },
+          {
+            "wind": 1
+          }
+        ],
+        "gain": -20.547811341946783,
+        "interaction": null,
+        "isolated": [
+          2.5600000000000023,
+          3.9780234559442533
+        ],
+        "stress": {
+          "flux": -80
+        }
+      },
+      "test": {
+        "arms": [
+          "control",
+          "water feature",
+          "wind catcher",
+          "joint"
+        ],
+        "controls": [
+          "tilt and orientation",
+          "module technology",
+          "inverter and soiling",
+          "matched weather interval"
+        ],
+        "measure": [
+          "air",
+          "wind",
+          "flux",
+          "dc"
+        ],
+        "rejection": "First test input mapping separately. If matched, reject predicted direction when the uncertainty interval for the observed difference lies wholly on the opposite side of zero."
+      }
+    }
+  ],
+  "source_hash": "fcd3f603b32ceab7fdc9a59bdc0715e1b7da4a10994a195267bdb14b1637ee09",
+  "unresolved": [
+    "f05",
+    "f24"
+  ]
+}

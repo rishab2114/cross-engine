@@ -48,3 +48,7 @@ The December patches address all four 27 November findings in code. The generati
 ### 13 December · transfer pilot
 
 [Experiments and limitations](../experiments/phase2/transfer/README.md). Prioritize candidate verification on same-topic citations. Preserve counterexamples from the first grid separately from the revised scheduling identity. No Phase 3 activation.
+
+### December 13 · composition demonstration
+
+[Portfolio and validation](../experiments/phase2/composer/README.md). The code now enumerates and tests combinations, including adverse pathways. Main uncertainty is transfer of measurements between street and panel height. Human-defined schema and model, no blind validation.

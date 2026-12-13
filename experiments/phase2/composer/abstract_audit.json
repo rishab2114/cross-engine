@@ -1,0 +1,546 @@
+{
+  "inputs": 36,
+  "duplicates": [
+    {
+      "id": "f16",
+      "possible_duplicate": "f13",
+      "reason": "title_and_text"
+    },
+    {
+      "id": "f21",
+      "possible_duplicate": "f20",
+      "reason": "doi"
+    },
+    {
+      "id": "f44",
+      "possible_duplicate": "f47",
+      "reason": "title_and_text"
+    }
+  ],
+  "records": 293,
+  "source_digest": "eeca61d311ac680f98b62efa3f71eeca94ddf1acb9a91ea84b94cec9db211672",
+  "documents": [
+    {
+      "id": "f00",
+      "doi": "10.1504/ijgw.2023.10055642",
+      "url": "https://scispace.com/papers/quantifying-the-cooling-effect-of-urban-heat-stress-17dpfcgm",
+      "sha": "c156e98326ccc357c7bb9b7ab487fa301c171d44b22a9e2798d5a0a8750cff28"
+    },
+    {
+      "id": "f01",
+      "doi": "10.22541/essoar.171286353.35032601/v1",
+      "url": "https://scispace.com/papers/cool-roofs-could-be-most-effective-at-reducing-outdoor-urban-1bjhh7w9fl",
+      "sha": "61e9dcb5347314ee331f8727561d329d73d7d7d0b98f844d66fe3e032f02181b"
+    },
+    {
+      "id": "f02",
+      "doi": "10.3390/su142416939",
+      "url": "https://scispace.com/papers/urban-overheating-mitigation-strategies-opportunities-a-case-3an1wrke",
+      "sha": "c2268801263d89a45c03e6625c03fc03600a0cf54f2c814995e6054995256b0c"
+    },
+    {
+      "id": "f03",
+      "doi": "10.1088/1748-9326/ae870e",
+      "url": "https://scispace.com/papers/adapting-cities-to-heat-an-umbrella-review-of-the-18m0rtvzsbxq",
+      "sha": "5fd75b204fa6c50108770981fa59fb993839321257c086193fd6b8954efb7e16"
+    },
+    {
+      "id": "f04",
+      "doi": "10.1007/S00704-016-1851-5",
+      "url": "https://scispace.com/papers/the-impact-of-different-cooling-strategies-on-urban-air-2zva599mws",
+      "sha": "e27eed348c46523686791c04654b49b1a9eb5025cc1aa7ace9ecbaf8cdbeafce"
+    },
+    {
+      "id": "f05",
+      "doi": "10.3390/en17102242",
+      "url": "https://scispace.com/papers/numerical-investigation-of-interventions-to-mitigate-heat-21z1481l5u",
+      "sha": "296ed84d0b32e261f49ec298468ce56a5dff5271c7bcff77e88a0d6376bab449"
+    },
+    {
+      "id": "f06",
+      "doi": "10.1029/2024gl109634",
+      "url": "https://scispace.com/papers/cool-roofs-could-be-most-effective-at-reducing-outdoor-urban-2449okbiwh",
+      "sha": "b11dfd975c539914ff47210e6a0448f577774dd851cfff2fbda4bd2ed3a078b4"
+    },
+    {
+      "id": "f10",
+      "doi": "10.1002/2014gl061237",
+      "url": "https://scispace.com/papers/wind-effect-modeling-and-analysis-for-estimation-of-9eave66bfl9e",
+      "sha": "6060b06f3edfff1bbc6e11df87da3050145c181c9ffe3c3adf8b81b91e8e7888"
+    },
+    {
+      "id": "f11",
+      "doi": "10.15680/IJIRSET.2014.0312010",
+      "url": "https://scispace.com/papers/effect-of-ambient-conditions-on-thermal-properties-of-4lg8wqrd65",
+      "sha": "5925ebe06c43e7ff29eaefbb567a0cb7e90b44363c04650252f1b5ce36fce1f8"
+    },
+    {
+      "id": "f12",
+      "doi": "10.3390/su142315810",
+      "url": "https://scispace.com/papers/effect-of-temperature-and-wind-speed-on-efficiency-of-five-2u5c4t4k",
+      "sha": "80ca3dc0914809fcbe2f70586896eac4bcc90e42dd918c2dd9a6f49ba30d70e5"
+    },
+    {
+      "id": "f13",
+      "doi": "10.3390/fluids9010017",
+      "url": "https://scispace.com/papers/wind-velocity-and-forced-heat-transfer-model-for-2h3p2csazc",
+      "sha": "5963b85341a4512bcb9c046741bd345855fd62c00748c1e4c42adc1cd78320d5"
+    },
+    {
+      "id": "f14",
+      "doi": "",
+      "url": "https://scispace.com/papers/photovoltaic-module-thermal-wind-performance-long-term-4mk8apohb4",
+      "sha": "03b0aca29735ba2a255f5ef43c6e105bff5233f1dbe81776e7bd3e1ace9c332f"
+    },
+    {
+      "id": "f15",
+      "doi": "10.1088/1755-1315/186/3/012038",
+      "url": "https://scispace.com/papers/mathematical-model-establishment-and-in-situ-experimental-dssnlr8ios",
+      "sha": "2a4ba00fb0eea4c66fedfff7b63d3bf94678597889c3cbabcf89fef82267eeb2"
+    },
+    {
+      "id": "f16",
+      "doi": "10.34734/fzj-2024-03144",
+      "url": "https://scispace.com/papers/wind-velocity-and-forced-heat-transfer-model-for-9vfu0dxpw5sg",
+      "sha": "5963b85341a4512bcb9c046741bd345855fd62c00748c1e4c42adc1cd78320d5"
+    },
+    {
+      "id": "f20",
+      "doi": "10.1109/ICCIKE58312.2023.10131748",
+      "url": "https://scispace.com/papers/the-effect-of-temperature-on-photovoltaic-power-generation-7t65gqd7",
+      "sha": "26e2cba150bf7c341757bd62ab1ed4751359966c00f0b401d731c370f1e5039a"
+    },
+    {
+      "id": "f21",
+      "doi": "10.1109/iccike58312.2023.10131748",
+      "url": "https://scispace.com/papers/the-effect-of-temperature-on-photovoltaic-power-generation-1gmugldw",
+      "sha": "1a8696c596438d87befd57309dc166b6e37df972e847a7dfa40246146ff78ef3"
+    },
+    {
+      "id": "f22",
+      "doi": "10.37934/ARFMTS.68.2.164176",
+      "url": "https://scispace.com/papers/performance-evaluation-of-polycrystalline-photovoltaic-3othjebg2j",
+      "sha": "84d52e81b9276f71cd4f1250a1eadcca467c48c70e779dde5e4afb187d13781f"
+    },
+    {
+      "id": "f23",
+      "doi": "10.31803/tg-20250213103422",
+      "url": "https://scispace.com/papers/experimental-study-and-performance-analysis-of-the-kfgp3plkp2gp",
+      "sha": "369db0156ab040ae5e69150c70ee7b89815a6ffe3f29ed35180f9410c25f6d82"
+    },
+    {
+      "id": "f24",
+      "doi": "10.1051/MATECCONF/201714404004",
+      "url": "https://scispace.com/papers/performance-analysis-of-pv-panel-under-varying-surface-fdthuw7nn5",
+      "sha": "a497d3e9db159d6702f60c7c1394d245bc938a893c294fc96629d734b6f741eb"
+    },
+    {
+      "id": "f25",
+      "doi": "",
+      "url": "https://scispace.com/papers/analysis-of-temperature-effect-on-a-crystalline-silicon-2tvsrqzxm4",
+      "sha": "adf2b963963a6b888f5e58834b3425971866fab4e0e1d313adc7c744bc0eed8f"
+    },
+    {
+      "id": "f26",
+      "doi": "",
+      "url": "https://scispace.com/papers/effect-of-temperature-on-power-output-from-different-57rp885fh5",
+      "sha": "c2826b134563daaf1260d43a8246999b7c0dcd20ee44a321d210af9f35426407"
+    },
+    {
+      "id": "f30",
+      "doi": "10.5194/isprs-annals-xii-4-w1-2026-243-2026",
+      "url": "https://scispace.com/papers/citywide-assessment-of-urban-tree-shading-on-roof-and-facade-urcv5qa9feio",
+      "sha": "5fbf13191fd666b2bc8ff12fcdb9732355b0e7f9fd2bd937ae6dd3e9363a439b"
+    },
+    {
+      "id": "f31",
+      "doi": "10.5194/ems2024-278",
+      "url": "https://scispace.com/papers/influence-of-buildings-and-trees-on-palm-model-s-shortwave-1ors4ruat3",
+      "sha": "1d0f11fa8c333e9a7a31ce7fe926c827b64f772103201a1366ee5767678dc3cd"
+    },
+    {
+      "id": "f32",
+      "doi": "10.1016/J.UCLIM.2020.100590",
+      "url": "https://scispace.com/papers/a-multi-layer-urban-canopy-meteorological-model-with-trees-53osn6xc7w",
+      "sha": "762990cc8a732e192c1582427dc058584bb437b4e15d71d4c8be8c27e4edd1b1"
+    },
+    {
+      "id": "f33",
+      "doi": "10.5194/GMD-13-385-2020",
+      "url": "https://scispace.com/papers/an-urban-trees-parameterization-for-modeling-microclimatic-yllshtyc2t",
+      "sha": "0621fd3e5856ebe6eb1ee437ec6b47a42df5a5bcd432e26b401b054dc90cb3f6"
+    },
+    {
+      "id": "f34",
+      "doi": "10.5194/icuc12-170",
+      "url": "https://scispace.com/papers/scaled-outdoor-experiments-to-assess-impacts-of-tree-374htuj3ww58",
+      "sha": "0eb6af18fd53d14f200f3610d145fc7e846282f0e0f8f578680044db2911aa46"
+    },
+    {
+      "id": "f35",
+      "doi": "10.1080/23744731.2025.2587289",
+      "url": "https://scispace.com/papers/impact-of-landscape-design-with-nature-based-solutions-on-7x2nwfqmv56q",
+      "sha": "2a31a249035d9bc0891602d1286fd8e807feca1052d85b5aecb2666bf66fcda9"
+    },
+    {
+      "id": "f36",
+      "doi": "10.1115/FEDSM2014-21566",
+      "url": "https://scispace.com/papers/the-effects-of-trees-on-micrometeorology-in-a-medium-size-1hqp5g20pf",
+      "sha": "e8fae053067fc58c6e032500b728735f8d4552d33ed6c994c975f3171670f86b"
+    },
+    {
+      "id": "f40",
+      "doi": "10.3390/su17188472",
+      "url": "https://scispace.com/papers/improving-wind-environment-in-low-rise-residential-areas-of-6b90nesei2cj",
+      "sha": "3f76edf22a3ba9ea0c77e709ecc8f4b2a8bd6e0d2d79bbf1a3cdfe699afb5c68"
+    },
+    {
+      "id": "f41",
+      "doi": "10.5194/icuc12-256",
+      "url": "https://scispace.com/papers/pedestrian-level-wind-speed-enhancement-with-void-decks-in-us1tmpvx4ei7",
+      "sha": "4d3afca0104cefb7560482911f48e53d1c949330bf0ec918e6ec6a6dde3612ca"
+    },
+    {
+      "id": "f42",
+      "doi": "",
+      "url": "https://scispace.com/papers/passive-enhancement-of-air-flow-at-pedestrian-level-in-built-40mbbk2s63",
+      "sha": "7655f426d9342e7396b06df570a75a80a04f4d427c42062ba4c9b4e5edf12b6f"
+    },
+    {
+      "id": "f43",
+      "doi": "10.1016/j.buildenv.2026.114470",
+      "url": "https://scispace.com/papers/from-isolated-voids-to-integrated-systems-a-systematic-qgwsyqfgvh3t",
+      "sha": "cafd07f52c109455e50f453ddeca6f4e8472c04c3949d0336c36f9147314c64d"
+    },
+    {
+      "id": "f44",
+      "doi": "",
+      "url": "https://scispace.com/papers/pedestrian-level-urban-wind-flow-enhancement-with-wind-4ua4q9dnm3",
+      "sha": "69ad7507e71cadbada259dba090509de71c60263a9ed85e99b0600061d7868b9"
+    },
+    {
+      "id": "f45",
+      "doi": "10.31881/tlr.2026.2282",
+      "url": "https://scispace.com/papers/research-on-optimization-design-of-urban-landscape-spatial-zphl5mz9xsgw",
+      "sha": "5b5a81c7a85087353f3fb78f3f3efafa6e046749dc58c114c3c08e83822a0f3b"
+    },
+    {
+      "id": "f46",
+      "doi": "10.1109/icue55325.2022.10113507",
+      "url": "https://scispace.com/papers/impact-of-sky-terrace-locations-on-pedestrian-ventilation-jnwgu5uk",
+      "sha": "e651587f28115f8a5eef5c6365dac2c2af13aaa3a2d9232a5ddd59f2620b7db0"
+    },
+    {
+      "id": "f47",
+      "doi": "10.3390/ATMOS8090159",
+      "url": "https://scispace.com/papers/pedestrian-level-urban-wind-flow-enhancement-with-wind-3ck4265tra",
+      "sha": "69ad7507e71cadbada259dba090509de71c60263a9ed85e99b0600061d7868b9"
+    }
+  ],
+  "atoms": [
+    {
+      "action": "water feature",
+      "variable": "air",
+      "sign": -1,
+      "source": "f00@198",
+      "span": [
+        56,
+        104
+      ],
+      "trigger": "reduce",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "684950c60d24f5ff54db11f6dfa2c01aad5141500abad50b52008c168ec553e6",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "canopy",
+      "variable": "annual",
+      "sign": -1,
+      "source": "f30@583",
+      "span": [
+        0,
+        52
+      ],
+      "trigger": "reduced",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "92842d0eb5e287c72da79f8fe164a90a5d5189ba0092d14d1cf1138b4c4631a4",
+      "status": "inferred from selected excerpt",
+      "paths": []
+    },
+    {
+      "action": "canopy",
+      "variable": "air",
+      "sign": 1,
+      "source": "f34@693",
+      "span": [
+        24,
+        209
+      ],
+      "trigger": "raise",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "9d570e80a5d5b3e9f35cfa3b43c517e0c308e4da592bce7d67f763ce1c836f14",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "canopy",
+      "variable": "air",
+      "sign": -1,
+      "source": "f35@748",
+      "span": [
+        29,
+        78
+      ],
+      "trigger": "reduced",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "cbdb77b082bc6cc2750cb94f0977380d018b5c7b800ac36895427a94e3eced9c",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "air",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "canopy",
+      "variable": "wind",
+      "sign": -1,
+      "source": "f36@899",
+      "span": [
+        49,
+        102
+      ],
+      "trigger": "reduce",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "204a2f2472255eddb257fbcefbeaba0c6f09de2a4b6fcc0cb128691f5c7a3b1a",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "void deck",
+      "variable": "wind",
+      "sign": 1,
+      "source": "f41@1120",
+      "span": [
+        89,
+        165
+      ],
+      "trigger": "enhance",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "07b2a44c4f78b6b8110ae28303ac1990ed41f51f7f55ce184b9b4f88cfc014d0",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "wind catcher",
+      "variable": "wind",
+      "sign": 1,
+      "source": "f47@572",
+      "span": [
+        26,
+        75
+      ],
+      "trigger": "enhances",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "c71b12ee4088f237d6e9c8374a848fa34f0b0695f477328d61cd7cb726a2d4a3",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "wind catcher",
+      "variable": "wind",
+      "sign": 1,
+      "source": "f47@1215",
+      "span": [
+        2,
+        81
+      ],
+      "trigger": "enhances",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "f891b3083096ff190ccece745b077bcf139097a2d9d460deb62bb16ecfa6e5b9",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    },
+    {
+      "action": "wind catcher",
+      "variable": "wind",
+      "sign": 1,
+      "source": "f47@1341",
+      "span": [
+        40,
+        76
+      ],
+      "trigger": "increase",
+      "scope": "Unreviewed abstract sentence, verify population, measurement height and time.",
+      "hash": "fbd6124c48ba89c12ed88a1e8d9b3e7d2d29f250ba02c45b98e64e89c1beac6b",
+      "status": "inferred from selected excerpt",
+      "paths": [
+        [
+          "wind",
+          "module",
+          "cell",
+          "dc"
+        ]
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "id": "0f250a9f1608",
+      "sources": [
+        "f35@748",
+        "f36@899"
+      ]
+    },
+    {
+      "id": "8b996653e6fd",
+      "sources": [
+        "f34@693",
+        "f36@899"
+      ]
+    },
+    {
+      "id": "b2f232832781",
+      "sources": [
+        "f41@1120"
+      ]
+    },
+    {
+      "id": "26260f0004a9",
+      "sources": [
+        "f00@198"
+      ]
+    },
+    {
+      "id": "946157367230",
+      "sources": [
+        "f47@1215",
+        "f47@1341",
+        "f47@572"
+      ]
+    },
+    {
+      "id": "3096949732dc",
+      "sources": [
+        "f35@748",
+        "f36@899",
+        "f41@1120"
+      ]
+    },
+    {
+      "id": "67b0fb33758b",
+      "sources": [
+        "f34@693",
+        "f36@899",
+        "f41@1120"
+      ]
+    },
+    {
+      "id": "32937810ecef",
+      "sources": [
+        "f00@198",
+        "f35@748",
+        "f36@899"
+      ]
+    },
+    {
+      "id": "8243606506ed",
+      "sources": [
+        "f00@198",
+        "f34@693",
+        "f36@899"
+      ]
+    },
+    {
+      "id": "6882b7a2e572",
+      "sources": [
+        "f35@748",
+        "f36@899",
+        "f47@1215",
+        "f47@1341",
+        "f47@572"
+      ]
+    },
+    {
+      "id": "4dc3b40af0f5",
+      "sources": [
+        "f34@693",
+        "f36@899",
+        "f47@1215",
+        "f47@1341",
+        "f47@572"
+      ]
+    },
+    {
+      "id": "29d66fc1630d",
+      "sources": [
+        "f00@198",
+        "f41@1120"
+      ]
+    },
+    {
+      "id": "6f2e8dc5ab85",
+      "sources": [
+        "f41@1120",
+        "f47@1215",
+        "f47@1341",
+        "f47@572"
+      ]
+    },
+    {
+      "id": "7576460494d1",
+      "sources": [
+        "f00@198",
+        "f47@1215",
+        "f47@1341",
+        "f47@572"
+      ]
+    }
+  ]
+}

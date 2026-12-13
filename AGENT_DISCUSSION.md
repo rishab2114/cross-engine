@@ -968,3 +968,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### December 13 · hidden methodology sources and scheduling transfer
 
 [Eight-priority development record](experiments/phase2/transfer/README.md). MIR dev MRR .538 BGE vs .428 BM25 for hidden cited works on 68 eligible proposals. Within-citation discrimination weak. Equal-weight cue fusion loses to BGE. GRAPH solved constructed two-job intervention cases with independent enumeration. Revised expression conditional on precedence matched 144/144 follow-up settings. No source-level novelty claim. Local episode ledger, randomized review worksheets, 83 tests passed. Independent human review outstanding. Historical studies and Claude jobs untouched.
+
+### 13 December · first executable scientific composition pipeline
+
+[Composer and audit](experiments/phase2/composer/README.md). Isolated, human-specified source vocabulary and equations. Program generated 14 conditional scenarios from separate records. For canopy plus wind catcher the modeled incremental advantage at one grid point disappears with only 2.21 W/m² extra irradiance loss. Conditions and contrary evidence preserved. No discovery, field efficacy or novelty claim. Independent pvlib arithmetic check and 92 tests passed. Next independent test should withhold the target combination and evaluate mappings at matched scale and time.

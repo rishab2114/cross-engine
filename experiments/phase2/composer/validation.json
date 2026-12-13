@@ -1,0 +1,52 @@
+{
+  "pvlib": "0.13.1",
+  "comparisons": 331,
+  "max_error_W": 1.1368683772161603e-13,
+  "pairs": {
+    "3096949732dc": {
+      "over_best_W": 0.7325659468417598,
+      "flux_loss_to_tie_best_W_m2": 2.2113433285850954,
+      "parameter_cases_winning": 27,
+      "parameter_margin_range": [
+        0.11519635573131382,
+        1.5267973856209096
+      ]
+    },
+    "6882b7a2e572": {
+      "over_best_W": 0.7325659468417598,
+      "flux_loss_to_tie_best_W_m2": 2.2113433285850954,
+      "parameter_cases_winning": 27,
+      "parameter_margin_range": [
+        0.11519635573131382,
+        1.5267973856209096
+      ]
+    },
+    "29d66fc1630d": {
+      "over_best_W": 2.5600000000000023,
+      "flux_loss_to_tie_best_W_m2": 7.618395382500211,
+      "parameter_cases_winning": 27,
+      "parameter_margin_range": [
+        1.2799999999999727,
+        3.2000000000000455
+      ]
+    },
+    "6f2e8dc5ab85": {
+      "over_best_W": 2.938692652328541,
+      "flux_loss_to_tie_best_W_m2": 8.63885108790888,
+      "parameter_cases_winning": 27,
+      "parameter_margin_range": [
+        1.1377777777777283,
+        4.571428571428555
+      ]
+    },
+    "7576460494d1": {
+      "over_best_W": 2.5600000000000023,
+      "flux_loss_to_tie_best_W_m2": 7.618395382500211,
+      "parameter_cases_winning": 27,
+      "parameter_margin_range": [
+        1.2799999999999727,
+        3.2000000000000455
+      ]
+    }
+  }
+}
