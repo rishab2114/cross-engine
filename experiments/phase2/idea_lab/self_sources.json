@@ -1,0 +1,437 @@
+[
+  {
+    "query": "How can AI generate scientifically grounded novel hypotheses from scientific literature?",
+    "docs": [
+      {
+        "id": "2-0",
+        "url": "https://scispace.com/papers/neuro-symbolic-hypothesis-engine-a-unified-architecture-for-aml2rtea234y",
+        "title": "Neuro-Symbolic Hypothesis Engine: A Unified Architecture for Autonomous Scientific Hypothesis Generation",
+        "year": 2025,
+        "sha256": "48f2da85cad7d748f78ebf8fc8aa679bd0ac18774a88f598f7260e2855826ff5"
+      },
+      {
+        "id": "2-1",
+        "url": "https://scispace.com/papers/scihypo-a-deep-learning-framework-for-data-driven-scientific-208z3q8vffbk",
+        "title": "SCIHYPO - A Deep Learning Framework for Data-Driven Scientific Hypothesis Generation from Extensive Literature Analysis",
+        "year": 2024,
+        "sha256": "fd4a44fad9fbc462a76d3dab4d80b2c538d244cf676fb30642ddc8beab71b717"
+      },
+      {
+        "id": "2-2",
+        "url": "https://scispace.com/papers/harpa-a-testability-driven-literature-grounded-framework-for-ohgjf4d7o8ay",
+        "title": "HARPA: A Testability-Driven, Literature-Grounded Framework for Research Ideation",
+        "year": 2025,
+        "sha256": "34fd2e1837a755d9e1e633461c443796a2b9c687ffb7689c447df24fdf45ccd2"
+      },
+      {
+        "id": "2-3",
+        "url": "https://scispace.com/papers/large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+        "title": "Large Language Model-Driven Literature-Based Discovery: A Retrieval-Augmented Generation Framework for Hypothesis Generation and Evidence-Based Screening",
+        "year": 2026,
+        "sha256": "95440b8f9794ffcbe88f49712f0ec3176c8125aaed51c38ba7463ed452bc5a1d"
+      },
+      {
+        "id": "2-4",
+        "url": "https://scispace.com/papers/learning-to-generate-novel-scientific-directions-with-2aav6ndy",
+        "title": "Learning to Generate Novel Scientific Directions with Contextualized Literature-based Discovery",
+        "year": 2023,
+        "sha256": "3d4e86c92f1f84f0ad0097efb050a19c175b4146803078e9d3425487df613e45"
+      },
+      {
+        "id": "2-5",
+        "url": "https://scispace.com/papers/learning-to-generate-novel-scientific-directions-with-b1zqn8bd",
+        "title": "Learning to Generate Novel Scientific Directions with Contextualized\n  Literature-based Discovery",
+        "year": 2023,
+        "sha256": "3d4e86c92f1f84f0ad0097efb050a19c175b4146803078e9d3425487df613e45"
+      },
+      {
+        "id": "2-6",
+        "url": "https://scispace.com/papers/escaping-the-literature-exploring-new-scientific-ideas-with-wb7kr5ahbzss",
+        "title": "Escaping the Literature: Exploring New Scientific Ideas with Large Language Models",
+        "year": 2026,
+        "sha256": "e14ed7f3ec842a49c3f4e03c7478100235b81070640b3b84616d9e14ee6a5e79"
+      },
+      {
+        "id": "2-7",
+        "url": "https://scispace.com/papers/mail-memory-driven-adaptive-incremental-and-literature-f4lt8oy3xcj0",
+        "title": "MAIL: Memory-driven, Adaptive, Incremental, and Literature-grounded framework for hypothesis generation in chemistry",
+        "year": 2026,
+        "sha256": "1f02cc78619eb559f2016f59bd3be19a83246be134b4c8b369b4a64269cb086c"
+      },
+      {
+        "id": "2-8",
+        "url": "https://scispace.com/papers/automated-hypothesis-generation-based-on-mining-scientific-4hqg4t7y6b",
+        "title": "Automated hypothesis generation based on mining scientific literature",
+        "year": 2014,
+        "sha256": "c1508e27f9c0e5d09628bcdb7b21cafb73479e3e834e8c685dc4cb9f86e5e463"
+      },
+      {
+        "id": "2-9",
+        "url": "https://scispace.com/papers/improving-scientific-hypothesis-generation-with-knowledge-6hd9xzdygra4",
+        "title": "Improving Scientific Hypothesis Generation with Knowledge Grounded Large Language Models",
+        "year": 2024,
+        "sha256": "2c35bc999fce7d387df79a9b5e1edba821f4d1038f87e5c118d477d847ce7fcc"
+      },
+      {
+        "id": "2-10",
+        "url": "https://scispace.com/papers/multi-persona-debate-system-for-automated-scientific-f6kprzhcosu8",
+        "title": "Multi-Persona Debate System for Automated Scientific Hypothesis Generation",
+        "year": 2026,
+        "sha256": "cd60726cda261cefe47a096056bf7a451a67aa1304edeb1ccf4f7d6df66d5b89"
+      },
+      {
+        "id": "2-11",
+        "url": "https://scispace.com/papers/biodisco-multi-agent-hypothesis-generation-with-dual-mode-97hr4to1faso",
+        "title": "BioDisco: Multi-agent hypothesis generation with dual-mode evidence, iterative feedback and temporal evaluation",
+        "year": 2025,
+        "sha256": "d9d33c2dcc684a48531cea7d5b24e01eb37787503f1fbc8088c4f6e0e4944296"
+      },
+      {
+        "id": "2-12",
+        "url": "https://scispace.com/papers/machine-learning-for-hypothesis-generation-in-biology-and-15wjd05bwu",
+        "title": "Machine Learning for Hypothesis Generation in Biology and Medicine: Exploring the latent space of neuroscience and developmental bioelectricity",
+        "year": 2023,
+        "sha256": "d6a6f21646502102787bd60fafc55670f038e1a39c4a13b8f107a8f3a4cb99e9"
+      },
+      {
+        "id": "2-13",
+        "url": "https://scispace.com/papers/from-rules-to-reasoning-a-survey-of-large-language-model-syswrqwxbypi",
+        "title": "From Rules to Reasoning: A Survey of Large Language Model-Based Approaches to Scientific Hypothesis and Idea Generation",
+        "year": 2026,
+        "sha256": "81a14374213120195e0b7154de5313acef584fca735ed3eae3789c787decf1eb"
+      },
+      {
+        "id": "2-14",
+        "url": "https://scispace.com/papers/dn-hypo-pipeline-an-ai-driven-workflow-for-generating-60i8e16uo8so",
+        "title": "DN-Hypo-Pipeline: An AI-Driven Workflow for Generating Hypotheses using Large Language Models and Scientific Explanations",
+        "year": 2026,
+        "sha256": "42905dac6da832b18da531b71111dd1ebfa9cc1f8a953d6fb6f345198f7d5551"
+      },
+      {
+        "id": "2-15",
+        "url": "https://scispace.com/papers/textsc-autoresearcher-automating-knowledge-grounded-and-fgz2h2nrdq2l",
+        "title": "\\textsc{autoresearcher}: Automating Knowledge-Grounded and Transparent Research Ideation with Multi-Agent Collaboration",
+        "year": 2025,
+        "sha256": "526a054ab7e3393fbd51f2882b33c865279bc906e12bbab79cff6e31c7c9de01"
+      },
+      {
+        "id": "2-16",
+        "url": "https://scispace.com/papers/leveraging-large-language-models-for-enhancing-literature-1y4xaly35uw8",
+        "title": "Leveraging Large Language Models for Enhancing Literature-Based Discovery",
+        "year": 2024,
+        "sha256": "c7fdff41e17145dfc5c84d74c07596ead5c548ce90953bd96df49db29f922219"
+      },
+      {
+        "id": "2-17",
+        "url": "https://scispace.com/papers/continuous-knowledge-metabolism-generating-scientific-hcsflbfx0mjf",
+        "title": "Continuous Knowledge Metabolism: Generating Scientific Hypotheses from Evolving Literature",
+        "year": 2026,
+        "sha256": "e87f02dcaf37e28a9ed2d0648da6d70030dd5a7b1bd39eafb81fa6ffdebdeea1"
+      },
+      {
+        "id": "2-18",
+        "url": "https://scispace.com/papers/b-meddiscovery-a-hybrid-symbolic-neural-system-for-cross-edar6uowkj84",
+        "title": "<b>MedDiscovery: A Hybrid Symbolic\u2013Neural System for Cross-Domain, Evidence-Based Medical Hypothesis Generation</b>",
+        "year": 2025,
+        "sha256": "4fda59aa8d0d2e3413492d2332044ae5c75aadd29a7b22c32f2dc615922bcce1"
+      },
+      {
+        "id": "2-19",
+        "url": "https://scispace.com/papers/asterism-exploring-and-synthesizing-scattered-observations-nssvclw52i19",
+        "title": "Asterism: Exploring and Synthesizing Scattered Observations into Literature-Grounded Hypotheses and Theories",
+        "year": 2026,
+        "sha256": "bd3fc10b32f819f82833dd5205cf4f36ab5e756b369fd420b5b264f8025991af"
+      }
+    ]
+  },
+  {
+    "query": "How can automated scientific discovery systems verify evidence and reduce unsupported claims?",
+    "docs": [
+      {
+        "id": "3-0",
+        "url": "https://scispace.com/papers/evigraph-evidence-guided-autonomous-research-agents-m4crnqztr7qx",
+        "title": "EviGraph: Evidence-Guided Autonomous Research Agents",
+        "year": 2026,
+        "sha256": "1046030275384b2089d92efddfa41693dff46da8ae5916fe332fa9ae62919799"
+      },
+      {
+        "id": "3-1",
+        "url": "https://scispace.com/papers/automated-scientific-discovery-via-causal-falsification-and-az4ayqbmzfwi",
+        "title": "Automated Scientific Discovery via Causal Falsification and Formal Multi-Agent Verification",
+        "year": 2026,
+        "sha256": "af64055aee209f62f1a9340c4d6d82f63d8e0e4f94f849e391f9cf65bef151da"
+      },
+      {
+        "id": "3-2",
+        "url": "https://scispace.com/papers/statefuldiscovery-evidence-calibrated-claim-formation-in-adz1b1wza4cj",
+        "title": "StatefulDiscovery: Evidence-Calibrated Claim Formation in Open-Ended Scientific Discovery",
+        "year": 2026,
+        "sha256": "449abe8743bb4c8e7fce30b967fe1cd4c3b761278fec91c09018b0b62533664e"
+      },
+      {
+        "id": "3-3",
+        "url": "https://scispace.com/papers/truthinsight-an-evidence-centered-scientific-harness-for-rwqmmno522dw",
+        "title": "TruthInsight: An Evidence\u2011Centered Scientific Harness for Data\u2011Driven Discovery",
+        "year": 2026,
+        "sha256": "3671eea909436c78a615c8d769e0ac1162bccb1091f98e47a368d3796dc3c446"
+      },
+      {
+        "id": "3-4",
+        "url": "https://scispace.com/papers/agentic-ai-for-autonomous-scientific-research-a-multi-agent-tl330sw3s7at",
+        "title": "Agentic ai for autonomous scientific research: a multi-agent framework for hypothesis generation, experiment design and validation",
+        "year": 2025,
+        "sha256": "a1deb896ba30d32081bc28e9da1bd4a5c5b5a8068250ab0e813bd549e3b8d0e1"
+      },
+      {
+        "id": "3-5",
+        "url": "https://scispace.com/papers/making-ai-scientists-auditable-from-evidence-to-claim-07aql3a90ayh",
+        "title": "Making AI Scientists Auditable from Evidence to Claim",
+        "year": 2026,
+        "sha256": "44aee450b1e4e3f8f2072aad2d4b080c0023d67f08de0f18ca23122fdbc822ee"
+      },
+      {
+        "id": "3-6",
+        "url": "https://scispace.com/papers/scientistone-towards-human-level-autonomous-research-via-9mokcg0wumgr",
+        "title": "ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence",
+        "year": 2026,
+        "sha256": "bb1180271b1a4143d00063f44e6c4caef8bc112296f9403f0a25ee69f647a4d2"
+      },
+      {
+        "id": "3-7",
+        "url": "https://scispace.com/papers/hypothesis-space-reasoning-chains-improve-scientific-claim-enwnbhcd04nz",
+        "title": "Hypothesis Space Reasoning Chains Improve Scientific Claim Verification with Retrieved Evidence and Probabilistic Weights Evidence Matrices",
+        "year": 2026,
+        "sha256": "afc0065a65469542e4d0a8d7282ded8f90bf71ca2e504291f8ed53981b658eb9"
+      },
+      {
+        "id": "3-8",
+        "url": "https://scispace.com/papers/adversarial-ensemble-reasoning-with-formal-verification-a-4fr79xnliyxt",
+        "title": "Adversarial Ensemble Reasoning with Formal Verification: A Methodology for Trustworthy AI-Assisted Scientific Discovery",
+        "year": 2026,
+        "sha256": "93bbca5348432644b059b80eb95f21feebe1017d7912c15c708ecf7ead9e644a"
+      },
+      {
+        "id": "3-9",
+        "url": "https://scispace.com/papers/evidence-ledger-adjudication-for-claim-evidence-traceability-mm2z93pmzkxn",
+        "title": "Evidence-Ledger Adjudication for Claim-Evidence Traceability",
+        "year": 2026,
+        "sha256": "22ddfdc82e52445ca565ed7e912a16839d0a3745bdf941e2bff8c52379f57f65"
+      },
+      {
+        "id": "3-10",
+        "url": "https://scispace.com/papers/autoverifier-an-agentic-automated-verification-framework-gcz9xh5ma3ni",
+        "title": "AutoVerifier: An Agentic Automated Verification Framework Using Large Language Models",
+        "year": 2026,
+        "sha256": "44daa013b8b1fd1557841915d1e9514cafb37f27765eab8d5c9f60e3ed2d53e0"
+      },
+      {
+        "id": "3-11",
+        "url": "https://scispace.com/papers/from-fluent-to-verifiable-claim-level-auditability-for-deep-ijlxf5i4cvo0",
+        "title": "From Fluent to Verifiable: Claim-Level Auditability for Deep Research Agents",
+        "year": 2026,
+        "sha256": "628e9dcbac2472c5d3a6f40fae8d015e7dc17915bf147fd56b6df860fcf89f3f"
+      },
+      {
+        "id": "3-12",
+        "url": "https://scispace.com/papers/the-calibration-turn-in-ai-assisted-research-a-conceptual-9cj6vl3rp9j1",
+        "title": "The Calibration Turn in AI-Assisted Research: A Conceptual and Methodological Framework for Evidence-Licensed Claims",
+        "year": 2026,
+        "sha256": "22112f7a3c51e81382937513240125f8156eb8be8b03a09c5245e9cb5d8af44b"
+      },
+      {
+        "id": "3-13",
+        "url": "https://scispace.com/papers/claimledger-verifier-governed-claim-maintenance-for-ai-1rua1biq396z",
+        "title": "ClaimLedger: Verifier-Governed Claim Maintenance for AI-Assisted Research",
+        "year": 2026,
+        "sha256": "5f8e8321c4f3942fc35d8359bf0121f98402fb0f330241530ed8e81f4cb40409"
+      },
+      {
+        "id": "3-14",
+        "url": "https://scispace.com/papers/automated-framework-for-multi-modal-scientific-evidence-op9uvoagfmhq",
+        "title": "Automated Framework for Multi-Modal Scientific Evidence Verification and Impact Forecasting",
+        "year": 2025,
+        "sha256": "fb2439c2d5a20b7b396482f68ab676ae7e4f0977aa6feed0c2aca233473bcf22"
+      },
+      {
+        "id": "3-15",
+        "url": "https://scispace.com/papers/automated-framework-for-multi-modal-scientific-evidence-3fmicht3v3me",
+        "title": "Automated Framework for Multi-Modal Scientific Evidence Verification and Impact Forecasting",
+        "year": 2025,
+        "sha256": "fb2439c2d5a20b7b396482f68ab676ae7e4f0977aa6feed0c2aca233473bcf22"
+      },
+      {
+        "id": "3-16",
+        "url": "https://scispace.com/papers/discern-can-ai-agents-work-like-scientists-and-guide-r4kr0q9gejkh",
+        "title": "DISCERN: Can AI Agents Work Like Scientists and Guide Discovery?",
+        "year": 2026,
+        "sha256": "ceea6f1a54de0703a3f25c28a26da63fe82037773183d6ce00c6770d0ce63aae"
+      },
+      {
+        "id": "3-17",
+        "url": "https://scispace.com/papers/scirigor-evaluating-open-ended-scientific-analysis-beyond-67wjoim49nhx",
+        "title": "SCIRIGOR:Evaluating Open-Ended Scientific Analysis Beyond Final Scores",
+        "year": 2026,
+        "sha256": "83f8e57023112551ecd4a0283566c62509560d95a6cbca6a1050ab313d7431ed"
+      },
+      {
+        "id": "3-18",
+        "url": "https://scispace.com/papers/refverifier-semi-automated-reference-claim-verification-for-l1mz47gwast5",
+        "title": "RefVerifier: Semi-Automated Reference Claim Verification for Scientific Manuscripts",
+        "year": 2026,
+        "sha256": "381cdf909af0d8f004132f33fe6f7ff417779db32471289a881b9727482bbf36"
+      },
+      {
+        "id": "3-19",
+        "url": "https://scispace.com/papers/xscientist-a-git-like-research-protocol-for-long-running-fcks5a7ws7xz",
+        "title": "XScientist: A Git-Like Research Protocol for Long-Running Autonomous Scientific Discovery",
+        "year": 2026,
+        "sha256": "d307207624ab51b69af694782626376a5d399a766dff74e843f66a94cbcd5d78"
+      }
+    ]
+  },
+  {
+    "query": "How can computational creativity systems generate diverse combinations of ideas?",
+    "docs": [
+      {
+        "id": "4-0",
+        "url": "https://scispace.com/papers/llms-can-realize-combinatorial-creativity-generating-l719kfhlctr7",
+        "title": "LLMs can realize combinatorial creativity: generating creative ideas via\n  LLMs for scientific research",
+        "year": 2024,
+        "sha256": "6aa7ccc09a3e022936ee2067a5d9e188259a45a70c05691aea9825757518608f"
+      },
+      {
+        "id": "4-1",
+        "url": "https://scispace.com/papers/a-unified-cognitive-framework-for-artificial-creativity-t4tqz2v34a2i",
+        "title": "A Unified Cognitive Framework for Artificial Creativity: Modeling Divergent Thinking and Conceptual Blending",
+        "year": 2025,
+        "sha256": "4b736ada56e5721d5b2035acc5ce4c6ae7feba2f1ea7fe19a7c01bc2bae4c459"
+      },
+      {
+        "id": "4-2",
+        "url": "https://scispace.com/papers/neurodivergent-architectures-translating-adhd-autism-and-dgn3dz8cexxm",
+        "title": "Neurodivergent Architectures: Translating ADHD, Autism, and Synesthesia into Computational Creativity",
+        "year": 2026,
+        "sha256": "2d4ac64f82c865e6e725916f5d7170540721dd975ea55a5a7e4dcc20e90d7ffb"
+      },
+      {
+        "id": "4-3",
+        "url": "https://scispace.com/papers/the-combinator-a-computer-based-tool-for-creative-idea-22wflusetw",
+        "title": "The Combinator \u2013 a computer-based tool for creative idea generation based on a simulation approach",
+        "year": 2018,
+        "sha256": "9f71c3d4bcad358c28fbdd2d2ff0c188179880e9ebcec5de22a677e20de7adbf"
+      },
+      {
+        "id": "4-4",
+        "url": "https://scispace.com/papers/enhancing-research-idea-generation-through-combinatorial-1r1web89u7ny",
+        "title": "Enhancing Research Idea Generation through Combinatorial Innovation and Multi-Agent Iterative Search Strategies",
+        "year": 2025,
+        "sha256": "8e150604e5228d116b42ec8e10cac671fb0b64436868b4110d5aeeb192c941be"
+      },
+      {
+        "id": "4-5",
+        "url": "https://scispace.com/papers/seeking-divisions-of-domains-on-semantic-networks-by-um45jfjmli",
+        "title": "Seeking Divisions of Domains on Semantic Networks by Evolutionary Bridging.",
+        "year": 2015,
+        "sha256": "ad484f3d538a80a298429c96c494d543714d9f22564a57d6768649decb71a0a4"
+      },
+      {
+        "id": "4-6",
+        "url": "https://scispace.com/papers/the-ramon-llull-s-thinking-machine-for-automated-ideation-g8i6hg1a7cv1",
+        "title": "The Ramon Llull's Thinking Machine for Automated Ideation",
+        "year": 2025,
+        "sha256": "e6d5bded993e689554a661d0c0801b364f62dd0a3094a179b86caa07c71d0a86"
+      },
+      {
+        "id": "4-7",
+        "url": "https://scispace.com/papers/computational-creativity-through-generative-process-99nny2646012",
+        "title": "Computational Creativity through Generative Process Simulation with Markov Chain Monte Carlo",
+        "year": 2026,
+        "sha256": "566e9bfe4b0a5ced1079035fa1724e3955911b6aa26360c4b4573ce79847ac58"
+      },
+      {
+        "id": "4-8",
+        "url": "https://scispace.com/papers/a-novel-ideation-causal-map-with-a-new-evaluation-for-ideas-4ozdrip1sr",
+        "title": "A novel ideation causal map with a new evaluation for Ideas Quality",
+        "year": 2009,
+        "sha256": "853dad5d16f8f8de808af0b22ca95079291ffabb666bb4b158e2e993282bede4"
+      },
+      {
+        "id": "4-9",
+        "url": "https://scispace.com/papers/a-culinary-computational-creativity-system-3zkj3v6k13",
+        "title": "A Culinary Computational Creativity System",
+        "year": 2015,
+        "sha256": "acba7b8c41df4eea1901e1abc677e551e471e6049ff0bb4524f46a2d721d36ee"
+      },
+      {
+        "id": "4-10",
+        "url": "https://scispace.com/papers/a-computational-approach-for-combinational-creativity-in-79tkjvkrit",
+        "title": "A computational approach for combinational creativity in design",
+        "year": 2018,
+        "sha256": "1508e61bd3dd62eeb91c981d0761310f5b966e7168397778196eb60f0701f1a7"
+      },
+      {
+        "id": "4-11",
+        "url": "https://scispace.com/papers/creative-ecosystems-xl9ejb3mab50",
+        "title": "Creative Ecosystems.",
+        "year": null,
+        "sha256": "08b60d7efa000c764513249e6b2a0df3a70a67c1e30cafe75551c89b29e96799"
+      },
+      {
+        "id": "4-12",
+        "url": "https://scispace.com/papers/a-dynamical-connectionist-model-of-idea-generation-3638gga41i",
+        "title": "A dynamical connectionist model of idea generation",
+        "year": 2009,
+        "sha256": "f3db445acde0f73d7333cc52d73125d6ab56e7be23dc7d21d7f8849d0286cc56"
+      },
+      {
+        "id": "4-13",
+        "url": "https://scispace.com/papers/distributed-divergent-creativity-computational-creative-4ht29x8gq2",
+        "title": "Distributed Divergent Creativity: Computational Creative Agents at Web Scale",
+        "year": 2016,
+        "sha256": "10579ab774aaac4561626aba4e236e089cf258c6e4fc69ea6291003475dad31e"
+      },
+      {
+        "id": "4-14",
+        "url": "https://scispace.com/papers/creative-ecosystems-x5gjz8hxt10h",
+        "title": "Creative Ecosystems",
+        "year": 2022,
+        "sha256": "08b60d7efa000c764513249e6b2a0df3a70a67c1e30cafe75551c89b29e96799"
+      },
+      {
+        "id": "4-15",
+        "url": "https://scispace.com/papers/conceptual-recombination-a-method-for-producing-exploratory-52mgfzjddf",
+        "title": "Conceptual Recombination: A method for producing exploratory and transformational creativity in creative works",
+        "year": 2013,
+        "sha256": "9405a70753241acb74710500f66308d6c4690613a4598b0a47c5c92071a01670"
+      },
+      {
+        "id": "4-16",
+        "url": "https://scispace.com/papers/creative-discovery-using-qd-search-6hhnmplt",
+        "title": "Creative Discovery using QD Search",
+        "year": 2023,
+        "sha256": "65fe0c55b1fa632992ba9480be7878dadebc3d371b13fc5e616e22f4d5558c11"
+      },
+      {
+        "id": "4-17",
+        "url": "https://scispace.com/papers/a-big-data-approach-to-computational-creativity-sz4kqbaoa3",
+        "title": "A Big Data Approach to Computational Creativity.",
+        "year": 2013,
+        "sha256": "eea1fbdda73ebd9c95b39116f59622754a1b9e28248cec522fedce1292846dc7"
+      },
+      {
+        "id": "4-18",
+        "url": "https://scispace.com/papers/creative-systems-that-generate-and-explore-3ve8pau5ag",
+        "title": "Creative systems that generate and explore",
+        "year": 2015,
+        "sha256": "bc2642c4a69049057e206f702f0fb720a55163ed5849b476060aa0460e672d11"
+      },
+      {
+        "id": "4-19",
+        "url": "https://scispace.com/papers/the-combinator-a-computer-based-tool-for-idea-generation-59vc5zpeq5",
+        "title": "The Combinator: A Computer-Based Tool for Idea Generation",
+        "year": 2016,
+        "sha256": "c290064c3c34fcf0cac9731627992f123be6b315384001863bbff8ac5cab8b00"
+      }
+    ]
+  }
+]

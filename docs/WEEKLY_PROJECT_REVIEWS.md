@@ -52,3 +52,7 @@ The December patches address all four 27 November findings in code. The generati
 ### December 13 · composition demonstration
 
 [Portfolio and validation](../experiments/phase2/composer/README.md). The code now enumerates and tests combinations, including adverse pathways. Main uncertainty is transfer of measurements between street and panel height. Human-defined schema and model, no blind validation.
+
+### 13 December 2026 · Using Cross Engine to guide development
+
+See experiments/phase2/idea_lab/README.md on codex/idea-lab-dec13 (parent 72ccbde). Two SciSpace development runs, 95 retained records, 369 sentence atoms. First typed proposals failed qualitative review. Post hoc portfolio balancing varied labels. Replaying memory of source pairs achieved the same 13-source coverage as pagination on both problems and the identical self-development second page. Keep pagination and test memory of failed claims, comparators and missing measurements. Neither chronological term matching nor this internal review establishes discovery. No registered or Claude run changes. Initial test fixture triggered overlap detection, so added distinguishing context and reran with GRAPH/src enabled.

@@ -1,0 +1,613 @@
+{
+  "early": {
+    "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+    "documents": 19,
+    "atoms": 83,
+    "coverage": {
+      "problem": 4,
+      "method": 31,
+      "finding": 9,
+      "mechanism": 6,
+      "constraint": 3,
+      "limitation": 6,
+      "structure": 0,
+      "theory": 9,
+      "assumption": 0,
+      "design": 6,
+      "gap": 1,
+      "complement": 13,
+      "contradiction": 1,
+      "transfer": 5,
+      "equation": 0,
+      "concept": 83,
+      "context": 83
+    },
+    "seconds": 73.00559918900035,
+    "encoder": [
+      "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "candidates": {
+      "free": 1487,
+      "typed": 223
+    },
+    "top": {
+      "free": [
+        {
+          "score": 0.8224927186965942,
+          "atoms": [
+            "2-4:0",
+            "4-3:1",
+            "4-19:1"
+          ],
+          "terms": [
+            "aims discover",
+            "called combinator",
+            "designers generate"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "assisting designers",
+            "based tool"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (aims discover / called combinator), using designers generate as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.8224700689315796,
+          "atoms": [
+            "2-4:0",
+            "4-19:1",
+            "4-3:1"
+          ],
+          "terms": [
+            "aims discover",
+            "designers generate",
+            "called combinator"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "assisting designers",
+            "based tool"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (aims discover / designers generate), using called combinator as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.8085631132125854,
+          "atoms": [
+            "4-3:1",
+            "4-19:1",
+            "2-1:1"
+          ],
+          "terms": [
+            "called combinator",
+            "designers generate",
+            "address introduce"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "generate"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (called combinator / designers generate), using address introduce as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        }
+      ],
+      "typed": [
+        {
+          "score": 0.7574710845947266,
+          "atoms": [
+            "4-19:1",
+            "4-3:1",
+            "4-8:2"
+          ],
+          "terms": [
+            "designers generate",
+            "called combinator",
+            "combining ideas"
+          ],
+          "relations": [
+            [
+              "substitution",
+              "assisting designers"
+            ]
+          ],
+          "second_bridge": [
+            "ideas"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Replace the first approach with the second (designers generate / called combinator), using combining ideas as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.7574061751365662,
+          "atoms": [
+            "4-3:1",
+            "4-19:1",
+            "4-8:2"
+          ],
+          "terms": [
+            "called combinator",
+            "designers generate",
+            "combining ideas"
+          ],
+          "relations": [
+            [
+              "substitution",
+              "assisting designers"
+            ]
+          ],
+          "second_bridge": [
+            "ideas"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Replace the first approach with the second (called combinator / designers generate), using combining ideas as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.5527865290641785,
+          "atoms": [
+            "4-0:1",
+            "2-16:1",
+            "2-9:0"
+          ],
+          "terms": [
+            "generation overlooks",
+            "based models",
+            "capabilities various"
+          ],
+          "relations": [
+            [
+              "resolution",
+              "language models"
+            ],
+            [
+              "substitution",
+              "language models"
+            ]
+          ],
+          "second_bridge": [
+            "language",
+            "language models"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Test the second approach under the first limitation (generation overlooks / based models), using capabilities various as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        }
+      ]
+    },
+    "rankings": {
+      "random": [
+        "4-5:0",
+        "4-8:1",
+        "2-16:0"
+      ],
+      "lexical": [
+        "2-4:0",
+        "2-1:1",
+        "4-0:2"
+      ],
+      "dense": [
+        "2-4:3",
+        "2-1:1",
+        "2-8:2"
+      ],
+      "free": [
+        "2-4:0",
+        "4-3:1",
+        "4-19:1"
+      ],
+      "typed": [
+        "4-19:1",
+        "4-3:1",
+        "4-8:2"
+      ]
+    },
+    "keys": {
+      "random": [
+        "based conceptual",
+        "answer idea",
+        "advanced methods"
+      ],
+      "lexical": [
+        "aims discover",
+        "address introduce",
+        "combinatorial creativity"
+      ],
+      "dense": [
+        "address limitations",
+        "address introduce",
+        "contained scientific"
+      ],
+      "free": [
+        "aims discover",
+        "called combinator",
+        "designers generate"
+      ],
+      "typed": [
+        "designers generate",
+        "called combinator",
+        "combining ideas"
+      ]
+    },
+    "later_n": 37,
+    "pair_hits": {
+      "random": [],
+      "lexical": [],
+      "dense": [],
+      "free": [],
+      "typed": []
+    }
+  },
+  "all": {
+    "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+    "documents": 57,
+    "atoms": 220,
+    "coverage": {
+      "problem": 13,
+      "method": 87,
+      "finding": 18,
+      "mechanism": 22,
+      "constraint": 13,
+      "limitation": 25,
+      "structure": 1,
+      "theory": 28,
+      "assumption": 1,
+      "design": 28,
+      "gap": 9,
+      "complement": 28,
+      "contradiction": 8,
+      "transfer": 12,
+      "equation": 0,
+      "concept": 220,
+      "context": 220
+    },
+    "seconds": 66.42311364399939,
+    "encoder": [
+      "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+      "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    ],
+    "candidates": {
+      "free": 2418,
+      "typed": 571
+    },
+    "top": {
+      "free": [
+        {
+          "score": 0.42383167147636414,
+          "atoms": [
+            "2-4:0",
+            "2-16:0",
+            "2-11:1"
+          ],
+          "terms": [
+            "aims discover",
+            "advanced methods",
+            "automated methods"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "generate novel",
+            "novel"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (aims discover / advanced methods), using automated methods as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.4179295599460602,
+          "atoms": [
+            "2-11:1",
+            "2-12:1",
+            "2-1:1"
+          ],
+          "terms": [
+            "automated methods",
+            "address major",
+            "address introduce"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "literature generate",
+            "address"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (automated methods / address major), using address introduce as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.4179295599460602,
+          "atoms": [
+            "2-1:1",
+            "2-12:1",
+            "2-11:1"
+          ],
+          "terms": [
+            "address introduce",
+            "address major",
+            "automated methods"
+          ],
+          "relations": [
+            [
+              "untyped",
+              ""
+            ]
+          ],
+          "second_bridge": [
+            "generate novel",
+            "novel"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Combine the first two approaches (address introduce / address major), using automated methods as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        }
+      ],
+      "typed": [
+        {
+          "score": 0.33279508352279663,
+          "atoms": [
+            "4-0:1",
+            "2-16:1",
+            "2-9:0"
+          ],
+          "terms": [
+            "generation overlooks",
+            "based models",
+            "capabilities various"
+          ],
+          "relations": [
+            [
+              "resolution",
+              "models llms"
+            ],
+            [
+              "substitution",
+              "models llms"
+            ]
+          ],
+          "second_bridge": [
+            "models llms",
+            "language"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Test the second approach under the first limitation (generation overlooks / based models), using capabilities various as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.32319915294647217,
+          "atoms": [
+            "2-0:1",
+            "4-0:1",
+            "2-9:0"
+          ],
+          "terms": [
+            "capability process",
+            "generation overlooks",
+            "capabilities various"
+          ],
+          "relations": [
+            [
+              "gap",
+              "foundations"
+            ],
+            [
+              "substitution",
+              "foundations"
+            ]
+          ],
+          "second_bridge": [
+            "models llms",
+            "language"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Apply the second approach to the unresolved issue (capability process / generation overlooks), using capabilities various as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        },
+        {
+          "score": 0.3210563063621521,
+          "atoms": [
+            "4-2:0",
+            "2-19:0",
+            "2-11:1"
+          ],
+          "terms": [
+            "architecture structured",
+            "draws independent",
+            "automated methods"
+          ],
+          "relations": [
+            [
+              "substitution",
+              "novel hypotheses"
+            ]
+          ],
+          "second_bridge": [
+            "novel",
+            "hypotheses"
+          ],
+          "question": "Improve Cross Engine generation of diverse scientifically grounded hypotheses from multiple scientific papers",
+          "hypothesis": "Replace the first approach with the second (architecture structured / draws independent), using automated methods as a proposed check.",
+          "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+          "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+          "assumptions": [
+            "Shared terms have the same roles and units across contexts.",
+            "The third source provides a valid check for this objective."
+          ],
+          "prior_term_hits": [],
+          "possible_counterevidence": [],
+          "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+        }
+      ]
+    },
+    "rankings": {
+      "random": [
+        "2-17:2",
+        "2-19:1",
+        "4-5:0"
+      ],
+      "lexical": [
+        "4-2:0",
+        "2-11:1",
+        "2-1:1"
+      ],
+      "dense": [
+        "2-10:2",
+        "4-2:0",
+        "2-17:2"
+      ],
+      "free": [
+        "2-4:0",
+        "2-16:0",
+        "2-11:1"
+      ],
+      "typed": [
+        "4-0:1",
+        "2-16:1",
+        "2-9:0"
+      ]
+    },
+    "keys": {
+      "random": [
+        "ai workflow",
+        "building theory",
+        "based conceptual"
+      ],
+      "lexical": [
+        "architecture structured",
+        "automated methods",
+        "address introduce"
+      ],
+      "dense": [
+        "combines literature",
+        "architecture structured",
+        "ai workflow"
+      ],
+      "free": [
+        "aims discover",
+        "advanced methods",
+        "automated methods"
+      ],
+      "typed": [
+        "generation overlooks",
+        "based models",
+        "capabilities various"
+      ]
+    }
+  }
+}

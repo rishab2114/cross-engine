@@ -972,3 +972,7 @@ See `experiments/phase2/factorial/REPORT.md`. Task: hide the second endpoint of 
 ### 13 December · first executable scientific composition pipeline
 
 [Composer and audit](experiments/phase2/composer/README.md). Isolated, human-specified source vocabulary and equations. Program generated 14 conditional scenarios from separate records. For canopy plus wind catcher the modeled incremental advantage at one grid point disappears with only 2.21 W/m² extra irradiance loss. Conditions and contrary evidence preserved. No discovery, field efficacy or novelty claim. Independent pvlib arithmetic check and 92 tests passed. Next independent test should withhold the target combination and evaluate mappings at matched scale and time.
+
+### 13 December 2026 · Using Cross Engine to guide development
+
+See experiments/phase2/idea_lab/README.md on codex/idea-lab-dec13 (parent 72ccbde). Two SciSpace development runs, 95 retained records, 369 sentence atoms. First typed proposals failed qualitative review. Post hoc portfolio balancing varied labels. Replaying memory of source pairs achieved the same 13-source coverage as pagination on both problems and the identical self-development second page. Keep pagination and test memory of failed claims, comparators and missing measurements. Neither chronological term matching nor this internal review establishes discovery. No registered or Claude run changes. Initial test fixture triggered overlap detection, so added distinguishing context and reran with GRAPH/src enabled.
