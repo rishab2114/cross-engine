@@ -1,0 +1,276 @@
+{
+  "chen": {
+    "hits": 5,
+    "total": 5,
+    "refs": {
+      "word_output": [
+        {
+          "page": 1,
+          "sha": "7125452b830091988e6d045d9a2086d76b14ae4e1b75114f5d7a043b20517cb4",
+          "owner": "unresolved"
+        },
+        {
+          "page": 1,
+          "sha": "5056fd592409e8320f8b36cdc6eb466991509083a9ff9d321bb6231cd9cf3887",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "ed4c4f44f404118da1dba9e9f7376959babe152042789741a29f857ee7093277",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "b32fa38274fded9c5d68f3f04343ae36b99ad54c8bb8c2503cffccc26fa82189",
+          "owner": "word2vec"
+        },
+        {
+          "page": 5,
+          "sha": "cfb0437a60c1b91aac827e277638b7bf5169a8c519f3eb1195c5588e8207c6e3",
+          "owner": "unresolved"
+        },
+        {
+          "page": 6,
+          "sha": "811fb6b7e8c217e7216821581950c21030db70fb66025aaa7c9540645e251c2b",
+          "owner": "CBOW"
+        }
+      ],
+      "dictionary_input": [
+        {
+          "page": 4,
+          "sha": "d8ef521394c95faaceae816008b3ad4bd7f28619de27a707b2806e13b11d6b7b",
+          "owner": "unresolved"
+        }
+      ],
+      "definition_assumption": [
+        {
+          "page": 4,
+          "sha": "6136a88c75ebc23a4725ffa5007bb4a69dad308082a9a1892cd501764be25422",
+          "owner": "unresolved"
+        }
+      ],
+      "window=8": [
+        {
+          "page": 5,
+          "sha": "07991898fb32e706a93a1b166961aeb90e0ececd724f12b0750332a2a47dce6b",
+          "owner": "CBOW"
+        }
+      ],
+      "passes=3": [
+        {
+          "page": 5,
+          "sha": "a0820360786e9cb5462c246a2b33c50554d113bcdb501acaead024e0de8a3501",
+          "owner": "unresolved"
+        }
+      ]
+    }
+  },
+  "kenter": {
+    "hits": 9,
+    "total": 9,
+    "refs": {
+      "word_input": [
+        {
+          "page": 1,
+          "sha": "04e3bdd146cdcf5cb5a277a30433da9875d72b483f7eee1dec2039ef70c37b09",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "b60b521d728538e3df91653d3ce414d893ac64f78a68685ebdba587c419e5f1b",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "e492aad363a4fa833e2e3a920e36a71500fd336ab16aeec3edf3342a3019561b",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "686445186d9ab90d8f4298e068eba91d6e2b09b08960c0976367843179a2a6f1",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "ea4b5c239997ab906748eb26b3f8d6a18991396c53c10e7a792636d3a62c1d24",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "417069a888165743bbc13f081d86307ca456fec5237b2287e2c5800dcdf728bd",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "3a9fcda791f53e09c66b0c53eec5f30ea38686e65a6764134feab1e7e55d973e",
+          "owner": "unresolved"
+        },
+        {
+          "page": 8,
+          "sha": "dd10355176119b404e423d82b85503c1c9066400ec04aff0739978ec9abc3eb5",
+          "owner": "unresolved"
+        }
+      ],
+      "pair_labels": [
+        {
+          "page": 1,
+          "sha": "cdeff4c0e6873222a50b8eabf2ab21831f78aca0e252def4131d8140e76f61cd",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "ff91d1feccfb0098ab4622668ddcc4bc106032ac942f9d66db23ee2e20bf25df",
+          "owner": "unresolved"
+        },
+        {
+          "page": 6,
+          "sha": "ca4faa18b18834db1c45500e02a338cff11918d06874cb2f2d3ba2e29b8c0abf",
+          "owner": "unresolved"
+        }
+      ],
+      "flexible_dimensions": [
+        {
+          "page": 3,
+          "sha": "ea4b5c239997ab906748eb26b3f8d6a18991396c53c10e7a792636d3a62c1d24",
+          "owner": "unresolved"
+        }
+      ],
+      "oov_random": [
+        {
+          "page": 5,
+          "sha": "88dd70fd7c901f635947cca9abaffd6bbdd006423cd04073fe71856ff9627cc0",
+          "owner": "unresolved"
+        }
+      ],
+      "mean_terms": [
+        {
+          "page": 5,
+          "sha": "7b0100d5d76d9df57d9a8410202b84e28cb776c199c636e70ef936261b583529",
+          "owner": "unresolved"
+        }
+      ],
+      "cosine": [
+        {
+          "page": 4,
+          "sha": "947839d55fd594e8730b576f3f569844cef9568b53c8835aa89c46394f200592",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "6ca8fedec8b1e32724893789450b73d58c693aff49e3ea2fae34d2918c856a50",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "2b0a033b624d4ad3a6df80e1cf2bd65ca33aff78fdb4042aaac484424bc8ac38",
+          "owner": "unresolved"
+        },
+        {
+          "page": 5,
+          "sha": "2ad1c48f9bd1691ad076c9e85f60a86a5dc640662cd8481c7651542dc884c352",
+          "owner": "unresolved"
+        }
+      ],
+      "euclidean": [
+        {
+          "page": 5,
+          "sha": "6ca8fedec8b1e32724893789450b73d58c693aff49e3ea2fae34d2918c856a50",
+          "owner": "unresolved"
+        }
+      ],
+      "svc": [
+        {
+          "page": 5,
+          "sha": "a319db29da58184a2550e34c28792628dfc2c10d0c77c41715dee37aa7170916",
+          "owner": "unresolved"
+        }
+      ],
+      "resource_control": [
+        {
+          "page": 6,
+          "sha": "91bcf153887c9a4f8e92922142ee73aeda9063e866d429e01fe3972256b9aa2e",
+          "owner": "unresolved"
+        }
+      ]
+    }
+  },
+  "glove": {
+    "hits": 2,
+    "total": 2,
+    "refs": {
+      "word_output": [
+        {
+          "page": 7,
+          "sha": "3a291d667cb23ba51819511e702280b859959da6f4fef6ae02cd3efdec8fffe5",
+          "owner": "unresolved"
+        }
+      ],
+      "cooccurrence_input": [
+        {
+          "page": 2,
+          "sha": "12f58af79cec164be53e0b69d21ffb5b92541b52c7ac2250522c25a4c2d850fc",
+          "owner": "unresolved"
+        }
+      ]
+    }
+  },
+  "sbert": {
+    "hits": 4,
+    "total": 4,
+    "refs": {
+      "sentence_output": [
+        {
+          "page": 1,
+          "sha": "b5b1f4da7d4988665c0c5596d5502f0771828581704045be834a24b6093bd701",
+          "owner": "ambiguous"
+        },
+        {
+          "page": 1,
+          "sha": "9c02b97859ddac770ddeaf65784f290e560e0bd397b8764ef4f20f48e284bd6b",
+          "owner": "unresolved"
+        },
+        {
+          "page": 2,
+          "sha": "1a1f98470ceb48466529cc5f7721c84866bab773ceb1075de7f1be7510da9a9c",
+          "owner": "unresolved"
+        },
+        {
+          "page": 3,
+          "sha": "d4aae664dc845dee53c0785436929885993a15f58ace031d88b02c3c61a04dd3",
+          "owner": "SBERT"
+        },
+        {
+          "page": 6,
+          "sha": "26c91edf529b0c39611bf1c77a7982f2280a98e879ea367f1c96ab3f85aadb99",
+          "owner": "unresolved"
+        }
+      ],
+      "pooling=MEAN": [
+        {
+          "page": 3,
+          "sha": "28b539bd03d534baa26bd439004ccbe922e8703f6f8e63df98d27241c9326b90",
+          "owner": "unresolved"
+        },
+        {
+          "page": 4,
+          "sha": "afc0373722b5b903fbe4c599139621e80ee7c0514970addeeb652eb6a7bf8160",
+          "owner": "unresolved"
+        }
+      ],
+      "batch=16": [
+        {
+          "page": 4,
+          "sha": "dfa525445655185dfff08be6fbb11cc5bb9e5e0c8b1b079e26daa54734d37098",
+          "owner": "unresolved"
+        }
+      ],
+      "snli": [
+        {
+          "page": 3,
+          "sha": "1461acaba4ea433610232b3f2a775c56f60c0f57c874d18f0064717546649f79",
+          "owner": "SBERT"
+        }
+      ]
+    }
+  }
+}

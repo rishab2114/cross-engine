@@ -1,30 +1,157 @@
 {
-"0":["measurement","parameter"],
-"1":["output"],
-"2":["parameter"],
-"6":[],
-"9":[],
-"11":[],
-"27":[],
-"32":["assumption"],
-"40":["input"],
-"41":["input","output"],
-"42":["output"],
-"43":[],
-"44":["parameter"],
-"68":["assumption"],
-"99":["measurement"],
-"100":["measurement"],
-"114":["assumption","parameter"],
-"115":[],
-"117":["input"],
-"118":["assumption"],
-"120":[],
-"122":["input"],
-"123":["output"],
-"137":["measurement"],
-"552":["input"],
-"553":[],
-"554":["assumption"],
-"555":["assumption"]
+  "0": {
+    "sha": "165d4ca2c63ae7dd29f2a4db1027322fc7b3e020c40722855e08c80cb5d65c57",
+    "supported": [
+      "measurement",
+      "parameter"
+    ]
+  },
+  "1": {
+    "sha": "ac56afbf6e1a2a113cc46105b443fbc2192ccd092d0e3ca1e01230b689c87b37",
+    "supported": [
+      "output"
+    ]
+  },
+  "2": {
+    "sha": "c95f04fd8a6eaf27873139573dc07a6bec49334d34d3f62ee19eae278d3ffdc8",
+    "supported": [
+      "parameter"
+    ]
+  },
+  "6": {
+    "sha": "1f194a5a4bc6a4a8a8d0442042d25c73aa5993b1375458296e3b336331bf710d",
+    "supported": []
+  },
+  "9": {
+    "sha": "e3729008003b0171745307736d97f679e6e303fe85d9e6a791382232144033b6",
+    "supported": []
+  },
+  "11": {
+    "sha": "376ccb1f053eece12318e080879383c499af8b2c4da4e039e69ece85ce614f61",
+    "supported": []
+  },
+  "27": {
+    "sha": "475cde340d648bd13c3f6cac9cdfafe5ef230facab2514661e81e0ca14193d43",
+    "supported": []
+  },
+  "32": {
+    "sha": "3809194dc670071626bf05e24263ca168e52946d5b5e5609e0262b4bd5c919f7",
+    "supported": [
+      "assumption"
+    ]
+  },
+  "40": {
+    "sha": "1423263d8235a8eb26f10aa91af83dc4b6bdba32235deada04bb0ca8a1336dc6",
+    "supported": [
+      "input"
+    ]
+  },
+  "41": {
+    "sha": "1d59b876d12d08dc82351d47837fb354b5289930d7d8818a33550281843065d0",
+    "supported": [
+      "input",
+      "output"
+    ]
+  },
+  "42": {
+    "sha": "0d4500b4da8cca9d8a4e13e8c4380054181b28442b2e054fe5e0483a66abcd1b",
+    "supported": [
+      "output"
+    ]
+  },
+  "43": {
+    "sha": "bb21c62b23aeec6d1a96fc4b09d21879fb6d1ae7d2e44335f7ee9b7794d0e0f3",
+    "supported": []
+  },
+  "44": {
+    "sha": "3e040b0bc56212aa38316e9093aade9a79fc7940cc8b094efade039b3700ff52",
+    "supported": [
+      "parameter"
+    ]
+  },
+  "68": {
+    "sha": "c89ae822b904fc6b45aa87a9020ce041821b63b0a916de0dc0363efc331d47d1",
+    "supported": [
+      "assumption"
+    ]
+  },
+  "99": {
+    "sha": "63d3eaa44358f0e61d3fa9f5bc0b2854db10e22d1948f7d78c312be25967f9bf",
+    "supported": [
+      "measurement"
+    ]
+  },
+  "100": {
+    "sha": "0cd78c521b9f17e2c78cfc0ebdf226c9bcfd2c8c90b1157a8ab66fb04df9d820",
+    "supported": [
+      "measurement"
+    ]
+  },
+  "114": {
+    "sha": "46440e838a25a8b432f343cd58508215b2335c76483774329f65fde151efa012",
+    "supported": [
+      "assumption",
+      "parameter"
+    ]
+  },
+  "115": {
+    "sha": "b13c687835899da54396d4531d05625728987ca4161d5afd766acf80e94c4bfa",
+    "supported": []
+  },
+  "117": {
+    "sha": "62d098cc7814c926bc9f24de049923891ec19d9668b3298daf1308f12d3963f8",
+    "supported": [
+      "input"
+    ]
+  },
+  "118": {
+    "sha": "9ce92beca659dbbb99c8f3ad04cda5cb5147f388af987b341a1d96a120c14594",
+    "supported": [
+      "assumption"
+    ]
+  },
+  "120": {
+    "sha": "918d7bb6f0a1846a6a43035bb4f9b0635446870ee847dc38cccacc64dd9b6473",
+    "supported": []
+  },
+  "122": {
+    "sha": "335f02f303a11521a807fda3ef4bf6dec5c26dcff9a25e6e31e187c39899d009",
+    "supported": [
+      "input"
+    ]
+  },
+  "123": {
+    "sha": "bdebdd8833bdbac7463bef9641936092298632f9b1602359f16b8622fd1f0e34",
+    "supported": [
+      "output"
+    ]
+  },
+  "137": {
+    "sha": "3c70ea9ff504501d01bcef8f4d55a62e3cbdbd4c16772a2bf553f19f62b1ac21",
+    "supported": [
+      "measurement"
+    ]
+  },
+  "552": {
+    "sha": "43b578a52b750b410030b5ebeec4fff804fddfd39e0d5fa1b2c61a79e88f4e63",
+    "supported": [
+      "input"
+    ]
+  },
+  "553": {
+    "sha": "c092d41a70c64c8f91261330a49ba491badb627396d54782346475296224127c",
+    "supported": []
+  },
+  "554": {
+    "sha": "6b2980d1103e8d2aa2f2cdc5c1a53ccb91c0cd336bdedbe1262647b432177f52",
+    "supported": [
+      "assumption"
+    ]
+  },
+  "555": {
+    "sha": "9f0e24d60dc83d946c99357bacfacd68e23185d9fa1690e34be2b6780da60241",
+    "supported": [
+      "assumption"
+    ]
+  }
 }

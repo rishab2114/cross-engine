@@ -68,3 +68,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 13 December 2026 · Full methods evidence
 
 [Scoped transfer trial](../experiments/phase2/method_evidence/README.md). Full methods distinguish a flexible vector width from required word-level access and additional dictionary resources. Implemented and exercised two similarity features on a public fixture. 111 tests passed. Quantitative benefit and external validity remain unknown. Next assess independent methods and variant attribution.
+
+## 13 Dec 2026 · Automatic PDF evidence and controlled transfer
+
+[Audit and experiment](../experiments/phase2/transfer_validation/README.md). Six fresh papers, 7/10 and 2/4 passage targets before respective repairs. Not independent accuracy. Reduced list-supervised transfer failed to beat plain CBOW. Word overlap led both the standard and sentence-disjoint evaluations. Five seeds, 118 tests passed. No merge or frozen protocol change.

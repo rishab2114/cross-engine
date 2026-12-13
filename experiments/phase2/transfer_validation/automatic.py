@@ -1,8 +1,11 @@
 """Automatic PDF evidence candidates. Run privately to see original sentences."""
 
-import re, json, sys, subprocess
-from pathlib import Path
+import json
+import re
+import subprocess
+import sys
 from hashlib import sha256
+from pathlib import Path
 
 METHOD = r"\b(?:method\w*|materials|procedure\w*|instrument\w*|experiment\w*|model\w*|training|architecture|data|setup|approach|analysis|analyses|observations?|measurements?|implementation|simulation\w*|optimization|calibration|extraction|algorithm\w*|evaluation|detectors?|samples?|design)\b"
 ACT = r"\b(?:we|our team) (?:also |first |then )?(?:use[ds]?|adopt\w*|set|assum\w*|train\w*|fit\w*|measur\w*|select\w*|observ\w*|comput\w*|estimat\w*|perform\w*|apply|applied|choos\w*|chose|simulat\w*|consider\w*|evaluat\w*|calculat\w*|collect\w*)\b"
@@ -23,7 +26,7 @@ MEASURE = re.compile(
 
 
 def hit(p, t):
-    return bool(re.search(p, t, re.I))
+    return bool(re.search(p, t, re.IGNORECASE))
 
 
 def sections(raw):
@@ -32,7 +35,7 @@ def sections(raw):
     for page, body in enumerate(raw.split("\f"), 1):
         block = []
 
-        def flush():
+        def flush(block):
             return " ".join(" ".join(block).split())
 
         for line in body.split("\n") + [""]:
@@ -40,10 +43,10 @@ def sections(raw):
             if re.fullmatch(
                 r"(?:[IVX]+\.|\d+(?:\.\d+)*\.?)?\s*(?:references|bibliography|literature cited)",
                 t,
-                re.I,
+                re.IGNORECASE,
             ):
                 if block:
-                    yield page, section, active, flush()
+                    yield page, section, active, flush(block)
                 return
             heading = (
                 len(t) < 88
@@ -71,7 +74,7 @@ def sections(raw):
             )
             if heading or not t:
                 if block:
-                    yield page, section, active, flush()
+                    yield page, section, active, flush(block)
                 block = []
                 if heading:
                     section = t
@@ -94,9 +97,9 @@ def facts(text):
         else "unresolved"
     )
     measures = [
-        dict(value=m[1], unit=m[2], span=m.span()) for m in MEASURE.finditer(text)
+        {"value": m[1], "unit": m[2], "span": m.span()} for m in MEASURE.finditer(text)
     ]
-    params = [m.group() for m in re.finditer(PARAM, text, re.I)]
+    params = [m.group() for m in re.finditer(PARAM, text, re.IGNORECASE)]
     tags = []
     if hit(ASSUME, text):
         tags.append("assumption")
@@ -111,17 +114,17 @@ def facts(text):
         text,
     ):
         tags.append("output")
-    return dict(
-        tags=tags,
-        attribution=owner,
-        negation_cue=neg,
-        quantities=measures,
-        parameter_terms=params,
-        uncertainty=hit(
+    return {
+        "tags": tags,
+        "attribution": owner,
+        "negation_cue": neg,
+        "quantities": measures,
+        "parameter_terms": params,
+        "uncertainty": hit(
             r"\b(?:may|might|could|estimated|approximately|confidence|uncertain\w*)\b|±",
             text,
         ),
-    )
+    }
 
 
 def extract(raw):
