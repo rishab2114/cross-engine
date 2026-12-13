@@ -1,0 +1,18 @@
+[
+ ["The pipeline requires velocity measurements.", "Our sensor generates velocity measurements.", "The estimator uses velocity measurements.", true],
+ ["The solver needs boundary conditions.", "Boundary conditions are computed by the model.", "The experiment uses boundary conditions.", true],
+ ["The classifier requires sentiment lexicons.", "We extract sentiment knowledge from sentiment lexicons.", "Our method uses sentiment lexicons.", false],
+ ["Prediction requires motion vectors.", "Our generation model is fast.", "A detector uses motion vectors.", false],
+ ["Our detector requires feature vectors.", "We cannot generate feature vectors.", "The classifier uses feature vectors.", false],
+ ["Simulation requires input maps.", "The encoder may generate input maps.", "The solver uses input maps.", false],
+ ["Reconstruction needs depth maps.", "We produce depth maps.", "We use depth maps.", true],
+ ["Inference requires temperature estimates.", "We produce temperature estimates.", "Our method uses pressure estimates.", false],
+ ["Training requires reference labels.", "We generate training labels.", "The classifier uses training labels.", false],
+ ["The planner needs demand forecasts.", "We generate demand forecasts from survey responses.", "The scheduler uses demand forecasts.", true],
+ ["The pipeline requires signal spectra.", "The estimator fails to produce signal spectra.", "Our method uses signal spectra.", false],
+ ["Our model needs calibrated probabilities.", "We provide calibrated probabilities.", "Our classifier uses calibrated probabilities.", true],
+ ["The algorithm requires cost estimates.", "We predict cost estimates.", "The method uses cost estimates.", true],
+ ["The algorithm needs cost estimates.", "We predict cost estimates.", "The model does not use cost estimates.", false],
+ ["The simulation requires humidity measurements.", "We generate humidity measurements.", "We use temperature measurements.", false],
+ ["The pipeline needs annotated examples.", "We generate annotated examples.", "We train a classifier using annotated examples.", true]
+]

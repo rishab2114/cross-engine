@@ -56,3 +56,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 13 Dec 2026 · Question-to-proposal development
 
 [Experiment and evidence](../experiments/phase2/atom_trials/README.md). Three historical NLP tasks and one self-directed architecture task. The graph repeated existing ideas and sometimes linked incompatible senses. A specificity check still drifted off objective. Scope-aware conflict checks merit blind testing. No evidence of a discovery gain. Keep the generated portfolio for review, withhold adoption and leave registered work unchanged.
+
+## 13 Dec 2026 · Direction audit
+
+[Role checks](../experiments/phase2/atom_trials/DIRECTION.md) caught the lexicon inversion and nominal “generation” case. Exact resource identity produced zero complete chains in either corpus. Keep optional, measure missed matches independently and prioritize semantic alignment of needs and outputs. 103 tests passed. No registered changes.

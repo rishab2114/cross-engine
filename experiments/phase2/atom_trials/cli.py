@@ -14,9 +14,31 @@ def main():
     parser.add_argument("question")
     parser.add_argument("--facet", help="Search a single role instead of composing")
     parser.add_argument("--limit", type=int, default=5)
+    parser.add_argument(
+        "--direction",
+        action="store_true",
+        help="Annotate complementary proposals with dependency evidence",
+    )
+    parser.add_argument(
+        "--chains",
+        action="store_true",
+        help="Find resource matches for top question-relevant needs",
+    )
     args = parser.parse_args()
     papers = list(unique(json.loads(args.papers.read_text())))
     lib = Library(papers)
+    if args.chains:
+        from direction import find_chains
+
+        scores = (lib.X @ lib.v.transform([args.question]).T).toarray().ravel()
+        anchors = [
+            int(i)
+            for i in (-scores).argsort(kind="stable")
+            if scores[i] > 0 and "constraint" in lib.atoms[i]["roles"]
+        ][: args.limit]
+        for chain in find_chains(lib.atoms, anchors):
+            print(json.dumps(chain))
+        return
     if args.facet:
         if args.facet not in lib.roles:
             parser.error(
@@ -38,6 +60,10 @@ def main():
             "".join(json.dumps(a) + "\n" for a in lib.atoms)
         )
         for row in proposals(folder, "user"):
+            if args.direction:
+                from direction import annotate
+
+                annotate(row)
             print(json.dumps(row))
 
 

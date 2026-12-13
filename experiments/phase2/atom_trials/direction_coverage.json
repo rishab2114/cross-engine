@@ -1,0 +1,34 @@
+{
+  "self": {
+    "sentences": 177,
+    "phrases": {
+      "need": 3,
+      "input": 10,
+      "output": 8
+    },
+    "resolved_mentions": {
+      "need": 3,
+      "input": 10,
+      "output": 8
+    },
+    "need_output_distinct_work_keys": 0,
+    "input_output_distinct_work_keys": 0,
+    "chains": []
+  },
+  "history": {
+    "sentences": 20858,
+    "phrases": {
+      "input": 1318,
+      "output": 893,
+      "need": 99
+    },
+    "resolved_mentions": {
+      "input": 1446,
+      "output": 982,
+      "need": 102
+    },
+    "need_output_distinct_work_keys": 0,
+    "input_output_distinct_work_keys": 27,
+    "chains": []
+  }
+}

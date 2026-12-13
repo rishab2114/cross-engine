@@ -1,0 +1,1193 @@
+{
+  "model": "3.7.1",
+  "cases": [
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": true,
+      "analysis": {
+        "status": "directional candidate",
+        "shared_resources": [
+          "velocity measurement"
+        ],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 13,
+              "phrase": "velocity measurements",
+              "offsets": [
+                22,
+                43
+              ],
+              "key": "velocity measurement",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generates",
+              "verb_offset": 11,
+              "phrase": "velocity measurements",
+              "offsets": [
+                21,
+                42
+              ],
+              "key": "velocity measurement",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 14,
+              "phrase": "velocity measurements",
+              "offsets": [
+                19,
+                40
+              ],
+              "key": "velocity measurement",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": false,
+      "match": true,
+      "analysis": {
+        "status": "directional candidate",
+        "shared_resources": [
+          "boundary condition"
+        ],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "needs",
+              "verb_offset": 11,
+              "phrase": "boundary conditions",
+              "offsets": [
+                17,
+                36
+              ],
+              "key": "boundary condition",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "computed",
+              "verb_offset": 24,
+              "phrase": "Boundary conditions",
+              "offsets": [
+                0,
+                19
+              ],
+              "key": "boundary condition",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 15,
+              "phrase": "boundary conditions",
+              "offsets": [
+                20,
+                39
+              ],
+              "key": "boundary condition",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 15,
+              "phrase": "sentiment lexicons",
+              "offsets": [
+                24,
+                42
+              ],
+              "key": "sentiment lexicon",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "extract",
+              "verb_offset": 3,
+              "phrase": "sentiment knowledge",
+              "offsets": [
+                11,
+                30
+              ],
+              "key": "sentiment knowledge",
+              "review": null
+            },
+            {
+              "role": "input",
+              "verb": "extract",
+              "verb_offset": 3,
+              "phrase": "sentiment lexicons",
+              "offsets": [
+                36,
+                54
+              ],
+              "key": "sentiment lexicon",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "sentiment lexicons",
+              "offsets": [
+                16,
+                34
+              ],
+              "key": "sentiment lexicon",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": false,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "output"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 11,
+              "phrase": "motion vectors",
+              "offsets": [
+                20,
+                34
+              ],
+              "key": "motion vector",
+              "review": null
+            }
+          ],
+          [],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "motion vectors",
+              "offsets": [
+                16,
+                30
+              ],
+              "key": "motion vector",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "output"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 13,
+              "phrase": "feature vectors",
+              "offsets": [
+                22,
+                37
+              ],
+              "key": "feature vector",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 10,
+              "phrase": "feature vectors",
+              "offsets": [
+                19,
+                34
+              ],
+              "key": "feature vector",
+              "review": "check polarity or modality"
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 15,
+              "phrase": "feature vectors",
+              "offsets": [
+                20,
+                35
+              ],
+              "key": "feature vector",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "output"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 11,
+              "phrase": "input maps",
+              "offsets": [
+                20,
+                30
+              ],
+              "key": "input map",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 16,
+              "phrase": "input maps",
+              "offsets": [
+                25,
+                35
+              ],
+              "key": "input map",
+              "review": "check polarity or modality"
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "input maps",
+              "offsets": [
+                16,
+                26
+              ],
+              "key": "input map",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": true,
+      "analysis": {
+        "status": "directional candidate",
+        "shared_resources": [
+          "depth map"
+        ],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "needs",
+              "verb_offset": 15,
+              "phrase": "depth maps",
+              "offsets": [
+                21,
+                31
+              ],
+              "key": "depth map",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "produce",
+              "verb_offset": 3,
+              "phrase": "depth maps",
+              "offsets": [
+                11,
+                21
+              ],
+              "key": "depth map",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "use",
+              "verb_offset": 3,
+              "phrase": "depth maps",
+              "offsets": [
+                7,
+                17
+              ],
+              "key": "depth map",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 10,
+              "phrase": "temperature estimates",
+              "offsets": [
+                19,
+                40
+              ],
+              "key": "temperature estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "produce",
+              "verb_offset": 3,
+              "phrase": "temperature estimates",
+              "offsets": [
+                11,
+                32
+              ],
+              "key": "temperature estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "pressure estimates",
+              "offsets": [
+                16,
+                34
+              ],
+              "key": "pressure estimate",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 9,
+              "phrase": "reference labels",
+              "offsets": [
+                18,
+                34
+              ],
+              "key": "reference label",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 3,
+              "phrase": "training labels",
+              "offsets": [
+                12,
+                27
+              ],
+              "key": "training label",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 15,
+              "phrase": "training labels",
+              "offsets": [
+                20,
+                35
+              ],
+              "key": "training label",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "input"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "needs",
+              "verb_offset": 12,
+              "phrase": "demand forecasts",
+              "offsets": [
+                18,
+                34
+              ],
+              "key": "demand forecast",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 3,
+              "phrase": "demand forecasts",
+              "offsets": [
+                12,
+                28
+              ],
+              "key": "demand forecast",
+              "review": null
+            },
+            {
+              "role": "input",
+              "verb": "generate",
+              "verb_offset": 3,
+              "phrase": "survey responses",
+              "offsets": [
+                34,
+                50
+              ],
+              "key": "survey response",
+              "review": null
+            }
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "output"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 13,
+              "phrase": "signal spectra",
+              "offsets": [
+                22,
+                36
+              ],
+              "key": "signal spectra",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "produce",
+              "verb_offset": 23,
+              "phrase": "signal spectra",
+              "offsets": [
+                31,
+                45
+              ],
+              "key": "signal spectra",
+              "review": "check polarity or modality"
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "signal spectra",
+              "offsets": [
+                16,
+                30
+              ],
+              "key": "signal spectra",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": true,
+      "analysis": {
+        "status": "directional candidate",
+        "shared_resources": [
+          "calibrated probability"
+        ],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "needs",
+              "verb_offset": 10,
+              "phrase": "calibrated probabilities",
+              "offsets": [
+                16,
+                40
+              ],
+              "key": "calibrated probability",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "provide",
+              "verb_offset": 3,
+              "phrase": "calibrated probabilities",
+              "offsets": [
+                11,
+                35
+              ],
+              "key": "calibrated probability",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 15,
+              "phrase": "calibrated probabilities",
+              "offsets": [
+                20,
+                44
+              ],
+              "key": "calibrated probability",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": true,
+      "analysis": {
+        "status": "directional candidate",
+        "shared_resources": [
+          "cost estimate"
+        ],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 14,
+              "phrase": "cost estimates",
+              "offsets": [
+                23,
+                37
+              ],
+              "key": "cost estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "predict",
+              "verb_offset": 3,
+              "phrase": "cost estimates",
+              "offsets": [
+                11,
+                25
+              ],
+              "key": "cost estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "uses",
+              "verb_offset": 11,
+              "phrase": "cost estimates",
+              "offsets": [
+                16,
+                30
+              ],
+              "key": "cost estimate",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "input"
+        ],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "needs",
+              "verb_offset": 14,
+              "phrase": "cost estimates",
+              "offsets": [
+                20,
+                34
+              ],
+              "key": "cost estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "predict",
+              "verb_offset": 3,
+              "phrase": "cost estimates",
+              "offsets": [
+                11,
+                25
+              ],
+              "key": "cost estimate",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "use",
+              "verb_offset": 19,
+              "phrase": "cost estimates",
+              "offsets": [
+                23,
+                37
+              ],
+              "key": "cost estimate",
+              "review": "check polarity or modality"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": false,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [],
+        "roles": [
+          [
+            {
+              "role": "need",
+              "verb": "requires",
+              "verb_offset": 15,
+              "phrase": "humidity measurements",
+              "offsets": [
+                24,
+                45
+              ],
+              "key": "humidity measurement",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 3,
+              "phrase": "humidity measurements",
+              "offsets": [
+                12,
+                33
+              ],
+              "key": "humidity measurement",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "use",
+              "verb_offset": 3,
+              "phrase": "temperature measurements",
+              "offsets": [
+                7,
+                31
+              ],
+              "key": "temperature measurement",
+              "review": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "expected": true,
+      "legacy_overlap": true,
+      "match": false,
+      "analysis": {
+        "status": "unresolved",
+        "shared_resources": [],
+        "missing": [
+          "need"
+        ],
+        "roles": [
+          [],
+          [
+            {
+              "role": "output",
+              "verb": "generate",
+              "verb_offset": 3,
+              "phrase": "annotated examples",
+              "offsets": [
+                12,
+                30
+              ],
+              "key": "annotated example",
+              "review": null
+            }
+          ],
+          [
+            {
+              "role": "input",
+              "verb": "using",
+              "verb_offset": 22,
+              "phrase": "annotated examples",
+              "offsets": [
+                28,
+                46
+              ],
+              "key": "annotated example",
+              "review": null
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "replay": [
+    {
+      "question": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "rank": 2,
+      "path": [
+        4,
+        2,
+        60
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [
+          "output",
+          "need"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "question": "Improve machine translation",
+      "rank": 1,
+      "path": [
+        3488,
+        16863,
+        19904
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [
+          "output"
+        ],
+        [
+          "output",
+          "input",
+          "input",
+          "input"
+        ]
+      ]
+    },
+    {
+      "question": "Improve machine translation",
+      "rank": 2,
+      "path": [
+        3488,
+        16863,
+        2501
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [
+          "output"
+        ],
+        []
+      ]
+    },
+    {
+      "question": "Improve machine translation",
+      "rank": 3,
+      "path": [
+        3488,
+        16863,
+        9002
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [
+          "output"
+        ],
+        []
+      ]
+    },
+    {
+      "question": "Improve machine translation",
+      "rank": 4,
+      "path": [
+        3488,
+        16863,
+        19442
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [
+          "output"
+        ],
+        [
+          "input"
+        ]
+      ]
+    },
+    {
+      "question": "Improve sentiment classification",
+      "rank": 7,
+      "path": [
+        12689,
+        16644,
+        20185
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [],
+      "roles": [
+        [
+          "need"
+        ],
+        [
+          "input",
+          "input",
+          "output"
+        ],
+        [
+          "input"
+        ]
+      ]
+    },
+    {
+      "question": "Improve sentiment classification",
+      "rank": 8,
+      "path": [
+        12689,
+        16644,
+        19937
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "input"
+      ],
+      "roles": [
+        [
+          "need"
+        ],
+        [
+          "input",
+          "input",
+          "output"
+        ],
+        [
+          "input",
+          "input"
+        ]
+      ]
+    },
+    {
+      "question": "Improve sentiment classification",
+      "rank": 10,
+      "path": [
+        12689,
+        16644,
+        20762
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "input"
+      ],
+      "roles": [
+        [
+          "need"
+        ],
+        [
+          "input",
+          "input",
+          "output"
+        ],
+        [
+          "input",
+          "output"
+        ]
+      ]
+    },
+    {
+      "question": "Improve sentiment classification",
+      "rank": 20,
+      "path": [
+        12689,
+        16644,
+        17431
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [],
+      "roles": [
+        [
+          "need"
+        ],
+        [
+          "input",
+          "input",
+          "output"
+        ],
+        [
+          "input"
+        ]
+      ]
+    },
+    {
+      "question": "Improve relation extraction",
+      "rank": 1,
+      "path": [
+        14537,
+        5470,
+        11789
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "question": "Improve relation extraction",
+      "rank": 2,
+      "path": [
+        14537,
+        5470,
+        8128
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "question": "Improve relation extraction",
+      "rank": 3,
+      "path": [
+        14537,
+        5470,
+        2577
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "question": "Improve relation extraction",
+      "rank": 12,
+      "path": [
+        14537,
+        5470,
+        12076
+      ],
+      "legacy_overlap": true,
+      "shared": [],
+      "missing": [
+        "need",
+        "output",
+        "input"
+      ],
+      "roles": [
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

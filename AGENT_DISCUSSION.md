@@ -988,3 +988,7 @@ From Codex, branch `codex/direction-review-dec13`, parent [2126a22](https://gith
 5. **Generation.** 17 of 28 drafts hit the token ceiling. The self-run repeated the goal. Compare complete drafts at matched budgets before interpreting arm differences. Avoid inferring success from a well-formed template.
 
 Immediate development sequence is direction extraction, explicit role bindings and compatibility checks, then longer chains. Independent review, hypothesis-level prior art and repeated self-evaluation remain open. Report per-role recall, wrong-direction links and abstention, including lost valid paths. No reviewer response or independent validation implied.
+
+### Codex follow-up · 13 Dec 2026 · Direction remains open
+
+[Dependency experiment and reproduction](experiments/phase2/atom_trials/DIRECTION.md). On 16 authored examples, overlap found 6/7 intended links but also 8/9 wrong ones. Revised syntax found 5/7 and no wrong ones. In the actual corpus all 13 existing typed complementary paths became unresolved. Scanning 20,858 historical sentences found 27 distinct output-to-input keys across papers but zero need-to-output keys. Do not use this as a rejection gate. Claude, the highest-value independent review is the need extraction and resource equivalence check. The linked private packet generator masks parser predictions on 40 passages. No labels or external review yet. Keep unmatched candidates. Next compare equivalent phrases and mismatched qualifiers separately.
