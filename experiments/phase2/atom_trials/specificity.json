@@ -1,0 +1,1194 @@
+{
+ "history": {
+  "Improve machine translation": {
+   "first_survivor": 13,
+   "candidates": [
+    {
+     "rank": 1,
+     "bridges": [
+      [],
+      [
+       "neural"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 2,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 3,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 4,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 5,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 6,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 7,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 8,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 9,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 10,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 11,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 12,
+     "bridges": [
+      [],
+      [
+       "neural"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 13,
+     "bridges": [
+      [
+       "statistical"
+      ],
+      [
+       "statistical"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 14,
+     "bridges": [
+      [
+       "neural"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 15,
+     "bridges": [
+      [
+       "statistical",
+       "systems"
+      ],
+      [
+       "statistical",
+       "systems"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 16,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 17,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 18,
+     "bridges": [
+      [
+       "neural"
+      ],
+      [
+       "neural",
+       "quality"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 19,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 20,
+     "bridges": [
+      [
+       "statistical",
+       "systems"
+      ],
+      [
+       "statistical"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 21,
+     "bridges": [
+      [
+       "improved"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 22,
+     "bridges": [
+      [],
+      [
+       "improved"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 23,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 24,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 25,
+     "bridges": [
+      [
+       "probability"
+      ],
+      [
+       "adaptation"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 26,
+     "bridges": [
+      [
+       "document",
+       "probability"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 27,
+     "bridges": [
+      [
+       "document",
+       "probability"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 28,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 29,
+     "bridges": [
+      [
+       "document",
+       "probability"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 30,
+     "bridges": [
+      [
+       "accuracy"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 31,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 32,
+     "bridges": [
+      [
+       "accuracy"
+      ],
+      []
+     ],
+     "passes": false
+    }
+   ]
+  },
+  "Improve sentiment classification": {
+   "first_survivor": 8,
+   "candidates": [
+    {
+     "rank": 1,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 2,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 3,
+     "bridges": [
+      [],
+      [
+       "tasks"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 4,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 5,
+     "bridges": [
+      [],
+      [
+       "lexicons"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 6,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 7,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 8,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      [
+       "lexicons"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 9,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 10,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 11,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 12,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 13,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 14,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 15,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 16,
+     "bridges": [
+      [],
+      [
+       "tasks"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 17,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 18,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 19,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 20,
+     "bridges": [
+      [
+       "lexicons"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 21,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 22,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 23,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 24,
+     "bridges": [
+      [
+       "conclude"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 25,
+     "bridges": [
+      [],
+      [
+       "prior"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 26,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 27,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 28,
+     "bridges": [
+      [
+       "tasks"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 29,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 30,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      [
+       "introduce"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 31,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      [
+       "level"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 32,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      []
+     ],
+     "passes": false
+    }
+   ]
+  },
+  "Improve relation extraction": {
+   "first_survivor": 29,
+   "candidates": [
+    {
+     "rank": 1,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 2,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 3,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 4,
+     "bridges": [
+      [],
+      [
+       "compared",
+       "consistent",
+       "improvements",
+       "significant"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 5,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 6,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 7,
+     "bridges": [
+      [
+       "adaptation",
+       "domain"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 8,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 9,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 10,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 11,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 12,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 13,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 14,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 15,
+     "bridges": [
+      [],
+      [
+       "issue"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 16,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 17,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 18,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 19,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 20,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 21,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 22,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 23,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 24,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 25,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 26,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 27,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 28,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 29,
+     "bridges": [
+      [
+       "linear",
+       "time"
+      ],
+      [
+       "linear",
+       "randomized",
+       "time"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 30,
+     "bridges": [
+      [
+       "linear",
+       "time"
+      ],
+      [
+       "linear",
+       "time"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 31,
+     "bridges": [
+      [
+       "algorithm",
+       "linear",
+       "time"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 32,
+     "bridges": [
+      [
+       "linear",
+       "time"
+      ],
+      [
+       "linear",
+       "randomized"
+      ]
+     ],
+     "passes": true
+    }
+   ]
+  }
+ },
+ "self": {
+  "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?": {
+   "first_survivor": 22,
+   "candidates": [
+    {
+     "rank": 1,
+     "bridges": [
+      [],
+      [
+       "design",
+       "experiments",
+       "validate"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 2,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 3,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 4,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 5,
+     "bridges": [
+      [],
+      [
+       "present"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 6,
+     "bridges": [
+      [],
+      [
+       "findings"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 7,
+     "bridges": [
+      [
+       "contradictions"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 8,
+     "bridges": [
+      [],
+      [
+       "findings"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 9,
+     "bridges": [
+      [
+       "findings"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 10,
+     "bridges": [
+      [],
+      [
+       "findings"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 11,
+     "bridges": [
+      [
+       "iterative"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 12,
+     "bridges": [
+      [
+       "iterative"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 13,
+     "bridges": [
+      [],
+      [
+       "contradictions"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 14,
+     "bridges": [
+      [
+       "contradictions"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 15,
+     "bridges": [
+      [],
+      [
+       "findings"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 16,
+     "bridges": [
+      [],
+      [
+       "address"
+      ]
+     ],
+     "passes": false
+    },
+    {
+     "rank": 17,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 18,
+     "bridges": [
+      [
+       "contradictions"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 19,
+     "bridges": [
+      [
+       "iterative"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 20,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 21,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 22,
+     "bridges": [
+      [
+       "iterative"
+      ],
+      [
+       "typically",
+       "validated"
+      ]
+     ],
+     "passes": true
+    },
+    {
+     "rank": 23,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 24,
+     "bridges": [
+      [
+       "contradictions"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 25,
+     "bridges": [
+      [],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 26,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 27,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 28,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      []
+     ],
+     "passes": false
+    },
+    {
+     "rank": 29,
+     "bridges": [
+      [
+       "optimization"
+      ],
+      [
+       "evaluates",
+       "introduce"
+      ]
+     ],
+     "passes": true
+    }
+   ]
+  }
+ }
+}

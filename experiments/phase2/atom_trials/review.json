@@ -1,0 +1,650 @@
+[
+  {
+    "id": "49e112f690c3",
+    "objective": "Improve machine translation",
+    "proposal": "**Intervention:** Combine linguistic resources and evaluation techniques for cross-document automatic content extraction.\n\n**Assumption:** The combination of linguistic resources and evaluation techniques will improve the accuracy of cross-document automatic content extraction.\n\n**Predicted Change:** The combination of linguistic resources and evaluation techniques will enhance the accuracy of cross-document automatic content extraction.\n\n**Comparator:** The combination of linguistic resources and evaluation techniques will be compared with the traditional approach.\n\n**Metric:** The combination of linguistic resources and evaluation techniques will be evaluated using a set of metrics.\n\n**Failure Condition:** The combination of linguistic resources and evaluation techniques will fail to improve the accuracy of cross-document automatic content extraction.",
+    "references": [
+      {
+        "work": "32156360",
+        "sentence": 0
+      },
+      {
+        "work": "35133176",
+        "sentence": 0
+      },
+      {
+        "work": "7511759",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "6374e35434f7",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** Neuro-Symbolic Hypothesis Engine (NSHE)\n\n**Assumption:** The engine ingests scientific claims as structured relational hypotheses and maintains an honest, independently-grounded belief over them.\n\n**Predicted Change:** The engine can generate diverse scientific hypotheses with stronger evidence grounding.\n\n**Comparator:** The engine can generate hypotheses that are more likely to be true.\n\n**Metric:** The engine can generate hypotheses that are more likely to be true.\n\n**Failure Condition:** The engine can generate hypotheses that are less likely to be true.\n\n**Intervention:** NSHE\n\n**Assumption:** The engine ingests scientific claims as structured relational",
+    "references": [
+      {
+        "work": "generating-literature-driven-scientific-theories-at-scale-6mfp7omcbgv0",
+        "sentence": 0
+      },
+      {
+        "work": "representing-contested-scientific-claims-as-structured-edtc1hj35w4e",
+        "sentence": 0
+      },
+      {
+        "work": "neuro-symbolic-hypothesis-engine-a-unified-architecture-for-aml2rtea234y",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "dfc5ea57f663",
+    "objective": "Improve machine translation",
+    "proposal": "**Research Proposal**\n\n**Intervention:** Embedding Web-based Statistical Translation Models in Cross-Language Information Retrieval\n\n**Assumption:** The output of the embedding models will satisfy the requirement for cross-language information retrieval\n\n**Predicted Change:** The embedding models will generate translations that are more accurate and relevant to the target language\n\n**Comparator:** Neural-based machine translation for medical text domain\n\n**Metric:** Mean Absolute Error (MAE)\n\n**Failure Condition:** The embedding models will not generate translations that are as accurate and relevant to the target language\n\n**Failure Condition:** The embedding models will not generate translations that are as accurate and relevant to the target",
+    "references": [
+      {
+        "work": "5764728",
+        "sentence": 0
+      },
+      {
+        "work": "15218663",
+        "sentence": 5
+      },
+      {
+        "work": "18017180",
+        "sentence": 6
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "03c30ca7c903",
+    "objective": "Improve machine translation",
+    "proposal": "Intervention: Combination of Deep Neural Language Models (NLMs) and Supervised Attention Mechanisms for Neural Machine Translation (MT) with Dependency-Based Decipherment for Resource-Limited MT.\n\nAssumption: The combination of NLMs and supervised attention mechanisms for MT with dependency-based decipherment for resource-limited MT will improve MT performance.\n\nPredicted change: The combination will improve MT performance by leveraging the generalization ability of NLMs and the alignment accuracy of supervised attention mechanisms.\n\nComparator: Training sentence pairs from a large amount of genuinely non-parallel data.\n\nMetric: Alignment accuracy of the trained sentence pairs.\n\nFailure condition: The",
+    "references": [
+      {
+        "work": "6850604",
+        "sentence": 0
+      },
+      {
+        "work": "18193214",
+        "sentence": 0
+      },
+      {
+        "work": "12959203",
+        "sentence": 1
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "f75e55abb37e",
+    "objective": "Improve machine translation",
+    "proposal": "**Intervention:** Combine paraphrases with local language models (LLMs) in SMT systems.\n\n**Assumption:** The combination of paraphrases with LLMs will lead to significant improvements in translation quality.\n\n**Predicted Change:** Translation quality will improve due to the combined effect of paraphrases and LLMs.\n\n**Comparator:** A control group without LLMs.\n\n**Metric:** Translation quality score (e.g., BLEU score).\n\n**Failure Condition:** The combination of paraphrases and LLMs will not lead to significant improvements in translation quality.",
+    "references": [
+      {
+        "work": "791881",
+        "sentence": 4
+      },
+      {
+        "work": "17455216",
+        "sentence": 0
+      },
+      {
+        "work": "9584295",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "e6e3dfe327b9",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Semi-supervised learning for relation extraction\n\n**Assumption:** The existing relation topics generated from the Wikipedia repository are not sufficient to improve the performance of relation extraction.\n\n**Predicted change:** The performance of relation extraction will be significantly improved by using the relation topics generated from the Wikipedia repository.\n\n**Comparator:** The performance of relation extraction using the existing relation topics and the performance of relation extraction using the relation topics generated from the Wikipedia repository.\n\n**Metric:** The accuracy of relation extraction using the existing relation topics and the accuracy of relation extraction using the relation topics generated from the Wikipedia repository.\n\n**Failure condition:** The performance of relation extraction",
+    "references": [
+      {
+        "work": "2335236",
+        "sentence": 7
+      },
+      {
+        "work": "53786958",
+        "sentence": 7
+      },
+      {
+        "work": "546306",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "1a611c2dcbbb",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Combine shallow and deep syntactic processing with semantic information using kernel methods for semantic relation extraction.\n\n**Assumption:** The combination of shallow and deep syntactic processing with semantic information using kernel methods can improve the accuracy of semantic relation extraction.\n\n**Predicted Change:** The combination of shallow and deep syntactic processing with semantic information using kernel methods can lead to a more accurate extraction of semantic relations.\n\n**Comparator:** Biomedical IE\n\n**Metric:** F1 score\n\n**Failure Condition:** The combination of shallow and deep syntactic processing with semantic information using kernel methods may not improve the accuracy of semantic relation extraction.",
+    "references": [
+      {
+        "work": "195717148",
+        "sentence": 0
+      },
+      {
+        "work": "752623",
+        "sentence": 0
+      },
+      {
+        "work": "30606",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "8820678f7c86",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** Cross Engine generates diverse scientific hypotheses with stronger evidence grounding.\n\n**Assumption:** Cross Engine can generate hypotheses that are grounded in explicit, navigable chains of evidence.\n\n**Predicted Change:** Hypotheses generated by Cross Engine will be more robust and evidence-grounded.\n\n**Comparator:** Hypotheses generated by Cross Engine will be compared against hypotheses generated by other models.\n\n**Metric:** Hypotheses generated by Cross Engine will be compared against hypotheses generated by other models using a metric such as accuracy, novelty, or impact.\n\n**Failure Condition:** Hypotheses generated by Cross Engine will fail if they are not grounded in explicit",
+    "references": [
+      {
+        "work": "hallucination-as-a-feature-not-a-defect-evaluating-a-multi-3f55dm6lj1ww",
+        "sentence": 0
+      },
+      {
+        "work": "evidence-paths-grounding-llm-generated-hypotheses-in-1szrio4o5x0p",
+        "sentence": 1
+      },
+      {
+        "work": "continuous-knowledge-metabolism-generating-scientific-hcsflbfx0mjf",
+        "sentence": 1
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "9b8566435426",
+    "objective": "Improve sentiment classification",
+    "proposal": "Intervention: Introduce a hybrid approach that combines sentiment lexicons into a machine learning approach to improve sentiment classification in tweets.\n\nAssumption: The hybrid approach will incorporate sentiment lexicons into a machine learning approach to improve sentiment classification in tweets.\n\nPredicted change: The hybrid approach will improve the accuracy of sentiment classification in tweets.\n\nComparator: The hybrid approach will compare to the existing machine learning approach.\n\nMetric: The hybrid approach will use a metric such as precision, recall, or F1 score to evaluate the performance of the hybrid approach.\n\nFailure condition: The hybrid approach will fail if the existing machine learning approach is not able to improve the accuracy",
+    "references": [
+      {
+        "work": "15303419",
+        "sentence": 5
+      },
+      {
+        "work": "7105713",
+        "sentence": 3
+      },
+      {
+        "work": "14688775",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "b3cffa78f280",
+    "objective": "Improve relation extraction",
+    "proposal": "**Research Objective:** Improve relation extraction\n\n**Strategy:** Combine all supplied sources\n\n**Evidence Excerpts (Data Only):**\n\n1. **Assumption:** The relation extraction system is currently not accurate, leading to errors in information retrieval.\n2. **Predicted Change:** The accuracy of the relation extraction system will be significantly improved, leading to more accurate information retrieval.\n3. **Comparator:** A new relation extraction system with improved accuracy.\n4. **Metric:** Precision (the percentage of correct matches) and recall (the percentage of relevant matches).\n5. **Failure Condition:** The current system has a high rate of false positives and false",
+    "references": [],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "e02482afbd04",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** Cross Engine's AI-driven hypothesis generation system\n\n**Assumption:** The system can generate hypotheses that are diverse, robust, and grounded in evidence\n\n**Predicted Change:** The system should be able to generate hypotheses that are more diverse, robust, and grounded in evidence\n\n**Comparator:** A control group of hypotheses generated by a traditional research method\n\n**Metric:** A measure of the diversity of hypotheses, such as the number of novel hypotheses, the number of hypotheses with strong evidence, and the number of hypotheses with both novel and strong evidence\n\n**Failure Condition:** The system should not generate hypotheses that are too diverse, too",
+    "references": [
+      {
+        "work": "bayes-entropy-collaborative-driven-agents-for-research-mrzmwn9escep",
+        "sentence": 0
+      },
+      {
+        "work": "evidence-paths-grounding-llm-generated-hypotheses-in-1szrio4o5x0p",
+        "sentence": 1
+      },
+      {
+        "work": "bridging-the-disciplinary-divide-co-creating-research-ideas-rpgxxpmpvu",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "a1d6aed7f376",
+    "objective": "Improve machine translation",
+    "proposal": "**Intervention:** Transfer the mechanism of machine translation to improve machine translation.\n\n**Assumption:** The mechanism of machine translation is effective.\n\n**Predicted Change:** Improved performance on machine translation.\n\n**Comparator:** German-English machine translation.\n\n**Metric:** Accuracy.\n\n**Failure Condition:** No improvement in accuracy.",
+    "references": [
+      {
+        "work": "1944640",
+        "sentence": 1
+      },
+      {
+        "work": "14096841",
+        "sentence": 5
+      },
+      {
+        "work": "6850604",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "700ce4a83866",
+    "objective": "Improve machine translation",
+    "proposal": "**Intervention:** Combine morphological knowledge with statistical machine translation (SMT) to improve Arabic-English statistical machine translation (SMT) on dialectal Arabic text.\n\n**Assumption:** The use of morphological knowledge in SMT will improve the quality of Arabic-English SMT on dialectal Arabic text.\n\n**Predicted Change:** The performance of a statistical machine translation system will be improved by combining morphological knowledge with SMT on dialectal Arabic text.\n\n**Comparator:** A statistical machine translation system trained on a small amount of bilingual training data.\n\n**Metric:** The performance of a statistical machine translation system trained on a small amount of",
+    "references": [
+      {
+        "work": "15389538",
+        "sentence": 0
+      },
+      {
+        "work": "9584295",
+        "sentence": 0
+      },
+      {
+        "work": "1944640",
+        "sentence": 1
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "8ed6e8f5a586",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** Cross Engine generates diverse scientific hypotheses with stronger evidence grounding.\n\n**Assumption:** The output of Cross Engine satisfies the requirement before integration.\n\n**Predicted Change:** The output of Cross Engine will generate hypotheses that are more robust and evidence-based.\n\n**Comparator:** The output of Cross Engine will compare to the output of another tool, e.g., a machine learning model, to assess its evidence grounding.\n\n**Metric:** The output of Cross Engine will measure the strength of evidence grounding, such as the number of citations, peer reviews, or other metrics.\n\n**Failure Condition:** The output of Cross Engine will fail if it does not generate",
+    "references": [
+      {
+        "work": "bridging-the-disciplinary-divide-co-creating-research-ideas-rpgxxpmpvu",
+        "sentence": 0
+      },
+      {
+        "work": "towards-reliable-ai-scientists-0cwr650cua9a",
+        "sentence": 4
+      },
+      {
+        "work": "large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+        "sentence": 2
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "1d2d47b50f38",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** Cross Engine's automated hypothesis generation system\n\n**Assumption:** The system can generate hypotheses that are diverse, robust, and grounded in evidence\n\n**Predicted Change:** The system should be able to generate hypotheses that are more diverse, robust, and grounded in evidence\n\n**Comparator:** A set of hypotheses that are similar to the original research problem\n\n**Metric:** A measure of the diversity of the generated hypotheses\n\n**Failure Condition:** The system should not generate hypotheses that are too diverse or grounded in evidence, but rather should generate hypotheses that are more diverse and grounded in evidence.",
+    "references": [
+      {
+        "work": "bayes-entropy-collaborative-driven-agents-for-research-mrzmwn9escep",
+        "sentence": 0
+      },
+      {
+        "work": "iterative-hypothesis-generation-for-scientific-discovery-x1goz4rd2pf4",
+        "sentence": 0
+      },
+      {
+        "work": "agentic-ai-for-autonomous-scientific-research-a-multi-agent-tl330sw3s7at",
+        "sentence": 1
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "944ba8aaf531",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Intervention:** Introduce a new hybrid approach that combines sentiment lexicons with machine learning to improve sentiment classification in tweets.\n\n**Assumption:** The new approach will incorporate sentiment lexicons into a machine learning model to improve sentiment classification.\n\n**Predicted Change:** The new approach will improve the accuracy of sentiment classification in tweets.\n\n**Comparator:** Sentiment Lexicons and Machine Learning\n\n**Metric:** Accuracy\n\n**Failure Condition:** The new approach will not improve the accuracy of sentiment classification in tweets.",
+    "references": [
+      {
+        "work": "2286247",
+        "sentence": 1
+      },
+      {
+        "work": "15303419",
+        "sentence": 5
+      },
+      {
+        "work": "60773091",
+        "sentence": 6
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "d9e3cb17d016",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Implement a new evaluation framework for relation extraction that evaluates the effectiveness of evaluative arguments.\n\n**Assumption:** The new framework will be designed to measure the effectiveness of evaluative arguments in relation to real users.\n\n**Predicted Change:** The new framework will provide a more accurate measure of the effectiveness of evaluative arguments compared to existing methods.\n\n**Comparator:** The new framework will be compared to existing methods, such as the one described in [1], to determine if it provides a better measure of the effectiveness of evaluative arguments.\n\n**Metric:** The metric will be the accuracy of the evaluative arguments in relation to real users",
+    "references": [
+      {
+        "work": "18895336",
+        "sentence": 0
+      },
+      {
+        "work": "2692050",
+        "sentence": 11
+      },
+      {
+        "work": "62016977",
+        "sentence": 9
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "8b3b1300ceb5",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Intervention:** Fusing training data from multiple domains for sentiment classification.\n\n**Assumption:** The fusion of training data from multiple domains will improve the performance of sentiment classification.\n\n**Predicted Change:** The performance of sentiment classification will be improved by the fusion of training data from multiple domains.\n\n**Comparator:** Sentiment classification of reviews using SentiWordNet.\n\n**Metric:** The accuracy of sentiment classification.\n\n**Failure Condition:** The performance of sentiment classification will not improve by the fusion of training data from multiple domains.",
+    "references": [
+      {
+        "work": "60773091",
+        "sentence": 6
+      },
+      {
+        "work": "11978224",
+        "sentence": 0
+      },
+      {
+        "work": "14651385",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "2685bb23f17f",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Demotion of relation extraction between entities in documents to relation extraction between entity mentions\n\n**Assumption:** The output of relation extraction between entities in documents is not sufficient for relation extraction between entity mentions\n\n**Predicted Change:** The performance of relation extraction between entities in documents is degraded when the output is used for relation extraction between entity mentions\n\n**Comparator:** The performance of relation extraction between entities in documents\n\n**Metric:** Mean Average Precision (M-AP)\n\n**Failure Condition:** The performance of relation extraction between entities in documents is not improved when the output is used for relation extraction between entity mentions.",
+    "references": [
+      {
+        "work": "18895336",
+        "sentence": 0
+      },
+      {
+        "work": "543003",
+        "sentence": 6
+      },
+      {
+        "work": "546306",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "a7bfa6781626",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Combine linguistic resources and evaluation techniques for cross-document automatic content extraction.\n\n**Assumption:** The combination of linguistic resources and evaluation techniques will improve the accuracy of cross-document automatic content extraction.\n\n**Predicted Change:** The combination of linguistic resources and evaluation techniques will enhance the ability of cross-document automatic content extraction to accurately identify and extract relevant information from multiple documents.\n\n**Comparator:** The combination of linguistic resources and evaluation techniques will be compared with the traditional methods of cross-document automatic content extraction.\n\n**Metric:** The combination of linguistic resources and evaluation techniques will be evaluated using metrics such as precision, recall, and F1 score.\n\n**Failure",
+    "references": [
+      {
+        "work": "32156360",
+        "sentence": 0
+      },
+      {
+        "work": "35133176",
+        "sentence": 0
+      },
+      {
+        "work": "7511759",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "62458468e8fe",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Intervention:** Combining sentiment lexicons with a hybrid approach to improve sentiment classification in tweets.\n\n**Assumption:** The hybrid approach incorporates sentiment lexicons into a machine learning model to enhance sentiment classification accuracy.\n\n**Predicted Change:** The hybrid approach will improve the accuracy of sentiment classification in tweets by incorporating sentiment lexicons.\n\n**Comparator:** The movie review dataset, which has been evaluated for sentiment classification.\n\n**Metric:** The model's accuracy in classifying sentiment polarity.\n\n**Failure Condition:** The model's accuracy in classifying sentiment polarity will not improve after incorporating sentiment lexicons.",
+    "references": [
+      {
+        "work": "15303419",
+        "sentence": 5
+      },
+      {
+        "work": "6884774",
+        "sentence": 3
+      },
+      {
+        "work": "11978224",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "bf5c40a7cbbc",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Research Objective:** Improve sentiment classification\n\n**Strategy:** Combine data from sentiment analysis and sentiment lexicons\n\n**Evidence Excerpts (Data Only):**\n\n1. **Sentiment Analysis:** Sentiment analysis is a technique used to classify text as positive, negative, or neutral. It involves analyzing the sentiment of a text to determine its emotional tone. The data consists of labeled sentiment analysis results from various sources, such as social media, news articles, and customer reviews.\n\n2. **Sentiment Lexicons:** Sentiment lexicons are databases that store a collection of sentiment analysis results. They provide a standardized way to represent and analyze sentiment.",
+    "references": [],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "0d89939bbdbf",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Intervention:** Combine the results of the ACE Evaluation and the graph-based models.\n\n**Assumption:** The graph-based models are capable of handling cross-document and cross-language information.\n\n**Predicted Change:** The combined model will be able to handle cross-document and cross-language information more effectively than the individual models.\n\n**Comparator:** The graph-based models will be compared to the ACE Evaluation for their ability to handle cross-document and cross-language information.\n\n**Metric:** The metric will be the accuracy of the combined model in handling cross-document and cross-language information.\n\n**Failure Condition:** The combined model will fail to handle cross-document and cross-language information due",
+    "references": [
+      {
+        "work": "32156360",
+        "sentence": 0
+      },
+      {
+        "work": "35133176",
+        "sentence": 0
+      },
+      {
+        "work": "7511759",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "f211e1de836e",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Research Objective:** How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?\n\n**Strategy:** Combine all supplied sources if applicable.\n\n**Evidence Excerpts (Data Only):**\n\n1. **Assumption:** The hypothesis should be based on a well-established scientific theory or empirical observation.\n2. **Predicted Change:** The hypothesis should be falsifiable and testable.\n3. **Comparator:** A control group or baseline condition that is similar to the experimental group but not identical.\n4. **Metric:** A measure of the outcome or effect of the intervention.\n5. **Failure Condition:** A scenario where the hypothesis is not supported by",
+    "references": [],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "8ebc0b829fba",
+    "objective": "Improve relation extraction",
+    "proposal": "**Intervention:** Incorporating Relation Paths in Neural Relation Extraction\n\n**Assumption:** The inclusion of relation paths in neural relation extraction improves the accuracy of relation extraction.\n\n**Predicted Change:** Neural relation extraction with relation paths is expected to yield better results than traditional relation extraction methods.\n\n**Comparator:** Traditional relation extraction methods, which do not incorporate relation paths.\n\n**Metric:** The accuracy of relation extraction.\n\n**Failure Condition:** The inclusion of relation paths in neural relation extraction does not significantly improve the accuracy of relation extraction.",
+    "references": [
+      {
+        "work": "18895336",
+        "sentence": 1
+      },
+      {
+        "work": "16222004",
+        "sentence": 6
+      },
+      {
+        "work": "5476",
+        "sentence": 2
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "c5620fe30de2",
+    "objective": "Improve sentiment classification",
+    "proposal": "**Intervention:** Introduce a new hybrid approach that combines sentiment lexicons with machine learning to improve sentiment classification in tweets.\n\n**Assumption:** The new approach will incorporate sentiment lexicons into a machine learning model to improve sentiment classification.\n\n**Predicted Change:** The new approach will improve the accuracy of sentiment classification in tweets.\n\n**Comparator:** Sentiment Lexicons and Machine Learning\n\n**Metric:** Accuracy\n\n**Failure Condition:** The new approach will not improve the accuracy of sentiment classification in tweets.",
+    "references": [
+      {
+        "work": "2286247",
+        "sentence": 1
+      },
+      {
+        "work": "15303419",
+        "sentence": 5
+      },
+      {
+        "work": "60773091",
+        "sentence": 6
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "13038e6b1da5",
+    "objective": "Improve machine translation",
+    "proposal": "**Research Objective:** Improve machine translation\n\n**Strategy:** Combine evidence from various sources\n\n**Evidence Excerpts (Data Only):**\n\n1. **Assumption:** Machine translation systems are currently not as accurate as human translators.\n2. **Predicted Change:** The accuracy of machine translation systems will improve as more data is collected and analyzed.\n3. **Comparator:** Human translators and machine translation systems.\n4. **Metric:** Accuracy of machine translation systems.\n5. **Failure Condition:** The accuracy of machine translation systems will not improve as expected.\n\n**Intervention:** Collect and analyze more data on machine translation systems.\n\n**Combining Evidence:**",
+    "references": [],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  },
+  {
+    "id": "2730c9054e0b",
+    "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+    "proposal": "**Intervention:** EXPERIGEN\n\n**Assumption:** EXPERIGEN is an agentic framework that operationalizes end-to-end discovery through a Bayesian optimization inspired two-phase search.\n\n**Predicted Change:** EXPERIGEN aims to generate diverse scientific hypotheses with stronger evidence grounding.\n\n**Comparator:** EXPERIGEN\n\n**Metric:** Evidence grounding\n\n**Failure Condition:** EXPERIGEN fails to generate hypotheses with strong evidence grounding.",
+    "references": [
+      {
+        "work": "large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+        "sentence": 2
+      },
+      {
+        "work": "accelerating-social-science-research-via-agentic-qz66vswiwdgn",
+        "sentence": 2
+      },
+      {
+        "work": "beyond-brainstorming-what-drives-high-quality-scientific-mlf8rzm0lk4f",
+        "sentence": 0
+      }
+    ],
+    "grounding": null,
+    "feasibility": null,
+    "originality": null,
+    "scientific_validity": null,
+    "matches_later_relationship": null,
+    "counterevidence": null
+  }
+]

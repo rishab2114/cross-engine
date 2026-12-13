@@ -52,3 +52,7 @@ The December patches address all four 27 November findings in code. The generati
 ### December 13 · composition demonstration
 
 [Portfolio and validation](../experiments/phase2/composer/README.md). The code now enumerates and tests combinations, including adverse pathways. Main uncertainty is transfer of measurements between street and panel height. Human-defined schema and model, no blind validation.
+
+## 13 Dec 2026 · Question-to-proposal development
+
+[Experiment and evidence](../experiments/phase2/atom_trials/README.md). Three historical NLP tasks and one self-directed architecture task. The graph repeated existing ideas and sometimes linked incompatible senses. A specificity check still drifted off objective. Scope-aware conflict checks merit blind testing. No evidence of a discovery gain. Keep the generated portfolio for review, withhold adoption and leave registered work unchanged.

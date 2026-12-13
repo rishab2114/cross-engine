@@ -1,0 +1,364 @@
+{
+  "standalone": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [],
+      "limited": true,
+      "tokens": 217,
+      "seconds": 6.2779708550006035,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [],
+      "limited": true,
+      "tokens": 208,
+      "seconds": 6.565176413998415,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [],
+      "limited": true,
+      "tokens": 208,
+      "seconds": 6.907199892997596,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [],
+      "limited": true,
+      "tokens": 208,
+      "seconds": 5.8714493150000635,
+      "prior_pairs": 0,
+      "later_only": 0
+    }
+  ],
+  "keyword": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        2,
+        0
+      ],
+      "limited": true,
+      "tokens": 373,
+      "seconds": 8.918577041997196,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        5,
+        3,
+        0
+      ],
+      "limited": true,
+      "tokens": 325,
+      "seconds": 7.547185266001179,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        8,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 324,
+      "seconds": 24.80646324099871,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 307,
+      "seconds": 8.971146646999841,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ],
+  "rag": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 361,
+      "seconds": 8.71001855600116,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 330,
+      "seconds": 7.822909326998342,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        4,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 328,
+      "seconds": 17.508294600000227,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 302,
+      "seconds": 7.302536414001224,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ],
+  "bge": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        11,
+        0
+      ],
+      "limited": true,
+      "tokens": 361,
+      "seconds": 9.352399415998661,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 310,
+      "seconds": 7.142175348999444,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        0,
+        1,
+        0
+      ],
+      "limited": false,
+      "tokens": 282,
+      "seconds": 9.187857278000592,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 297,
+      "seconds": 7.651837002002139,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ],
+  "alien_random": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        12,
+        0
+      ],
+      "limited": false,
+      "tokens": 335,
+      "seconds": 7.080549866001093,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 346,
+      "seconds": 12.310090358001617,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 346,
+      "seconds": 8.759243340999092,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 346,
+      "seconds": 8.19829286499953,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ],
+  "free": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 347,
+      "seconds": 9.481099570002698,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 249,
+      "seconds": 7.801464953001414,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        0,
+        2,
+        0
+      ],
+      "limited": false,
+      "tokens": 301,
+      "seconds": 4.325230334998196,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        7,
+        0
+      ],
+      "limited": false,
+      "tokens": 302,
+      "seconds": 7.259055687998625,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ],
+  "typed": [
+    {
+      "q": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": false,
+      "tokens": 348,
+      "seconds": 8.754307969000365,
+      "prior_pairs": 0,
+      "later_only": 0
+    },
+    {
+      "q": "Improve machine translation",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 339,
+      "seconds": 14.245191050002177,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve sentiment classification",
+      "shared_sixgrams_per_span": [
+        0,
+        2,
+        0
+      ],
+      "limited": false,
+      "tokens": 301,
+      "seconds": 15.741068286999507,
+      "prior_pairs": 3,
+      "later_only": 0
+    },
+    {
+      "q": "Improve relation extraction",
+      "shared_sixgrams_per_span": [
+        0,
+        0,
+        0
+      ],
+      "limited": true,
+      "tokens": 338,
+      "seconds": 10.362304164998932,
+      "prior_pairs": 3,
+      "later_only": 0
+    }
+  ]
+}

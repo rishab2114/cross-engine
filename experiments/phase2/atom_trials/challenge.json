@@ -1,0 +1,189 @@
+[
+  {
+    "case": "opposite",
+    "reference": "possible conflict",
+    "scoped": "possible conflict",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "same",
+    "reference": "same direction",
+    "scoped": "same direction",
+    "naive_conflict": false,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": -1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "repeat",
+    "reference": "check independence",
+    "scoped": "check independence",
+    "naive_conflict": true,
+    "input": {
+      "work": "A",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "missing",
+    "reference": "seek condition",
+    "scoped": "seek condition",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": ""
+    }
+  },
+  {
+    "case": "other load",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "long queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "other outcome",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": false,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "memory",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "other comparator",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "dense",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "other units",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "s",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "other horizon",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "startup",
+      "condition": "warm cache"
+    }
+  },
+  {
+    "case": "other condition",
+    "reference": "scope mismatch",
+    "scoped": "scope mismatch",
+    "naive_conflict": true,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 1,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "cold cache"
+    }
+  },
+  {
+    "case": "unresolved",
+    "reference": "check direction",
+    "scoped": "check direction",
+    "naive_conflict": false,
+    "input": {
+      "work": "B",
+      "action": "add index",
+      "outcome": "latency",
+      "direction": 0,
+      "population": "short queries",
+      "comparator": "keyword",
+      "units": "ms",
+      "horizon": "steady",
+      "condition": "warm cache"
+    }
+  }
+]
