@@ -54,7 +54,7 @@ def digest(value):
     return sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
-def unique(rows):
+def unique(rows, *, legacy=False):
     seen = set()
     for p in rows:
         keys = {
@@ -69,9 +69,14 @@ def unique(rows):
         }
         if p.get("doi"):
             keys.add(("doi", p["doi"].lower().removeprefix("https://doi.org/")))
+        if not legacy:
+            # Common titles alone are insufficient evidence of identity.
+            keys = {k for k in keys if k[0] != "title"}
         collision = keys & seen
-        seen.update(keys)
-        if not collision and all(k[1] for k in keys):
+        if legacy:
+            seen.update(keys)
+        if not collision and p["title"].strip() and all(k[1] for k in keys):
+            seen.update(keys)
             yield p
 
 
@@ -91,24 +96,27 @@ def historical(path):
                 abstract=x["abstract"],
             )
         )
-    data = list(unique(sorted(rows, key=lambda p: p["year"])))
+    data = list(unique(sorted(rows, key=lambda p: p["year"]), legacy=True))
     return [p for p in data if p["year"] <= 2016], [p for p in data if p["year"] > 2016]
 
 
-def extract(p):
-    _, rec = views({k: p[k] for k in ("id", "abstract", "title")})
+def extract(p, *, legacy=False):
+    _, rec = views({k: p[k] for k in ("id", "abstract", "title")} if legacy else p)
+    labels = None if legacy else p.get("pred_labels")
+    version = digest(p)
     sentences = rec["sentences"]
     for j, s in enumerate(sentences):
         roles = {k for k, ids in rec["spans"].items() if j in ids}
         roles.update(
-            k for k, v in EXTRA.items() if re.search(r"\b(?:" + v + r")\b", s, re.I)
+            k for k, v in EXTRA.items() if (labels is None or k != "method") and re.search(r"\b(?:" + v + r")\b", s, re.I)
         )
         roles.update(["concept", "context"])
         yield dict(
             work=p["id"],
             year=p.get("year"),
             source=p.get("doi") or p.get("url"),
-            version=digest(p),
+            version=version,
+            **({"supplied_label": labels[j]} if labels is not None else {}),
             position=j,
             text=s,
             context=sentences[max(0, j - 1) : j + 2],
@@ -129,22 +137,30 @@ def extract(p):
 
 
 class Library:
-    def __init__(self, papers):
+    def __init__(self, papers, *, legacy=False):
         self.papers = papers
         self.atoms = []
         self.owner = []
         self.roles = defaultdict(list)
+        texts, concepts, self.first_atoms = [], [], []
         for i, p in enumerate(papers):
-            for a in extract(p):
+            keywords = "" if legacy else " ".join(p.get("keywords", []))
+            concepts.append((p["title"] + " " + keywords).strip())
+            start = len(self.atoms)
+            self.first_atoms.append(start)
+            for a in extract(p, legacy=legacy):
                 for r in a["roles"]:
                     self.roles[r].append(len(self.atoms))
                 self.owner.append(i)
                 self.atoms.append(a)
+            if len(self.atoms) == start:
+                raise ValueError("Paper has no sentences")
+            body = " ".join(a["text"] for a in self.atoms[start:])
+            texts.append((p["title"] + " " + body + " " + keywords).strip())
         self.owner = np.array(self.owner)
         self.v = TfidfVectorizer(**OPTIONS)
-        self.docs = self.v.fit_transform(
-            [p["title"] + " " + " ".join(a["text"] for a in extract(p)) for p in papers]
-        )
+        self.docs = self.v.fit_transform(texts)
+        self.concepts = self.v.transform(concepts)
         self.X = self.v.transform([a["text"] for a in self.atoms])
         self.titles = self.v.transform([p["title"] for p in papers])
         self.terms = self.v.get_feature_names_out()
@@ -161,10 +177,20 @@ class Library:
         if role == "context":
             matrix = self.v.transform([" ".join(self.atoms[i]["context"]) for i in ids])
         if role == "concept":
-            matrix = self.titles[self.owner[ids]]
+            # One representative per work. The score belongs to metadata.
+            ids = np.array(self.first_atoms, dtype=int)
+            matrix = self.concepts
         scores = (matrix @ self.v.transform([q]).T).toarray().ravel()
+        def result(i):
+            atom = self.atoms[ids[i]]
+            if role == "concept":
+                paper = self.papers[i]
+                return dict(atom, score_basis="title_and_keywords",
+                            title=paper["title"], keywords=paper.get("keywords", []))
+            return atom
+
         return [
-            (self.atoms[ids[i]], float(scores[i]))
+            (result(i), float(scores[i]))
             for i in np.argsort(-scores, kind="stable")[:k]
             if scores[i] > 0
         ]

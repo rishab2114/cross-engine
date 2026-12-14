@@ -84,3 +84,7 @@ The atom_trials default now samples open combinations and guided triples. The 59
 ### 2026-12-14 | Code and technology review
 
 [Audit, coverage, probes and performance](../experiments/audit_dec14/README.md). 129 tests passed in the open composition checkout. Separate scale and Idea Lab suites passed 9 and 5. The typed label currently covers an adjacency cosine bonus for guided triples. Matched seeds remove all observed open-path differences in the 59-work replay. Prioritize evidence binding, paired controls and fixed-denominator statistical sensitivity. Retain unrestricted exploration. No claims about improved discovery quality.
+
+### 2026-12-14 03:24 UTC | First repair pass
+
+[Audit and dated repairs](../experiments/audit_dec14/REPAIRS.md). Fixed keyword coverage, role retention, repeated concept hits, rejected aliases, saved index mismatches and CLI seed pairing. Verified five dense hits against the 77-work selection index. 136 tests passed. The 80 proposal records still use two prediction strings. Discovery quality remains open.

@@ -85,3 +85,35 @@ def test_select_default_never_calls_legacy(monkeypatch):
 
     monkeypatch.setattr(lib, "benchmark_compose", forbidden)
     assert lib.select("unknown", np.ones(4))["typed"]
+
+
+def test_concept_and_supplied_role():
+    rows = [dict(id="a", title="Optical transfer", keywords=["telescope"],
+                 abstract=["First observation.", "Second observation."],
+                 pred_labels=["method_label", "result_label"]),
+            dict(id="b", title="Optical survey", abstract=["Other observation."])]
+    lib = Library(rows)
+    assert "method" in lib.atoms[0]["roles"]
+    assert lib.atoms[0]["supplied_label"] == "method_label"
+    assert {a["work"] for a, _ in lib.search("optical", "concept", 2)} == {"a", "b"}
+    assert lib.search("telescope", "concept")[0][0]["work"] == "a"
+
+
+def test_rejected_row_does_not_claim_an_alias():
+    from discover import unique
+    a, b = papers()[:2]
+    assert list(unique([a, dict(b, id=a["id"]), b])) == [a, b]
+    assert list(unique([a, dict(b, title=a["title"])])) == [a, dict(b, title=a["title"])]
+
+
+def test_paired_cli_sampling(monkeypatch, tmp_path, capsys):
+    f = tmp_path / "data.json"
+    f.write_text(json.dumps(papers()))
+    monkeypatch.setattr(sys, "argv", ["cli.py", str(f), "volcano", "--size", "2"])
+    main()
+    rows = [json.loads(line) for line in capsys.readouterr().out.splitlines()]
+    assert rows and all(r["query_overlap"] is False for r in rows)
+    assert {r["scoring"] for r in rows} == {"shared_sampling"}
+    assert [r["sources"] for r in rows if r["arm"] == "typed"] == [
+        r["sources"] for r in rows if r["arm"] == "free"
+    ]

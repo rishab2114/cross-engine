@@ -10,7 +10,7 @@ from time import perf_counter
 def revise(papers, folder, label, later=None):
     old = json.loads((folder / (label + ".json")).read_text())
     assert old["input_hash"] == digest(papers)
-    lib = Library(papers)
+    lib = Library(papers, legacy=True)
     atoms = folder / (label + ".atoms")
     with atoms.with_suffix(".bound").open("w") as f:
         for a in lib.atoms:
@@ -30,6 +30,6 @@ def revise(papers, folder, label, later=None):
 
 if __name__ == "__main__":
     csf, self_path, folder = sys.argv[1:]
-    revise(list(unique(json.load(open(self_path)))), Path(folder), "self")
+    revise(list(unique(json.load(open(self_path)), legacy=True)), Path(folder), "self")
     old, later = historical(csf)
     revise(old, Path(folder), "history", later)

@@ -35,7 +35,12 @@ def probe():
         ix.save(saved)
         result["before_swap"] = ix.search("sensor", "method")[0]["id"]
         save_npz(saved / "method.npz", ix.matrices["method"][[1, 0, 2]])
-        result["after_swap"] = Index.load(saved).search("sensor", "method")[0]["id"]
+        try:
+            result["after_swap"] = Index.load(saved).search("sensor", "method")[0]["id"]
+        except ValueError as exc:
+            if "integrity" not in str(exc):
+                raise
+            result["after_swap"] = "rejected"
     # A rejected bridge row joins two otherwise distinct records.
     bridge = dict(papers[1], id="A")
     result["accepted_ab"] = [p["id"] for p in unique(papers[:2])]
@@ -45,7 +50,7 @@ def probe():
         return [p["path"] for p in lib.compose(query, graph, seed=seed, size=2)]
 
     result["pairs_same_seed_equal"] = sample(True, 13) == sample(False, 13)
-    result["pairs_cli_seeds_equal"] = sample(True, 13) == sample(False, 14)
+    result["pairs_different_seeds_equal"] = sample(True, 13) == sample(False, 14)
     result["oov_queries_equal"] = sample(True, 13, "volcano") == sample(True, 13, "insurance")
     x, y = np.repeat([.4, .2], 20), np.full(40, .3)
     result["balanced_float_p"] = paired_test(x, y)["p"]

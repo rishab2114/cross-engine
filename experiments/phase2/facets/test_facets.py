@@ -56,3 +56,49 @@ def test_combined_keeps_paper_only_matches():
     assert len(results)==2
     assert all(r['facet_cosine']==0 and not r['passages'] for r in results)
     assert not ix.search('unknownword','mechanism',combine=True)
+
+
+def test_keywords_survive_roundtrip(tmp_path):
+    rows = papers()
+    rows[0]['keywords'] = ['heliostat']
+    ix = Index(rows)
+    ix.save(tmp_path/'index')
+    copy = Index.load(tmp_path/'index')
+    assert copy.search('heliostat', 'concept')[0]['id'] == 'M'
+    assert not copy.search('heliostat', 'paper')
+
+
+@pytest.mark.parametrize('file', ['index.json', 'method.npz'])
+def test_swapped_rows_rejected(tmp_path, file):
+    import json
+    from scipy.sparse import save_npz
+    ix = Index(papers())
+    folder = tmp_path/'index'
+    ix.save(folder)
+    target = folder/file
+    if file == 'index.json':
+        data = json.loads(target.read_text())
+        data['records'].reverse()
+        target.write_text(json.dumps(data))
+    else:
+        save_npz(target, ix.matrices['method'][[1, 0]])
+    with pytest.raises(ValueError, match='integrity'):
+        Index.load(folder)
+
+
+def test_dense_provenance(tmp_path):
+    enc = Encoder.__new__(Encoder)
+    enc.hashes = ['a','b']
+    enc.encode = lambda texts: np.ones((len(texts), 2))
+    folder = tmp_path/'index'
+    ix = Index(papers())
+    ix.save(folder)
+    with pytest.raises(ValueError):
+        enc.build(papers()[::-1], folder)
+    enc.build(papers(), folder)
+    with pytest.raises(ValueError):
+        enc.search(Index(papers()[::-1]), folder, 'sensor', 'method', 5)
+    with (folder/'dense.npz').open('ab') as out:
+        out.write(b'changed')
+    with pytest.raises(ValueError):
+        enc.search(ix, folder, 'sensor', 'method', 5)

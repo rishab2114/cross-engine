@@ -69,7 +69,7 @@ def proxy(lib, later, q, src):
 
 def trial(papers, questions, enc, out, label, later=None):
     start = perf_counter()
-    lib = Library(papers)
+    lib = Library(papers, legacy=True)
     indexed = perf_counter()
     vectors = enc.encode([p["title"] for p in papers])
     packed = perf_counter()
@@ -109,6 +109,6 @@ if __name__ == "__main__":
     out = Path(folder)
     out.mkdir(exist_ok=True, parents=True)
     enc = Encoder(model, tok)
-    trial(list(unique(json.load(open(self_path)))), [SELF], enc, out, "self")
+    trial(list(unique(json.load(open(self_path)), legacy=True)), [SELF], enc, out, "self")
     old, later = historical(csf)
     trial(old, QUESTIONS, enc, out, "history", later)

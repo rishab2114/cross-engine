@@ -90,6 +90,9 @@ def proposals(folder, label):
                         [q, arm, op, [(a["version"], a["position"]) for a in nodes]]
                     )
                     extra["source_count"] = p["source_count"]
+                    for field in ("sampling_seed", "query_overlap", "scoring"):
+                        if field in p:
+                            extra[field] = p[field]
                     extra["exploration_questions"] = [
                         "Which assumption would have to change for this interaction?",
                         "What intermediary could translate between the two observations?",

@@ -1,5 +1,7 @@
 # Cross Engine code and stack review · 14 December 2026
 
+**Audit published 2026-12-14 02:57:16 UTC** · [Original snapshot](https://github.com/rishab2114/cross-engine/commit/a7149f73600cf2ccee7b52677a3c1353feb62383) · [Dated follow-up and current results](REPAIRS.md)
+
 **Decision.** Keep the Python scientific stack and the unrestricted exploration path. Fix the experiment comparisons, evidence identity and statistical reporting before interpreting any advantage. The software already supports useful controlled experiments. Its default output is a portfolio of questions assembled from passages. It has yet to demonstrate independently evaluated scientific discovery.
 
 ## Scope and tests

@@ -15,11 +15,16 @@ def generate(lib, question, graph, operators, width, size, seed):
     rng = random.Random(seed)
     relevance = (lib.X @ lib.v.transform([question]).T).toarray().ravel()
     candidates = []
+    query_overlap = bool(relevance.any())
 
     def emit(op, roles, path, score):
         candidates.append(
             dict(
                 operator=op,
+                sampling_seed=seed,
+                query_overlap=query_overlap,
+                scoring=("shared_sampling" if op in ("transfer", "serendipity")
+                         else "relevance_plus_adjacent_cosine" if graph else "relevance"),
                 roles=roles,
                 path=path,
                 rank_score=score,

@@ -1,5 +1,7 @@
 # Similarity indexes · 13 December 2026
 
+**Index format 2, 14 December 2026.** Build in a new directory. Earlier caches lack the required manifest. Keep all metadata, checksums and matrices together. Keywords now enter the sparse vocabulary. See the [repair log](../../audit_dec14/REPAIRS.md).
+
 Isolated local prototype. No change to the registered engine, Claude jobs, corpus, scoring rules or holdouts. Existing engine uses BM25, TF-IDF/LSA, keyword centroids and paths. The new index keeps alternative views independently searchable. It has no mandatory topic filter.
 
 ## What works

@@ -43,10 +43,10 @@ def main():
         args.size is not None or args.width != 4 or args.seed != 13
     ):
         parser.error("Replay uses fixed historical settings")
-    papers = list(unique(json.loads(args.papers.read_text())))
+    papers = list(unique(json.loads(args.papers.read_text()), legacy=args.replay_dec13))
     if not papers:
         parser.error("no usable papers")
-    lib = Library(papers)
+    lib = Library(papers, legacy=args.replay_dec13)
     if args.chains:
         from direction import find_chains
 
@@ -68,7 +68,7 @@ def main():
             print(json.dumps(dict(score=s, atom=a)))
         return
     arms = {}
-    for offset, name in enumerate(("typed", "free")):
+    for name in ("typed", "free"):
         if args.replay_dec13:
             paths = lib.benchmark_compose(args.question, name == "typed")
         else:
@@ -78,7 +78,7 @@ def main():
                     name == "typed",
                     width=args.width,
                     size=args.size,
-                    seed=args.seed + offset,
+                    seed=args.seed,
                 )
             except ValueError as exc:
                 parser.error(str(exc))
