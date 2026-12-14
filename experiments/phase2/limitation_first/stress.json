@@ -1,0 +1,66 @@
+[
+  {
+    "before": "sam and lee met",
+    "after": "lee and sam met",
+    "paraphrase": true,
+    "position_scores": {
+      "static": 1.0,
+      "additive": 1.0,
+      "binding": 0.3333333333333333,
+      "bigram": 0.0,
+      "ordered": 0.3333333333333333
+    },
+    "movement": [
+      -0.25,
+      -0.5
+    ]
+  },
+  {
+    "before": "sam called lee yesterday",
+    "after": "lee called sam yesterday",
+    "paraphrase": false,
+    "position_scores": {
+      "static": 1.0,
+      "additive": 1.0,
+      "binding": 0.3333333333333333,
+      "bigram": 0.0,
+      "ordered": 0.3333333333333333
+    },
+    "movement": [
+      -0.25,
+      -0.5
+    ]
+  },
+  {
+    "before": "sam and lee arrived",
+    "after": "lee and sam arrived",
+    "paraphrase": true,
+    "position_scores": {
+      "static": 1.0,
+      "additive": 1.0,
+      "binding": 0.3333333333333333,
+      "bigram": 0.0,
+      "ordered": 0.3333333333333333
+    },
+    "movement": [
+      -0.25,
+      -0.5
+    ]
+  },
+  {
+    "before": "sam paid lee yesterday",
+    "after": "lee paid sam yesterday",
+    "paraphrase": false,
+    "position_scores": {
+      "static": 1.0,
+      "additive": 1.0,
+      "binding": 0.3333333333333333,
+      "bigram": 0.0,
+      "ordered": 0.3333333333333333
+    },
+    "movement": [
+      -0.25,
+      -0.5
+    ]
+  }
+]

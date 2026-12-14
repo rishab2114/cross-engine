@@ -1,0 +1,136 @@
+{
+  "model": "3.7.1",
+  "examples": [
+    {
+      "left": [
+        [
+          "meet",
+          "actor",
+          "lee"
+        ],
+        [
+          "meet",
+          "actor",
+          "sam"
+        ]
+      ],
+      "right": [
+        [
+          "meet",
+          "actor",
+          "lee"
+        ],
+        [
+          "meet",
+          "actor",
+          "sam"
+        ]
+      ],
+      "same": true,
+      "score": 1.0
+    },
+    {
+      "left": [
+        [
+          "call",
+          "actor",
+          "sam"
+        ]
+      ],
+      "right": [
+        [
+          "call",
+          "actor",
+          "lee"
+        ],
+        [
+          "call",
+          "patient",
+          "sam"
+        ]
+      ],
+      "same": false,
+      "score": 0.0
+    },
+    {
+      "left": [
+        [
+          "arrive",
+          "actor",
+          "lee"
+        ],
+        [
+          "arrive",
+          "actor",
+          "sam"
+        ]
+      ],
+      "right": [
+        [
+          "arrive",
+          "actor",
+          "lee"
+        ],
+        [
+          "arrive",
+          "actor",
+          "sam"
+        ]
+      ],
+      "same": true,
+      "score": 1.0
+    },
+    {
+      "left": [
+        [
+          "pay",
+          "actor",
+          "sam"
+        ],
+        [
+          "pay",
+          "patient",
+          "lee"
+        ]
+      ],
+      "right": [
+        [
+          "pay",
+          "actor",
+          "lee"
+        ],
+        [
+          "pay",
+          "patient",
+          "sam"
+        ]
+      ],
+      "same": false,
+      "score": 0.0
+    }
+  ],
+  "all": {
+    "n": 807,
+    "covered": 568,
+    "positive": 174,
+    "movement": 0.7657535445475232,
+    "roles": 0.6078242604586032,
+    "hybrid": 0.7667600210047261,
+    "hybrid_minus_movement": [
+      0.0001456838205262434,
+      0.0018893313495536464
+    ]
+  },
+  "distinct": {
+    "n": 426,
+    "covered": 311,
+    "positive": 76,
+    "movement": 0.7512877939529675,
+    "roles": 0.6129059350503919,
+    "hybrid": 0.752127659574468,
+    "hybrid_minus_movement": [
+      -0.00030865061590150395,
+      0.0021283594624860592
+    ]
+  }
+}

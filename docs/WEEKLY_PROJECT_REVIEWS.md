@@ -72,3 +72,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 13 Dec 2026 · Automatic PDF evidence and controlled transfer
 
 [Audit and experiment](../experiments/phase2/transfer_validation/README.md). Six fresh papers, 7/10 and 2/4 passage targets before respective repairs. Not independent accuracy. Reduced list-supervised transfer failed to beat plain CBOW. Word overlap led both the standard and sentence-disjoint evaluations. Five seeds, 118 tests passed. No merge or frozen protocol change.
+
+## 14 December · Mechanism before compute
+
+[Order diagnostic](../experiments/phase2/limitation_first/README.md). Added an advisory pre-experiment review. Static embeddings cannot resolve order through mean pooling. A cheaper displacement control explained much of the apparent gain. No new training or holdout scoring. Next test matched displacement with independent semantic labels.

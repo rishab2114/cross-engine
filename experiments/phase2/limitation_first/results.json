@@ -1,0 +1,150 @@
+{
+  "inputs": {
+    "train.tsv": "60a9b09084528f0673eedee2b69cb941920f0b8cd0eeccefc464a98768457f89",
+    "ce_paws.parquet": "7760d829453764ba342a6f562809a8ed21c2c3eec3fd9ffa544089f145d42f6d"
+  },
+  "cards": [
+    {
+      "change": "static",
+      "limitation": "Distinguish meaning changes under word reordering while tolerating benign reordering.",
+      "evidence": "Kenter & de Rijke (2015), section 6, DOI 10.1145/2806416.2806475",
+      "mechanism": "Change only context-independent word vectors.",
+      "prediction": "Higher similarity for labeled paraphrases under fixed token counts.",
+      "falsifier": "Defer if invariant or if no incremental separation over the cheap reference.",
+      "baseline": "bigram",
+      "invariant_reason": "A mean is a function of the multiset alone."
+    },
+    {
+      "change": "additive",
+      "limitation": "Distinguish meaning changes under word reordering while tolerating benign reordering.",
+      "evidence": "Kenter & de Rijke (2015), section 6, DOI 10.1145/2806416.2806475",
+      "mechanism": "Add a position vector to each word before averaging.",
+      "prediction": "Higher similarity for labeled paraphrases under fixed token counts.",
+      "falsifier": "Defer if invariant or if no incremental separation over the cheap reference.",
+      "baseline": "bigram",
+      "invariant_reason": "The sum separates into two independent sums."
+    },
+    {
+      "change": "binding",
+      "limitation": "Distinguish meaning changes under word reordering while tolerating benign reordering.",
+      "evidence": "Kenter & de Rijke (2015), section 6, DOI 10.1145/2806416.2806475",
+      "mechanism": "Compare sets of (token, absolute position) pairs.",
+      "prediction": "Higher similarity for labeled paraphrases under fixed token counts.",
+      "falsifier": "Defer if invariant or if no incremental separation over the cheap reference.",
+      "baseline": "bigram",
+      "invariant_reason": ""
+    },
+    {
+      "change": "bigram",
+      "limitation": "Distinguish meaning changes under word reordering while tolerating benign reordering.",
+      "evidence": "Kenter & de Rijke (2015), section 6, DOI 10.1145/2806416.2806475",
+      "mechanism": "Compare sets of directed neighboring tokens.",
+      "prediction": "Higher similarity for labeled paraphrases under fixed token counts.",
+      "falsifier": "Defer if invariant or if no incremental separation over the cheap reference.",
+      "baseline": "constant",
+      "invariant_reason": ""
+    },
+    {
+      "change": "ordered",
+      "limitation": "Distinguish meaning changes under word reordering while tolerating benign reordering.",
+      "evidence": "Kenter & de Rijke (2015), section 6, DOI 10.1145/2806416.2806475",
+      "mechanism": "Compare directed precedence pairs, ignoring absolute position.",
+      "prediction": "Higher similarity for labeled paraphrases under fixed token counts.",
+      "falsifier": "Defer if invariant or if no incremental separation over the cheap reference.",
+      "baseline": "bigram",
+      "invariant_reason": ""
+    }
+  ],
+  "max_roundoff": 6.218735665977104e-16,
+  "mrpc_train": {
+    "total": 4076,
+    "exposed": 9,
+    "positive": 9,
+    "constant_accuracy": 1.0,
+    "arms": {
+      "static": {
+        "changed": 0,
+        "auc": null,
+        "delta_95": null,
+        "advice": "defer for this limitation: unchanged by construction"
+      },
+      "additive": {
+        "changed": 0,
+        "auc": null,
+        "delta_95": null,
+        "advice": "defer for this limitation: unchanged by construction"
+      },
+      "binding": {
+        "changed": 9,
+        "auc": null,
+        "delta_95": null,
+        "advice": "seek a diagnostic with positives and negatives"
+      },
+      "bigram": {
+        "changed": 9,
+        "auc": null,
+        "delta_95": null,
+        "advice": "seek a diagnostic with positives and negatives"
+      },
+      "ordered": {
+        "changed": 9,
+        "auc": null,
+        "delta_95": null,
+        "advice": "seek a diagnostic with positives and negatives"
+      }
+    }
+  },
+  "paws_validation": {
+    "total": 8000,
+    "exposed": 807,
+    "positive": 245,
+    "constant_accuracy": 0.6964064436183395,
+    "arms": {
+      "static": {
+        "changed": 0,
+        "auc": 0.5,
+        "delta_95": [
+          -0.09886801873774419,
+          -0.00988670201176561
+        ],
+        "advice": "defer for this limitation: unchanged by construction"
+      },
+      "additive": {
+        "changed": 0,
+        "auc": 0.5,
+        "delta_95": [
+          -0.09886801873774419,
+          -0.00988670201176561
+        ],
+        "advice": "defer for this limitation: unchanged by construction"
+      },
+      "binding": {
+        "changed": 807,
+        "auc": 0.5633524584210908,
+        "delta_95": [
+          -0.04966909361609409,
+          0.06202801583266757
+        ],
+        "advice": "uncertain: defer scale-up"
+      },
+      "bigram": {
+        "changed": 776,
+        "auc": 0.5565872612390151,
+        "delta_95": [
+          0.0098867020117656,
+          0.09886801873774419
+        ],
+        "advice": "candidate for independent small replication"
+      },
+      "ordered": {
+        "changed": 805,
+        "auc": 0.7716863969787203,
+        "delta_95": [
+          0.1574182039363788,
+          0.2745262909434237
+        ],
+        "advice": "candidate for independent small replication"
+      }
+    }
+  }
+}
