@@ -24,8 +24,28 @@ def main():
         action="store_true",
         help="Find resource matches for top question-relevant needs",
     )
+    parser.add_argument(
+        "--size", type=int, help="Atoms per combination (default up to three)"
+    )
+    parser.add_argument(
+        "--width", type=int, default=4, help="Proposal budget per strategy and arm"
+    )
+    parser.add_argument(
+        "--seed", type=int, default=13, help="Reproducible exploration seed"
+    )
+    parser.add_argument(
+        "--replay-dec13",
+        action="store_true",
+        help="Restricted legacy strategy for reproducing the prior study",
+    )
     args = parser.parse_args()
+    if args.replay_dec13 and (
+        args.size is not None or args.width != 4 or args.seed != 13
+    ):
+        parser.error("Replay uses fixed historical settings")
     papers = list(unique(json.loads(args.papers.read_text())))
+    if not papers:
+        parser.error("no usable papers")
     lib = Library(papers)
     if args.chains:
         from direction import find_chains
@@ -47,10 +67,22 @@ def main():
         for a, s in lib.search(args.question, args.facet, args.limit):
             print(json.dumps(dict(score=s, atom=a)))
         return
-    arms = {
-        name: dict(paths=lib.compose(args.question, name == "typed"))
-        for name in ("typed", "free")
-    }
+    arms = {}
+    for offset, name in enumerate(("typed", "free")):
+        if args.replay_dec13:
+            paths = lib.benchmark_compose(args.question, name == "typed")
+        else:
+            try:
+                paths = lib.compose(
+                    args.question,
+                    name == "typed",
+                    width=args.width,
+                    size=args.size,
+                    seed=args.seed + offset,
+                )
+            except ValueError as exc:
+                parser.error(str(exc))
+        arms[name] = dict(paths=paths)
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
         (folder / "user.revised").write_text(
@@ -61,9 +93,16 @@ def main():
         )
         for row in proposals(folder, "user"):
             if args.direction:
-                from direction import annotate
+                try:
+                    from direction import annotate
 
-                annotate(row)
+                    annotate(row)
+                except Exception as exc:
+                    # The optional parser must not truncate a discovery stream.
+                    row["direction_check"] = {
+                        "status": "unavailable",
+                        "error": type(exc).__name__,
+                    }
             print(json.dumps(row))
 
 

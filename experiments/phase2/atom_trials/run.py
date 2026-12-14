@@ -93,7 +93,7 @@ def trial(papers, questions, enc, out, label, later=None):
                 ["Represent this sentence for searching relevant passages: " + q]
             )[0]
         )
-        arms = lib.select(q, dense)
+        arms = lib.select(q, dense, replay_dec13=True)
         record = dict(selection_s=perf_counter() - t, arms={})
         for arm, paths in arms.items():
             pk = packet(lib, paths[0] if paths else {})

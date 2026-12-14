@@ -175,7 +175,14 @@ class Library:
             str(self.terms[shared.indices[k]]) for k in np.argsort(-shared.data)[:3]
         ]
 
-    def compose(self, q, graph):
+    def compose(self, q, graph=False, *, width=4, size=None, seed=13):
+        """Open discovery. The budget is per strategy, independent of evaluation."""
+        from explore import generate
+
+        return generate(self, q, graph, OPS, width, size, seed)
+
+    def benchmark_compose(self, q, graph):
+        """Original restricted Dec 13 comparator for research replay only."""
         score = (self.X @ self.v.transform([q]).T).toarray().ravel()
         candidates = []
         for op, roles in OPS.items():
@@ -234,7 +241,7 @@ class Library:
                 )
         return sorted(candidates, key=lambda x: -x["rank_score"])
 
-    def select(self, q, dense):
+    def select(self, q, dense, *, replay_dec13=False):
         query = self.v.transform([q])
         docs = (self.docs @ query.T).toarray().ravel()
         terms = (self.titles.sign() @ query.sign().T).toarray().ravel()
@@ -243,7 +250,9 @@ class Library:
             "keyword": np.argsort(-terms, kind="stable")[:3],
             "rag": np.argsort(-docs, kind="stable")[:3],
             "bge": np.argsort(-dense, kind="stable")[:3],
-            "alien_random": random_subset_selection(list(range(len(docs))), 3, 13),
+            "alien_random": random_subset_selection(
+                list(range(len(docs))), min(3, len(docs)), 13
+            ),
         }
         result = {"standalone": []}
         for arm, ids in pools.items():
@@ -253,5 +262,6 @@ class Library:
                 path.append(int(nodes[scores[nodes].argmax()]))
             result[arm] = [dict(operator="open", path=path)]
         for arm in ["free", "typed"]:
-            result[arm] = self.compose(q, arm == "typed")
+            compose = self.benchmark_compose if replay_dec13 else self.compose
+            result[arm] = compose(q, arm == "typed")
         return result

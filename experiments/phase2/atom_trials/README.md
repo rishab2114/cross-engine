@@ -1,5 +1,18 @@
 # From a question and abstracts to proposed experiments
 
+## Default discovery, 14 December 2026
+
+Run `python cli.py papers.json "your research question"` with authorized records. No limitation, compatibility check, topic overlap or prior evidence of interaction is required. [Generation](explore.py) uses a bounded search. Eight role-guided strategies can use matching terms to rank triples. Independent query-anchored and random strategies can use any atom, including negative findings and passages with no role cues. These create speculative questions and can suggest indirect paths. Missing links remain unresolved. Several atoms can come from one work. Source count tracks that distinction.
+
+- Use `--size 2` for pairs or `--size 4` and above for longer paths. Size is bounded by the number of distinct atoms. Only the open strategies operate outside triples. Default size is three or two if only two atoms exist.
+- Use `--seed 17` to explore another sample and `--width 8` to raise the per-strategy budget. This is not exhaustive enumeration. Order is by strategy and rank within that strategy. Each output carries an ID based on the question, arm, operator and ordered source versions and positions.
+- Use `--direction` for optional annotations on complementary paths. Missing dependencies leave the proposal available with a diagnostic. The preflight cost tool remains separate. `--chains` is a standalone exact-match search, never required for discovery.
+- Use `--replay-dec13` to reproduce the restricted historical CLI. The study scripts deliberately retain the earlier strategy. No historical results were overwritten.
+
+[Replay diagnostic](open_run.json). On the 59-work self corpus both default and direction-annotated runs returned 80 IDs in identical order across 71 distinct ordered atom paths. All eight unresolved complementary proposals remained visible. Seventeen records had no lexical bridge on either edge. Body fields matched except direction and evidence annotations. This verifies retention only. No evidence of improved scientific quality. The 61 historical proposals reproduced byte-for-byte using the original environment. The parser environment with a different NumPy version changed some legacy ordering.
+
+## Historical benchmark
+
 Development run, 13 December 2026. [Plan](PLAN.md) · [Run record](receipt.json) · [Masked review forms](review.json) · [Self-improvement experiment](SELF.md) · [Diagnostics](metrics.json)
 
 ## What worked and what failed

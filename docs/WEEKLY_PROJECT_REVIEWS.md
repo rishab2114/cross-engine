@@ -76,3 +76,7 @@ The December patches address all four 27 November findings in code. The generati
 ## 14 December · Mechanism before compute
 
 [Order diagnostic](../experiments/phase2/limitation_first/README.md). Added an advisory pre-experiment review. Static embeddings cannot resolve order through mean pooling. A cheaper displacement control explained much of the apparent gain. No new training or holdout scoring. Next test matched displacement with independent semantic labels.
+
+### 2026-12-14 | Discovery without a compatibility veto
+
+The atom_trials default now samples open combinations and guided triples. The 59-work check retained 80/80 records in order under optional direction review (71 distinct ordered paths, eight unresolved complementary proposals). See [diagnostic](../experiments/phase2/atom_trials/open_run.json). 129 tests passed with one warning. Historical replay matched in the original environment only. Next compare scientific quality under blinded equal budgets, accounting for repeated paths and source reuse.

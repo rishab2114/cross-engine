@@ -3,7 +3,7 @@
 from pathlib import Path
 import json
 import sys
-from discover import ACTIONS
+from discover import ACTIONS, digest
 
 TESTS = {
     "analogy": (
@@ -41,6 +41,40 @@ TESTS = {
 }
 
 
+def open_proposal(q, arm, rank, p, nodes, extra):
+    # These are questions, not claims that a source supports a connection.
+    chain = [f"{n['work']} (sentence {n['position'] + 1})" for n in nodes]
+    steps = []
+    for a, b, terms in zip(chain, chain[1:], p["links"]):
+        cue = (
+            " through " + ", ".join(terms)
+            if terms
+            else " through an unknown intermediary"
+        )
+        steps.append(f"Could the relationship in {a} change the outcome in {b}{cue}?")
+    return dict(
+        **extra,
+        question=q,
+        arm=arm,
+        rank=rank,
+        operator=p["operator"],
+        sources=nodes,
+        assumed_roles=p["roles"],
+        inferred_links=p["links"],
+        action="Explore a change of representation or an indirect interaction.",
+        hypothesis=" ".join(steps),
+        assumptions="Roles and intermediate relationships are conjectural.",
+        prediction="Removing an essential link should change the target response.",
+        experiment="Define a response for the question, vary each link and compare against omitting or shuffling it.",
+        failure="No detectable change under an adequately powered intervention weakens this explanation.",
+        limitations="No common measurement scale or causal interpretation has been established.",
+        possible_counterevidence=[],
+        prior_art_query=q + " " + " ".join(chain),
+        prior_art_status="unverified",
+        evidence_status="Speculative. Source passages do not establish the proposed interaction.",
+    )
+
+
 def proposals(folder, label):
     data = json.loads((folder / (label + ".revised")).read_text())
     atoms = list(map(json.loads, (folder / (label + ".bound")).open()))
@@ -50,6 +84,20 @@ def proposals(folder, label):
                 op = p["operator"]
                 nodes = [atoms[i] for i in p["path"]]
                 terms = sorted({w for link in p["links"] for w in link})
+                extra = {}
+                if "source_count" in p:
+                    extra["candidate_id"] = digest(
+                        [q, arm, op, [(a["version"], a["position"]) for a in nodes]]
+                    )
+                    extra["source_count"] = p["source_count"]
+                    extra["exploration_questions"] = [
+                        "Which assumption would have to change for this interaction?",
+                        "What intermediary could translate between the two observations?",
+                        "What observation could distinguish interaction from coincidence?",
+                    ]
+                if op in ("transfer", "serendipity"):
+                    yield open_proposal(q, arm, rank, p, nodes, extra)
+                    continue
                 active, control = TESTS[op]
                 bridge = " / ".join(terms) or "unresolved mapping"
                 alternatives = [
@@ -60,6 +108,7 @@ def proposals(folder, label):
                     and any(t in a["text"].lower() for t in terms)
                 ][:3]
                 yield dict(
+                    **extra,
                     question=q,
                     arm=arm,
                     rank=rank,

@@ -18,7 +18,7 @@ def revise(papers, folder, label, later=None):
     for q, v in old["questions"].items():
         for arm in ("typed", "free"):
             t = perf_counter()
-            paths = lib.compose(q, arm == "typed")
+            paths = lib.benchmark_compose(q, arm == "typed")
             pk = packet(lib, paths[0] if paths else {})
             v["arms"][arm] = dict(
                 paths=paths, packet=pk, selection_s=perf_counter() - t

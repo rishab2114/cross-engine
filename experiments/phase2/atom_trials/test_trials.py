@@ -16,7 +16,7 @@ def test_binding():
     assert "complement" in a["roles"] and not evidence(a, "complement")
 
 
-def test_chain():
+def test_historical_chain():
     docs = [
         paper(1, "Simulation requires velocity measurements."),
         paper(2, "Our sensor generates velocity measurements."),
@@ -24,13 +24,15 @@ def test_chain():
     ]
     lib = Library(docs)
     paths = [
-        p for p in lib.compose("simulation", True) if p["operator"] == "complement"
+        p
+        for p in lib.benchmark_compose("simulation", True)
+        if p["operator"] == "complement"
     ]
     assert paths and paths[0]["path"] == [0, 1, 2]
     docs[-1] = paper(3, "We propose a method using cost estimates.")
     assert not [
         p
-        for p in Library(docs).compose("simulation", True)
+        for p in Library(docs).benchmark_compose("simulation", True)
         if p["operator"] == "complement"
     ]
 
