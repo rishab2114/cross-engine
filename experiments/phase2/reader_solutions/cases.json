@@ -1,0 +1,45 @@
+{
+  "gain": {
+    "id": "P84-1047",
+    "relation": [
+      95,
+      96,
+      99,
+      100
+    ],
+    "args": [
+      "control structure",
+      "entity-oriented parser"
+    ],
+    "original": [
+      "control structure",
+      "entity-oriented",
+      "parser"
+    ],
+    "replace": [
+      "control structure",
+      "entity-oriented parser"
+    ]
+  },
+  "loss": {
+    "id": "H05-1041",
+    "relation": [
+      4,
+      6,
+      9,
+      10
+    ],
+    "args": [
+      "unsupervised learning method",
+      "single-snippet answers"
+    ],
+    "original": [
+      "unsupervised learning method",
+      "single-snippet answers"
+    ],
+    "replace": [
+      "unsupervised learning method",
+      "answers"
+    ]
+  }
+}

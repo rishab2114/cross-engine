@@ -1,0 +1,654 @@
+{
+  "sources": [
+    {
+      "id": "3-0",
+      "title": "Characterizing mention mismatching problems for improving recognition results",
+      "url": "https://scispace.com/papers/characterizing-mention-mismatching-problems-for-improving-1gcv6zuiv9",
+      "sha256": "21100186e5407e29874a22ef08eeb43d1c79fb6e6eb9316bc660518eb4fc41fc"
+    },
+    {
+      "id": "3-1",
+      "title": "A maximum entropy approach to biomedical named entity recognition",
+      "url": "https://scispace.com/papers/a-maximum-entropy-approach-to-biomedical-named-entity-jox4bxt4g5",
+      "sha256": "7db9384f3936c06fe18c029ecb7a99bce232283002bd775af981dfe9ba48d220"
+    },
+    {
+      "id": "3-2",
+      "title": "Boundary regression model for joint entity and relation extraction",
+      "url": "https://scispace.com/papers/boundary-regression-model-for-joint-entity-and-relation-yprme76v",
+      "sha256": "e909caf3509bf2fb6ae0a11b90d700d98cdea19a7d40a439a25b91784f90345b"
+    },
+    {
+      "id": "3-3",
+      "title": "A Boundary Offset Prediction Network for Named Entity Recognition",
+      "url": "https://scispace.com/papers/a-boundary-offset-prediction-network-for-named-entity-1wpv9ov3qf",
+      "sha256": "4c7c2cffa7bebb528f54e0eda597825c4e5c0316236dae775ea55b2d6626b3a2"
+    },
+    {
+      "id": "3-4",
+      "title": "A Boundary Offset Prediction Network for Named Entity Recognition",
+      "url": "https://scispace.com/papers/a-boundary-offset-prediction-network-for-named-entity-10js774647",
+      "sha256": "4c7c2cffa7bebb528f54e0eda597825c4e5c0316236dae775ea55b2d6626b3a2"
+    },
+    {
+      "id": "3-5",
+      "title": "Extract Then Adjust: A Two-Stage Approach for Automatic Term Extraction",
+      "url": "https://scispace.com/papers/extract-then-adjust-a-two-stage-approach-for-automatic-term-x516qz8nul",
+      "sha256": "ac716f32f1933bbaac998a3d00ad2751580966c8ba822cf30e5d023e125111f8"
+    },
+    {
+      "id": "3-6",
+      "title": "Full-span named entity recognition with boundary regression",
+      "url": "https://scispace.com/papers/full-span-named-entity-recognition-with-boundary-regression-2nw4pwge",
+      "sha256": "dbaa0fa1e95afa87ffb5108c5e827454c29470ff5e3f046a38761feeaca278ec"
+    },
+    {
+      "id": "3-7",
+      "title": "Boundary Identification of Events in Clinical Named Entity Recognition",
+      "url": "https://scispace.com/papers/boundary-identification-of-events-in-clinical-named-entity-6yvs8mqhkuoy",
+      "sha256": "bd57a7ebeabb5eb49d9ea89a8421af38d2b695d02273fb7d12fe40467922f7e4"
+    },
+    {
+      "id": "3-8",
+      "title": "Character-Boundary-Aware and Type-Decoupled Named Entity Recognition Enhanced by a Post-Correction Model",
+      "url": "https://scispace.com/papers/character-boundary-aware-and-type-decoupled-named-entity-j2m6175e70q4",
+      "sha256": "1eab9814fe53742d932e9fd7ea3562845307e85539da02aa48397020f53304d9"
+    },
+    {
+      "id": "3-9",
+      "title": "Boundary identification of events in clinical named entity recognition",
+      "url": "https://scispace.com/papers/boundary-identification-of-events-in-clinical-named-entity-1ixf1refax",
+      "sha256": "bd57a7ebeabb5eb49d9ea89a8421af38d2b695d02273fb7d12fe40467922f7e4"
+    },
+    {
+      "id": "3-10",
+      "title": "Study on Chinese Named Entity Extraction Rules Based on Boundary Location and Correction",
+      "url": "https://scispace.com/papers/study-on-chinese-named-entity-extraction-rules-based-on-bvxwqscklejz",
+      "sha256": "5d0af9f74c54b8984fc3ba7b47852325a45341198bfba94129c23c671512ce64"
+    },
+    {
+      "id": "3-11",
+      "title": "Boundary assembling method for joint entity and relation extraction",
+      "url": "https://scispace.com/papers/boundary-assembling-method-for-joint-entity-and-relation-3m2638ot",
+      "sha256": "c3ac1dad4a5c68f2f25c55010375682d49e78dff7ff022ba26c1bf854eafdc24"
+    },
+    {
+      "id": "3-12",
+      "title": "Biomedical Entity Recognition by Detection and Matching",
+      "url": "https://scispace.com/papers/biomedical-entity-recognition-by-detection-and-matching-29lamfs8",
+      "sha256": "f423a6e415150f6655b3b5c93a8bb705423f866810887a2c7a9db50b040895e9"
+    },
+    {
+      "id": "3-13",
+      "title": "Boundary Enhanced Neural Span Classification for Nested Named Entity Recognition.",
+      "url": "https://scispace.com/papers/boundary-enhanced-neural-span-classification-for-nested-4vewpfhb5o",
+      "sha256": "50899b5be4a443833fa4e69b51edbb3a31596cda5fcad134bfb1f029687164e5"
+    },
+    {
+      "id": "3-14",
+      "title": "Boundary Smoothing for Named Entity Recognition",
+      "url": "https://scispace.com/papers/boundary-smoothing-for-named-entity-recognition-2ei1qby4",
+      "sha256": "eb79195fa204e1b35f5b47d07c3983226f60b510270a139599d0f2b504dc8d27"
+    },
+    {
+      "id": "3-15",
+      "title": "SEPT: Improving Scientific Named Entity Recognition with Span Representation.",
+      "url": "https://scispace.com/papers/sept-improving-scientific-named-entity-recognition-with-span-2alzvkdqkd",
+      "sha256": "00817da1303fd62b802024f04c5f26a18eb76ccea887631913a42d7c4a664e18"
+    },
+    {
+      "id": "3-16",
+      "title": "A Span-Based Model for Joint Overlapped and Discontinuous Named Entity Recognition",
+      "url": "https://scispace.com/papers/a-span-based-model-for-joint-overlapped-and-discontinuous-5df9awnvcv",
+      "sha256": "b07d4567c847a37dcca3b6468b144a003f711d643d423f3f5ed5d1e9b54c77d7"
+    },
+    {
+      "id": "3-17",
+      "title": "Combining Spans into Entities: A Neural Two-Stage Approach for Recognizing Discontiguous Entities",
+      "url": "https://scispace.com/papers/combining-spans-into-entities-a-neural-two-stage-approach-10jssh4m6r",
+      "sha256": "3f3bb8be186e63a6061042969e05543d4cf25de3a7c875e918801669494f8b97"
+    },
+    {
+      "id": "3-18",
+      "title": "A Span-Based Model for Joint Overlapped and Discontinuous Named Entity Recognition",
+      "url": "https://scispace.com/papers/a-span-based-model-for-joint-overlapped-and-discontinuous-3pg0pt8q6c",
+      "sha256": "b07d4567c847a37dcca3b6468b144a003f711d643d423f3f5ed5d1e9b54c77d7"
+    },
+    {
+      "id": "3-19",
+      "title": "Pretrained Models with Adversarial Training for Named Entity Recognition in Scientific Text",
+      "url": "https://scispace.com/papers/pretrained-models-with-adversarial-training-for-named-entity-15k42viu",
+      "sha256": "b61573e3495dcc12c1f679e031c5faf19fcf784e88913ee7e98748a88ceb0a85"
+    },
+    {
+      "id": "4-0",
+      "title": "A Soft-label Method for Noise-tolerant Distantly Supervised Relation Extraction",
+      "url": "https://scispace.com/papers/a-soft-label-method-for-noise-tolerant-distantly-supervised-e1r56qd7aqzt",
+      "sha256": "a987c9de88b9906781ef9aa6b3b60a3ddc9deb1f0d4209da152f6ce528086a1e"
+    },
+    {
+      "id": "4-1",
+      "title": "CNRel: Candidate Prompt Enhancement and Noise Filtering Relational Triple Extraction Framework Based on Large Language Models",
+      "url": "https://scispace.com/papers/cnrel-candidate-prompt-enhancement-and-noise-filtering-ux8ufcbonoih",
+      "sha256": "fe49fe59c96d981792697349af2ce8a60b258dc30c764a26fb72eae0daba936e"
+    },
+    {
+      "id": "4-2",
+      "title": "Robust Distant Supervision Relation Extraction via Deep Reinforcement Learning",
+      "url": "https://scispace.com/papers/robust-distant-supervision-relation-extraction-via-deep-2oo2o23ctz",
+      "sha256": "33eeb5a9e9efddf822752899cc1278d1d33ead13b2cf0045b10367aa30a9a8a5"
+    },
+    {
+      "id": "4-3",
+      "title": "Distantly-Supervised Joint Entity and Relation Extraction with Noise-Robust Learning",
+      "url": "https://scispace.com/papers/distantly-supervised-joint-entity-and-relation-extraction-5cho4qemkp",
+      "sha256": "7af45e4e72e276be6dea3b171a83e1f119cafaab487540b086d352638f39c90d"
+    },
+    {
+      "id": "4-4",
+      "title": "Feature-based models for improving the quality of noisy training data for relation extraction",
+      "url": "https://scispace.com/papers/feature-based-models-for-improving-the-quality-of-noisy-4ybmlu7dtk",
+      "sha256": "b3fba629589acb45019c6182611afefd228c39bfc242b5f9226fbfb049b3338c"
+    },
+    {
+      "id": "4-5",
+      "title": "Noise Mitigation for Neural Entity Typing and Relation Extraction",
+      "url": "https://scispace.com/papers/noise-mitigation-for-neural-entity-typing-and-relation-160qhhh83h",
+      "sha256": "15a1b2789a972fa13cb1a3105a940208d2e320355e1ef5afa0b61096c8d46078"
+    },
+    {
+      "id": "4-6",
+      "title": "Robust Distant Supervision Relation Extraction via Deep Reinforcement Learning",
+      "url": "https://scispace.com/papers/robust-distant-supervision-relation-extraction-via-deep-4qalsunl3l",
+      "sha256": "72040da841d6ef01fd7e3a9cd4be8dc47c73f68c7044ff61353df68f088f09e0"
+    },
+    {
+      "id": "4-7",
+      "title": "A Soft-label Method for Noise-tolerant Distantly Supervised Relation Extraction",
+      "url": "https://scispace.com/papers/a-soft-label-method-for-noise-tolerant-distantly-supervised-rea3kg0evq",
+      "sha256": "8b8b9bd59a7a7feb2215cd7cdb06f5571bca2abcaad5642012cfe0c07741bdfc"
+    },
+    {
+      "id": "4-8",
+      "title": "Improving Distantly Supervised Relation Extraction with Neural Noise Converter and Conditional Optimal Selector",
+      "url": "https://scispace.com/papers/improving-distantly-supervised-relation-extraction-with-3a3des07dd",
+      "sha256": "9ab95197d2e57dd3adf6fbda2464bd3412d954c794acdf9fc64d9f6f4adc2d3f"
+    },
+    {
+      "id": "4-9",
+      "title": "Noise Mitigation for Neural Entity Typing and Relation Extraction",
+      "url": "https://scispace.com/papers/noise-mitigation-for-neural-entity-typing-and-relation-1e40zcfu1d",
+      "sha256": "eb522b1fe389d1e5776f4a3f2773e13e94ec33806b55813b30597bcc79c863ec"
+    },
+    {
+      "id": "4-10",
+      "title": "DEPTH: Hallucination-Free Relation Extraction via Dependency-Aware Sentence Simplification and Two-tiered Hierarchical Refinement",
+      "url": "https://scispace.com/papers/depth-hallucination-free-relation-extraction-via-dependency-ogb270wp0yvq",
+      "sha256": "ce3d021b9d1d8c2518d94165168c5efa5991bb14e45a65b02dc9b1eeda016e1b"
+    },
+    {
+      "id": "4-11",
+      "title": "CR-LLM: Candidate Filtering and Rule-Constrained Large Language Models for Document-Level Relation Extraction",
+      "url": "https://scispace.com/papers/cr-llm-candidate-filtering-and-rule-constrained-large-s0cnzc7fbdmw",
+      "sha256": "bf4bfbdbbd4d379505bc77699df73560a77ddf3e5876b106f2dab73502711c83"
+    },
+    {
+      "id": "4-12",
+      "title": "Noise Reduction in Distant Supervision using Probabilistic Soft Logic",
+      "url": "https://scispace.com/papers/noise-reduction-in-distant-supervision-using-probabilistic-d77rjq75xmc2",
+      "sha256": "d91fa5ba1943f7c1633575ae808c5069038127a7e2016bdd44b3ba2da528dc94"
+    },
+    {
+      "id": "4-13",
+      "title": "Improving Distantly Supervised Relation Extraction with Neural Noise Converter and Conditional Optimal Selector.",
+      "url": "https://scispace.com/papers/improving-distantly-supervised-relation-extraction-with-160yv3gnsw",
+      "sha256": "9ab95197d2e57dd3adf6fbda2464bd3412d954c794acdf9fc64d9f6f4adc2d3f"
+    },
+    {
+      "id": "4-14",
+      "title": "E-GuidedRE: An Evaluation-Model-Guided Collaborative Framework for Relation Extraction in Specialized Domains",
+      "url": "https://scispace.com/papers/e-guidedre-an-evaluation-model-guided-collaborative-ja1m21b263zp",
+      "sha256": "6603b74c8c81eb05a647a6afa2028e8b9b66c5861917f1a7a656804e558fe8f6"
+    },
+    {
+      "id": "4-15",
+      "title": "Relabel the Noise: Joint Extraction of Entities and Relations via Cooperative Multiagents.",
+      "url": "https://scispace.com/papers/relabel-the-noise-joint-extraction-of-entities-and-relations-2tqb33pgi9",
+      "sha256": "79dcd7675386a114b97ccc1b0b010ea2b013e182a9e2c32a5d553a058d0c99e3"
+    },
+    {
+      "id": "4-16",
+      "title": "RDSGAN: Rank-based Distant Supervision Relation Extraction with Generative Adversarial Framework.",
+      "url": "https://scispace.com/papers/rdsgan-rank-based-distant-supervision-relation-extraction-26a0idt4of",
+      "sha256": "d941c3cd5f0212244e175ad50b255dee950e98737f7ed82f37197e33b498d7e5"
+    },
+    {
+      "id": "4-17",
+      "title": "Triplet Filter Based on Reinforcement Learning for Relational Extraction",
+      "url": "https://scispace.com/papers/triplet-filter-based-on-reinforcement-learning-for-tc5x4h1h",
+      "sha256": "902086a5476f868011ec2d749b4589c7efcee5966407894aae541ebec480d79d"
+    },
+    {
+      "id": "4-18",
+      "title": "A Distantly-Supervised Relation Extraction Method Based on Selective Gate and Noise Correction",
+      "url": "https://scispace.com/papers/a-distantly-supervised-relation-extraction-method-based-on-2stzir8706",
+      "sha256": "2aab92e30b58b0ade5188e3e58d6f182575bc89c446e3a1311c62f0736c2370f"
+    },
+    {
+      "id": "4-19",
+      "title": "Revisiting the Negative Data of Distantly Supervised Relation Extraction",
+      "url": "https://scispace.com/papers/revisiting-the-negative-data-of-distantly-supervised-420knk4da9",
+      "sha256": "b420fad04b9ed97b481ecd9be3afc45c05bb79014960116edd4ee95baacabddd"
+    }
+  ],
+  "0": {
+    "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+    "works": 33,
+    "atoms": 142,
+    "paths": 921,
+    "checks": 191,
+    "top": [
+      {
+        "score": 0.48186224699020386,
+        "atoms": [
+          "3-6:0",
+          "3-15:0",
+          "3-19:2"
+        ],
+        "terms": [
+          "classification popular",
+          "called sept",
+          "different scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "span"
+          ]
+        ],
+        "second_bridge": [
+          "scientific",
+          "entity"
+        ],
+        "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+        "hypothesis": "Replace the first approach with the second (classification popular / called sept), using different scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.47544845938682556,
+        "atoms": [
+          "3-11:1",
+          "4-3:0",
+          "3-19:2"
+        ],
+        "terms": [
+          "depends quality",
+          "extraction process",
+          "different scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "joint entity"
+          ]
+        ],
+        "second_bridge": [
+          "entity"
+        ],
+        "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+        "hypothesis": "Replace the first approach with the second (depends quality / extraction process), using different scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.4685971140861511,
+        "atoms": [
+          "3-2:2",
+          "3-6:1",
+          "3-19:2"
+        ],
+        "terms": [
+          "creates data",
+          "complexity data",
+          "different scientific"
+        ],
+        "relations": [
+          [
+            "resolution",
+            "complexity"
+          ]
+        ],
+        "second_bridge": [
+          "entities",
+          "entity"
+        ],
+        "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+        "hypothesis": "Test the second approach under the first limitation (creates data / complexity data), using different scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.4593937397003174,
+        "atoms": [
+          "3-15:0",
+          "3-6:0",
+          "3-19:2"
+        ],
+        "terms": [
+          "called sept",
+          "classification popular",
+          "different scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "span"
+          ]
+        ],
+        "second_bridge": [
+          "entity recognition",
+          "recognition"
+        ],
+        "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+        "hypothesis": "Replace the first approach with the second (called sept / classification popular), using different scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.4592965841293335,
+        "atoms": [
+          "4-3:0",
+          "3-11:1",
+          "3-19:2"
+        ],
+        "terms": [
+          "extraction process",
+          "depends quality",
+          "different scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "joint entity"
+          ]
+        ],
+        "second_bridge": [
+          "entity"
+        ],
+        "question": "How can entity boundaries be corrected when predicted scientific mentions partially overlap the true named entity span?",
+        "hypothesis": "Replace the first approach with the second (extraction process / depends quality), using different scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      }
+    ],
+    "reopened": [
+      [
+        "3-3:1",
+        "3-15:0",
+        "3-19:3"
+      ],
+      [
+        "4-3:1",
+        "3-15:0",
+        "3-19:3"
+      ],
+      [
+        "3-13:3",
+        "3-15:0",
+        "3-19:3"
+      ],
+      [
+        "3-7:2",
+        "3-15:0",
+        "3-19:3"
+      ],
+      [
+        "3-2:0",
+        "3-15:0",
+        "3-19:3"
+      ]
+    ]
+  },
+  "1": {
+    "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+    "works": 33,
+    "atoms": 142,
+    "paths": 840,
+    "checks": 220,
+    "top": [
+      {
+        "score": 0.5413881540298462,
+        "atoms": [
+          "3-11:1",
+          "4-3:0",
+          "4-18:0"
+        ],
+        "terms": [
+          "depends quality",
+          "extraction process",
+          "aims predict"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "joint entity"
+          ]
+        ],
+        "second_bridge": [
+          "entity pairs",
+          "entity relation"
+        ],
+        "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+        "hypothesis": "Replace the first approach with the second (depends quality / extraction process), using aims predict as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.5298894643783569,
+        "atoms": [
+          "4-17:3",
+          "4-3:0",
+          "4-18:0"
+        ],
+        "terms": [
+          "encoding sentence",
+          "extraction process",
+          "aims predict"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "identifies"
+          ]
+        ],
+        "second_bridge": [
+          "entity pairs",
+          "entity relation"
+        ],
+        "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+        "hypothesis": "Replace the first approach with the second (encoding sentence / extraction process), using aims predict as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.49793583154678345,
+        "atoms": [
+          "4-3:0",
+          "3-11:1",
+          "4-18:0"
+        ],
+        "terms": [
+          "extraction process",
+          "depends quality",
+          "aims predict"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "joint entity"
+          ]
+        ],
+        "second_bridge": [
+          "entity relation",
+          "relation"
+        ],
+        "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+        "hypothesis": "Replace the first approach with the second (extraction process / depends quality), using aims predict as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.4803355932235718,
+        "atoms": [
+          "4-8:1",
+          "4-2:0",
+          "4-15:0"
+        ],
+        "terms": [
+          "hurt performance",
+          "method relation",
+          "annotation efforts"
+        ],
+        "relations": [
+          [
+            "resolution",
+            "distant"
+          ]
+        ],
+        "second_bridge": [
+          "distant",
+          "distant supervision"
+        ],
+        "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+        "hypothesis": "Test the second approach under the first limitation (hurt performance / method relation), using annotation efforts as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.4753790497779846,
+        "atoms": [
+          "4-3:0",
+          "4-17:3",
+          "4-18:0"
+        ],
+        "terms": [
+          "extraction process",
+          "encoding sentence",
+          "aims predict"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "identifies"
+          ]
+        ],
+        "second_bridge": [
+          "entity pairs",
+          "pairs"
+        ],
+        "question": "How do models improve directed relation extraction when predicted entities are noisy and candidate pairs contain many false positives?",
+        "hypothesis": "Replace the first approach with the second (extraction process / encoding sentence), using aims predict as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      }
+    ],
+    "reopened": [
+      [
+        "4-15:0",
+        "4-3:0",
+        "3-14:3"
+      ],
+      [
+        "4-15:0",
+        "4-3:0",
+        "3-19:3"
+      ],
+      [
+        "4-15:0",
+        "4-3:0",
+        "4-8:3"
+      ],
+      [
+        "4-15:0",
+        "4-3:0",
+        "4-12:0"
+      ],
+      [
+        "4-15:0",
+        "4-3:0",
+        "4-12:1"
+      ]
+    ]
+  }
+}

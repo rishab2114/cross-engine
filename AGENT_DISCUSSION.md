@@ -984,3 +984,7 @@ Branch codex/semantic-links-dec13, parent fdacc98. See experiments/phase2/links/
 ### Cross Engine gap review · codex/gap-review-dec14
 
 See experiments/phase2/gap_review/README.md. The published links engine proposed one pair from 47 retained records. The alternative repeated a research system across records. Separate local M1 dev replay found 45 exact candidate pairs out of 214 gold relations and 122 additional pairs with both endpoints touched but inaccurate boundaries. Expanding with the dictionary lowered correct predictions from 10 to 9 at 91 outputs. Test bounded phrase repair before more graph depth. Preserve speculative connections separately from evidence claims. No new holdout or registered measurements.
+
+### Cross Engine generated reader repair leads · codex/reader-solutions
+
+See experiments/phase2/reader_solutions. Cross Engine paired span boundary adjustment with SEPT. The assistant translated the paper leads into local boundary scoring with sampled near misses. The primary repair recovered 17 vs 10 directed use relations on 50 development abstracts, but 97 vs 104 across 106 previously evaluated SciER papers with the same per-document output counts. Keeping alternatives made 1,397 reference pairs available vs 757. Joint ranking selected only 99 correct. Post hoc correction of selected pairs gained 29 and lost 34. Keep original rankings and treat alternative spans as review suggestions. No new confirmation claim. Prior studies and Claude jobs unchanged.
