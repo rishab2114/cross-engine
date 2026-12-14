@@ -1,0 +1,227 @@
+[
+  {
+    "question": "How do span based models improve nested scientific entity extraction and directed relation extraction on SciERC?",
+    "count": 803,
+    "top": [
+      {
+        "score": 1.0033199787139893,
+        "atoms": [
+          "0-5:0",
+          "0-12:3",
+          "0-10:0"
+        ],
+        "terms": [
+          "entity relationship",
+          "novel span",
+          "advantages entity"
+        ],
+        "relations": [
+          [
+            "resolution",
+            "entity relationship"
+          ],
+          [
+            "substitution",
+            "entity relationship"
+          ]
+        ],
+        "second_bridge": [
+          "based joint",
+          "span based"
+        ],
+        "question": "How do span based models improve nested scientific entity extraction and directed relation extraction on SciERC?",
+        "hypothesis": "Test the second approach under the first limitation (entity relationship / novel span), using advantages entity as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 0.9851956367492676,
+        "atoms": [
+          "0-7:2",
+          "0-0:1",
+          "0-10:0"
+        ],
+        "terms": [
+          "extraction scierc",
+          "depends quality",
+          "advantages entity"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "entity"
+          ]
+        ],
+        "second_bridge": [
+          "extraction",
+          "entity"
+        ],
+        "question": "How do span based models improve nested scientific entity extraction and directed relation extraction on SciERC?",
+        "hypothesis": "Replace the first approach with the second (extraction scierc / depends quality), using advantages entity as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      }
+    ]
+  },
+  {
+    "question": "How can scientific claim verification systems distinguish evidence supporting or contradicting claims from mere mentions in papers?",
+    "count": 592,
+    "top": [
+      {
+        "score": 1.0609614849090576,
+        "atoms": [
+          "2-7:1",
+          "2-2:1",
+          "1-0:2"
+        ],
+        "terms": [
+          "discovery thatgenerates",
+          "discovery generates",
+          "credible scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "agent"
+          ]
+        ],
+        "second_bridge": [
+          "scientific",
+          "knowledge"
+        ],
+        "question": "How can scientific claim verification systems distinguish evidence supporting or contradicting claims from mere mentions in papers?",
+        "hypothesis": "Replace the first approach with the second (discovery thatgenerates / discovery generates), using credible scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 1.0514771938323975,
+        "atoms": [
+          "2-2:1",
+          "2-7:1",
+          "1-0:2"
+        ],
+        "terms": [
+          "discovery generates",
+          "discovery thatgenerates",
+          "credible scientific"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "agent"
+          ]
+        ],
+        "second_bridge": [
+          "scientific",
+          "knowledge"
+        ],
+        "question": "How can scientific claim verification systems distinguish evidence supporting or contradicting claims from mere mentions in papers?",
+        "hypothesis": "Replace the first approach with the second (discovery generates / discovery thatgenerates), using credible scientific as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      }
+    ]
+  },
+  {
+    "question": "How can computational systems discover distant analogies by mapping scientific mechanisms across disciplines?",
+    "count": 587,
+    "top": [
+      {
+        "score": 1.1029413938522339,
+        "atoms": [
+          "2-7:0",
+          "2-2:0",
+          "2-0:0"
+        ],
+        "terms": [
+          "crossdisciplinary insights",
+          "cross disciplinary",
+          "analogies distant"
+        ],
+        "relations": [
+          [
+            "analogy",
+            "ability identify"
+          ]
+        ],
+        "second_bridge": [
+          "domains",
+          "single"
+        ],
+        "question": "How can computational systems discover distant analogies by mapping scientific mechanisms across disciplines?",
+        "hypothesis": "Transfer the second mechanism into the first setting (crossdisciplinary insights / cross disciplinary), using analogies distant as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      },
+      {
+        "score": 1.0053924322128296,
+        "atoms": [
+          "2-7:1",
+          "2-2:1",
+          "2-0:0"
+        ],
+        "terms": [
+          "discovery thatgenerates",
+          "discovery generates",
+          "analogies distant"
+        ],
+        "relations": [
+          [
+            "substitution",
+            "agent"
+          ]
+        ],
+        "second_bridge": [
+          "scientific"
+        ],
+        "question": "How can computational systems discover distant analogies by mapping scientific mechanisms across disciplines?",
+        "hypothesis": "Replace the first approach with the second (discovery thatgenerates / discovery generates), using analogies distant as a proposed check.",
+        "prediction": "The transfer improves the stated objective over the stronger single approach on unseen cases.",
+        "experiment": "Compare control, each component and combination at equal resources. Block by source context. Reject improvement if the paired change is nonpositive.",
+        "assumptions": [
+          "Shared terms have the same roles and units across contexts.",
+          "The third source provides a valid check for this objective."
+        ],
+        "prior_term_hits": [],
+        "possible_counterevidence": [],
+        "unresolved": "Source claims, transfer, measurement validity and exact prior art require independent review."
+      }
+    ]
+  }
+]

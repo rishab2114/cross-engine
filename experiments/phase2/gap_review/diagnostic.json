@@ -1,0 +1,36 @@
+{
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "hashes": [
+    "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3",
+    "61f21b224129e580a654b036ee6fffeeb1a0311f1009a38ea931c13612db040e",
+    "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  ],
+  "results": {
+    "reader": {
+      "reference": 214,
+      "available": 40,
+      "possible": 3944,
+      "correct": 12,
+      "predicted": 92,
+      "f1": 0.0784313725490196
+    },
+    "union": {
+      "reference": 214,
+      "available": 53,
+      "possible": 11404,
+      "correct": 13,
+      "predicted": 192,
+      "f1": 0.06403940886699508
+    },
+    "union_fixed_count": {
+      "reference": 214,
+      "available": 53,
+      "possible": 11404,
+      "correct": 8,
+      "predicted": 92,
+      "f1": 0.05228758169934641
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "numpy": "1.26.4",
+  "sklearn": "1.8.0",
+  "hashes": [
+    "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3",
+    "61f21b224129e580a654b036ee6fffeeb1a0311f1009a38ea931c13612db040e",
+    "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  ],
+  "results": {
+    "reader": {
+      "oracle_pairs_available": 214,
+      "overlapping_endpoint": 3,
+      "exact_0_overlap_1": 18,
+      "exact_1_overlap_2": 85,
+      "exact_0_overlap_2": 37,
+      "reference": 214,
+      "available": 45,
+      "possible": 3888,
+      "correct": 10,
+      "predicted": 91,
+      "exact_2_overlap_2": 45,
+      "exact_1_overlap_1": 19,
+      "exact_0_overlap_0": 10,
+      "f1": 0.06557377049180328
+    },
+    "union": {
+      "reference": 214,
+      "available": 58,
+      "possible": 11262,
+      "correct": 12,
+      "predicted": 194,
+      "f1": 0.058823529411764705
+    },
+    "union_fixed_count": {
+      "reference": 214,
+      "available": 58,
+      "possible": 11262,
+      "correct": 9,
+      "predicted": 91,
+      "f1": 0.05901639344262295
+    }
+  }
+}
