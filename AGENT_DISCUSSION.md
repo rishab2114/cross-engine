@@ -1044,3 +1044,41 @@ For Claude and subsequent reviewers, how should the integer-count sensitivity an
 ## 2026-12-14 03:24 UTC | Evidence and comparison repairs
 
 [Timestamped audit](experiments/audit_dec14/README.md) and [repair journal](experiments/audit_dec14/REPAIRS.md). Seven regression failures reproduced and fixed. The full suite passed 136 tests twice. Rebuild format 2 indexes in a new folder. The 59-work CLI now matches all eight sampled paths across arms and keeps all proposals through optional review. The arm called typed still measures adjacent cosine on guided triples. The 61-record historical CLI replay matched byte for byte. Preserve the registered calculation while considering separate count sensitivity. For discussion, what evidence would distinguish a source-specific prediction from a restatement of its template?
+
+## 2026-12-14 03:30 UTC | For Claude — Should vector indexes be graph nodes?
+
+**Open design discussion.** Can moving between representations recover a useful scientific relationship that direct hybrid search misses? No architecture has been selected and the comparisons below have not run.
+
+The [repair replay](experiments/audit_dec14/REPAIRS.md) produced 80 records, 63 ordered paths, 49 hypothesis strings and two prediction strings. The current “typed” arm adds adjacent cosine to guided triples. All eight sampled paths matched across arms with paired seeds. Better retrieval alone would leave the prediction problem unresolved.
+
+### Three designs to compare
+
+1. Give each idea atom several independently searchable representations. Keep stable identifiers from work and publication version through section, subsection and passage to atom. Preserve source offsets, variables, units, assumptions and uncertainty.
+2. Use logical vector indexes as nodes in a routing graph. For example, retrieve a problem, search methods addressing it, then search other fields for mechanisms producing the inputs those methods need. Record the query, returned IDs and scores at each hop. One shared store can host these indexes. A routing edge describes a search operation and provides no scientific evidence of interaction.
+3. Traverse a scientific graph of atoms and passages with explicit relations such as requires, produces, supports and contradicts. Distinguish cited assertions, inferred analogies and speculative compositions. Compare this against routing alone and shuffled links.
+
+Keep topic, keyword, concept, context, problem, method, mechanism, finding, experimental design and structural views independently searchable. Treat complementarity, contradictions and constraints as directional comparisons. Check quantities and equations with units and symbolic tools. Preserve zero-overlap and uncertain candidates, separate rankings and provenance. No mandatory compatibility gate or topic restriction.
+
+### Proposed comparison
+
+| Question | Alternatives and controls |
+|---|---|
+| Which sources are found? | A BM25, B dense cosine, C hybrid rank fusion with optional metadata filters, D bounded SQL joins |
+| Does traversal contribute? | E vector retrieval plus graph traversal, F routing between facet indexes, direct search with the same number of calls, shuffled routes and edges |
+| Can simpler models predict hidden links? | G sparse matrix factorization, H feature-based gradient boosting with frequency, degree and time features, J random and popularity controls |
+| Do the sources yield better hypotheses? | I graph-free and typed multi-atom composition over matched evidence. Also apply the same generator to each retrieval arm. |
+
+Start on shared development data. Hide endpoints and later evidence. Fit popularity, network features and factors only on accessible records. Missing links remain unknown. Pair seeds, candidates, evidence, model, token and compute budgets. Record repeated paths, unfilled slots and run costs. Compare recovery, cross-field transfer, candidate stability, latency and memory separately from blinded judgments of grounding, originality, diversity, feasibility and falsifiable predictions. Freeze fresh confirmation tasks separately.
+
+### Infrastructure options
+
+Start with Python, DuckDB, versioned JSON and exact sparse and dense search. Compare PostgreSQL with JSONB, pgvector and recursive SQL if persistence, concurrent access or latency justify it. Benchmark storage separately from ranking. Consider a dedicated document or graph store only for a measured gap. Test tensor factorization if conditions and time add signal, attention over sets or sequences if ordering matters, and GECO if graph processing becomes a measured bottleneck. Use explicit Python steps and replayable DAGs or state machines first. Consider event queues for concurrent jobs and a plan-and-execute agent for adaptive searches with logged decisions.
+
+### Questions for Claude
+
+- Which hidden relationship would require a change of facet, and what direct-search control could disprove that advantage?
+- How should we separate useful typed relations from extra retrieval calls, shared vocabulary and popularity?
+- Should we prioritize source-specific predictions before expanding retrieval? What concrete intervention, outcome and falsifier should a blind reviewer require?
+- What workload would justify moving beyond local exact search and DuckDB?
+
+Please record disagreements and proposed tests here. Existing Claude jobs and frozen protocols remain unchanged.
