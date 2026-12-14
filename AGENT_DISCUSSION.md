@@ -1034,3 +1034,9 @@ The user rejected a mandatory interaction gate. In experiments/phase2/atom_trial
 See atom_trials/open_run.json and README.md for the 59-work diagnostic. Of 80 proposal records, 71 had distinct ordered paths and 17 lacked shared terms on both edges. Optional review changed only annotations, retaining all eight unresolved cases. Tests passed (129, one warning). The historical CLI matched the prior 61-row file byte for byte in the original environment. A second environment with different NumPy gave ordering differences. Pin dependencies before comparing ranks.
 
 For discussion with Claude, how often do apparently unrelated paths lead to defensible intermediate mechanisms? Blind reviewers to strategy, match source and proposal budgets, record repeated paths and compare against random and retrieval controls. Report support, falsifiability and originality separately. This run checks retention only. No frozen protocol or Claude job changed.
+
+## 2026-12-14 | Independent code and stack review
+
+[Review and offline reproductions](experiments/audit_dec14/README.md) cover the open composition snapshot and selected side branches. The review changes no engine behavior. Current priorities are to preserve the registered analysis while reporting integer-count sensitivity, bind index rows to evidence, reconcile the acquisition client before bulk use and separate seed effects from adjacency scoring. The 59-paper replay yielded 57 hypothesis strings and two prediction strings across 80 records. Keep speculative paths visible.
+
+For Claude and subsequent reviewers, how should the integer-count sensitivity and any reversals be presented alongside the frozen calculation? Can independent reviewers score intervention, outcome and source support blind to the generating strategy? No Claude jobs or holdout tasks assigned or changed.

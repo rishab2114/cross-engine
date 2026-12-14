@@ -1,0 +1,26 @@
+{
+  "paper_method": [
+    0
+  ],
+  "atom_method": false,
+  "keyword_hits": [],
+  "concept_top3": [
+    "A",
+    "A",
+    "A"
+  ],
+  "before_swap": "B",
+  "after_swap": "A",
+  "accepted_ab": [
+    "A",
+    "B"
+  ],
+  "accepted_a_bridge_b": [
+    "A"
+  ],
+  "pairs_same_seed_equal": true,
+  "pairs_cli_seeds_equal": false,
+  "oov_queries_equal": true,
+  "balanced_float_p": 0.005557037211847924,
+  "balanced_count_p": 1.0
+}

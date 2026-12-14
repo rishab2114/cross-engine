@@ -1,0 +1,971 @@
+{
+  "python": "3.12.14",
+  "distributions": {
+    "pytest": "9.2.0",
+    "coverage": "7.18.0",
+    "numpy": "1.26.4",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "rank-bm25": "0.2.2",
+    "requests": "2.34.2",
+    "spacy": "3.7.5",
+    "en-core-web-sm": "3.7.1",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "gensim": "4.4.0",
+    "duckdb": "2.0.1",
+    "ortools": null,
+    "pvlib": "0.13.1",
+    "sympy": "1.14.0",
+    "llama-cpp-python": null
+  },
+  "files": {
+    "experiments/audit_dec12/compare_counts.py": {
+      "sha256": "ef114870bd1e354e9f5fa6cb7bbf70d78a8963c30dc90ad212ba355929f0281d",
+      "lines": 39,
+      "functions": 1,
+      "num_statements": 33,
+      "covered_lines": 30,
+      "num_branches": 14,
+      "covered_branches": 12
+    },
+    "experiments/audit_dec12/graph_trace.py": {
+      "sha256": "8a74a99ba7b8d71715e005fee1e26ad3c2a75c10fc293756d0d8ce052b0b47e0",
+      "lines": 31,
+      "functions": 1,
+      "num_statements": 24,
+      "covered_lines": 0,
+      "num_branches": 2,
+      "covered_branches": 0
+    },
+    "experiments/audit_dec12/inventory.py": {
+      "sha256": "02bc0ba0bb28212b3a09ac748334d2cabdbd11e78b80551dfcebe27c69afb2e1",
+      "lines": 32,
+      "functions": 2,
+      "num_statements": 23,
+      "covered_lines": 0,
+      "num_branches": 6,
+      "covered_branches": 0
+    },
+    "experiments/audit_dec12/retrieval_logic.py": {
+      "sha256": "8bad7fc95be91565db422b8c7e29d152e6529d7d5ca763ee26f67d55d9f9ab18",
+      "lines": 89,
+      "functions": 4,
+      "num_statements": 74,
+      "covered_lines": 0,
+      "num_branches": 18,
+      "covered_branches": 0
+    },
+    "experiments/audit_dec12/signed_rank.py": {
+      "sha256": "2ca4b12f90034465542f4405dee25aa421af0c13d9859b0c7aaa1ead61b36328",
+      "lines": 44,
+      "functions": 2,
+      "num_statements": 28,
+      "covered_lines": 15,
+      "num_branches": 10,
+      "covered_branches": 6
+    },
+    "experiments/audit_dec12/test_logic.py": {
+      "sha256": "77f2a453d8eac9e683727256ee9d57cc7eaa5876b8966a38b6e64d44e7e43ca8",
+      "lines": 37,
+      "functions": 4
+    },
+    "experiments/phase2/ablation/ablation.py": {
+      "sha256": "f7dbe2495dd44286fed06b64e6010c2107b5a6f915cb3715e7d4d671cda1e974",
+      "lines": 106,
+      "functions": 6,
+      "num_statements": 69,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/adjudicate.py": {
+      "sha256": "5f23666fac962781e987513026209932b7025f2912c2e44fff7d8b21c859e5bd",
+      "lines": 81,
+      "functions": 2,
+      "num_statements": 32,
+      "covered_lines": 31,
+      "num_branches": 12,
+      "covered_branches": 11
+    },
+    "experiments/phase2/atom_trials/alien_control.py": {
+      "sha256": "0e52268dd79dc4b2a0f48f74fc25ff92b98908cb7b7e1ca7d88ecaaf36f5d88f",
+      "lines": 16,
+      "functions": 1,
+      "num_statements": 6,
+      "covered_lines": 5,
+      "num_branches": 2,
+      "covered_branches": 1
+    },
+    "experiments/phase2/atom_trials/binding.py": {
+      "sha256": "fd9ad58c274b94bc63abd01183a58c0ad830832bbb2167f4682837ef1662a1cc",
+      "lines": 35,
+      "functions": 2,
+      "num_statements": 19,
+      "covered_lines": 19,
+      "num_branches": 10,
+      "covered_branches": 10
+    },
+    "experiments/phase2/atom_trials/cli.py": {
+      "sha256": "92dcd5fe255685a9d0aa1825b50211f95fc0f253ae6b9f4dd3691f73f9f3babe",
+      "lines": 110,
+      "functions": 1,
+      "num_statements": 61,
+      "covered_lines": 44,
+      "num_branches": 24,
+      "covered_branches": 12
+    },
+    "experiments/phase2/atom_trials/decode.py": {
+      "sha256": "d9d3991d8cce47c21c9eee8776433914be8a740499952e8cf988412a5437def4",
+      "lines": 81,
+      "functions": 2,
+      "num_statements": 32,
+      "covered_lines": 0,
+      "num_branches": 14,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/direction.py": {
+      "sha256": "4456ee8b2fa7a64526c65797a0a5c8d4a6835b12fa99cc613242433d2559ddc7",
+      "lines": 140,
+      "functions": 7,
+      "num_statements": 78,
+      "covered_lines": 69,
+      "num_branches": 50,
+      "covered_branches": 40
+    },
+    "experiments/phase2/atom_trials/direction_audit.py": {
+      "sha256": "15a265604b5793556b009570158c6ffefa7646cc2d96da6c59c4fe9b7cb6ca06",
+      "lines": 61,
+      "functions": 2,
+      "num_statements": 33,
+      "covered_lines": 0,
+      "num_branches": 12,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/direction_review.py": {
+      "sha256": "1c60d04ff1d42ec87ec01cc967cba73882c88c8542f70889eee6b71d311b70df",
+      "lines": 48,
+      "functions": 1,
+      "num_statements": 24,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/discover.py": {
+      "sha256": "3c536c3d632f8d9208b81a12a8e97a44b44ce5018a623be075c310542e6eaac1",
+      "lines": 267,
+      "functions": 10,
+      "num_statements": 129,
+      "covered_lines": 125,
+      "num_branches": 50,
+      "covered_branches": 44
+    },
+    "experiments/phase2/atom_trials/explore.py": {
+      "sha256": "761e07687899ba4fac5d53150c2128fd8156c3ac216e9b69fc02a3035cd2cd81",
+      "lines": 84,
+      "functions": 2,
+      "num_statements": 58,
+      "covered_lines": 54,
+      "num_branches": 34,
+      "covered_branches": 30
+    },
+    "experiments/phase2/atom_trials/metrics.py": {
+      "sha256": "d335228800cb678bf68658876c305c5c385cbc4db943da62135d58684207d793",
+      "lines": 49,
+      "functions": 2,
+      "num_statements": 24,
+      "covered_lines": 0,
+      "num_branches": 8,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/portfolio.py": {
+      "sha256": "46fb6f4752f54bd4a32c496f78433cd1f90a548c57138daab45f990765dd493e",
+      "lines": 136,
+      "functions": 2,
+      "num_statements": 37,
+      "covered_lines": 34,
+      "num_branches": 18,
+      "covered_branches": 12
+    },
+    "experiments/phase2/atom_trials/report.py": {
+      "sha256": "211aceb4372463bf7faa52a18041de9104c3429c2d6895950445ea5f2a59c9ba",
+      "lines": 87,
+      "functions": 2,
+      "num_statements": 51,
+      "covered_lines": 0,
+      "num_branches": 22,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/resource_review.py": {
+      "sha256": "dbe46e220f0d7b9ff49ed26b0f83792df46e5a43c9dcd1e725d6e937b78ab5a9",
+      "lines": 60,
+      "functions": 2,
+      "num_statements": 32,
+      "covered_lines": 18,
+      "num_branches": 20,
+      "covered_branches": 4
+    },
+    "experiments/phase2/atom_trials/resource_transfer.py": {
+      "sha256": "81f427468b3fda34c3f17099ea1740939d7d889003eec447444eefe46d577c4b",
+      "lines": 154,
+      "functions": 7,
+      "num_statements": 80,
+      "covered_lines": 29,
+      "num_branches": 34,
+      "covered_branches": 9
+    },
+    "experiments/phase2/atom_trials/revise.py": {
+      "sha256": "d7818d4f7ab7dcb688e6049756330d613090d67572efb8af926c24f59780e2cd",
+      "lines": 35,
+      "functions": 1,
+      "num_statements": 27,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/run.py": {
+      "sha256": "cd0970f41796ab6a24b09bd97293a00c285d5c750c7b3adeab77c4fea8895895",
+      "lines": 114,
+      "functions": 4,
+      "num_statements": 61,
+      "covered_lines": 13,
+      "num_branches": 18,
+      "covered_branches": 1
+    },
+    "experiments/phase2/atom_trials/scan_direction.py": {
+      "sha256": "1e19658ed77951ed15814d989529a96c71298d65b85741d7765ca1bc65bbc61d",
+      "lines": 27,
+      "functions": 1,
+      "num_statements": 14,
+      "covered_lines": 0,
+      "num_branches": 4,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/specificity.py": {
+      "sha256": "547789758c5aabb5cebe796fc4fe67c7ca37aa8ece5bd1b25e91fc2824d28b7a",
+      "lines": 46,
+      "functions": 2,
+      "num_statements": 25,
+      "covered_lines": 0,
+      "num_branches": 8,
+      "covered_branches": 0
+    },
+    "experiments/phase2/atom_trials/test_direction.py": {
+      "sha256": "323f9ca99d5f68ab842b32893848d71cc11071ff9f7a94d68e83efe63352b1cf",
+      "lines": 73,
+      "functions": 7
+    },
+    "experiments/phase2/atom_trials/test_open.py": {
+      "sha256": "b40053c8be3f98bafd57de269692e45e04f941ba365ab7058958c58036ca5f33",
+      "lines": 87,
+      "functions": 9
+    },
+    "experiments/phase2/atom_trials/test_resource_transfer.py": {
+      "sha256": "1e11501ca171cc4fc98943be0c9de1fa6264692e88c968f575357a2cfc9c6659",
+      "lines": 39,
+      "functions": 4
+    },
+    "experiments/phase2/atom_trials/test_trials.py": {
+      "sha256": "91dc5e8b84a1ebb182aa1791c4313641637e5a2b8b27fade4930caf292a7823e",
+      "lines": 78,
+      "functions": 7
+    },
+    "experiments/phase2/atom_trials/verify.py": {
+      "sha256": "d25249cb92b526fcb9a5b7921ecd5b5bb08cc25739ca2317bf837317cd63cd63",
+      "lines": 53,
+      "functions": 1,
+      "num_statements": 31,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/phase2/composer/adapter.py": {
+      "sha256": "d2fd72fd6d54d9758147adff54b8f0a84db55cb1e1948524739f305e42538e29",
+      "lines": 27,
+      "functions": 1,
+      "num_statements": 21,
+      "covered_lines": 20,
+      "num_branches": 10,
+      "covered_branches": 9
+    },
+    "experiments/phase2/composer/compose.py": {
+      "sha256": "e48277f64a1c6796fbc4b04a42c6205b24d68c6f256b03c09ce55d6e965c89bc",
+      "lines": 204,
+      "functions": 11,
+      "num_statements": 157,
+      "covered_lines": 147,
+      "num_branches": 72,
+      "covered_branches": 64
+    },
+    "experiments/phase2/composer/experiment.py": {
+      "sha256": "b7f5ad39c0845bb7961b8f8ef762050eddf0a46438c71e5194aae153695e1378",
+      "lines": 78,
+      "functions": 4,
+      "num_statements": 57,
+      "covered_lines": 45,
+      "num_branches": 16,
+      "covered_branches": 13
+    },
+    "experiments/phase2/composer/report.py": {
+      "sha256": "172fd0bec1f74a281ce7848258597ce8b77a8245deceda8d179cb201a835d954",
+      "lines": 51,
+      "functions": 2,
+      "num_statements": 33,
+      "covered_lines": 0,
+      "num_branches": 14,
+      "covered_branches": 0
+    },
+    "experiments/phase2/composer/test_composer.py": {
+      "sha256": "b18d554999db880a9fb1819b58124e607d43d7cdd1a8bac2379acb900b488133",
+      "lines": 81,
+      "functions": 6
+    },
+    "experiments/phase2/composer/verify.py": {
+      "sha256": "ab60f7852d0e8ab1b72e45f799d6bb9ec0ecc0a84c2d5a2f6e511b1f5116629d",
+      "lines": 66,
+      "functions": 5,
+      "num_statements": 54,
+      "covered_lines": 0,
+      "num_branches": 24,
+      "covered_branches": 0
+    },
+    "experiments/phase2/e01/e01_trace.py": {
+      "sha256": "c500c2adf747f7c056def57b180733ef144da586c92764548571988d63f32ec3",
+      "lines": 206,
+      "functions": 5,
+      "num_statements": 115,
+      "covered_lines": 0,
+      "num_branches": 50,
+      "covered_branches": 0
+    },
+    "experiments/phase2/facets/dense.py": {
+      "sha256": "ddb4292995a384da94f7aed2f2bd299699d496d9f4bd322f4feb4adcd1a7c092",
+      "lines": 53,
+      "functions": 4,
+      "num_statements": 42,
+      "covered_lines": 24,
+      "num_branches": 8,
+      "covered_branches": 4
+    },
+    "experiments/phase2/facets/evaluate.py": {
+      "sha256": "f173d7c6e44847e15878acf74562c5c90e9ef3d737eaf9bee81b51f61ff6c47e",
+      "lines": 65,
+      "functions": 2,
+      "num_statements": 55,
+      "covered_lines": 0,
+      "num_branches": 12,
+      "covered_branches": 0
+    },
+    "experiments/phase2/facets/index.py": {
+      "sha256": "c17cc79842bde08689814903e5d62e8fabce71bf53a717e166e12dbe848306e5",
+      "lines": 122,
+      "functions": 8,
+      "num_statements": 91,
+      "covered_lines": 88,
+      "num_branches": 28,
+      "covered_branches": 25
+    },
+    "experiments/phase2/facets/search.py": {
+      "sha256": "62c626666b0479d1f826206e5fdadd257a94c9db739f59a5c3c7bd47c16fd33f",
+      "lines": 44,
+      "functions": 1,
+      "num_statements": 35,
+      "covered_lines": 0,
+      "num_branches": 12,
+      "covered_branches": 0
+    },
+    "experiments/phase2/facets/test_facets.py": {
+      "sha256": "65a808a5a3bb9b50dd699aabf6be4cad643fa8182d86e30f315725fc78cd128b",
+      "lines": 58,
+      "functions": 5
+    },
+    "experiments/phase2/factorial/factorial.py": {
+      "sha256": "f0b41a0514137319cccac961983bb89895bd5ef5cfe75f6a374b936737e869bb",
+      "lines": 137,
+      "functions": 5,
+      "num_statements": 91,
+      "covered_lines": 0,
+      "num_branches": 28,
+      "covered_branches": 0
+    },
+    "experiments/phase2/limitation_first/controls.py": {
+      "sha256": "6c27654bf36e79ffc7a7e285a99e3a3326bbe54cc9a7abb019c424a3d3ad088c",
+      "lines": 55,
+      "functions": 3,
+      "num_statements": 28,
+      "covered_lines": 15,
+      "num_branches": 8,
+      "covered_branches": 3
+    },
+    "experiments/phase2/limitation_first/counterexamples.py": {
+      "sha256": "a8fd88ead235983ea1967a5a6ceed69dc24e51653d298aa3a5bf39825ec119d2",
+      "lines": 29,
+      "functions": 1,
+      "num_statements": 10,
+      "covered_lines": 9,
+      "num_branches": 4,
+      "covered_branches": 3
+    },
+    "experiments/phase2/limitation_first/preflight.py": {
+      "sha256": "b44fb23f4e5a4bed841b8daf05a1de7bfa4719c79dafc4754b49753c0dbb84b2",
+      "lines": 73,
+      "functions": 2,
+      "num_statements": 48,
+      "covered_lines": 39,
+      "num_branches": 28,
+      "covered_branches": 20
+    },
+    "experiments/phase2/limitation_first/roles.py": {
+      "sha256": "3c1170c60bfa3048a89837e5f06f04453ae4e8cb6d0edcb0d6ac75462db35c1e",
+      "lines": 89,
+      "functions": 4,
+      "num_statements": 46,
+      "covered_lines": 16,
+      "num_branches": 18,
+      "covered_branches": 1
+    },
+    "experiments/phase2/limitation_first/study.py": {
+      "sha256": "06628b032944431c3af119991965b8893235bc547d4eccbd45f96237f4ac2025",
+      "lines": 165,
+      "functions": 9,
+      "num_statements": 70,
+      "covered_lines": 57,
+      "num_branches": 12,
+      "covered_branches": 7
+    },
+    "experiments/phase2/limitation_first/test_preflight.py": {
+      "sha256": "2aa1996ddacd91a8f4c37f2c9f01a250a2577d4bb7152cdd079912a5a4458b9b",
+      "lines": 78,
+      "functions": 8
+    },
+    "experiments/phase2/method_evidence/methods.py": {
+      "sha256": "f312059794c71a8e9aae6f460cd185a6bc229b4431549c26689f520c06d9240c",
+      "lines": 148,
+      "functions": 5,
+      "num_statements": 56,
+      "covered_lines": 38,
+      "num_branches": 28,
+      "covered_branches": 15
+    },
+    "experiments/phase2/method_evidence/probe.py": {
+      "sha256": "266be6fc48626386016f9aa1e5c9651f0d916ee5f0145e2547939c358de3211b",
+      "lines": 72,
+      "functions": 3,
+      "num_statements": 44,
+      "covered_lines": 22,
+      "num_branches": 22,
+      "covered_branches": 9
+    },
+    "experiments/phase2/method_evidence/test_methods.py": {
+      "sha256": "ec05d8f98fa69bbcf38694553c8613db9fc147bc4ba47e28f47ab2a3dfbb6664",
+      "lines": 52,
+      "functions": 5
+    },
+    "experiments/phase2/pilot/benchmark.py": {
+      "sha256": "34f30a81037f1ef768ddd8811cdf527fe69f288fffba62c792952bb4a6613792",
+      "lines": 123,
+      "functions": 4,
+      "num_statements": 102,
+      "covered_lines": 0,
+      "num_branches": 22,
+      "covered_branches": 0
+    },
+    "experiments/phase2/pilot/composition.py": {
+      "sha256": "66b94ccc6ae9ad615ebf2c812b20dd872698c0732f5f54f60f2286f6d450c426",
+      "lines": 44,
+      "functions": 1,
+      "num_statements": 24,
+      "covered_lines": 23,
+      "num_branches": 8,
+      "covered_branches": 7
+    },
+    "experiments/phase2/pilot/hidden.py": {
+      "sha256": "b6a3546d51d949c2dead3ef3aaa7dd54b9bc4282599dd8700b23a1bcd3c561fe",
+      "lines": 64,
+      "functions": 3,
+      "num_statements": 49,
+      "covered_lines": 26,
+      "num_branches": 20,
+      "covered_branches": 8
+    },
+    "experiments/phase2/pilot/interaction.py": {
+      "sha256": "2bd918a0bb09b1894004c4fc35de03092370994236ac7ce8bd6136e0dd3c1460",
+      "lines": 40,
+      "functions": 1,
+      "num_statements": 34,
+      "covered_lines": 0,
+      "num_branches": 12,
+      "covered_branches": 0
+    },
+    "experiments/phase2/pilot/literature.py": {
+      "sha256": "6948a39b089888378f139fc59fdce5306989e5b8a9e9a414b5592aeb4165a1d6",
+      "lines": 25,
+      "functions": 2,
+      "num_statements": 16,
+      "covered_lines": 0,
+      "num_branches": 2,
+      "covered_branches": 0
+    },
+    "experiments/phase2/pilot/symbolic.py": {
+      "sha256": "569076210103d6ed05c83fd373992f21f5ebb4b0d7f0058ead642ccf37ad7c91",
+      "lines": 35,
+      "functions": 1,
+      "num_statements": 24,
+      "covered_lines": 0,
+      "num_branches": 12,
+      "covered_branches": 0
+    },
+    "experiments/phase2/pilot/test_pilot.py": {
+      "sha256": "679142093e9e9619f28cd7e3302cdef941fa242212e195b6fac5cdc1fa047f31",
+      "lines": 32,
+      "functions": 5
+    },
+    "experiments/phase2/trace/trace.py": {
+      "sha256": "b136ccc4e25f9eb9a208552145bf17796b548518b5d2f2b08935dbeba8b016da",
+      "lines": 168,
+      "functions": 10,
+      "num_statements": 109,
+      "covered_lines": 0,
+      "num_branches": 46,
+      "covered_branches": 0
+    },
+    "experiments/phase2/transfer/followup.py": {
+      "sha256": "9d48182bd7e1034cb3da983d7eaddc8120a7e19768691aa919e335ab9c956999",
+      "lines": 27,
+      "functions": 2,
+      "num_statements": 20,
+      "covered_lines": 8,
+      "num_branches": 6,
+      "covered_branches": 1
+    },
+    "experiments/phase2/transfer/memory.py": {
+      "sha256": "d044ed9613a7b850a705393a3e398f4d5c6e3c12156a52544c39cb028c1627e1",
+      "lines": 88,
+      "functions": 6,
+      "num_statements": 64,
+      "covered_lines": 59,
+      "num_branches": 28,
+      "covered_branches": 24
+    },
+    "experiments/phase2/transfer/mir.py": {
+      "sha256": "4d2386845ef7e26fcd7c6f3092d67db4480ff0bbf98dba114180e7f6d88e9645",
+      "lines": 111,
+      "functions": 9,
+      "num_statements": 77,
+      "covered_lines": 45,
+      "num_branches": 16,
+      "covered_branches": 10
+    },
+    "experiments/phase2/transfer/review.py": {
+      "sha256": "8c0a055e00428fea79fd2eb0f02d93acc85af7451a8ecbc85da462a898b32728",
+      "lines": 61,
+      "functions": 2,
+      "num_statements": 49,
+      "covered_lines": 38,
+      "num_branches": 22,
+      "covered_branches": 12
+    },
+    "experiments/phase2/transfer/schedule.py": {
+      "sha256": "2e534763c4a21f09706699cc900ce8dc5f656da503918096bdd1dba9568f3990",
+      "lines": 98,
+      "functions": 5,
+      "num_statements": 58,
+      "covered_lines": 46,
+      "num_branches": 22,
+      "covered_branches": 16
+    },
+    "experiments/phase2/transfer/test_transfer.py": {
+      "sha256": "c5d7de8ab791b9cf4a64f63dcaec4d68fea499be407e59614cb5e125d61ba77b",
+      "lines": 82,
+      "functions": 7
+    },
+    "experiments/phase2/transfer_validation/audit.py": {
+      "sha256": "4c4011d7e2fa698306a224839ef6dd743f418129345b04472b76810ff3521c6b",
+      "lines": 67,
+      "functions": 1,
+      "num_statements": 45,
+      "covered_lines": 0,
+      "num_branches": 20,
+      "covered_branches": 0
+    },
+    "experiments/phase2/transfer_validation/automatic.py": {
+      "sha256": "2811985b89211ee369c233b10be8dc017408a2107b3af7f031801d066151b946",
+      "lines": 161,
+      "functions": 6,
+      "num_statements": 77,
+      "covered_lines": 59,
+      "num_branches": 42,
+      "covered_branches": 23
+    },
+    "experiments/phase2/transfer_validation/bridge.py": {
+      "sha256": "4d42583ca6440fd1375c59c4d9543a5dce65d2563d8ddfcaabff5709e16e5a4c",
+      "lines": 45,
+      "functions": 2,
+      "num_statements": 20,
+      "covered_lines": 12,
+      "num_branches": 4,
+      "covered_branches": 1
+    },
+    "experiments/phase2/transfer_validation/inspect_methods.py": {
+      "sha256": "5516fb9b81ab4d2da1ccf59f20deb16874820772eb3f0c8c2168fffe83889526",
+      "lines": 69,
+      "functions": 1,
+      "num_statements": 37,
+      "covered_lines": 30,
+      "num_branches": 22,
+      "covered_branches": 12
+    },
+    "experiments/phase2/transfer_validation/scoped.py": {
+      "sha256": "5c6bd5efebfbd7735c41073a2a308cc5850c4bb6ae15ab464fba6cdb1cc6300c",
+      "lines": 80,
+      "functions": 2,
+      "num_statements": 41,
+      "covered_lines": 27,
+      "num_branches": 24,
+      "covered_branches": 12
+    },
+    "experiments/phase2/transfer_validation/test_validation.py": {
+      "sha256": "aeb745c39adcb6db0107fb364c9a7b3aca30ffcb6832b73a22f0447deeed971e",
+      "lines": 83,
+      "functions": 7
+    },
+    "experiments/phase2/transfer_validation/transfer.py": {
+      "sha256": "b2a7daed7df2d32f074bcacb33bdabb6401084271d1b50d7b6b4e3351d6be397",
+      "lines": 261,
+      "functions": 14,
+      "num_statements": 129,
+      "covered_lines": 50,
+      "num_branches": 28,
+      "covered_branches": 7
+    },
+    "experiments/recheck/passages.py": {
+      "sha256": "6cdc0eed9ac934fa32d7dd983e81eace0e94f2bf85a16cddfa798433564bf0a7",
+      "lines": 57,
+      "functions": 1,
+      "num_statements": 46,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/recheck/preflight.py": {
+      "sha256": "5b51b0522625a1e7066ea5efb9526a63f84c6aaf2b1136f919bbdab9fc8c9d56",
+      "lines": 34,
+      "functions": 0,
+      "num_statements": 25,
+      "covered_lines": 0,
+      "num_branches": 2,
+      "covered_branches": 0
+    },
+    "experiments/recheck/quantities.py": {
+      "sha256": "79c38d9d40214e38b92f3458cac90d9cb62b561349aab037c539bed1c765e590",
+      "lines": 54,
+      "functions": 2,
+      "num_statements": 32,
+      "covered_lines": 0,
+      "num_branches": 10,
+      "covered_branches": 0
+    },
+    "experiments/recheck/replay.py": {
+      "sha256": "2d59fd27bb6c98918b98db6c5d73a846966f3a955d0bee21cd1225e2ca559cc9",
+      "lines": 118,
+      "functions": 9,
+      "num_statements": 87,
+      "covered_lines": 0,
+      "num_branches": 28,
+      "covered_branches": 0
+    },
+    "src/discovery/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0,
+      "functions": 0,
+      "num_statements": 0,
+      "covered_lines": 0,
+      "num_branches": 0,
+      "covered_branches": 0
+    },
+    "src/discovery/analysis.py": {
+      "sha256": "3491118999b45193c992da7f55d12cdc7d094aa466f71595b690540144a4fc8d",
+      "lines": 322,
+      "functions": 14,
+      "num_statements": 235,
+      "covered_lines": 169,
+      "num_branches": 82,
+      "covered_branches": 55
+    },
+    "src/discovery/budget.py": {
+      "sha256": "730165df24e0d421235c363081c19bdf3d776294b8f11ec0ca99481b89aebb56",
+      "lines": 47,
+      "functions": 6,
+      "num_statements": 32,
+      "covered_lines": 29,
+      "num_branches": 4,
+      "covered_branches": 4
+    },
+    "src/discovery/cli.py": {
+      "sha256": "2a6411310d2a2de26aa4a49a4f97408123699647a8c914383c9c6491ba4e0b44",
+      "lines": 122,
+      "functions": 4,
+      "num_statements": 92,
+      "covered_lines": 0,
+      "num_branches": 46,
+      "covered_branches": 0
+    },
+    "src/discovery/contracts.py": {
+      "sha256": "eea29b2ef474411ee92a57548a4f4d015215bd31fd02d1128e04b6f12fd6eb46",
+      "lines": 126,
+      "functions": 6,
+      "num_statements": 84,
+      "covered_lines": 77,
+      "num_branches": 38,
+      "covered_branches": 32
+    },
+    "src/discovery/controls.py": {
+      "sha256": "d1f835a9b3f6f9ced8397e4b2aa336a3c3645930a339533ba58a77097b64ff83",
+      "lines": 144,
+      "functions": 5,
+      "num_statements": 99,
+      "covered_lines": 16,
+      "num_branches": 40,
+      "covered_branches": 1
+    },
+    "src/discovery/corpus.py": {
+      "sha256": "804cf477e798e9bdbf96bd0c49b0e488618e329958b57666e33b54dd675aca31",
+      "lines": 105,
+      "functions": 4,
+      "num_statements": 50,
+      "covered_lines": 20,
+      "num_branches": 10,
+      "covered_branches": 1
+    },
+    "src/discovery/deploy_sample.py": {
+      "sha256": "e73789a6ae802c5e029156903175547c0f79634bb837f8e0cd2609eadf094e82",
+      "lines": 294,
+      "functions": 13,
+      "num_statements": 206,
+      "covered_lines": 0,
+      "num_branches": 76,
+      "covered_branches": 0
+    },
+    "src/discovery/engine.py": {
+      "sha256": "16e2871ec58968bc71956b3a061b4eed8e813f31480f9a355a8de25a4c1af2e6",
+      "lines": 80,
+      "functions": 7,
+      "num_statements": 59,
+      "covered_lines": 19,
+      "num_branches": 6,
+      "covered_branches": 0
+    },
+    "src/discovery/graph.py": {
+      "sha256": "865129f6ec3b60b14be694f9df45cd4c0f4bde37b4cdf7226b3d13412088fab5",
+      "lines": 109,
+      "functions": 9,
+      "num_statements": 77,
+      "covered_lines": 74,
+      "num_branches": 24,
+      "covered_branches": 21
+    },
+    "src/discovery/judge_eval.py": {
+      "sha256": "90ae5425d40b39dbea66d4080ec7577d16eb1e9e3097c7bd38e70c20753b020a",
+      "lines": 180,
+      "functions": 8,
+      "num_statements": 130,
+      "covered_lines": 97,
+      "num_branches": 50,
+      "covered_branches": 32
+    },
+    "src/discovery/link_detector.py": {
+      "sha256": "34d0b651711023cf835fc3b705b262416dee9bc0a3cd86aee620886e40199235",
+      "lines": 232,
+      "functions": 13,
+      "num_statements": 171,
+      "covered_lines": 0,
+      "num_branches": 60,
+      "covered_branches": 0
+    },
+    "src/discovery/llm.py": {
+      "sha256": "336f0cf3f98ed5d02496b2716f2203add679e08145e4e4b7959df8cf9381f07e",
+      "lines": 164,
+      "functions": 14,
+      "num_statements": 92,
+      "covered_lines": 84,
+      "num_branches": 24,
+      "covered_branches": 20
+    },
+    "src/discovery/main_run.py": {
+      "sha256": "e00b2bf4b49f48d7b10a9f00e18c652958905509ad5141c5ec3ea4e0db70b1b6",
+      "lines": 622,
+      "functions": 27,
+      "num_statements": 467,
+      "covered_lines": 391,
+      "num_branches": 212,
+      "covered_branches": 166
+    },
+    "src/discovery/manifest.py": {
+      "sha256": "184e837115feb1b10fa74a8543eb512dcc51eba8fab6b28585180f1aa7dc5e9e",
+      "lines": 135,
+      "functions": 8,
+      "num_statements": 89,
+      "covered_lines": 74,
+      "num_branches": 32,
+      "covered_branches": 23
+    },
+    "src/discovery/matcher_eval.py": {
+      "sha256": "b0fdfb9f5139f3bd46d2933d9bd2d26eb48cbe564e79079874a8827366e55ea6",
+      "lines": 174,
+      "functions": 7,
+      "num_statements": 131,
+      "covered_lines": 100,
+      "num_branches": 42,
+      "covered_branches": 20
+    },
+    "src/discovery/matchers.py": {
+      "sha256": "de1029e83a31077d8678d3cfbb91a88f1f7a5d4cba0e3e69d24fddbc0fb2c6a1",
+      "lines": 261,
+      "functions": 14,
+      "num_statements": 207,
+      "covered_lines": 38,
+      "num_branches": 86,
+      "covered_branches": 4
+    },
+    "src/discovery/methods/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0,
+      "functions": 0,
+      "num_statements": 0,
+      "covered_lines": 0,
+      "num_branches": 0,
+      "covered_branches": 0
+    },
+    "src/discovery/methods/candidates.py": {
+      "sha256": "96c5db87cb5e7197c187212e1c4d3f4ed1abbeb32345b196e09adb7710dd6281",
+      "lines": 123,
+      "functions": 9,
+      "num_statements": 84,
+      "covered_lines": 16,
+      "num_branches": 36,
+      "covered_branches": 0
+    },
+    "src/discovery/openalex.py": {
+      "sha256": "d3c3fbb45150e5bc6a58c7890e1aef6a08e6846a902d884e03c879ad558962a5",
+      "lines": 150,
+      "functions": 9,
+      "num_statements": 108,
+      "covered_lines": 71,
+      "num_branches": 36,
+      "covered_branches": 19
+    },
+    "src/discovery/power.py": {
+      "sha256": "109621a7683062e692e4304f80d088befc1bc2d710c87f1da9c8f38376618c8e",
+      "lines": 64,
+      "functions": 3,
+      "num_statements": 41,
+      "covered_lines": 0,
+      "num_branches": 8,
+      "covered_branches": 0
+    },
+    "src/discovery/retrieval.py": {
+      "sha256": "10dff1dd0c2693a757f255e9dd9cff306824e8d05032d22ca4544b2720a98958",
+      "lines": 53,
+      "functions": 4,
+      "num_statements": 39,
+      "covered_lines": 31,
+      "num_branches": 4,
+      "covered_branches": 3
+    },
+    "src/discovery/retrieval_v2.py": {
+      "sha256": "e6b736bb92f14f6ee32e49414c088de1eab58ad5263e838a4a7087b43f96562f",
+      "lines": 332,
+      "functions": 14,
+      "num_statements": 263,
+      "covered_lines": 177,
+      "num_branches": 92,
+      "covered_branches": 50
+    },
+    "src/discovery/scenarios.py": {
+      "sha256": "22e5d09550f8857caa0f43e0707f0619244132521348bb29ea0ddbea6eb74313",
+      "lines": 206,
+      "functions": 7,
+      "num_statements": 109,
+      "covered_lines": 0,
+      "num_branches": 50,
+      "covered_branches": 0
+    },
+    "src/discovery/search_audit.py": {
+      "sha256": "5730311b818ec98fd7915871d9f86d46229065250858a5bcd673562a1969946d",
+      "lines": 130,
+      "functions": 2,
+      "num_statements": 86,
+      "covered_lines": 0,
+      "num_branches": 48,
+      "covered_branches": 0
+    },
+    "src/discovery/sensitivity.py": {
+      "sha256": "4c6181534cc42b6ce04ac4b2bcb17fec5fa987f8acd1d7651268da97a4d9aa4a",
+      "lines": 186,
+      "functions": 8,
+      "num_statements": 139,
+      "covered_lines": 0,
+      "num_branches": 62,
+      "covered_branches": 0
+    },
+    "src/discovery/study.py": {
+      "sha256": "37abf59dea0d69e2baf29d6f03a180348de1e513d627ae52c86aa0afee1f0ecd",
+      "lines": 620,
+      "functions": 39,
+      "num_statements": 444,
+      "covered_lines": 133,
+      "num_branches": 160,
+      "covered_branches": 25
+    },
+    "src/discovery/units.py": {
+      "sha256": "c8def16c41138f50d1af9a44d3507aeb03e1614ccc3cd6a7a050194afe6e4305",
+      "lines": 218,
+      "functions": 7,
+      "num_statements": 177,
+      "covered_lines": 0,
+      "num_branches": 82,
+      "covered_branches": 0
+    },
+    "src/discovery/units_v2.py": {
+      "sha256": "be3db94317ed023cc9578d1d015011a4e14f723c6279616d1fd780d281edb928",
+      "lines": 231,
+      "functions": 9,
+      "num_statements": 188,
+      "covered_lines": 0,
+      "num_branches": 78,
+      "covered_branches": 0
+    },
+    "tests/test_contracts.py": {
+      "sha256": "87d87df51eeab5e84c9603d40b2fce48babbe2142852b26abbd81cda8f86f3e3",
+      "lines": 314,
+      "functions": 24
+    },
+    "tests/test_core.py": {
+      "sha256": "7d0efd4c2a19003930f8bf0f94d7f8d9b683c7efdc18e96d36c1fbc9754e7f43",
+      "lines": 143,
+      "functions": 14
+    },
+    "tests/test_dec12_audit.py": {
+      "sha256": "45cc8c7e5c4cd3c271f84b8ec79ce215ee8286983997a03ba690973c91ff5a90",
+      "lines": 114,
+      "functions": 9
+    },
+    "tests/test_graph_determinism.py": {
+      "sha256": "d359f536a7631026142fde4f2797ead440109a844daee7cc9936dddf68459374",
+      "lines": 35,
+      "functions": 2
+    },
+    "tests/test_main_run.py": {
+      "sha256": "22729551a3b38eae248ac1f0df93224e88d0129a66e1d2901ce77840ee3916e1",
+      "lines": 166,
+      "functions": 16
+    },
+    "tests/test_main_run_e2e.py": {
+      "sha256": "479878e8657b08dc95032b8d6b8135ec10ca520eccaf785c1bf2a356570dcc96",
+      "lines": 214,
+      "functions": 16
+    }
+  }
+}

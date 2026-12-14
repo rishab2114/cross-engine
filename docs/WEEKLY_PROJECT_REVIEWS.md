@@ -80,3 +80,7 @@ The December patches address all four 27 November findings in code. The generati
 ### 2026-12-14 | Discovery without a compatibility veto
 
 The atom_trials default now samples open combinations and guided triples. The 59-work check retained 80/80 records in order under optional direction review (71 distinct ordered paths, eight unresolved complementary proposals). See [diagnostic](../experiments/phase2/atom_trials/open_run.json). 129 tests passed with one warning. Historical replay matched in the original environment only. Next compare scientific quality under blinded equal budgets, accounting for repeated paths and source reuse.
+
+### 2026-12-14 | Code and technology review
+
+[Audit, coverage, probes and performance](../experiments/audit_dec14/README.md). 129 tests passed in the open composition checkout. Separate scale and Idea Lab suites passed 9 and 5. The typed label currently covers an adjacency cosine bonus for guided triples. Matched seeds remove all observed open-path differences in the 59-work replay. Prioritize evidence binding, paired controls and fixed-denominator statistical sensitivity. Retain unrestricted exploration. No claims about improved discovery quality.
