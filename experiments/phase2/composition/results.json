@@ -1056,9 +1056,19 @@
  },
  "similarity_posthoc": {
   "retest": {
-   "n": 0,
-   "mean": null,
-   "values": [],
+   "n": 9,
+   "mean": 0.323,
+   "values": [
+    0.182,
+    0.523,
+    0.65,
+    0.286,
+    0.247,
+    0.376,
+    0.207,
+    0.205,
+    0.227
+   ],
    "same_prediction_at_0.7": 0
   },
   "swap": {
