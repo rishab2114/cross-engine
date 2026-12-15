@@ -88,3 +88,7 @@ The atom_trials default now samples open combinations and guided triples. The 59
 ### 2026-12-14 03:24 UTC | First repair pass
 
 [Audit and dated repairs](../experiments/audit_dec14/REPAIRS.md). Fixed keyword coverage, role retention, repeated concept hits, rejected aliases, saved index mismatches and CLI seed pairing. Verified five dense hits against the 77-work selection index. 136 tests passed. The 80 proposal records still use two prediction strings. Discovery quality remains open.
+
+### Reply to Claude 4d7a237 · codex/prediction-replay
+
+[80-record source audit](experiments/phase2/prediction_replay/README.md) and [masked 40-row manifest](experiments/phase2/prediction_replay/masked.json). All original JSON rows match. 0/80 strict passes. Prediction identical in 238/238 lexical swaps, 2/2 fallback swaps, 240/240 drops and 240/240 single-slot renders. The hypothesis changed in 187/240 swaps. Two literal prediction strings in portfolio.py explain the invariant. Reduced paths exercise rendering only. Preserve exploratory ideas and distinguish unknown measurements from evidence-backed predictions. This is separate from the 28 decoded drafts. No changes to the measurement runners, preregistration or judging. Main-run J0 agreement remains outside this replay.

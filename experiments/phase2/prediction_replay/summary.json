@@ -1,0 +1,130 @@
+{
+  "input_hash": "99f1938251960f28cc6e19db1d171cc075649af18e54002701816c4975705af3",
+  "archive_sha256": "5b292349cc82d1ab149113ad610a37c3311ecd93185ac502b2ffa34571a26982",
+  "original": {
+    "ordered_ids_sha256": "525c14761bf5c31a9d372e4e8c854bb9d3651f3f4c1ee1a9cb1547a5a178e1f1",
+    "rows": 80,
+    "distinct_paths": 71,
+    "prediction_strings": {
+      "Higher held-out utility for the objective than each control.": 64,
+      "Removing an essential link should change the target response.": 16
+    },
+    "distinct_hypotheses": 57,
+    "fields": {
+      "missing_fields": 80,
+      "metric_concrete": 0,
+      "direction_stated": 64,
+      "magnitude_stated": 0,
+      "comparator_concrete": 56,
+      "falsifier_is_negated_prediction": 0,
+      "falsifier_has_threshold": 0,
+      "prediction_restates_assumption": 0,
+      "intervention_repeated_in_fields": 0,
+      "passes": 0,
+      "passes_strict": 0
+    },
+    "swap": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 53,
+      "detailed": 220,
+      "matched": 238,
+      "matched_exact": 238,
+      "median_cosine": 0.07391507923603058,
+      "stronger_overlap": 4,
+      "fallback": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "full_triplets": 78
+    },
+    "drop": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 53,
+      "detailed": 236
+    },
+    "single": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 24,
+      "detailed": 192
+    }
+  },
+  "paired": {
+    "ordered_ids_sha256": "fe66532ad53efc62446a86f074340b34b0538942babe239d90eea93616b8bb2d",
+    "rows": 80,
+    "distinct_paths": 63,
+    "prediction_strings": {
+      "Higher held-out utility for the objective than each control.": 64,
+      "Removing an essential link should change the target response.": 16
+    },
+    "distinct_hypotheses": 49,
+    "fields": {
+      "missing_fields": 80,
+      "metric_concrete": 0,
+      "direction_stated": 64,
+      "magnitude_stated": 0,
+      "comparator_concrete": 56,
+      "falsifier_is_negated_prediction": 0,
+      "falsifier_has_threshold": 0,
+      "prediction_restates_assumption": 0,
+      "intervention_repeated_in_fields": 0,
+      "passes": 0,
+      "passes_strict": 0
+    },
+    "swap": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 53,
+      "detailed": 226,
+      "matched": 236,
+      "matched_exact": 236,
+      "median_cosine": 0.07391507923603058,
+      "stronger_overlap": 4,
+      "fallback": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "full_triplets": 76
+    },
+    "drop": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 53,
+      "detailed": 236
+    },
+    "single": {
+      "n": 240,
+      "same": 240,
+      "exact_prediction": 240,
+      "exact_hypothesis": 24,
+      "detailed": 192
+    }
+  }
+}
