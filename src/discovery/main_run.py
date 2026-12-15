@@ -32,6 +32,8 @@ QSET = "main"
 WINDOWS = ("pre2020", "post2019")
 STORE = DATA / "main_candidates.json"
 K_J0A, K_J0C, K_C, K_J1 = "main_J0_A", "main_J0_C", "main_C", "main_J1"
+K_RJ = "main_J0_RJ"            # Amendment 8: second independent J0 run on a seeded 10% of judged A lists
+RJ_SEED, RJ_FRACTION = "rejudge-1215", 0.10
 PER_JOB = 12
 AGENTIC_PER_JOB = 8
 MAX_JOB_TOKENS = 30_000
@@ -328,6 +330,41 @@ def facts() -> tuple[dict, dict]:
     return F, work
 
 
+def in_rejudge_sample(u: str) -> bool:
+    """Stable membership in the 10% re-judge sample: a hash of (seed, unit), so it never depends on which
+    other units happen to be judged when jobs are queued."""
+    h = int(hashlib.sha256(f"{RJ_SEED}|{u}".encode()).hexdigest()[:8], 16)
+    return h < RJ_FRACTION * 0x100000000
+
+
+def _kappa(pairs_: list[tuple[bool, bool]]) -> float | None:
+    n = len(pairs_)
+    if not n:
+        return None
+    po = sum(a == b for a, b in pairs_) / n
+    pa, pb = sum(a for a, _ in pairs_) / n, sum(b for _, b in pairs_) / n
+    pe = pa * pb + (1 - pa) * (1 - pb)
+    return None if pe == 1 else (po - pe) / (1 - pe)
+
+
+def judge_agreement(W: dict | None = None) -> dict:
+    """Raw agreement and Cohen's kappa between the first J0 run and the re-judge run on the same A lists."""
+    if W is None:
+        _, W = facts()
+    sample = {u: v for u, v in W["A"].items() if u in W["j0a"] and in_rejudge_sample(u)}
+    rj, trj = _judged(K_RJ, sample, quote=False)
+    both = [(bool(W["j0a"][u]["match"]), bool(rj[u]["match"])) for u in sorted(rj)]
+    agree = sum(a == b for a, b in both)
+    r = {"sample_lists": len(sample), "rejudged": len(both), "pending": sum(1 for t in trj.values() if t["pending"]),
+         "agreement": round(agree / len(both), 4) if both else None, "kappa": _kappa(both),
+         "first_match_second_no": sum(1 for a, b in both if a and not b),
+         "first_no_second_match": sum(1 for a, b in both if b and not a),
+         "below_80pct_flag": (agree / len(both) < 0.80) if both else None}
+    if r["kappa"] is not None:
+        r["kappa"] = round(r["kappa"], 4)
+    return r
+
+
 def _write(kind: str, items: list[dict], per_job: int, template: str, render) -> int:
     if not items:
         return 0
@@ -355,6 +392,7 @@ def _list_item(kind: str, u: str, papers: list, attempt: int) -> dict:
 
 def jobs(max_c_units: int | None = None) -> dict:
     """Queue every job needed now, including bounded retries. C searcher jobs are capped by `max_c_units`."""
+    reconcile_c_spend()
     manifest.require(judge="J0", matcher="D")  # the main run measures only with the frozen pipeline
     F, W = facts()
     made, exhausted = {}, []
@@ -370,6 +408,17 @@ def jobs(max_c_units: int | None = None) -> dict:
             elif st == "exhausted":
                 exhausted.append((kind, u))
         made[kind] = _write(kind, items, PER_JOB, "judge_match.md", render_items)
+    # 1b. Amendment 8 re-judge: a second J0 run on the seeded 10% of judged A lists
+    sample = {u: v for u, v in W["A"].items() if u in W["j0a"] and in_rejudge_sample(u)}
+    rj, trj = _judged(K_RJ, sample, quote=False)
+    items = []
+    for u, v in sorted(sample.items()):
+        st = _needs_job(u, u in rj, trj)
+        if st == "run":
+            items.append(_list_item(K_RJ, u, v["papers"], trj.get(u, {}).get("attempts", 0)))
+        elif st == "exhausted":
+            exhausted.append((K_RJ, u))
+    made[K_RJ] = _write(K_RJ, items, PER_JOB, "judge_match.md", render_items)
     # 3. decisive work from the planner (errors are retried within MAX_ATTEMPTS)
     want_c, want_j1 = set(), set()
     for pk in pairs():
@@ -407,6 +456,32 @@ def jobs(max_c_units: int | None = None) -> dict:
         jdump(DATA / f"{QSET}_exhausted_units.json", sorted(exhausted))
     print(made)
     return made
+
+
+def reconcile_c_spend() -> int:
+    """Charge every C searcher output's recorded queries to the OpenAlex cost log (at the time the output was
+    written), once per output file. Searchers query OpenAlex directly, so without this the daily cap is blind to them."""
+    n = 0
+    for _, out in _job_outputs(K_C):
+        if not out.exists():
+            continue
+        try:
+            res = json.loads(out.read_text()).get("results", [])
+        except ValueError:
+            continue
+        q = sum(len(r.get("queries") or []) for r in res if isinstance(r, dict))
+        n += oa.log_external(f"{K_C}_out/{out.name}", q, out.stat().st_mtime)
+    return n
+
+
+def c_budget(queries_per_item: int = 6) -> dict:
+    """How many C items today's remaining OpenAlex budget allows (worst case: every item uses all its queries)."""
+    reconcile_c_spend()
+    left = max(0.0, oa.DAILY_CAP_USD - oa.spent_today_usd())
+    r = {"spent_today_usd": round(oa.DAILY_CAP_USD - left, 4), "left_usd": round(left, 4),
+         "max_c_items": int(left / (queries_per_item * oa.ESTIMATED_COST_USD["search"]))}
+    print(json.dumps(r))
+    return r
 
 
 # ---------------------------------------------------------------- generation manifest and final receipt
@@ -603,8 +678,11 @@ def report() -> dict:
                      "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl"),
                      "integer_count_decisions": a.get("integer_count_decisions")}
         comps[name] = {"G_vs_R": a["primary_G_vs_R"], **a["key_secondary"], **a.get("other_secondary", {})}
+    agreement = judge_agreement()
+    if agreement["pending"] or agreement["rejudged"] < agreement["sample_lists"]:
+        raise IncompleteGeneration(f"Amendment 8 re-judge incomplete: {agreement}")
     receipt = {"manifest_sha256": _sha_file(MANIFEST_FILE), "ideas_file_sha256": man["ideas_file_sha256"],
-               "results": res,
+               "results": res, "judge_agreement_J0_rejudge": agreement,
                "reversal_check": reversal_check(comps),
                "integer_count_any_decision_change": {k: (v["integer_count_decisions"] or {}).get("any_decision_change")
                                                      for k, v in res.items()},
@@ -623,6 +701,7 @@ def status() -> dict:
          "exhausted": {k: sum(1 for u, t in W[k].items() if not t["pending"] and t["attempts"] >= MAX_ATTEMPTS
                               and u not in W.get({"t0a": "j0a", "t0c": "j0c", "t1": "j1"}.get(k, ""), {}))
                        for k in ("t0a", "t0c", "t1")}}
+    s["rejudge"] = judge_agreement(W)
     for rule in RULES:
         hs = Counter()
         for pk in pairs():
@@ -634,11 +713,11 @@ def status() -> dict:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["search", "jobs", "status", "label", "manifest", "report"])
+    ap.add_argument("cmd", choices=["search", "jobs", "status", "label", "manifest", "report", "c_budget"])
     ap.add_argument("--max-c-units", type=int)
     ap.add_argument("--provisional", action="store_true")
     a = ap.parse_args()
-    {"search": search, "status": status, "manifest": build_manifest, "report": report}.get(a.cmd, lambda: None)()
+    {"search": search, "status": status, "manifest": build_manifest, "report": report, "c_budget": c_budget}.get(a.cmd, lambda: None)()
     if a.cmd == "jobs":
         jobs(a.max_c_units)
     if a.cmd == "label":

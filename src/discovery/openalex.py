@@ -89,6 +89,23 @@ def _log_cost(path: str, params: dict, cost: str | None) -> None:
         raise BudgetExceeded("Cannot record OpenAlex cost. Stop and reconcile the ledger.") from exc
 
 
+def log_external(source: str, n_searches: int, t: float) -> bool:
+    """Record searches made outside this module (e.g. C searcher subagents using curl or the MCP tools),
+    charged at the list search price, so the daily cap sees them. Idempotent per `source`; returns True if logged."""
+    if COST_LOG.exists():
+        for line in COST_LOG.open():
+            try:
+                if json.loads(line).get("source") == source:
+                    return False
+            except ValueError:
+                continue
+    COST_LOG.parent.mkdir(parents=True, exist_ok=True)
+    with COST_LOG.open("a") as fh:
+        fh.write(json.dumps({"t": t, "kind": "search", "cost_usd": round(n_searches * ESTIMATED_COST_USD["search"], 6),
+                             "estimated": True, "external": n_searches, "source": source}) + "\n")
+    return True
+
+
 class OpenAlexHTTPError(RuntimeError):
     def __init__(self, status: int, body: str):
         super().__init__(f"OpenAlex HTTP {status}: {body}")
