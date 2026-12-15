@@ -23,7 +23,7 @@ from .study import DATA, METHODS, RESULTS, SHORTLIST, jload, opaque_id, read_jso
 COMPARISONS = [("G", "R"), ("G", "P"), ("G", "RN"), ("G", "B"), ("R", "B")]
 BOOT = 10_000
 SEED = 17
-RULE_VIEWS = {"S1", "S2", "U"}
+RULE_VIEWS = {"S1", "S2", "S3", "U"}
 
 
 def measurement_files(qset: str) -> dict[str, str]:

@@ -391,3 +391,27 @@ The owner chose the full 40-question main run, in free mode. This amendment fixe
    - holdout references are read only through `manifest.checked_references` (byte digests match the frozen manifest; checked 15 Dec)
    - the OpenAlex cost ledger fails closed, and the budget is checked before every retry
    - a masked-RRF fix (Phase 2 retriever only)
+
+### Amendment 9 — 15 December 2026 (S3 descriptive sensitivity; owner-approved, written before any main-run labelling)
+
+**Status at writing:** `main_run label` has never run on the main set, and no `data/labelled_main*` file exists. The owner approved this amendment on 15 Dec. It was proposed by Claude and reviewed by Codex in `AGENT_DISCUSSION.md` (15 Dec).
+
+1. **Why.** S2 checks that J1's quote appears in the cited paper. It does not check that the quote states the A–B relation. Of 1,118 accepted J1 matches at the time of the 15 Dec bug hunt, 532 quotes contained both concepts, 422 one and 164 neither.
+2. **Definition.** S3 = S2, plus:
+   - the J1 quote has at least 6 content tokens, and
+   - it contains every content token of both concept names, in any order.
+   - **Tokenisation** (`src/discovery/s3.py`):
+     - lower-case `[a-z0-9]+`
+     - drop stopwords, using the list copied verbatim from `experiments/phase2/prediction_checks/checks.py`
+     - strip one trailing `ing`/`es`/`ed`/`s` when at least 4 characters remain, then a final `e` when at least 5 remain
+     - a concept name made only of stopwords keeps its raw tokens
+3. **Status: descriptive only.**
+   - S3 is reported beside S1/S2 in the receipt (`labelled_main_S3.jsonl`, `results/figures_S3/`).
+   - It is not a binding rule: `reversal_check` reports `S3_differs` but never marks a comparison inconclusive because of S3.
+   - It does not enter the planner's `RULES`, so it queues no C or J1 work.
+   - The primary test, S1, S2, `_U`, the integer-count sensitivity and the Holm families are unchanged.
+4. **Negation audit.** A co-mention can pass while the quote denies the relation, so the audit makes that visible.
+   - Every S2-level quote with a negation cue (`not`, `no`, `without`, `neither`, `nor`, `never`, `cannot`, `fail*`, `lack*`) within 5 raw tokens of a concept token is flagged.
+   - The flagged count is reported. A seeded random 50 (seed 915) goes to `data/s3_negation_audit_main.json` for human review.
+   - Flagged quotes stay in S3; the audit is not a filter.
+5. **Known limitations.** Lexical matching misses paraphrases ("peer effects" for "peer influence") and cannot read meaning. An S3 difference from S2 is therefore a measure of how much the S2 result depends on weak quotes, not a better outcome measure.

@@ -20,7 +20,7 @@ import random
 import re
 from collections import Counter
 
-from . import llm, manifest
+from . import llm, manifest, s3
 from . import openalex as oa
 from .budget import est_tokens
 from .contracts import SchemaError, parse_judgments
@@ -66,7 +66,13 @@ def matched_list(f: dict) -> str | None:
     return None
 
 
-def unit_state(f: dict, rule: str) -> tuple[str, str | None]:
+def unit_state(f: dict, rule: str, concepts: tuple[str, str] | None = None) -> tuple[str, str | None]:
+    """rule in primary / S1 / S2 (binding) or S3 (descriptive, Amendment 9; needs the pair's concept names)."""
+    if rule == "S3":
+        s, r = unit_state(f, "S2")
+        if s != "match":
+            return s, r
+        return ("match", None) if s3.quote_strong(f["J1"].get("quote"), *concepts) else ("nomatch", None)
     s, r = primary_state(f)
     if rule == "primary" or s != "match":
         return s, r
@@ -493,7 +499,8 @@ def label(provisional: bool = False) -> dict:
     if not rows:
         raise IncompleteGeneration("no ideas to label")
     summary = {}
-    for rule, suffix in (("primary", ""), ("S1", "_S1"), ("S2", "_S2"), ("primary", "_U")):
+    neg_flagged = []
+    for rule, suffix in (("primary", ""), ("S1", "_S1"), ("S2", "_S2"), ("primary", "_U"), ("S3", "_S3")):
         out, undetermined = [], 0
         for r in rows:
             r = dict(r)
@@ -504,7 +511,13 @@ def label(provisional: bool = False) -> dict:
                 r.update({"pre2020_match": False, "post2019_match": False, "hit": False, "measure_status": "no_pair"})
                 out.append(r)
                 continue
-            st = {w: unit_state(F[f"{r['pair_key']}::{w}"], rule)[0] for w in WINDOWS}
+            concepts = tuple(r["pair_key"].split(" || "))
+            st = {w: unit_state(F[f"{r['pair_key']}::{w}"], rule, concepts)[0] for w in WINDOWS}
+            if rule == "S3":  # Amendment 9 negation audit over the S2-level quotes S3 relies on
+                for w in WINDOWS:
+                    f = F[f"{r['pair_key']}::{w}"]
+                    if unit_state(f, "S2")[0] == "match" and s3.negation_flag(f["J1"].get("quote"), *concepts):
+                        neg_flagged.append({"pair_key": r["pair_key"], "window": w, "quote": f["J1"].get("quote")})
             h = hit(st["pre2020"], st["post2019"])
             if suffix == "_U" and r["unmapped"]:
                 h = False  # sensitivity rule: an idea whose concept could not be mapped to the vocabulary is a non-hit
@@ -524,6 +537,11 @@ def label(provisional: bool = False) -> dict:
         write_jsonl(DATA / f"labelled_{QSET}{suffix}{'_PROVISIONAL' if provisional else ''}.jsonl", out)
         summary[name] = {"ideas": len(out), "hits": sum(1 for x in out if x["hit"]), "undetermined": undetermined,
                          "unmapped": sum(1 for x in out if x["unmapped"])}
+    uniq = sorted({(x["pair_key"], x["window"]): x for x in neg_flagged}.values(), key=lambda x: (x["pair_key"], x["window"]))
+    sample = random.Random(915).sample(uniq, min(50, len(uniq)))
+    audit = DATA / f"s3_negation_audit_{QSET}{'_PROVISIONAL' if provisional else ''}.json"
+    audit.write_text(json.dumps({"flagged": len(uniq), "human_sample_seed": 915, "human_sample": sample}, indent=1))
+    summary["S3_negation_flagged"] = len(uniq)
     print(summary)
     return summary
 
@@ -562,7 +580,8 @@ def reversal_check(comps: dict) -> dict:
             status = "no_primary_conclusion"
         out[c] = {"signs": signs, "strict_reversal": strict, "ties_under": ties, "status": status,
                   "inconclusive": status in ("reversed", "primary_conclusion_not_robust"),
-                  "U_differs": "U" in signs and signs["U"] != signs["primary"]}
+                  "U_differs": "U" in signs and signs["U"] != signs["primary"],
+                  "S3_differs": "S3" in signs and signs["S3"] != signs["primary"]}  # descriptive, never binding
     return {"by_comparison": out,
             "any_inconclusive": any(v["inconclusive"] for v in out.values()),
             "rule": "Amendment 7: a conclusion that reverses under S1 or S2 is reported as inconclusive; "
@@ -574,10 +593,10 @@ def report() -> dict:
     from . import analysis
     man = require_complete_generation()
     lab = label()
-    if any("undetermined" in v and v.get("ideas") is None for v in lab.values()):
+    if any(isinstance(v, dict) and "undetermined" in v and v.get("ideas") is None for v in lab.values()):
         raise IncompleteGeneration(f"undetermined hits remain: {lab}")
     res, comps = {}, {}
-    for suffix in ("", "_S1", "_S2", "_U"):
+    for suffix in ("", "_S1", "_S2", "_U", "_S3"):
         a = analysis.run(QSET, suffix)
         name = suffix.lstrip("_") or "primary"
         res[name] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": a["primary_G_vs_R"], "key_secondary": a["key_secondary"],
