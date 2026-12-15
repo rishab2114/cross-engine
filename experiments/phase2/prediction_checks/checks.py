@@ -33,6 +33,7 @@ DIRECTION = re.compile(r"\b(increase|increases|decrease|decreases|improve|improv
                        r"reduces|raise|raises|rise|rises|fall|falls|lower|lowers|higher|outperform|outperforms|exceed|exceeds|"
                        r"drop|drops|gain|gains|grow|grows|shrink|shrinks|declines?)\b", re.I)
 NUMBER = re.compile(r"\d")
+SIGNED = re.compile(r"(?:^|[\s(])[+\-\u2212]\s?\d")
 NEGATION = re.compile(r"\b(not|no|fail|fails|failure|without|never|cannot|does not|will not)\b", re.I)
 
 
@@ -63,7 +64,8 @@ def required_fields(text: str) -> dict:
     m = get("metric")
     flags["metric_concrete"] = bool(METRIC_TERMS.search(m)) or (bool(NUMBER.search(m)) and not GENERIC_METRIC.search(m))
     pc = get("predicted change")
-    flags["direction_stated"] = bool(DIRECTION.search(pc))
+    # a signed number ("+2.0 BLEU", "-3 pp") states a direction too (fixed 15 Dec after the schema pilot exposed it)
+    flags["direction_stated"] = bool(DIRECTION.search(pc)) or bool(SIGNED.search(pc))
     flags["magnitude_stated"] = bool(NUMBER.search(pc))
     c = get("comparator")
     flags["comparator_concrete"] = bool(c) and (not GENERIC_COMPARATOR.search(c)

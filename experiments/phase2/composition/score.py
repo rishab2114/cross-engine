@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent / "prediction_checks"))
-from checks import parse, required_fields, same_prediction  # noqa: E402
+from checks import jaccard, parse, required_fields, same_prediction  # noqa: E402
 
 CRITERIA = {
     "format_gate_works": "schema strict pass rate >= 0.50 AND at least 15 points above orig (same generator)",
@@ -75,11 +75,43 @@ def source_tests(base: dict, design: dict) -> dict:
     return out
 
 
+def similarity(base: dict, design: dict) -> dict:
+    """POST-HOC calibration (added after seeing 0/10 survival): mean content-word Jaccard of intervention and
+    predicted change between the base schema output and (a) an independent re-run of the SAME prompt,
+    (b) each swap variant, (c) each single-source variant. Without (a), "0 survive" has no noise floor."""
+    retest = load("retest")
+    fields = ("intervention", "predicted change")
+
+    def sim(x, y):
+        a, b = parse(split_data(x)[0]), parse(split_data(y)[0])
+        if not all(a.get(k) and b.get(k) for k in fields):
+            return None
+        return sum(jaccard(a[k], b[k]) for k in fields) / len(fields)
+    out = {}
+    for name, getter in (("retest", lambda pid, i: retest.get(f"{pid}::retest") if i == 0 else None),
+                         ("swap", lambda pid, i: load(f"swap_{i}").get(f"{pid}::swap_{i}")),
+                         ("loo", lambda pid, i: load(f"loo_{i}").get(f"{pid}::loo_{i}"))):
+        vals = []
+        for pid in design["source_test_packets"]:
+            b = base.get(f"{pid}::schema")
+            for i in range(3):
+                v = getter(pid, i)
+                if b and v:
+                    s_ = sim(b, v)
+                    if s_ is not None:
+                        vals.append(round(s_, 3))
+        out[name] = {"n": len(vals), "mean": round(sum(vals) / len(vals), 3) if vals else None, "values": vals,
+                     "same_prediction_at_0.7": sum(v >= 0.7 for v in vals)}
+    return out
+
+
 def main():
     design = json.loads((HERE / "design.json").read_text())
     orig, schema = load("orig"), load("schema")
     res = {"criteria": CRITERIA, "orig": score_arm(orig), "schema": score_arm(schema),
-           "source_tests": source_tests(schema, design)}
+           "source_tests": source_tests(schema, design), "similarity_posthoc": similarity(schema, design),
+           "checker_note": "direction_stated accepts signed numbers since 15 Dec (post-hoc fix); "
+                           "results_prereg_checker.json holds the scores under the checker as fixed beforehand"}
     o, s = res["orig"], res["schema"]
     if o["n"] and s["n"]:
         ro, rs = o["counts"]["passes_strict"] / o["n"], s["counts"]["passes_strict"] / s["n"]

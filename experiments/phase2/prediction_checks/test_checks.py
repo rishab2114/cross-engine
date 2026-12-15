@@ -60,3 +60,9 @@ def test_numeric_falsifier_is_not_a_negation():
     pred = GOOD.replace("The paired 95% CI for the ambiguous-minus-unambiguous gain includes 0.",
                         "Accuracy on the ambiguous MRPC subset does not rise by at least 2 points.")
     assert not required_fields(pred)["falsifier_is_negated_prediction"]
+
+
+def test_signed_number_states_direction():
+    f = required_fields(GOOD.replace("Accuracy on the ambiguous MRPC subset rises by at least 2 points.", "+2.0 accuracy points (a guess)."))
+    assert f["direction_stated"] and f["passes_strict"]
+    assert not required_fields(GOOD.replace("rises by at least 2 points", "changes in the range 2-3"))["direction_stated"]
