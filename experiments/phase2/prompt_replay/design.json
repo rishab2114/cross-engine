@@ -1,0 +1,167 @@
+{
+ "seed": 1215,
+ "source_test_packets": [
+  "0d89939bbdbf",
+  "1d2d47b50f38",
+  "8820678f7c86",
+  "8ebc0b829fba",
+  "8ed6e8f5a586",
+  "944ba8aaf531",
+  "a1d6aed7f376",
+  "dfc5ea57f663",
+  "e02482afbd04",
+  "f75e55abb37e"
+ ],
+ "decoys": {
+  "0d89939bbdbf": [
+   {
+    "id": "60773091",
+    "title": "Sentiment Classification of Reviews Using SentiWordNet"
+   },
+   {
+    "id": "15303419",
+    "title": "Sentiment Lexicon Interpolation and Polarity Estimation of Objective and Out-Of-Vocabulary Words to Improve Sentiment Classification on Microblogging"
+   },
+   {
+    "id": "7105713",
+    "title": "Thumbs up? Sentiment Classification using Machine Learning Techniques"
+   }
+  ],
+  "1d2d47b50f38": [
+   {
+    "id": "large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+    "title": "Large Language Model-Driven Literature-Based Discovery: A Retrieval-Augmented Generation Framework for Hypothesis Generation and Evidence-Based Screening"
+   },
+   {
+    "id": "bridging-the-disciplinary-divide-co-creating-research-ideas-rpgxxpmpvu",
+    "title": "Bridging the Disciplinary Divide: Co-Creating Research Ideas in eScience Teams"
+   },
+   {
+    "id": "evidence-paths-grounding-llm-generated-hypotheses-in-1szrio4o5x0p",
+    "title": "Evidence Paths: Grounding LLM-Generated Hypotheses in Semantic Web Knowledge Graphs"
+   }
+  ],
+  "8820678f7c86": [
+   {
+    "id": "towards-reliable-ai-scientists-0cwr650cua9a",
+    "title": "Towards Reliable AI Scientists"
+   },
+   {
+    "id": "beyond-brainstorming-what-drives-high-quality-scientific-mlf8rzm0lk4f",
+    "title": "Beyond Brainstorming: What Drives High-Quality Scientific Ideas? Lessons from Multi-Agent Collaboration"
+   },
+   {
+    "id": "iterative-hypothesis-generation-for-scientific-discovery-x1goz4rd2pf4",
+    "title": "Iterative hypothesis generation for scientific discovery with Monte Carlo self-refining trees"
+   }
+  ],
+  "8ebc0b829fba": [
+   {
+    "id": "195717148",
+    "title": "Kernel methods for relation extraction"
+   },
+   {
+    "id": "752623",
+    "title": "Simple Algorithms for Complex Relation Extraction with Applications to Biomedical IE"
+   },
+   {
+    "id": "30606",
+    "title": "FBK-IRST: Kernel Methods for Semantic Relation Extraction"
+   }
+  ],
+  "8ed6e8f5a586": [
+   {
+    "id": "iterative-hypothesis-generation-for-scientific-discovery-x1goz4rd2pf4",
+    "title": "Iterative hypothesis generation for scientific discovery with Monte Carlo self-refining trees"
+   },
+   {
+    "id": "continuous-knowledge-metabolism-generating-scientific-hcsflbfx0mjf",
+    "title": "Continuous Knowledge Metabolism: Generating Scientific Hypotheses from Evolving Literature"
+   },
+   {
+    "id": "bayes-entropy-collaborative-driven-agents-for-research-mrzmwn9escep",
+    "title": "Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization"
+   }
+  ],
+  "944ba8aaf531": [
+   {
+    "id": "7105713",
+    "title": "Thumbs up? Sentiment Classification using Machine Learning Techniques"
+   },
+   {
+    "id": "32156360",
+    "title": "Linguistic Resources and Evaluation Techniques for Evaluation of Cross-Document Automatic Content Extraction"
+   },
+   {
+    "id": "14688775",
+    "title": "Biographies, Bollywood, Boom-boxes and Blenders: Domain Adaptation for Sentiment Classification"
+   }
+  ],
+  "a1d6aed7f376": [
+   {
+    "id": "12959203",
+    "title": "Dependency-Based Decipherment for Resource-Limited Machine Translation"
+   },
+   {
+    "id": "17455216",
+    "title": "Statistical Machine Translation with Local Language Models"
+   },
+   {
+    "id": "9584295",
+    "title": "Statistical Machine Translation with a Small Amount of Bilingual Training Data"
+   }
+  ],
+  "dfc5ea57f663": [
+   {
+    "id": "1944640",
+    "title": "Applying Machine Translation to Two-Stage Cross-Language Information Retrieval"
+   },
+   {
+    "id": "15389538",
+    "title": "Dialectal to Standard Arabic Paraphrasing to Improve Arabic-English Statistical Machine Translation"
+   },
+   {
+    "id": "6850604",
+    "title": "Deep Neural Language Models for Machine Translation"
+   }
+  ],
+  "e02482afbd04": [
+   {
+    "id": "beyond-brainstorming-what-drives-high-quality-scientific-mlf8rzm0lk4f",
+    "title": "Beyond Brainstorming: What Drives High-Quality Scientific Ideas? Lessons from Multi-Agent Collaboration"
+   },
+   {
+    "id": "iterative-hypothesis-generation-for-scientific-discovery-x1goz4rd2pf4",
+    "title": "Iterative hypothesis generation for scientific discovery with Monte Carlo self-refining trees"
+   },
+   {
+    "id": "hallucination-as-a-feature-not-a-defect-evaluating-a-multi-3f55dm6lj1ww",
+    "title": "Hallucination as a Feature, not a Defect: Evaluating a multi-agent architecture to transform speculative language-model outputs into testable scientific hypotheses"
+   }
+  ],
+  "f75e55abb37e": [
+   {
+    "id": "18017180",
+    "title": "Pre-Translation for Neural Machine Translation"
+   },
+   {
+    "id": "35133176",
+    "title": "A document-sensitive graph model for multi-document summarization"
+   },
+   {
+    "id": "6850604",
+    "title": "Deep Neural Language Models for Machine Translation"
+   }
+  ]
+ },
+ "n_jobs": {
+  "orig": 28,
+  "schema": 28,
+  "swap_0": 10,
+  "loo_0": 10,
+  "swap_1": 10,
+  "loo_1": 10,
+  "swap_2": 10,
+  "loo_2": 10
+ }
+}

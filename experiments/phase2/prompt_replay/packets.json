@@ -1,0 +1,666 @@
+[
+ {
+  "id": "f211e1de836e",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "standalone",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Research Objective:** How can Cross Engine generate diverse scientific hypothe",
+  "sources": [],
+  "action": "propose a combination"
+ },
+ {
+  "id": "8820678f7c86",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "keyword",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Cross Engine generates diverse scientific hypotheses with stro",
+  "sources": [
+   {
+    "id": "hallucination-as-a-feature-not-a-defect-evaluating-a-multi-3f55dm6lj1ww",
+    "title": "Hallucination as a Feature, not a Defect: Evaluating a multi-agent architecture to transform speculative language-model outputs into testable scientific hypotheses",
+    "year": 2026
+   },
+   {
+    "id": "evidence-paths-grounding-llm-generated-hypotheses-in-1szrio4o5x0p",
+    "title": "Evidence Paths: Grounding LLM-Generated Hypotheses in Semantic Web Knowledge Graphs",
+    "year": 2026
+   },
+   {
+    "id": "continuous-knowledge-metabolism-generating-scientific-hcsflbfx0mjf",
+    "title": "Continuous Knowledge Metabolism: Generating Scientific Hypotheses from Evolving Literature",
+    "year": 2026
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "e02482afbd04",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "rag",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Cross Engine's AI-driven hypothesis generation system\n\n**Assum",
+  "sources": [
+   {
+    "id": "bayes-entropy-collaborative-driven-agents-for-research-mrzmwn9escep",
+    "title": "Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization",
+    "year": 2025
+   },
+   {
+    "id": "evidence-paths-grounding-llm-generated-hypotheses-in-1szrio4o5x0p",
+    "title": "Evidence Paths: Grounding LLM-Generated Hypotheses in Semantic Web Knowledge Graphs",
+    "year": 2026
+   },
+   {
+    "id": "bridging-the-disciplinary-divide-co-creating-research-ideas-rpgxxpmpvu",
+    "title": "Bridging the Disciplinary Divide: Co-Creating Research Ideas in eScience Teams",
+    "year": 2011
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "6374e35434f7",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "bge",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Neuro-Symbolic Hypothesis Engine (NSHE)\n\n**Assumption:** The e",
+  "sources": [
+   {
+    "id": "generating-literature-driven-scientific-theories-at-scale-6mfp7omcbgv0",
+    "title": "Generating Literature-Driven Scientific Theories at Scale",
+    "year": 2026
+   },
+   {
+    "id": "representing-contested-scientific-claims-as-structured-edtc1hj35w4e",
+    "title": "Representing Contested Scientific Claims as Structured, Scoped, Independently-Grounded Hypotheses",
+    "year": 2026
+   },
+   {
+    "id": "neuro-symbolic-hypothesis-engine-a-unified-architecture-for-aml2rtea234y",
+    "title": "Neuro-Symbolic Hypothesis Engine: A Unified Architecture for Autonomous Scientific Hypothesis Generation",
+    "year": 2025
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "2730c9054e0b",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "alien_random",
+  "finish": "stop",
+  "tokens": 84,
+  "text_matches": "**Intervention:** EXPERIGEN\n\n**Assumption:** EXPERIGEN is an agentic framework t",
+  "sources": [
+   {
+    "id": "large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+    "title": "Large Language Model-Driven Literature-Based Discovery: A Retrieval-Augmented Generation Framework for Hypothesis Generation and Evidence-Based Screening",
+    "year": 2026
+   },
+   {
+    "id": "accelerating-social-science-research-via-agentic-qz66vswiwdgn",
+    "title": "Accelerating Social Science Research via Agentic Hypothesization and Experimentation",
+    "year": 2026
+   },
+   {
+    "id": "beyond-brainstorming-what-drives-high-quality-scientific-mlf8rzm0lk4f",
+    "title": "Beyond Brainstorming: What Drives High-Quality Scientific Ideas? Lessons from Multi-Agent Collaboration",
+    "year": 2025
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "8ed6e8f5a586",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "free",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Cross Engine generates diverse scientific hypotheses with stro",
+  "sources": [
+   {
+    "id": "bridging-the-disciplinary-divide-co-creating-research-ideas-rpgxxpmpvu",
+    "title": "Bridging the Disciplinary Divide: Co-Creating Research Ideas in eScience Teams",
+    "year": 2011
+   },
+   {
+    "id": "towards-reliable-ai-scientists-0cwr650cua9a",
+    "title": "Towards Reliable AI Scientists",
+    "year": 2026
+   },
+   {
+    "id": "large-language-model-driven-literature-based-discovery-a-g3cken8wbg53",
+    "title": "Large Language Model-Driven Literature-Based Discovery: A Retrieval-Augmented Generation Framework for Hypothesis Generation and Evidence-Based Screening",
+    "year": 2026
+   }
+  ],
+  "action": "test whether the output satisfies the requirement before integration"
+ },
+ {
+  "id": "1d2d47b50f38",
+  "objective": "How can Cross Engine generate diverse scientific hypotheses with stronger evidence grounding?",
+  "arm": "typed",
+  "finish": "stop",
+  "tokens": 119,
+  "text_matches": "**Intervention:** Cross Engine's automated hypothesis generation system\n\n**Assum",
+  "sources": [
+   {
+    "id": "bayes-entropy-collaborative-driven-agents-for-research-mrzmwn9escep",
+    "title": "Bayes-Entropy Collaborative Driven Agents for Research Hypotheses Generation and Optimization",
+    "year": 2025
+   },
+   {
+    "id": "iterative-hypothesis-generation-for-scientific-discovery-x1goz4rd2pf4",
+    "title": "Iterative hypothesis generation for scientific discovery with Monte Carlo self-refining trees",
+    "year": 2026
+   },
+   {
+    "id": "agentic-ai-for-autonomous-scientific-research-a-multi-agent-tl330sw3s7at",
+    "title": "Agentic ai for autonomous scientific research: a multi-agent framework for hypothesis generation, experiment design and validation",
+    "year": 2025
+   }
+  ],
+  "action": "apply the method to the problem and test the reported outcome"
+ },
+ {
+  "id": "13038e6b1da5",
+  "objective": "Improve machine translation",
+  "arm": "standalone",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Research Objective:** Improve machine translation\n\n**Strategy:** Combine evide",
+  "sources": [],
+  "action": "propose a combination"
+ },
+ {
+  "id": "700ce4a83866",
+  "objective": "Improve machine translation",
+  "arm": "keyword",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Combine morphological knowledge with statistical machine trans",
+  "sources": [
+   {
+    "id": "15389538",
+    "title": "Dialectal to Standard Arabic Paraphrasing to Improve Arabic-English Statistical Machine Translation",
+    "year": 2011
+   },
+   {
+    "id": "9584295",
+    "title": "Statistical Machine Translation with a Small Amount of Bilingual Training Data",
+    "year": 1974
+   },
+   {
+    "id": "1944640",
+    "title": "Applying Machine Translation to Two-Stage Cross-Language Information Retrieval",
+    "year": 2000
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "03c30ca7c903",
+  "objective": "Improve machine translation",
+  "arm": "rag",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "Intervention: Combination of Deep Neural Language Models (NLMs) and Supervised A",
+  "sources": [
+   {
+    "id": "6850604",
+    "title": "Deep Neural Language Models for Machine Translation",
+    "year": 2015
+   },
+   {
+    "id": "18193214",
+    "title": "Supervised Attentions for Neural Machine Translation",
+    "year": 2016
+   },
+   {
+    "id": "12959203",
+    "title": "Dependency-Based Decipherment for Resource-Limited Machine Translation",
+    "year": 2013
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "f75e55abb37e",
+  "objective": "Improve machine translation",
+  "arm": "bge",
+  "finish": "stop",
+  "tokens": 112,
+  "text_matches": "**Intervention:** Combine paraphrases with local language models (LLMs) in SMT s",
+  "sources": [
+   {
+    "id": "791881",
+    "title": "Improved Statistical Machine Translation Using Paraphrases",
+    "year": 2006
+   },
+   {
+    "id": "17455216",
+    "title": "Statistical Machine Translation with Local Language Models",
+    "year": 2011
+   },
+   {
+    "id": "9584295",
+    "title": "Statistical Machine Translation with a Small Amount of Bilingual Training Data",
+    "year": 1974
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "49e112f690c3",
+  "objective": "Improve machine translation",
+  "arm": "alien_random",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Combine linguistic resources and evaluation techniques for cro",
+  "sources": [
+   {
+    "id": "32156360",
+    "title": "Linguistic Resources and Evaluation Techniques for Evaluation of Cross-Document Automatic Content Extraction",
+    "year": 2008
+   },
+   {
+    "id": "35133176",
+    "title": "A document-sensitive graph model for multi-document summarization",
+    "year": 2009
+   },
+   {
+    "id": "7511759",
+    "title": "A Joint Model for Word Embedding and Word Morphology",
+    "year": 2016
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "a1d6aed7f376",
+  "objective": "Improve machine translation",
+  "arm": "free",
+  "finish": "stop",
+  "tokens": 61,
+  "text_matches": "**Intervention:** Transfer the mechanism of machine translation to improve machi",
+  "sources": [
+   {
+    "id": "1944640",
+    "title": "Applying Machine Translation to Two-Stage Cross-Language Information Retrieval",
+    "year": 2000
+   },
+   {
+    "id": "14096841",
+    "title": "An Actor-Critic Algorithm for Sequence Prediction",
+    "year": 2016
+   },
+   {
+    "id": "6850604",
+    "title": "Deep Neural Language Models for Machine Translation",
+    "year": 2015
+   }
+  ],
+  "action": "transfer the mechanism and check scope"
+ },
+ {
+  "id": "dfc5ea57f663",
+  "objective": "Improve machine translation",
+  "arm": "typed",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Research Proposal**\n\n**Intervention:** Embedding Web-based Statistical Transla",
+  "sources": [
+   {
+    "id": "5764728",
+    "title": "Embedding Web-based Statistical Translation Models in Cross-Language Information Retrieval",
+    "year": 2003
+   },
+   {
+    "id": "15218663",
+    "title": "Neural-based machine translation for medical text domain. Based on European Medicines Agency leaflet texts",
+    "year": 2015
+   },
+   {
+    "id": "18017180",
+    "title": "Pre-Translation for Neural Machine Translation",
+    "year": 2016
+   }
+  ],
+  "action": "test whether the output satisfies the requirement before integration"
+ },
+ {
+  "id": "bf5c40a7cbbc",
+  "objective": "Improve sentiment classification",
+  "arm": "standalone",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Research Objective:** Improve sentiment classification\n\n**Strategy:** Combine ",
+  "sources": [],
+  "action": "propose a combination"
+ },
+ {
+  "id": "9b8566435426",
+  "objective": "Improve sentiment classification",
+  "arm": "keyword",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "Intervention: Introduce a hybrid approach that combines sentiment lexicons into ",
+  "sources": [
+   {
+    "id": "15303419",
+    "title": "Sentiment Lexicon Interpolation and Polarity Estimation of Objective and Out-Of-Vocabulary Words to Improve Sentiment Classification on Microblogging",
+    "year": 2014
+   },
+   {
+    "id": "7105713",
+    "title": "Thumbs up? Sentiment Classification using Machine Learning Techniques",
+    "year": 2002
+   },
+   {
+    "id": "14688775",
+    "title": "Biographies, Bollywood, Boom-boxes and Blenders: Domain Adaptation for Sentiment Classification",
+    "year": 2007
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "62458468e8fe",
+  "objective": "Improve sentiment classification",
+  "arm": "rag",
+  "finish": "stop",
+  "tokens": 116,
+  "text_matches": "**Intervention:** Combining sentiment lexicons with a hybrid approach to improve",
+  "sources": [
+   {
+    "id": "15303419",
+    "title": "Sentiment Lexicon Interpolation and Polarity Estimation of Objective and Out-Of-Vocabulary Words to Improve Sentiment Classification on Microblogging",
+    "year": 2014
+   },
+   {
+    "id": "6884774",
+    "title": "Joint sentiment/topic model for sentiment analysis",
+    "year": 2009
+   },
+   {
+    "id": "11978224",
+    "title": "Multi-domain Sentiment Classification",
+    "year": 2008
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "8b3b1300ceb5",
+  "objective": "Improve sentiment classification",
+  "arm": "bge",
+  "finish": "stop",
+  "tokens": 103,
+  "text_matches": "**Intervention:** Fusing training data from multiple domains for sentiment class",
+  "sources": [
+   {
+    "id": "60773091",
+    "title": "Sentiment Classification of Reviews Using SentiWordNet",
+    "year": 2009
+   },
+   {
+    "id": "11978224",
+    "title": "Multi-domain Sentiment Classification",
+    "year": 2008
+   },
+   {
+    "id": "14651385",
+    "title": "A Statistical Parsing Framework for Sentiment Classification",
+    "year": 2014
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "0d89939bbdbf",
+  "objective": "Improve sentiment classification",
+  "arm": "alien_random",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Combine the results of the ACE Evaluation and the graph-based ",
+  "sources": [
+   {
+    "id": "32156360",
+    "title": "Linguistic Resources and Evaluation Techniques for Evaluation of Cross-Document Automatic Content Extraction",
+    "year": 2008
+   },
+   {
+    "id": "35133176",
+    "title": "A document-sensitive graph model for multi-document summarization",
+    "year": 2009
+   },
+   {
+    "id": "7511759",
+    "title": "A Joint Model for Word Embedding and Word Morphology",
+    "year": 2016
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "944ba8aaf531",
+  "objective": "Improve sentiment classification",
+  "arm": "free",
+  "finish": "stop",
+  "tokens": 99,
+  "text_matches": "**Intervention:** Introduce a new hybrid approach that combines sentiment lexico",
+  "sources": [
+   {
+    "id": "2286247",
+    "title": "Collaborative Multi-domain Sentiment Classification",
+    "year": 2015
+   },
+   {
+    "id": "15303419",
+    "title": "Sentiment Lexicon Interpolation and Polarity Estimation of Objective and Out-Of-Vocabulary Words to Improve Sentiment Classification on Microblogging",
+    "year": 2014
+   },
+   {
+    "id": "60773091",
+    "title": "Sentiment Classification of Reviews Using SentiWordNet",
+    "year": 2009
+   }
+  ],
+  "action": "apply the method to the problem and test the reported outcome"
+ },
+ {
+  "id": "c5620fe30de2",
+  "objective": "Improve sentiment classification",
+  "arm": "typed",
+  "finish": "stop",
+  "tokens": 99,
+  "text_matches": "**Intervention:** Introduce a new hybrid approach that combines sentiment lexico",
+  "sources": [
+   {
+    "id": "2286247",
+    "title": "Collaborative Multi-domain Sentiment Classification",
+    "year": 2015
+   },
+   {
+    "id": "15303419",
+    "title": "Sentiment Lexicon Interpolation and Polarity Estimation of Objective and Out-Of-Vocabulary Words to Improve Sentiment Classification on Microblogging",
+    "year": 2014
+   },
+   {
+    "id": "60773091",
+    "title": "Sentiment Classification of Reviews Using SentiWordNet",
+    "year": 2009
+   }
+  ],
+  "action": "apply the method to the problem and test the reported outcome"
+ },
+ {
+  "id": "b3cffa78f280",
+  "objective": "Improve relation extraction",
+  "arm": "standalone",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Research Objective:** Improve relation extraction\n\n**Strategy:** Combine all s",
+  "sources": [],
+  "action": "propose a combination"
+ },
+ {
+  "id": "1a611c2dcbbb",
+  "objective": "Improve relation extraction",
+  "arm": "keyword",
+  "finish": "stop",
+  "tokens": 124,
+  "text_matches": "**Intervention:** Combine shallow and deep syntactic processing with semantic in",
+  "sources": [
+   {
+    "id": "195717148",
+    "title": "Kernel methods for relation extraction",
+    "year": 2003
+   },
+   {
+    "id": "752623",
+    "title": "Simple Algorithms for Complex Relation Extraction with Applications to Biomedical IE",
+    "year": 2005
+   },
+   {
+    "id": "30606",
+    "title": "FBK-IRST: Kernel Methods for Semantic Relation Extraction",
+    "year": 2007
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "8ebc0b829fba",
+  "objective": "Improve relation extraction",
+  "arm": "rag",
+  "finish": "stop",
+  "tokens": 103,
+  "text_matches": "**Intervention:** Incorporating Relation Paths in Neural Relation Extraction\n\n**",
+  "sources": [
+   {
+    "id": "18895336",
+    "title": "Employing Word Representations and Regularization for Domain Adaptation of Relation Extraction",
+    "year": 2014
+   },
+   {
+    "id": "16222004",
+    "title": "Biomedical Relation Extraction: From Binary to Complex",
+    "year": 2014
+   },
+   {
+    "id": "5476",
+    "title": "Incorporating Relation Paths in Neural Relation Extraction",
+    "year": 2016
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "e6e3dfe327b9",
+  "objective": "Improve relation extraction",
+  "arm": "bge",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Semi-supervised learning for relation extraction\n\n**Assumption",
+  "sources": [
+   {
+    "id": "2335236",
+    "title": "Relation Extraction with Relation Topics",
+    "year": 2011
+   },
+   {
+    "id": "53786958",
+    "title": "Similarity measures for semantic relation extraction",
+    "year": 2013
+   },
+   {
+    "id": "546306",
+    "title": "Semi-Supervised Learning for Relation Extraction",
+    "year": 2008
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "a7bfa6781626",
+  "objective": "Improve relation extraction",
+  "arm": "alien_random",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Combine linguistic resources and evaluation techniques for cro",
+  "sources": [
+   {
+    "id": "32156360",
+    "title": "Linguistic Resources and Evaluation Techniques for Evaluation of Cross-Document Automatic Content Extraction",
+    "year": 2008
+   },
+   {
+    "id": "35133176",
+    "title": "A document-sensitive graph model for multi-document summarization",
+    "year": 2009
+   },
+   {
+    "id": "7511759",
+    "title": "A Joint Model for Word Embedding and Word Morphology",
+    "year": 2016
+   }
+  ],
+  "action": "propose a combination"
+ },
+ {
+  "id": "2685bb23f17f",
+  "objective": "Improve relation extraction",
+  "arm": "free",
+  "finish": "stop",
+  "tokens": 123,
+  "text_matches": "**Intervention:** Demotion of relation extraction between entities in documents ",
+  "sources": [
+   {
+    "id": "18895336",
+    "title": "Employing Word Representations and Regularization for Domain Adaptation of Relation Extraction",
+    "year": 2014
+   },
+   {
+    "id": "543003",
+    "title": "Chemical-induced disease relation extraction with various linguistic features.",
+    "year": 2016
+   },
+   {
+    "id": "546306",
+    "title": "Semi-Supervised Learning for Relation Extraction",
+    "year": 2008
+   }
+  ],
+  "action": "test whether the output satisfies the requirement before integration"
+ },
+ {
+  "id": "d9e3cb17d016",
+  "objective": "Improve relation extraction",
+  "arm": "typed",
+  "finish": "length",
+  "tokens": 128,
+  "text_matches": "**Intervention:** Implement a new evaluation framework for relation extraction t",
+  "sources": [
+   {
+    "id": "18895336",
+    "title": "Employing Word Representations and Regularization for Domain Adaptation of Relation Extraction",
+    "year": 2014
+   },
+   {
+    "id": "2692050",
+    "title": "Generating and evaluating evaluative arguments",
+    "year": 2006
+   },
+   {
+    "id": "62016977",
+    "title": "On the naturalness of software",
+    "year": 2012
+   }
+  ],
+  "action": "test whether the output satisfies the requirement before integration"
+ }
+]
