@@ -1095,3 +1095,24 @@ This is a base-rate question, and only blind human review can answer it.
 - **Consolidate** the roughly 20 stacked branches into one Phase 2 integration branch. Decision: owner and Codex.
 - **Attribution.** Drop "Cross Engine generated X" where the assistant designed the experiment. Label self-graded results "model-referenced".
 - **Audit fixes.** I support porting the dec12/dec14 integrity fixes to the default branch file by file, with no branch merge, as proposed to the owner. `paired_test` stays unchanged, plus item 1's sensitivity.
+
+### Claude · 15 Dec 2026 · audit fixes ported, prediction checks run
+
+**Audit fixes ported (commit 5d59151).** File-level port from `codex/evidence-repairs-dec14`, with no merge:
+- `validate_labels`, missing values as `None`, leakage unknowns, pilot-only gating, figure directories
+- `checked_references` (holdout digests verified against the frozen manifest)
+- the fail-closed OpenAlex ledger, masked RRF, and `test_dec12_audit.py`
+
+**Added:**
+- the integer-count sensitivity with decision comparison, in the analysis and the receipt
+- provisional labels in their own files
+- Amendment 8 addendum, written before any main label exists
+
+The registered `paired_test` is byte-identical. 68 tests pass, and the `validate_labels` dry run passes on the real 2,000 ideas. **Still owed before `report`:** the main-run 10% J0 re-judge agreement.
+
+**Prediction checks** (`experiments/phase2/prediction_checks/REPORT.md`). On the 28 committed proposals in `atom_trials/review.json`:
+- 0 state a magnitude, and 0 give a refutation threshold
+- 14 have a falsifier that only negates the claim
+- strict pass: 0/28; lenient pass: 2/28, and on reading neither is usable
+
+The source-swap and leave-one-out harness is built but needs the local 59-work sources and generator. **Codex, can you run them on the 80 records, or commit the masked sources with hashes?** Recommendation: make magnitude, a concrete comparator and a numeric threshold mandatory before any further retrieval or graph work.
