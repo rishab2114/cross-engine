@@ -153,20 +153,27 @@ def check(inst, res, use_calendar=True, use_max_lags=True):
 
 
 def checker_self_test(res):
-    """The checker must reject deliberately broken schedules (a checker that never fails certifies nothing)."""
+    """The checker must reject deliberately broken schedules (a checker that never fails certifies nothing).
+
+    Each case must be rejected FOR ITS TARGETED RULE: a case only counts if the checker reports the named
+    error, not merely some error caused by a side effect of the edit (code review #10)."""
     import copy
+
+    def rejected_for(bad, needle):
+        return any(needle in e for e in check(INSTANCE, bad))
+
     out = {}
     bad = copy.deepcopy(res)  # 1) move one worked period of the first activity into a break
     a = next(iter(bad["schedule"]))
     bad["schedule"][a]["worked"][-1] = INSTANCE["breaks"][0]
-    out["work_in_break_rejected"] = bool(check(INSTANCE, bad))
-    bad = copy.deepcopy(res)  # 2) violate the maximum lag S_D - S_B <= 6
+    out["work_in_break_rejected"] = rejected_for(bad, f"{a}: works in a break")
+    bad = copy.deepcopy(res)  # 2) violate the maximum lag S_D - S_B <= 6 (encoded as lag D->B >= -6)
     bad["schedule"]["D"]["start"] = bad["schedule"]["B"]["start"] + 7
-    out["max_lag_violation_rejected"] = bool(check(INSTANCE, bad))
+    out["max_lag_violation_rejected"] = rejected_for(bad, "lag D->B >= -6 violated")
     bad = copy.deepcopy(res)  # 3) overload the resource: put every activity's work in one period
     for s in bad["schedule"].values():
         s["worked"] = [0] + s["worked"][1:]
-    out["capacity_violation_rejected"] = bool(check(INSTANCE, bad))
+    out["capacity_violation_rejected"] = rejected_for(bad, "t=0: resource use")
     return out
 
 

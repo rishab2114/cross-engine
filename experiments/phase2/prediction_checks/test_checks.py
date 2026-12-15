@@ -1,4 +1,4 @@
-from checks import leave_one_out, required_fields, source_swap
+from checks import jaccard, leave_one_out, required_fields, same_prediction, source_swap
 
 GOOD = """**Intervention:** Add sense-tagged relation pairs from Chen & de Melo to CBOW training.
 **Assumption:** Relation pairs separate senses of polysemous words.
@@ -38,3 +38,25 @@ def test_harness_detects_template_and_restatement():
     assert source_swap(always, "o", ["s1", "s2"], ["d1", "d2"])["template_driven"]
     assert not source_swap(echo, "o", ["s1", "s2"], ["d1", "d2"])["template_driven"]
     assert leave_one_out(echo, "o", ["s1", "s2"])["restates_single_source"]
+
+
+def test_unparsed_outputs_are_not_the_same_prediction():
+    assert jaccard("", "") == 0.0
+    assert not same_prediction("free text", "other free text")
+    assert same_prediction(GOOD, GOOD)
+
+
+def test_named_baseline_is_concrete():
+    named = GOOD.replace("Plain CBOW with identical tokens, vocabulary and dimension, and a shuffled-pair arm.",
+                         "The standard baseline BM25 on MS MARCO.")
+    assert required_fields(named)["comparator_concrete"]
+    assert not required_fields(TEMPLATE)["comparator_concrete"]
+    cited = GOOD.replace("Plain CBOW with identical tokens, vocabulary and dimension, and a shuffled-pair arm.",
+                         "Existing methods, such as the one described in [1].")
+    assert not required_fields(cited)["comparator_concrete"]  # a citation marker is not a named comparator
+
+
+def test_numeric_falsifier_is_not_a_negation():
+    pred = GOOD.replace("The paired 95% CI for the ambiguous-minus-unambiguous gain includes 0.",
+                        "Accuracy on the ambiguous MRPC subset does not rise by at least 2 points.")
+    assert not required_fields(pred)["falsifier_is_negated_prediction"]

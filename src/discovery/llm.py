@@ -167,6 +167,16 @@ def run(kind: str, job_id: str, prompt: str, meta: dict | None = None, max_token
         timeout=600,
     )
     r.raise_for_status()
-    text = "".join(b.get("text", "") for b in r.json()["content"])
+    body = r.json()
+    text = "".join(b.get("text", "") for b in body["content"])
+    # parse and check completeness BEFORE writing: a truncated or malformed reply must not become the
+    # job's permanent output (code review #5). It is kept beside the job as .bad for inspection.
+    try:
+        if body.get("stop_reason") == "max_tokens":
+            raise ValueError("reply truncated at max_tokens")
+        parsed = parse_json(text)
+    except Exception:
+        _atomic_write(out_path(kind, job_id).with_suffix(".bad"), text)
+        raise
     _atomic_write(out_path(kind, job_id), text)
-    return parse_json(text)
+    return parsed

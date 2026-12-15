@@ -89,6 +89,12 @@ def _log_cost(path: str, params: dict, cost: str | None) -> None:
         raise BudgetExceeded("Cannot record OpenAlex cost. Stop and reconcile the ledger.") from exc
 
 
+class OpenAlexHTTPError(RuntimeError):
+    def __init__(self, status: int, body: str):
+        super().__init__(f"OpenAlex HTTP {status}: {body}")
+        self.status, self.body = status, body
+
+
 def get(path: str, params: dict | None = None, use_cache: bool = True, retries: int = 5) -> dict:
     params = dict(params or {})
     url = f"{BASE}/{path.lstrip('/')}"
@@ -115,7 +121,8 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
                 time.sleep(delay)
                 delay *= 2
                 continue
-            r.raise_for_status()
+            # any other status is permanent: fail now with the status and body, no retries (code review #7)
+            raise OpenAlexHTTPError(r.status_code, (getattr(r, "text", "") or "")[:300])
         except requests.RequestException:
             if attempt == retries - 1:
                 raise RuntimeError("OpenAlex transport failure") from None

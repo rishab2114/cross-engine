@@ -25,6 +25,10 @@ GENERIC_METRIC = re.compile(r"\b(a set of metrics|various metrics|standard metri
                             r"effectiveness|quality)\b", re.I)
 GENERIC_COMPARATOR = re.compile(r"\b(traditional|existing|conventional|current|standard|baseline|"
                                 r"state[- ]of[- ]the[- ]art) (approach|approaches|method|methods|system|systems|model|models)?\b", re.I)
+# a comparator that names something specific (a number, a capitalised/acronym name, or a model/dataset/arm term)
+# is concrete even if it also says "baseline" (code review #3)
+SPECIFIC = re.compile(r"\d|\b[A-Z][A-Za-z0-9]*[A-Z0-9][A-Za-z0-9]*\b|\b[A-Z][a-z]+(?:[- ][A-Z][a-z]+)+\b|"
+                      r"\b(shuffled|random|ablat\w*|identical|matched|same (?:data|tokens|budget)|without)\b")
 DIRECTION = re.compile(r"\b(increase|increases|decrease|decreases|improve|improves|enhance|enhances|reduce|"
                        r"reduces|raise|raises|rise|rises|fall|falls|lower|lowers|higher|outperform|outperforms|exceed|exceeds|"
                        r"drop|drops|gain|gains|grow|grows|shrink|shrinks|declines?)\b", re.I)
@@ -48,7 +52,7 @@ def content(s: str) -> set:
 
 def jaccard(a: str, b: str) -> float:
     x, y = content(a), content(b)
-    return len(x & y) / len(x | y) if x | y else 1.0
+    return len(x & y) / len(x | y) if x | y else 0.0  # two empty strings are not evidence of sameness (review #2)
 
 
 def required_fields(text: str) -> dict:
@@ -62,10 +66,12 @@ def required_fields(text: str) -> dict:
     flags["direction_stated"] = bool(DIRECTION.search(pc))
     flags["magnitude_stated"] = bool(NUMBER.search(pc))
     c = get("comparator")
-    flags["comparator_concrete"] = bool(c) and not GENERIC_COMPARATOR.search(c)
+    flags["comparator_concrete"] = bool(c) and (not GENERIC_COMPARATOR.search(c)
+                                                or bool(SPECIFIC.search(re.sub(r"\[\d+(?:[,\s]+\d+)*\]", " ", c))))
     fc = get("failure condition")
     neg_stripped = NEGATION.sub(" ", fc)
-    flags["falsifier_is_negated_prediction"] = bool(fc) and max(jaccard(neg_stripped, pc),
+    # a falsifier with a numeric threshold is a refutation rule, not a bare negation (code review #4)
+    flags["falsifier_is_negated_prediction"] = bool(fc) and not NUMBER.search(fc) and max(jaccard(neg_stripped, pc),
                                                                  jaccard(neg_stripped, get("assumption"))) >= 0.5
     flags["falsifier_has_threshold"] = bool(NUMBER.search(fc))
     flags["prediction_restates_assumption"] = bool(pc) and jaccard(pc, get("assumption")) >= 0.6
@@ -85,6 +91,8 @@ def same_prediction(p: str, q: str, threshold: float = 0.7) -> bool:
     """Survival criterion: intervention and predicted change essentially unchanged."""
     a, b = parse(p), parse(q)
     keys = ("intervention", "predicted change")
+    if not all(a.get(k) and b.get(k) for k in keys):  # unparsed output never counts as "the same" (review #2)
+        return False
     return all(jaccard(a.get(k, ""), b.get(k, "")) >= threshold for k in keys)
 
 

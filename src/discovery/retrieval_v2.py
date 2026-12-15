@@ -119,16 +119,20 @@ def agentic_candidates(which: str) -> dict:
             uid = idm[r["item_id"]]
             k = f"C::{uid}"
             if k not in store:
-                papers = []
+                papers, failed = [], []
                 for wid in (r.get("candidates") or [])[:3]:
                     wid = str(wid).rsplit("/", 1)[-1]
                     try:
                         papers.extend(_fmt([oa.get(f"works/{wid}", {"select": SEL})]))  # singleton lookups are free
-                    except Exception:
-                        pass
+                    except Exception as exc:  # a failed lookup is never an empty/partial "ok" list (code review #1)
+                        failed.append({"id": wid, "error": str(exc)[:200]})
                 w = win.get(uid)
                 papers = [x for x in papers if x.get("year") and
                           ((x["year"] <= 2019) if w == "pre2020" else (2020 <= x["year"] <= 2024))]
+                if failed:  # not cached: the next call retries the lookup
+                    out[uid] = {"status": "error", "error": "candidate lookup failed", "lookup_errors": failed,
+                                "papers": papers, "queries": r.get("queries", [])}
+                    continue
                 store[k] = {"status": "ok", "papers": papers, "queries": r.get("queries", [])}
             out[uid] = store[k]
         for iid, uid in idm.items():

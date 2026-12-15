@@ -23,12 +23,18 @@ from .study import DATA, METHODS, RESULTS, SHORTLIST, jload, opaque_id, read_jso
 COMPARISONS = [("G", "R"), ("G", "P"), ("G", "RN"), ("G", "B"), ("R", "B")]
 BOOT = 10_000
 SEED = 17
+RULE_VIEWS = {"S1", "S2", "U"}
 
 
 def measurement_files(qset: str) -> dict[str, str]:
+    """Matcher variants only. Provisional labels and the main run's label-rule views (S1/S2/U, which
+    analysis.py reports separately) are not measurement methods and are excluded (code review #8)."""
     out = {}
     for p in sorted(DATA.glob(f"labelled_{qset}*.jsonl")):
         name = p.stem.replace(f"labelled_{qset}", "").lstrip("_") or "fixed"
+        parts = set(name.split("_"))
+        if "PROVISIONAL" in parts or parts & RULE_VIEWS:
+            continue
         out[name] = p
     return out
 

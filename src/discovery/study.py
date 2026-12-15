@@ -292,7 +292,7 @@ def ingest(qset: str) -> list[dict]:
                     allowed = list(g.vocab)
                 else:
                     allowed = meta["concept_list"]
-            kept = []
+            kept, seen_pairs = [], set()
             for rank, idea in enumerate(raw):
                 a = map_concept(idea.get("a", ""), allowed)
                 b = map_concept(idea.get("b", ""), allowed)
@@ -308,6 +308,10 @@ def ingest(qset: str) -> list[dict]:
                 }
                 if m == "RN" and not (co is not None and g.is_novel_pair(a, b)):
                     continue  # novelty filter: drop familiar or unmappable pairs
+                pk = pair_key(a or str(idea.get("a", "")), b or str(idea.get("b", "")))
+                if pk in seen_pairs:  # a repeated pair within one (qid, method) would count twice (code review #6;
+                    continue          # the frozen ideas_main.jsonl has 0 such repeats, so it is unaffected)
+                seen_pairs.add(pk)
                 kept.append(rec)
             kept = kept[:SHORTLIST]
             for i, r in enumerate(kept):

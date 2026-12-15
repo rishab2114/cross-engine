@@ -72,6 +72,8 @@ def evaluate(which: str, only: str | None = None) -> dict:
         if m == "C":
             if uid not in C:
                 return None
+            if C[uid].get("lookup_errors"):
+                return ERROR
             if not C[uid]["papers"]:
                 return False
         else:

@@ -149,14 +149,14 @@ def agentic_candidates(which: str, tag: str = "C") -> dict:
         for r in llm.parse_json(op.read_text())["results"]:
             if r["item_id"] not in idm:
                 continue
-            papers = []
+            papers, failed = [], []
             for wid in (r.get("candidates") or [])[:3]:
                 wid = str(wid).rsplit("/", 1)[-1]
                 try:
                     w = oa.get(f"works/{wid}", {"select": SEL})
                     papers.extend(_fmt([w]))
-                except Exception:
-                    pass
+                except Exception as exc:  # recorded, never silently dropped (code review #1)
+                    failed.append({"id": wid, "error": str(exc)[:200]})
             uid = idm[r["item_id"]]
             w = uid.rsplit("::", 1)[-1] if uid.startswith("AU::") else None
             if w is None:  # positive controls carry their window in the unit; look it up
@@ -164,7 +164,7 @@ def agentic_candidates(which: str, tag: str = "C") -> dict:
             if w:  # enforce the window: drop any candidate outside it
                 papers = [p for p in papers if p.get("year") and
                           ((p["year"] <= 2019) if w == "pre2020" else (2020 <= p["year"] <= 2024))]
-            out[uid] = {"papers": papers, "queries": r.get("queries", [])}
+            out[uid] = {"papers": papers, "queries": r.get("queries", []), "lookup_errors": failed}
     return out
 
 
@@ -181,6 +181,8 @@ def judge_jobs(which: str, matchers=("A", "B", "S", "C")) -> None:
     items = []
     for uid, u in by_uid.items():
         for m in matchers:
+            if m == "C" and agentic.get(uid, {}).get("lookup_errors"):
+                continue  # incomplete candidate list: do not judge it as if it were complete
             cands = agentic.get(uid, {}).get("papers", []) if m == "C" else store.get(f"{m}::{uid}", [])
             cands = [c for c in cands if "error" not in c]
             key = f"RET::{m}::{uid}"
