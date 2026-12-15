@@ -173,7 +173,7 @@ def _judged(kind: str, lists: dict, quote: bool) -> tuple[dict, dict]:
             continue
         its = {u: {"windows": {u.rsplit("::", 1)[1]: lists[u]["papers"]}} for u in idm.values() if u in lists}
         try:
-            llm.check_provenance(kind, p.stem)
+            llm.check_provenance(kind, p.stem, strict=True)
             out.update(parse_judgments(op.read_text(), idm, its, quote_judge=quote))
         except (SchemaError, llm.JobConflict, KeyError):
             for u in idm.values():
@@ -219,7 +219,7 @@ def c_candidates(store: dict) -> tuple[dict, dict]:
         if not op.exists():
             continue
         try:
-            llm.check_provenance(K_C, p.stem)
+            llm.check_provenance(K_C, p.stem, strict=True)
             res = llm.parse_json(op.read_text())["results"]
         except Exception as exc:
             for u in idm.values():

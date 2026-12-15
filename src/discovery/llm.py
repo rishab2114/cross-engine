@@ -116,13 +116,21 @@ def parse_json(text: str) -> dict:
     return json.loads(m.group(0))
 
 
-def check_provenance(kind: str, job_id: str) -> None:
-    """Raise if the job file no longer holds the prompt recorded when it was written."""
+def check_provenance(kind: str, job_id: str, strict: bool = False) -> None:
+    """Raise if the job file no longer holds the prompt recorded when it was written.
+
+    Legacy jobs (written before C04, e.g. the 166 main-run generation jobs) have no recorded hash, so the
+    default is to pass them. strict=True is for jobs known to be hashed (every main-run measurement job):
+    a missing job file, sidecar or hash is then an error instead of a silent pass."""
     sc = JOBS / f"{kind}_meta" / f"{job_id}.json"
     jp = JOBS / kind / f"{job_id}.json"
     if not (sc.exists() and jp.exists()):
+        if strict:
+            raise JobConflict(f"{kind}/{job_id}: job file or sidecar missing; output provenance cannot be verified")
         return
     want = json.loads(sc.read_text()).get("_prompt_sha256")
+    if strict and not want:
+        raise JobConflict(f"{kind}/{job_id}: sidecar has no recorded prompt hash")
     if want and sha256(json.loads(jp.read_text()).get("prompt", "")) != want:
         raise JobConflict(f"{kind}/{job_id}: job prompt changed after it was recorded; output provenance unknown")
 

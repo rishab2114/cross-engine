@@ -67,14 +67,24 @@ def check_budget() -> None:
         raise BudgetExceeded(f"OpenAlex account reports only ${_last_remaining_usd:.3f} left today")
 
 
+# Published list prices, used only when the billing header is absent so the cap fails closed, never open.
+ESTIMATED_COST_USD = {"search": 0.001, "list": 0.0001, "singleton": 0.0}
+
+
 def _log_cost(path: str, params: dict, cost: str | None) -> None:
-    """Append the billed cost of each uncached request (OpenAlex X-RateLimit-Cost-USD header)."""
+    """Append the billed cost of each uncached request (OpenAlex X-RateLimit-Cost-USD header).
+    A missing or unparseable header is charged at the list price for that kind of request (it was logged as 0)."""
     try:
         COST_LOG.parent.mkdir(parents=True, exist_ok=True)
         kind = "search" if (any("search" in k for k in params) or "search" in str(params.get("filter", ""))) else (
             "singleton" if "/" in path.strip("/") else "list")
+        try:
+            billed = float(cost)
+        except (TypeError, ValueError):
+            billed = ESTIMATED_COST_USD[kind]
         with COST_LOG.open("a") as fh:
-            fh.write(json.dumps({"t": time.time(), "kind": kind, "cost_usd": float(cost or 0)}) + "\n")
+            fh.write(json.dumps({"t": time.time(), "kind": kind, "cost_usd": billed,
+                                 **({} if cost is not None else {"estimated": True})}) + "\n")
     except (OSError, ValueError, TypeError) as exc:
         raise BudgetExceeded("Cannot record OpenAlex cost. Stop and reconcile the ledger.") from exc
 
@@ -97,9 +107,9 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
                 pass
             if r.status_code == 200:
                 data = r.json()
-                _log_cost(path, params, r.headers.get("X-RateLimit-Cost-USD"))
                 CACHE.mkdir(parents=True, exist_ok=True)
-                cp.write_text(json.dumps(data))
+                cp.write_text(json.dumps(data))  # keep the paid response even if the ledger write then fails
+                _log_cost(path, params, r.headers.get("X-RateLimit-Cost-USD"))
                 return data
             if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(delay)
