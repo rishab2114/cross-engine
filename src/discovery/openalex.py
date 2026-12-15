@@ -75,8 +75,8 @@ def _log_cost(path: str, params: dict, cost: str | None) -> None:
             "singleton" if "/" in path.strip("/") else "list")
         with COST_LOG.open("a") as fh:
             fh.write(json.dumps({"t": time.time(), "kind": kind, "cost_usd": float(cost or 0)}) + "\n")
-    except Exception:
-        pass
+    except (OSError, ValueError, TypeError) as exc:
+        raise BudgetExceeded("Cannot record OpenAlex cost. Stop and reconcile the ledger.") from exc
 
 
 def get(path: str, params: dict | None = None, use_cache: bool = True, retries: int = 5) -> dict:
@@ -85,9 +85,9 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
     cp = _cache_path(url, params)
     if use_cache and cp.exists():
         return json.loads(cp.read_text())
-    check_budget()
     delay = 1.0
     for attempt in range(retries):
+        check_budget()
         try:
             r = requests.get(url, params=params, timeout=60)
             global _last_remaining_usd
@@ -108,10 +108,10 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
             r.raise_for_status()
         except requests.RequestException:
             if attempt == retries - 1:
-                raise
+                raise RuntimeError("OpenAlex transport failure") from None
             time.sleep(delay)
             delay *= 2
-    raise RuntimeError(f"OpenAlex request failed: {url} {params}")
+    raise RuntimeError("OpenAlex retries exhausted")
 
 
 def sample_works(filter_str: str, n: int, seed: int, select: str = WORK_SELECT) -> list[dict]:

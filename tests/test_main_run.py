@@ -123,7 +123,8 @@ def test_label_refuses_undetermined_hits(tmp_path, monkeypatch):
     s = mr.label()
     assert s["primary"] == {"undetermined": 1} and not (tmp_path / "labelled_main.jsonl").exists()
     s = mr.label(provisional=True)
-    assert s["primary"]["undetermined"] == 1 and (tmp_path / "labelled_main.jsonl").exists()
+    assert s["primary"]["undetermined"] == 1 and (tmp_path / "labelled_main_PROVISIONAL.jsonl").exists()
+    assert not (tmp_path / "labelled_main.jsonl").exists()  # provisional never writes the final path
 
 
 def test_gp_ideas_are_matched_to_pairs_by_name_not_position():

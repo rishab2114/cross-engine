@@ -520,7 +520,8 @@ def label(provisional: bool = False) -> dict:
         if undetermined and not provisional:
             summary[name] = {"undetermined": undetermined}
             continue
-        write_jsonl(DATA / f"labelled_{QSET}{suffix}.jsonl", out)
+        # provisional labels never share a path with final ones (Codex dec14 audit)
+        write_jsonl(DATA / f"labelled_{QSET}{suffix}{'_PROVISIONAL' if provisional else ''}.jsonl", out)
         summary[name] = {"ideas": len(out), "hits": sum(1 for x in out if x["hit"]), "undetermined": undetermined,
                          "unmapped": sum(1 for x in out if x["unmapped"])}
     print(summary)
@@ -580,11 +581,14 @@ def report() -> dict:
         a = analysis.run(QSET, suffix)
         name = suffix.lstrip("_") or "primary"
         res[name] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": a["primary_G_vs_R"], "key_secondary": a["key_secondary"],
-                     "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl")}
+                     "labels_sha256": _sha_file(DATA / f"labelled_{QSET}{suffix}.jsonl"),
+                     "integer_count_decisions": a.get("integer_count_decisions")}
         comps[name] = {"G_vs_R": a["primary_G_vs_R"], **a["key_secondary"], **a.get("other_secondary", {})}
     receipt = {"manifest_sha256": _sha_file(MANIFEST_FILE), "ideas_file_sha256": man["ideas_file_sha256"],
                "results": res,
                "reversal_check": reversal_check(comps),
+               "integer_count_any_decision_change": {k: (v["integer_count_decisions"] or {}).get("any_decision_change")
+                                                     for k, v in res.items()},
                "openalex_usd_logged_total": round(sum(json.loads(l).get("cost_usd", 0) for l in oa.COST_LOG.open()), 4)
                if oa.COST_LOG.exists() else None}
     RECEIPT_FILE.parent.mkdir(exist_ok=True)

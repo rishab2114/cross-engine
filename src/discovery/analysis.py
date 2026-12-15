@@ -54,6 +54,47 @@ def paired_test(x: np.ndarray, y: np.ndarray) -> dict:
             "wins_a": int((d > 0).sum()), "wins_b": int((d < 0).sum()), "ties": int((d == 0).sum())}
 
 
+def integer_count_sensitivity(arr: dict, qids: list) -> dict:
+    """Amendment 8 sensitivity (declared before unblinding). The registered paired_test ranks float
+    rate differences, and binary rounding can split equal absolute differences into different ranks.
+    Hits per question are integers over the fixed SHORTLIST denominator, so integer counts keep the
+    same estimand exactly. Same Pratt zero handling, same Holm family; the primary result is unchanged."""
+    counts = {m: np.rint(arr[m] * SHORTLIST).astype(int) for m in arr}
+    for m in arr:
+        if not np.allclose(counts[m], arr[m] * SHORTLIST, atol=1e-9):
+            raise ValueError(f"rates for {m} are not integer counts over SHORTLIST")
+
+    def one(a, b):
+        x, y = counts[a], counts[b]
+        d = x - y
+        nz = d[d != 0]
+        if len(nz) == 0:
+            return {"p": 1.0, "rank_biserial": 0.0, "n_nonzero": 0}
+        p = float(stats.wilcoxon(x, y, zero_method="pratt", alternative="two-sided").pvalue)
+        ranks = stats.rankdata(np.abs(nz))
+        return {"p": p, "rank_biserial": float((ranks[nz > 0].sum() - ranks[nz < 0].sum()) / ranks.sum()),
+                "n_nonzero": int(len(nz))}
+
+    out = {f"{a}_vs_{b}": one(a, b) for a, b in [PRIMARY, *KEY_SECONDARY]}
+    fam = {f"{a}_vs_{b}": one(a, b) for a, b in OTHER_SECONDARY}
+    for (k, t), pa in zip(fam.items(), holm([t["p"] for t in fam.values()])):
+        t["p_holm"] = pa
+    out.update(fam)
+    return out
+
+
+def sensitivity_decisions(primary: dict, key: dict, others: dict, sens: dict) -> dict:
+    """Compare significance decisions between the registered test and the integer-count sensitivity."""
+    reg = {f"{PRIMARY[0]}_vs_{PRIMARY[1]}": primary, **key, **others}
+    res = {}
+    for k, t in reg.items():
+        pr = t.get("p_holm", t["p"]); ps = sens[k].get("p_holm", sens[k]["p"])
+        res[k] = {"registered_significant": pr < ALPHA, "integer_count_significant": ps < ALPHA,
+                  "decision_changes": (pr < ALPHA) != (ps < ALPHA)}
+    return {"by_comparison": res, "any_decision_change": any(v["decision_changes"] for v in res.values()),
+            "rule": "Registered result stands; any change is reported as primary_conclusion_not_robust (Amendment 8)."}
+
+
 def holm(ps: list[float]) -> list[float]:
     order = np.argsort(ps)
     adj = [0.0] * len(ps)
@@ -68,6 +109,11 @@ def verdict(t: dict, a: str, b: str) -> str:
     if t["p"] < ALPHA:
         return f"{a} beats {b}" if t["mean_diff"] > 0 else f"{b} beats {a}"
     return "no detectable difference"
+
+
+def _complete_mean(rows, key):
+    values = [r.get(key) for r in rows]
+    return float(np.mean(values)) if values and None not in values else None
 
 
 def descriptives(rows, engine_df=None):
@@ -102,8 +148,8 @@ def descriptives(rows, engine_df=None):
             "hit_rate_cross_field": (sum(1 for r in cross if r.get("hit")) / len(cross)) if cross else None,
             "hit_rate_within_field": (sum(1 for r in within if r.get("hit")) / len(within)) if within else None,
             "distinct_concepts_per_idea": len(set(concepts)) / max(1, n),
-            "mean_post2019_comention_count": float(np.mean([r.get("post2019_count", 0) for r in rs])),
-            "mean_pre2020_comention_count": float(np.mean([r.get("pre2020_count", 0) for r in rs])),
+            "mean_post2019_comention_count": _complete_mean(rs, "post2019_count"),
+            "mean_pre2020_comention_count": _complete_mean(rs, "pre2020_count"),
         }
     return out
 
@@ -137,9 +183,12 @@ def leakage(rows) -> dict | None:
             truth[r["pair_key"]] = (r["pre2020_match"], r["post2019_match"])
     res = {}
     for i, key in enumerate(["before_2020", "in_2020_2024"]):
-        tp = fp = fn = tn = unsure = 0
+        tp = fp = fn = tn = unsure = unknown = 0
         for k, t in truth.items():
             if k not in ans:
+                continue
+            if t[i] is None:
+                unknown += 1
                 continue
             g = ans[k][key]
             if g == "unsure":
@@ -148,7 +197,7 @@ def leakage(rows) -> dict | None:
             y, pred = t[i], g == "yes"
             tp += y and pred; fp += (not y) and pred; fn += y and not pred; tn += (not y) and not pred
         n = tp + fp + fn + tn
-        res[key] = {"n_answered": n, "n_unsure": unsure, "accuracy": (tp + tn) / n if n else None,
+        res[key] = {"n_answered": n, "n_unsure": unsure, "n_unknown_truth": unknown, "accuracy": (tp + tn) / n if n else None,
                     "recall_of_true_matches": tp / (tp + fn) if tp + fn else None,
                     "precision": tp / (tp + fp) if tp + fp else None,
                     "base_rate_true": (tp + fn) / n if n else None}
@@ -216,16 +265,35 @@ class IncompleteLabels(RuntimeError):
     pass
 
 
+def validate_labels(ideas, rows):
+    """A matching row count alone cannot bind a label to the generated idea."""
+    def key(row):
+        return row.get("qid"), row.get("method"), row.get("rank")
+
+    expected = {key(r): r for r in ideas}
+    if not ideas or len(expected) != len(ideas) or len(rows) != len(ideas):
+        raise IncompleteLabels("Invalid generation or label inventory")
+    for row in rows:
+        original = expected.pop(key(row), None)
+        if original is None or any(k not in row or row[k] != v for k, v in original.items()):
+            raise IncompleteLabels("Duplicate, unexpected or altered generated idea")
+        if type(row.get("hit")) is not bool:
+            raise IncompleteLabels("Final hit must be a boolean")
+
+
 def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict:
     """Final analysis. Refuses unjudged ideas (review finding C06) unless provisional=True, in which case
     the whole output is stamped provisional. Empty planned shortlist slots are not unjudged ideas."""
-    rows = read_jsonl(DATA / f"labelled_{qset}{suffix}.jsonl")
+    prov_path = DATA / f"labelled_{qset}{suffix}_PROVISIONAL.jsonl"
+    rows = read_jsonl(prov_path if provisional and qset == "main" and prov_path.exists()
+                      else DATA / f"labelled_{qset}{suffix}.jsonl")
     if qset == "main" and not provisional:
         # Codex audit P1: never report an absent, partial or stale main-run input as complete
         from .main_run import IncompleteGeneration, require_complete_generation
         man = require_complete_generation()
         if len(rows) != man["n_ideas"]:
             raise IncompleteGeneration(f"labelled file has {len(rows)} ideas; the generation manifest has {man['n_ideas']}")
+        validate_labels(read_jsonl(DATA / "ideas_main.jsonl"), rows)
     qids = [q["qid"] for q in jload(DATA / "questions.json")[qset]]
     unjudged = sum(1 for r in rows if r.get("hit") is None)
     if unjudged and not provisional:
@@ -250,6 +318,7 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
         t["p_holm"] = pa
         a, b = k.split("_vs_")
         t["verdict"] = verdict({**t, "p": pa}, a, b)
+    int_sens = integer_count_sensitivity(arr, qids)
     by_field = {}
     for f in ("econ", "tran"):
         fq = [q for q in qids if q.startswith(f)]
@@ -258,30 +327,34 @@ def run(qset: str = "main", suffix: str = "", provisional: bool = False) -> dict
                        for a, b in [PRIMARY, *KEY_SECONDARY]}
     out = {
         "qset": qset, "n_ideas": len(rows), "n_unjudged": unjudged,
-        "status": "PROVISIONAL: unjudged ideas present; rates count only judged hits" if unjudged else "complete",
+        "status": "PROVISIONAL: completeness not certified" if provisional else "complete",
         "outcome_note": ("Pair-level retrospective match: a later paper explicitly studies the A-B link. It does not "
                          "show that the generated hypothesis was tested; see the hypothesis-level analysis."),
         "mean_hit_rate": {m: float(arr[m].mean()) for m in METHODS},
         "outcome_name": "retrospective match rate", "primary_G_vs_R": primary, "key_secondary": key, "other_secondary": others,
+        "integer_count_sensitivity": int_sens,
+        "integer_count_decisions": sensitivity_decisions(primary, key, others, int_sens),
         "by_field": by_field, "descriptives": descriptives(rows, df),
-        "judge_agreement": judge_agreement(), "leakage": leakage(rows),
+        "judge_agreement": judge_agreement() if qset == "pilot" else None, "leakage": leakage(rows),
         "citation_accuracy": citation_accuracy(), "cost": cost(),
         "per_question": {m: rates[m] for m in METHODS},
     }
     try:
         from . import controls
-        if (DATA / "controls.json").exists():
+        if qset == "pilot" and (DATA / "controls.json").exists():
             out["control_recall"] = controls.recall(collect_judgments("judge"))
     except Exception as exc:  # controls exist only for the pilot
         out["control_recall_error"] = str(exc)
     sa = RESULTS / "search_audit.json"
-    if sa.exists():
+    if qset == "pilot" and sa.exists():
         out["search_audit"] = jload(sa)
     RESULTS.mkdir(exist_ok=True)
-    name = f"analysis_{qset}{suffix}{'_PROVISIONAL' if unjudged else ''}.json"
+    name = f"analysis_{qset}{suffix}{'_PROVISIONAL' if provisional else ''}.json"
     (RESULTS / name).write_text(json.dumps(out, indent=1))
-    if qset == "main" and not unjudged:
-        figures(rates, qids, RESULTS)
+    if qset == "main" and not provisional:
+        destination = RESULTS / f"figures{suffix}" if suffix else RESULTS
+        destination.mkdir(exist_ok=True)
+        figures(rates, qids, destination)
     return out
 
 

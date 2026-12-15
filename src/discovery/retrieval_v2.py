@@ -48,7 +48,7 @@ def units(which: str) -> list[dict]:
     if which == "selection":
         return jload(SELECTION_FILE)["positives"]
     manifest.load()
-    return exclude_overlap(jload(HOLDOUT_FILE), jload(SELECTION_FILE))[0]["positives"]
+    return exclude_overlap(*manifest.checked_references(HOLDOUT_FILE, SELECTION_FILE))[0]["positives"]
 
 
 def _allowed(which: str, judge: str | None = None, matcher: str | None = None) -> None:
@@ -283,7 +283,7 @@ def evaluate(which: str, judges: tuple[str, ...] | None = None, matchers: tuple[
            "results": {}}
     if which == "holdout":
         out["frozen_manifest_digest"] = manifest.load()["digest"]
-        out["amendment6_excluded_uids"] = exclude_overlap(jload(HOLDOUT_FILE), jload(SELECTION_FILE))[1]
+        out["amendment6_excluded_uids"] = exclude_overlap(*manifest.checked_references(HOLDOUT_FILE, SELECTION_FILE))[1]
     out["source_found_by_A"] = {w: cp(sum(any(p.get("id") == u["paper"]["id"] for p in lists_A.get(u["uid"], {}).get("papers", []))
                                           for u in U if u["window"] == w), sum(u["window"] == w for u in U)) for w in WINDOWS}
     for j in judges:

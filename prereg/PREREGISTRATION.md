@@ -367,3 +367,27 @@ The owner chose the full 40-question main run, in free mode. This amendment fixe
    - **Primary rule (pilot-consistent):** search and judge the raw names. Only R ideas can be unmappable: G/P pairs come from the vocabulary, and the RN filter drops unmappable pairs. Counting them as non-hits would therefore lower R alone and bias the primary G-vs-R comparison.
    - **Sensitivity:** `labelled_main_U.jsonl` counts unmappable ideas as non-hits and is reported alongside.
    - An idea with no usable pair (empty or identical concepts) is a non-hit under every rule.
+
+**Amendment 8, addendum (15 Dec 2026; written before any main-run label, analysis or result exists; `data/labelled_main*.jsonl` absent at commit time).** It ports integrity fixes from Codex's audits (`codex/code-logic-audit-dec12`, `codex/evidence-repairs-dec14`). The registered statistic is unchanged: `paired_test` is byte-identical.
+
+1. **Integer-count sensitivity (declared, not a replacement).**
+   - `paired_test` ranks float rate differences. Binary rounding can split equal absolute differences into different ranks: Codex's balanced synthetic example gives p = .0056 on floats against 1.0 on counts.
+   - Every per-question rate is hits / `SHORTLIST`, a fixed denominator for every method. Integer hit counts therefore keep the same estimand exactly, and `analysis.integer_count_sensitivity` refuses any rate that is not an integer count.
+   - The method is the same Pratt Wilcoxon, the same comparisons and the same Holm family, with rank-biserial on the integer ranks.
+   - `analysis.run` reports it as `integer_count_sensitivity` and `integer_count_decisions`. The main-run receipt records `integer_count_any_decision_change` for Primary, S1, S2 and U.
+   - **Rule:** the registered result stands. Any significance decision that differs between the two is reported in `MAIN_RESULTS.md` as *primary conclusion not robust*, showing both p-values. The bootstrap mean difference and CI are identical under both.
+2. **Label binding.**
+   - Final main analysis calls `validate_labels`. Every labelled row must match one generated idea by (qid, method, rank), with every original idea field unchanged and a boolean `hit`.
+   - Dry run: 2,000 real ideas with simulated labels pass, and an edited hypothesis is refused.
+3. **Provisional vs final.**
+   - Provisional labels are written to `labelled_main{suffix}_PROVISIONAL.jsonl` and never to the final path. Provisional analysis reads only those files.
+   - Figures for S1/S2/U go to `results/figures{suffix}/` and do not overwrite the primary figures.
+4. **Main-run outputs.**
+   - Pilot-only quantities (pilot judge agreement, controls, search audit) are no longer attached to the main analysis.
+   - The registered main-run judge agreement (Amendment 8: a second J0 run on a seeded 10% of judged A lists, with agreement and κ) is still required. It is computed in the main-run pipeline from its own re-judge jobs. **Implementation pending; it must be done before `report`.**
+5. **Other ported fixes:**
+   - missing co-mention counts give `None`, not 0
+   - `leakage()` counts unknown truth separately
+   - holdout references are read only through `manifest.checked_references` (byte digests match the frozen manifest; checked 15 Dec)
+   - the OpenAlex cost ledger fails closed, and the budget is checked before every retry
+   - a masked-RRF fix (Phase 2 retriever only)
