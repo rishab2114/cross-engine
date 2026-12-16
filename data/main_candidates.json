@@ -138419,148 +138419,148 @@
   ]
  },
  "C::economies of scale || its deployment::post2019": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
-   "W4405612367",
-   "W3007675830"
+   "W3007675830",
+   "W4366324585"
   ],
   "resolved": [
    {
-    "id": "W3123452279",
-    "year": 2021,
-    "title": "Economies of scale in battery cell manufacturing: The impact of material and process innovations",
-    "abstract": "One key lever to reduce high battery cost, a main hurdle to comply with CO2 emission targets by overcoming generation variability from renewable energy sources and widespread electric vehicle adoption, is to exploit economies of scale in battery production. In an industry growth currently supported by subsidies, cost-efficient battery plant sizes are vital for the establishment of a self-sustaining industry and a transition into a long-term climate-neutral society. For optimal plant sizing, no consensus has yet been achieved in the battery literature and a detailed analysis of economies of scale is unavailable. To close this gap, a process-based cost modeling approach is taken that reflects "
+    "id": "W4405612367",
+    "year": 2024,
+    "title": "Learning, economies of scale, and knowledge gap effects on power generation technology cost improvements",
+    "abstract": "Cost reductions are essential for accelerating clean technology deployment. Because multiple factors influence costs, traditional one-factor learning models, solely relying on cumulative installed capacity as an explanatory variable, may oversimplify cost dynamics. In this study, we disentangle learning and economies of scale effects at unit and project levels and introduce a knowledge gap concept to quantify rapid technological change's impact on costs. Our results show that a substantial proportion of cost declines in several technologies is attributable to economies of scale rather than learning processes. Thus, relying on one-factor learning may underestimate cost declines during upscali"
    }
   ],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "economies of scale deployment",
-   "\"economies of scale\" in the deployment of",
-   "scale economies cost reduction technology deployment"
+   "economies of scale technology deployment cost learning"
   ],
-  "error": "lookup failed for ['W4405612367', 'W3007675830']"
+  "error": "lookup failed for ['W3007675830', 'W4366324585']"
  },
  "C::environmental impact of freight transport || network rail::pre2020": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
    "W1943368676",
-   "W2971925271"
+   "W4243429321",
+   "W2883508702"
   ],
-  "resolved": [
-   {
-    "id": "W2064835539",
-    "year": 2003,
-    "title": "A logistical perspective on the potential for modal shift of freight from road to rail in Great Britain",
-    "abstract": ""
-   }
-  ],
-  "lookup_rounds": 4,
+  "resolved": [],
+  "lookup_rounds": 1,
   "queries": [
    "environmental impact of freight transport network rail",
    "rail freight environmental impact Network Rail",
-   "Network Rail freight emissions environmental"
+   "Network Rail freight emissions",
+   "freight transport environmental impact railway network"
   ],
-  "error": "lookup failed for ['W1943368676', 'W2971925271']"
+  "error": "lookup failed for ['W1943368676', 'W4243429321', 'W2883508702']"
  },
  "C::industry portfolios || small open economy::post2019": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
-   "W4402127876",
-   "W4206269448"
+   "W4206269448",
+   "W3175296037",
+   "W3096467330"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "industry portfolios small open economy",
-   "industry portfolio returns small open economy stock market",
-   "industry portfolios asset pricing small open economy"
+   "industry portfolio returns small open economy asset pricing"
   ],
-  "error": "lookup failed for ['W4402127876', 'W4206269448']"
+  "error": "lookup failed for ['W4206269448', 'W3175296037', 'W3096467330']"
  },
  "C::cross-shareholding || foreign institutional investors::post2019": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
-   "W3035307420",
+   "W3087582084",
    "W4210297871",
-   "W4385066344"
+   "W3135124459"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "cross-shareholding foreign institutional investors",
-   "cross-shareholdings foreign institutional ownership",
-   "cross-shareholding foreign institutional investors Japan"
+   "cross-shareholdings foreign investors",
+   "cross shareholding foreign institutional ownership Japan",
+   "foreign institutional investors unwinding of cross-shareholdings"
   ],
-  "error": "lookup failed for ['W3035307420', 'W4210297871', 'W4385066344']"
+  "error": "lookup failed for ['W3087582084', 'W4210297871', 'W3135124459']"
  },
  "C::civil law || leniency programs::post2019": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
-   "W4400152997",
    "W4245482899",
+   "W7216390110",
    "W4407390440"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "civil law leniency programs",
-   "leniency program cartel civil law countries",
-   "leniency programme civil law jurisdictions"
+   "leniency program civil law jurisdictions",
+   "leniency programme civil law countries cartel",
+   "leniency program private enforcement civil law"
   ],
-  "error": "lookup failed for ['W4400152997', 'W4245482899', 'W4407390440']"
+  "error": "lookup failed for ['W4245482899', 'W7216390110', 'W4407390440']"
  },
  "C::industrial clusters || years of schooling::post2019": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
-   "W3122040232",
-   "W7104382271"
+   "W2142091116",
+   "W4385382163",
+   "W7143915252"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "industrial clusters years of schooling",
-   "industrial agglomeration education years of schooling",
-   "industrial clusters human capital education"
+   "industrial cluster education years of schooling human capital",
+   "industrial agglomeration schooling",
+   "industrial clusters education attainment"
   ],
-  "error": "lookup failed for ['W3122040232', 'W7104382271']"
+  "error": "lookup failed for ['W2142091116', 'W4385382163', 'W7143915252']"
  },
  "C::information economics || property valuation::pre2020": {
-  "status": "error",
-  "job": "main_C_0075",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
-   "W2150835485",
-   "W2293401305"
+   "W3038409093",
+   "W2735076026",
+   "W2167063708"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
    "information economics property valuation",
-   "asymmetric information real estate property valuation appraisal",
-   "information economics valuation of property"
+   "information asymmetry property valuation",
+   "asymmetric information real estate appraisal valuation",
+   "information economics real estate valuation"
   ],
-  "error": "lookup failed for ['W2150835485', 'W2293401305']"
+  "error": "lookup failed for ['W3038409093', 'W2735076026', 'W2167063708']"
  },
  "C::buffer time || congestion measurement::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
-   "W3203996020",
-   "W4205106877",
+   "W4286494298",
+   "W3112968276",
    "W3110674559"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
-   "search=buffer time congestion measurement; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=buffer time travel time reliability road congestion measure; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
+   "buffer time congestion measurement",
+   "buffer time index travel time reliability congestion measure"
   ],
-  "error": "lookup failed for ['W3203996020', 'W4205106877', 'W3110674559']"
+  "error": "lookup failed for ['W4286494298', 'W3112968276', 'W3110674559']"
  },
  "C::overconfidence || passenger information::post2019": {
   "status": "ok",
@@ -138573,154 +138573,153 @@
   "papers": []
  },
  "C::tramway construction || walking behavior::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
-   "W4382786817"
+   "W4402990211"
   ],
   "resolved": [
-   {
-    "id": "W4287815805",
-    "year": 2020,
-    "title": "Direct and spillover effects of a new tramway line on the commercial vitality of peripheral streets. A synthetic-control approach",
-    "abstract": "In cities, the creation of public transport infrastructure such as light rails can cause changes on a very detailed spatial scale, with different stories unfolding next to each other within a same urban neighborhood. We study the direct effect of a light rail line built in Florence (Italy) on the retail density of the street where it was built and and its spillover effect on other streets in the treated street's neighborhood. To this aim, we investigate the use of the Synthetic Control Group (SCG) methods in panel comparative case studies where interference between the treated and the untreated units is plausible, an issue still little researched in the SCG methodological literature. We fram"
-   },
    {
     "id": "W4398767405",
     "year": 2024,
     "title": "A new tramway and the formation of emotional commuting experiences",
     "abstract": "Sustainable urban mobility transitions require various measures that impact peoples\u2019 everyday lives. Implementing these measures, such as transport infrastructure projects, requires public acceptance. However, there is a lack of research on how sustainable urban mobility transitions impact commuters\u2019 emotional experiences. This study aims to understand the formation of emotional commuting experiences and to analyse the impact of the introduction of a tramway on those experiences. The findings are mainly based on qualitative data (33 interviews) but also on quantitative data on the participants\u2019 commuting behaviour collected in a Finnish city, Tampere, which launched a new tramline a couple o"
+   },
+   {
+    "id": "W4287815805",
+    "year": 2020,
+    "title": "Direct and spillover effects of a new tramway line on the commercial vitality of peripheral streets. A synthetic-control approach",
+    "abstract": "In cities, the creation of public transport infrastructure such as light rails can cause changes on a very detailed spatial scale, with different stories unfolding next to each other within a same urban neighborhood. We study the direct effect of a light rail line built in Florence (Italy) on the retail density of the street where it was built and and its spillover effect on other streets in the treated street's neighborhood. To this aim, we investigate the use of the Synthetic Control Group (SCG) methods in panel comparative case studies where interference between the treated and the untreated units is plausible, an issue still little researched in the SCG methodological literature. We fram"
    }
   ],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
-   "search=tramway construction walking behavior; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=tramway construction impact on pedestrian walking behaviour; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=tram line opening pedestrian walking change before after; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
+   "tramway construction walking behavior",
+   "tram line impact on pedestrian walking"
   ],
-  "error": "lookup failed for ['W4382786817']"
+  "error": "lookup failed for ['W4402990211']"
  },
  "C::cost reduction || cycling frequency::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
-   "W4280646623",
-   "W3212767642",
-   "W4308919472"
-  ],
-  "resolved": [],
-  "lookup_rounds": 4,
-  "queries": [
-   "search=cost reduction cycling frequency; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=cycling cost reduction bicycle use frequency; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=cost reduction bicycle commuting cycling frequency; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
-  ],
-  "error": "lookup failed for ['W4280646623', 'W3212767642', 'W4308919472']"
- },
- "C::cancer care costs || risk sharing::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
-  "failed_ids": [
-   "W4390128013",
-   "W4403565771",
-   "W3129260666"
-  ],
-  "resolved": [],
-  "lookup_rounds": 4,
-  "queries": [
-   "search=cancer care costs risk sharing; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=risk sharing oncology drugs cost cancer care payment; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=risk-sharing agreements cancer care costs payers; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
-  ],
-  "error": "lookup failed for ['W4390128013', 'W4403565771', 'W3129260666']"
- },
- "C::information overload || research methodology::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
-  "failed_ids": [
-   "W4380482123",
-   "W4381548764",
-   "W4281557298"
-  ],
-  "resolved": [],
-  "lookup_rounds": 4,
-  "queries": [
-   "search=information overload research methodology; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=information overload research methods methodology literature; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
-  ],
-  "error": "lookup failed for ['W4380482123', 'W4381548764', 'W4281557298']"
- },
- "C::new orleans || traffic congestion detection::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
-  "failed_ids": [
-   "W3051488370",
-   "W4285276818"
+   "W4395451273",
+   "W4281748762"
   ],
   "resolved": [
    {
-    "id": "W3184006792",
+    "id": "W3136041234",
     "year": 2021,
-    "title": "Rails to Resilience: Evaluating New Orleans and Baton Rouge Rail Terminals and Transit Links",
-    "abstract": "This study evaluates the multimodal linkages to and opportunities for proposed terminal sites for a potential future passenger rail connection between Baton Rouge and New Orleans, Louisiana. The project included a comprehensive analysis of recent planning processes and documents and distribution of a statewide survey aimed at understanding ridership potential (including non-work trips) and the needs of likely users, the results of which were modeled to illuminate key considerations for service design and station area planning. This study finds a strong foundation for, and support of, the proposed rail service, but distinct deficiencies in the current multimodal transportation environment con"
+    "title": "The rise of the e-bike: Towards an extension of the practice of cycling?",
+    "abstract": "E-bikes are bicycles with a battery-powered motor assisting the rider. With sales rising rapidly in many countries, e-bikes are likely to become a key component of a transition towards a low-carbon mobility. However, there is a scarcity of research into either the similarities or the differences between the practice of e-cycling and conventional cycling. The paper proposes a theoretical framework to address (e-)cycling based on the notions of motility (individuals\u2019 cycling potential) and bikeability (spaces\u2019 hosting potential). The framework is applied to a large-scale survey (14,000 bike commuters in Switzerland). The analysis shows that the e-bike makes it possible to overcome some of the "
    }
   ],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
-   "search=New Orleans traffic congestion detection; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=New Orleans congestion; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=New Orleans traffic detection sensors vehicle probe data; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
+   "cost reduction cycling frequency",
+   "bike cost reduction cycling frequency incentive"
   ],
-  "error": "lookup failed for ['W3051488370', 'W4285276818']"
+  "error": "lookup failed for ['W4395451273', 'W4281748762']"
+ },
+ "C::cancer care costs || risk sharing::post2019": {
+  "status": "lookup_error",
+  "job": "main_C_0132",
+  "failed_ids": [
+   "W4385186003",
+   "W4379281151",
+   "W3129260666"
+  ],
+  "resolved": [],
+  "lookup_rounds": 1,
+  "queries": [
+   "cancer care costs risk sharing",
+   "risk-sharing agreements cancer drugs cost",
+   "risk sharing oncology costs",
+   "managed entry agreements cancer care costs"
+  ],
+  "error": "lookup failed for ['W4385186003', 'W4379281151', 'W3129260666']"
+ },
+ "C::information overload || research methodology::post2019": {
+  "status": "lookup_error",
+  "job": "main_C_0131",
+  "failed_ids": [
+   "W4381548764",
+   "W4281557298",
+   "W4307244592"
+  ],
+  "resolved": [],
+  "lookup_rounds": 1,
+  "queries": [
+   "information overload research methodology",
+   "information overload methodological challenges research methods"
+  ],
+  "error": "lookup failed for ['W4381548764', 'W4281557298', 'W4307244592']"
+ },
+ "C::new orleans || traffic congestion detection::post2019": {
+  "status": "ok",
+  "job": "main_C_0132",
+  "queries": [
+   "New Orleans traffic congestion detection",
+   "traffic congestion detection New Orleans",
+   "congestion detection Louisiana traffic",
+   "New Orleans traffic"
+  ],
+  "papers": []
  },
  "C::basic research || walking promotion::post2019": {
-  "status": "error",
-  "job": "main_C_0076",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
    "W4400932394",
-   "W7126698850",
-   "W4307246743"
+   "W4210838182",
+   "W3111208906"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
-   "search=basic research walking promotion; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=walking promotion basic research; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
-   "search=walking promotion intervention basic research; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
+   "basic research walking promotion",
+   "basic research evidence walking promotion intervention"
   ],
-  "error": "lookup failed for ['W4400932394', 'W7126698850', 'W4307246743']"
+  "error": "lookup failed for ['W4400932394', 'W4210838182', 'W3111208906']"
  },
  "C::cargo capacity || price elasticity::post2019": {
-  "status": "error",
-  "job": "main_C_0077",
+  "status": "lookup_error",
+  "job": "main_C_0131",
   "failed_ids": [
    "W4362470837",
-   "W4283651737",
-   "W7250303874"
+   "W7208525040",
+   "W4388840125"
   ],
   "resolved": [],
-  "lookup_rounds": 4,
+  "lookup_rounds": 1,
   "queries": [
-   "air cargo capacity price elasticity [2020-2024]",
-   "freight capacity demand price elasticity [2020-2024]",
-   "air cargo capacity price elasticity of demand [2020-2024]"
+   "cargo capacity price elasticity",
+   "air cargo capacity price elasticity of demand freight rates"
   ],
-  "error": "lookup failed for ['W4362470837', 'W4283651737', 'W7250303874']"
+  "error": "lookup failed for ['W4362470837', 'W7208525040', 'W4388840125']"
  },
  "C::air travel || planning time index::post2019": {
-  "status": "error",
-  "job": "main_C_0077",
+  "status": "lookup_error",
+  "job": "main_C_0132",
   "failed_ids": [
-   "W4308461074",
-   "W4367309501"
+   "W4367309501",
+   "W3087486933"
   ],
-  "resolved": [],
-  "lookup_rounds": 4,
+  "resolved": [
+   {
+    "id": "W4283701218",
+    "year": 2022,
+    "title": "Travel time reliability in transportation networks: A review of methodological developments",
+    "abstract": ""
+   }
+  ],
+  "lookup_rounds": 1,
   "queries": [
-   "air travel planning time index [2020-2024]",
-   "air travel planning horizon booking time [2020-2024]",
-   "\"planning time index\" air travel [2020-2024]"
+   "air travel planning time index",
+   "planning time index airport flight",
+   "planning time index air travel reliability",
+   "planning time index flight delay"
   ],
-  "error": "lookup failed for ['W4308461074', 'W4367309501']"
+  "error": "lookup failed for ['W4367309501', 'W3087486933']"
  }
 }
