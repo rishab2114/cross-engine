@@ -1,0 +1,102 @@
+{
+ "results": [
+  {
+   "item_id": "Ibc974ef5",
+   "candidates": [
+    "W4387295276",
+    "W4396976593",
+    "W4224213346"
+   ],
+   "queries": [
+    "\"athletic performance\" AND \"internet access\" [filter: 2020-2024]",
+    "athletic performance internet access [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ide2c170d",
+   "candidates": [],
+   "queries": [
+    "\"cycling culture\" AND \"medical practice management\" [filter: 2020-2024]",
+    "cycling culture medical practice management [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I669d5786",
+   "candidates": [
+    "W7233647223",
+    "W4280545392",
+    "W3209928571"
+   ],
+   "queries": [
+    "\"gasoline prices\" AND \"transit passes\" [filter: 2020-2024]",
+    "gasoline prices transit pass ridership [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I3fffb3d9",
+   "candidates": [
+    "W4399968931",
+    "W3041665122",
+    "W3176180494"
+   ],
+   "queries": [
+    "fines AND \"market competition\" [filter: 2020-2024]",
+    "fines market competition [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I7809cb64",
+   "candidates": [
+    "W7218459310",
+    "W7209174129"
+   ],
+   "queries": [
+    "\"freight market\" AND \"research priorities\" [filter: 2020-2024]",
+    "freight market research priorities [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ic8e37a69",
+   "candidates": [
+    "W4313639724",
+    "W2975214196"
+   ],
+   "queries": [
+    "\"congestion measurement\" AND \"traffic organization\" [filter: 2020-2024]",
+    "congestion measurement traffic organization [filter: 2020-2024]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "If348f703",
+   "candidates": [
+    "W2782017404",
+    "W2992590900"
+   ],
+   "queries": [
+    "\"general transit feed specification\" AND \"ridership prediction\" [filter: <=2019]",
+    "GTFS ridership prediction [filter: <=2019]"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I193d5515",
+   "candidates": [
+    "W4393340158",
+    "W4323362823",
+    "W3016812326"
+   ],
+   "queries": [
+    "\"active travel\" AND \"high-intensity exercise\" [filter: 2020-2024]",
+    "active travel high-intensity exercise [filter: 2020-2024]",
+    "\"active travel\" AND \"high intensity interval\" [filter: 2020-2024]"
+   ],
+   "error": null
+  }
+ ]
+}
