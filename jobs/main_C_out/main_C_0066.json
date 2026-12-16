@@ -1,0 +1,118 @@
+{
+ "results": [
+  {
+   "item_id": "I2d1e5ae4",
+   "candidates": [
+    "W4292260068",
+    "W3179874082",
+    "W3191973097"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accessibility metrics\" \"racial discrimination\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessibility metrics racial discrimination",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accessibility OR \"access to jobs\") AND (racial OR race OR racism) AND (transit OR transport OR transportation)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"transit accessibility\" AND (race OR racial OR discrimination OR segregation)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessibility measures AND (racial equity OR racial disparities) AND (transportation OR mobility)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I1faa3d89",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accessible transportation\" \"automatic train operation\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessible transportation automatic train operation",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accessible OR accessibility) AND (\"automatic train operation\" OR \"automated train operation\" OR \"driverless train\" OR \"automatic train\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"persons with reduced mobility\" OR disabled OR \"wheelchair\") AND (driverless OR \"automated metro\" OR \"automatic train operation\" OR \"unattended train operation\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"automatic train operation\" AND (accessibility OR passengers)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iec779fd7",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"tramway construction\" \"transport exclusion\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:tramway construction transport exclusion",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(tramway OR tram) AND construction AND (\"transport exclusion\" OR \"social exclusion\" OR \"transport poverty\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(tramway OR \"light rail\") AND (exclusion OR inequality OR gentrification OR displacement)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"transport exclusion\" AND (tram OR tramway OR rail)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I4b97a62d",
+   "candidates": [
+    "W7219238968"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"housing development\" \"public transport marketing\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:housing development public transport marketing",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"housing development\" OR \"residential development\") AND (\"public transport\" OR transit) AND (marketing OR promotion OR \"travel awareness\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(residents OR \"new housing\") AND (\"public transport\" OR bus) AND (\"marketing\" OR \"travel plan\" OR \"mobility management\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"public transport marketing\""
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I588c6af7",
+   "candidates": [
+    "W4390431073",
+    "W3033839427"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"bus-rail integration\" \"ridership forecasting\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:bus-rail integration ridership forecasting",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"bus-rail\" OR \"bus and rail\" OR \"feeder bus\" OR \"bus rail integration\") AND (ridership OR demand) AND (forecast OR forecasting OR prediction)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(integration OR \"transit network redesign\") AND (bus OR rail) AND \"ridership forecasting\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"ridership forecasting\" AND (bus OR rail OR transit)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I0b71c4fc",
+   "candidates": [
+    "W4386050579",
+    "W4381510995"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"freight transport efficiency\" \"road traffic noise\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:freight transport efficiency road traffic noise",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(freight OR \"goods transport\" OR truck) AND (\"traffic noise\" OR \"road noise\") AND (efficiency OR \"load factor\" OR consolidation)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"freight transport\" OR \"urban freight\" OR \"road freight\") AND noise AND (efficiency OR optimization OR \"modal shift\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"freight transport efficiency\""
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I41160fa9",
+   "candidates": [
+    "W4386050950",
+    "W3207697494",
+    "W4298127204"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" \"soft information\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:information environment soft information",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" AND \"soft information\" AND (analyst OR bank OR firm OR lending)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"soft information\" OR \"qualitative information\") AND (\"information environment\" OR \"information asymmetry\" OR \"information quality\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" AND (\"soft information\" OR \"textual tone\" OR \"narrative disclosure\")"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ic99096e7",
+   "candidates": [
+    "W4319027782"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"business cycle dynamics\" \"texas economy\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:business cycle dynamics texas economy",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"business cycle\" OR \"business cycles\") AND (Texas)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(Texas OR \"Dallas Fed\" OR \"Eleventh District\") AND (economy OR economic) AND (\"business cycle\" OR recession OR fluctuations)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:Texas AND economy AND (cycle OR oil OR energy) AND (dynamics OR fluctuations OR synchronization)"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "results": [
+  {
+   "item_id": "I3a0b6fed",
+   "candidates": [
+    "W3136731761",
+    "W3035275901",
+    "W4393003141"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"external environment\" \"neighbourhood built environment\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:external environment neighbourhood built environment",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"external environment\" OR \"outdoor environment\" OR \"surrounding environment\") AND (\"neighbourhood built environment\" OR \"neighborhood built environment\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"neighbourhood built environment\" AND (external OR outdoor OR \"physical environment\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"neighborhood built environment\" OR \"neighbourhood built environment\") AND (\"external environment\" OR \"environmental factors\") AND (older adults OR children OR health)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I37e3c7a6",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"new york city transit\" \"trimet\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:new york city transit trimet",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"New York City Transit\" OR \"NYCT\" OR \"MTA New York\") AND (TriMet OR Portland)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TriMet OR \"Tri-County Metropolitan Transportation District\") AND (\"New York\" OR NYC OR MTA)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TriMet OR Portland) AND (\"New York City\" AND (subway OR bus OR transit)) AND (agencies OR comparison OR benchmarking)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I26068e18",
+   "candidates": [
+    "W4388004334",
+    "W3097165870",
+    "W4400972883"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"foreign exchange reserves\" \"sterilization\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:foreign exchange reserves sterilization",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"foreign exchange reserves\" AND (sterilization OR sterilisation OR sterilized OR sterilised) AND (intervention OR \"monetary policy\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(reserve accumulation OR \"reserve accumulation\") AND sterilization AND (cost OR \"capital inflows\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"sterilized intervention\" OR \"sterilised intervention\" OR \"sterilization policy\") AND reserves"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I3cc61e83",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"general agreement on trade in services\" \"total factor productivity\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:general agreement on trade in services total factor productivity",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"General Agreement on Trade in Services\" OR GATS) AND (\"total factor productivity\" OR TFP OR productivity)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"services trade liberalization\" OR \"services liberalisation\" OR \"trade in services\") AND (\"total factor productivity\" OR TFP)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:GATS AND (commitments OR liberalization) AND productivity",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"trade in services\" AND productivity AND (liberalization OR GATS OR restrictions)"
+   ],
+   "error": "some queries failed after retries (runner report); empty list is not evidence of absence"
+  },
+  {
+   "item_id": "I86bb5311",
+   "candidates": [
+    "W4393203421",
+    "W3128895274"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"carbon tax\" \"track access charges\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:carbon tax track access charges",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"carbon tax\" OR \"carbon pricing\" OR \"CO2 tax\") AND (\"track access charge\" OR \"track access charges\" OR \"infrastructure charges\" OR \"rail infrastructure charging\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"track access charges\" OR \"track access charge\") AND (rail OR railway) AND (freight OR modal shift OR external costs)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"carbon tax\" OR \"carbon price\") AND (rail freight OR railway) AND (modal shift OR competitiveness)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I61a6def7",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"adolescents\" \"travel time variability\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:adolescents travel time variability",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(adolescent OR adolescents OR teenager* OR youth) AND (\"travel time variability\" OR \"travel time reliability\" OR \"commute time variability\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(adolescents OR teenagers OR students) AND (\"travel time\" OR commute) AND (variability OR reliability OR unreliable) AND (school OR trip*)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"travel time variability\" AND (adolescents OR teenagers OR youth OR children OR \"school trips\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(adolescents OR teenagers) AND (\"travel time\" OR commuting) AND variability"
+   ],
+   "error": "some queries failed after retries (runner report); empty list is not evidence of absence"
+  },
+  {
+   "item_id": "I2a2f4d74",
+   "candidates": [],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"light rail vehicles\" \"washington metropolitan area transit authority\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:light rail vehicles washington metropolitan area transit authority",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"WMATA\" OR \"Washington Metropolitan Area Transit Authority\") AND (\"light rail\" OR \"rail vehicles\" OR railcars OR \"rail cars\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(WMATA OR \"Washington Metro\") AND (railcar OR \"rail car\" OR 7000-series OR \"rolling stock\" OR \"light rail vehicle\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"light rail vehicles\" AND (Washington OR WMATA OR \"Metro\")"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I64757c50",
+   "candidates": [
+    "W4396753221",
+    "W4200245094"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"congestion propagation\" \"vehicle restrictions\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:congestion propagation vehicle restrictions",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"congestion propagation\" OR \"congestion spreading\" OR \"queue spillback\" OR \"congestion spillover\") AND (restriction OR restrictions OR \"license plate\" OR \"odd-even\" OR \"driving restriction\" OR \"vehicle restriction\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"vehicle restriction\" OR \"vehicle restrictions\" OR \"driving restrictions\" OR \"traffic restriction policy\") AND (congestion OR \"traffic network\") AND (propagation OR spread OR spillover)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"congestion propagation\" AND (policy OR restrictions OR \"traffic control\")"
+   ],
+   "error": null
+  }
+ ]
+}

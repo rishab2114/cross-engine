@@ -136580,5 +136580,557 @@
     "abstract": "The Physical Internet (PI) provides a solution for coping with the continuous rise in urban logistical demands by exploring same-level and cross-level paths. This research suggests a PI-based urban logistical distribution model based on PI distribution that minimizes transportation costs. It also intends to maintain the integrity of the logistical transportation process. This proposed model enhances the flexibility of goods operation and reduces the global cost of logistics\u2019 distribution using an interconnected and open PI logistics distribution mode. This model also explores the functional aspects of the operational problems of city logistical systems and relates to optimization problems. T"
    }
   ]
+ },
+ "C::accessibility metrics || racial discrimination::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accessibility metrics\" \"racial discrimination\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessibility metrics racial discrimination",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accessibility OR \"access to jobs\") AND (racial OR race OR racism) AND (transit OR transport OR transportation)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"transit accessibility\" AND (race OR racial OR discrimination OR segregation)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessibility measures AND (racial equity OR racial disparities) AND (transportation OR mobility)"
+  ],
+  "papers": [
+   {
+    "id": "W4292260068",
+    "year": 2022,
+    "title": "A Promise Deferred: An Examination of Race and Accessibility in the New York City Subway and Philadelphia Transit Systems",
+    "abstract": ""
+   },
+   {
+    "id": "W3179874082",
+    "year": 2021,
+    "title": "Transit Accessibility and Residential Segregation",
+    "abstract": "Residential segregation by income and race is a salient feature of most US cities. An important determinant of residential location choice is access to desirable urban amenities via affordable travel modes. The first chapter of the dissertation studies residential and travel mode choices of commuters in US cities to estimate the heteregenous demand for access to neighborhoods offering faster commutes and to characterize what that means for how the gains from mass transit improvements are distributed among rich and poor commuters. I show that cities where transit improvements would be most effective at generating new transit ridership and overall welfare gains are ones where the gains accrue "
+   },
+   {
+    "id": "W3191973097",
+    "year": 2021,
+    "title": "Racial/Ethnic Residential Segregation, Socioeconomic Inequality, and Job Accessibility by Public Transportation Networks in the United States",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::accessible transportation || automatic train operation::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accessible transportation\" \"automatic train operation\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accessible transportation automatic train operation",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accessible OR accessibility) AND (\"automatic train operation\" OR \"automated train operation\" OR \"driverless train\" OR \"automatic train\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"persons with reduced mobility\" OR disabled OR \"wheelchair\") AND (driverless OR \"automated metro\" OR \"automatic train operation\" OR \"unattended train operation\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"automatic train operation\" AND (accessibility OR passengers)"
+  ],
+  "papers": []
+ },
+ "C::tramway construction || transport exclusion::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"tramway construction\" \"transport exclusion\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:tramway construction transport exclusion",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(tramway OR tram) AND construction AND (\"transport exclusion\" OR \"social exclusion\" OR \"transport poverty\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(tramway OR \"light rail\") AND (exclusion OR inequality OR gentrification OR displacement)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"transport exclusion\" AND (tram OR tramway OR rail)"
+  ],
+  "papers": []
+ },
+ "C::housing development || public transport marketing::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"housing development\" \"public transport marketing\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:housing development public transport marketing",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"housing development\" OR \"residential development\") AND (\"public transport\" OR transit) AND (marketing OR promotion OR \"travel awareness\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(residents OR \"new housing\") AND (\"public transport\" OR bus) AND (\"marketing\" OR \"travel plan\" OR \"mobility management\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"public transport marketing\""
+  ],
+  "papers": [
+   {
+    "id": "W7219238968",
+    "year": 2022,
+    "title": "Using of Marketing Activities in Public Transport",
+    "abstract": "This article givesan analysis of marketing activities in public transport. Marketing research in public transport is a system of measures to collect, collect, analyze and reflect data to address tactical and strategic challenges related to the current and future state of public transport services."
+   }
+  ]
+ },
+ "C::bus-rail integration || ridership forecasting::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"bus-rail integration\" \"ridership forecasting\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:bus-rail integration ridership forecasting",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"bus-rail\" OR \"bus and rail\" OR \"feeder bus\" OR \"bus rail integration\") AND (ridership OR demand) AND (forecast OR forecasting OR prediction)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(integration OR \"transit network redesign\") AND (bus OR rail) AND \"ridership forecasting\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"ridership forecasting\" AND (bus OR rail OR transit)"
+  ],
+  "papers": [
+   {
+    "id": "W4390431073",
+    "year": 2023,
+    "title": "Developing an agent-based microsimulation for predicting the Bus Rapid Transit (BRT) demand in developing countries: A case study of Dhaka, Bangladesh",
+    "abstract": "Bus Rapid Transit (BRT) has been widely recognized as an affordable and effective mass transport system that can solve various mobility issues in countries that are unable to afford rail-based mass transit options. However, it is extremely challenging to predict the demand for the first BRT service in a city of a developing country with a weak public transport system using aggregate models, given the radical difference in the level of service between the BRT and the existing modes. Further, there can be substantial changes in the activity and travel patterns in a city after the introduction of the BRT which simpler disaggregate level analysis tools are unable to predict. Agent-based simulati"
+   },
+   {
+    "id": "W3033839427",
+    "year": 2020,
+    "title": "Modeling demand for ridesourcing as feeder for high capacity mass transit systems with an application to the planned Beirut BRT",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::freight transport efficiency || road traffic noise::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"freight transport efficiency\" \"road traffic noise\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:freight transport efficiency road traffic noise",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(freight OR \"goods transport\" OR truck) AND (\"traffic noise\" OR \"road noise\") AND (efficiency OR \"load factor\" OR consolidation)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"freight transport\" OR \"urban freight\" OR \"road freight\") AND noise AND (efficiency OR optimization OR \"modal shift\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"freight transport efficiency\""
+  ],
+  "papers": [
+   {
+    "id": "W4386050579",
+    "year": 2023,
+    "title": "Changes in external costs and infrastructure costs due to modal shift in freight transport in North-western Europe",
+    "abstract": "Modal shift in freight transport entails moving freight from road to rail, inland waterways, and short sea shipping. In current Dutch and European freight transport policy, modal shift is foreseen to play an important role to mitigate external effects of freight transport. Policy efforts on modal shift are legitimate because the size of the external costs of freight transport are considerable. But can modal shift policies also be effective? In other words, can policy efforts on modal shift result in a decrease of external costs and infrastructure costs due to freight transport? Our research approach falls apart into three steps. In the first step we analyse the transported weight by road on "
+   },
+   {
+    "id": "W4381510995",
+    "year": 2023,
+    "title": "Spatiality in freight transport efficiency",
+    "abstract": "The relationship between economic growth and transport sector is an important and popular topic for researchers, but it also has several untapped areas. To ensure continuous economic growth, it is necessary to answer how and to what extent economic sectors contribute to sustainability; what factors or sets of factors can determine freight performance in a country or region; and how it affects the global economy. This study aims to test the presence of spatial dependence. In this research, the authors looked for the spatial relationships between economic activity (GDP) and freight transport performance using spatial econometric models. The results showed that the spatial impact of freight tra"
+   }
+  ]
+ },
+ "C::information environment || soft information::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" \"soft information\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:information environment soft information",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" AND \"soft information\" AND (analyst OR bank OR firm OR lending)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"soft information\" OR \"qualitative information\") AND (\"information environment\" OR \"information asymmetry\" OR \"information quality\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"information environment\" AND (\"soft information\" OR \"textual tone\" OR \"narrative disclosure\")"
+  ],
+  "papers": [
+   {
+    "id": "W4386050950",
+    "year": 2023,
+    "title": "Credibility Signals from Soft Information: Evidence from Investor Reactions to Tone in Earnings Conference Calls",
+    "abstract": "Research assigns significant share price relevance to linguistic tone in earnings conference calls. Tone is, however, only one facet in the mosaic of the soft information that is disseminated in the interactive conference call setting. We argue that investors exploit further aspects of this soft information to simultaneously assess the tone\u2019s credibility. Drawing on the communication literature, we focus on the role of perceived sender and message credibility in conference calls in altering investor reactions to tone. We measure sender credibility as the trustworthiness originating from the manager\u2019s perceived personality (i.e., Big 5 traits), and message credibility as characteristics of a "
+   },
+   {
+    "id": "W3207697494",
+    "year": 2021,
+    "title": "Can the Textual Tone in REIT Financial Statements Improve the Information Environment for Commercial Real Estate Investors? An Investigation",
+    "abstract": "The SEC requires publicly traded REITs to discuss commercial real estate market conditions in their financial statements in order to provide REIT investors with decision-relevant information. We investigate whether the textual tone in REIT financial statements (10-K/10-Q) can be used to predict future commercial real estate returns. In our empirical investigation, we focus on forward-looking tone, i.e., tone that cannot be explained by a REIT\u2019s past performance. We extract textual tone from quarterly REIT financial statements over the period from 2002 to 2017 by using both a generic finance dictionary and a new, REIT-specific dictionary. We then employ a regime-switching methodology to asses"
+   },
+   {
+    "id": "W4298127204",
+    "year": 2022,
+    "title": "Does soft information in expert ratings curb information asymmetry? Evidence from crowdfunding and early transaction phases of Initial Coin offerings",
+    "abstract": "An Initial Coin Offering is the Initial Public Offering of the crypto sector. By issuing crypto tokens in exchange for funds, Initial Coin Offering is a popular way to raise capital for products or services typically associated with cryptocurrencies by issuing crypto tokens in exchange for funds. Initial Coin Offering has gained a lot of attention in the past few years; however, its lack of regulation has raised transparency and investor protection concerns from public agencies. This paper examines the role of soft information in third-party expert ratings and how it can mitigate information asymmetry in the financial markets. Expert ratings normally contain two types of information: hard in"
+   }
+  ]
+ },
+ "C::business cycle dynamics || texas economy::post2019": {
+  "status": "ok",
+  "job": "main_C_0066",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"business cycle dynamics\" \"texas economy\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:business cycle dynamics texas economy",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"business cycle\" OR \"business cycles\") AND (Texas)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(Texas OR \"Dallas Fed\" OR \"Eleventh District\") AND (economy OR economic) AND (\"business cycle\" OR recession OR fluctuations)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:Texas AND economy AND (cycle OR oil OR energy) AND (dynamics OR fluctuations OR synchronization)"
+  ],
+  "papers": [
+   {
+    "id": "W4319027782",
+    "year": 2023,
+    "title": "Yield spreads and business cycle downturn predictability across Texas, 1991-2018",
+    "abstract": "This study analyzes Texas state and metropolitan economic downturn predictability. Publicly available Federal Reserve Bank of Dallas dynamic factor business cycle indices are used in the analysis. Sample data cover Texas and nine of its largest metropolitan economies from January 1991 through May 2018. Dynamic autoregressive probit downturn models are estimated using the United States yield spread plus other regional and macroeconomic variables. Predictive accuracy is analyzed using in-sample model simulations. Results indicate that narrowing yield spreads, real peso appreciation, and oil price declines are generally found to increase recession likelihoods. Varying lag structures and equatio"
+   }
+  ]
+ },
+ "C::barriers to walking || reliability statistics::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"barriers to walking\" \"reliability statistics\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:barriers to walking reliability statistics",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"barriers to walking\" OR \"walking barriers\" OR \"barriers to walk\") AND (reliability OR \"test-retest\" OR \"Cronbach\" OR validity)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(walking OR pedestrian) AND (barriers) AND (questionnaire OR scale OR instrument) AND (reliability OR psychometric)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"barriers to walking\" AND (scale OR measure OR questionnaire)"
+  ],
+  "papers": [
+   {
+    "id": "W4285384756",
+    "year": 2022,
+    "title": "Weighted assessment of barriers to walking in small cities: A Brazilian case",
+    "abstract": ""
+   },
+   {
+    "id": "W4385498784",
+    "year": 2023,
+    "title": "Barriers to Walking After Cardiac Surgery",
+    "abstract": "Background: Phase I cardiac rehabilitation aims to decrease respiratory, cardiovascular, and musculoskeletal complications by stimulating mobilization and autonomy. Some barriers associated with hospitalization can influence gait, and being aware of them can minimize the resulting decrease in free physical activity during this period. Objectives: The purpose of this study was to describe the self-reported walking barriers, verify if the number of steps was different with these barriers, and if they occurred more frequently in specific clinical, surgical, and anthropometric characteristics of patients in phase I cardiac rehabilitation. Methods: This descriptive cross-sectional study included "
+   }
+  ]
+ },
+ "C::agricultural freight || texas department of transportation::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"agricultural freight\" \"texas department of transportation\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:agricultural freight texas department of transportation",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"agricultural freight\" OR \"farm products\" OR \"grain transportation\" OR \"agricultural transportation\") AND (\"Texas Department of Transportation\" OR TxDOT)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TxDOT OR \"Texas Department of Transportation\") AND (agriculture OR agricultural OR farm OR crop OR cotton OR grain) AND (freight OR truck OR roads)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:Texas AND (agricultural OR agriculture) AND freight AND (highway OR roads OR \"farm-to-market\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(agricultural OR farm) AND freight AND Texas"
+  ],
+  "papers": [
+   {
+    "id": "W4385152388",
+    "year": 2023,
+    "title": "Case Studies in Freight Transport Geography: Four West Texas Industrial Rail Facilities",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::crisis prevention || shadow banking::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"crisis prevention\" \"shadow banking\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:crisis prevention shadow banking",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"crisis prevention\" OR \"preventing crises\" OR \"financial stability\") AND (\"shadow banking\" OR \"shadow banks\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"shadow banking\" OR \"shadow banks\") AND (regulation OR macroprudential OR prevention) AND (crisis OR crises)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"shadow banking\" AND (\"crisis prevention\" OR \"crisis management\" OR \"early warning\")"
+  ],
+  "papers": [
+   {
+    "id": "W4386328659",
+    "year": 2023,
+    "title": "Are shadow banks a threat to the financial stability of EMEs?",
+    "abstract": "Purpose Shadow banks or non-bank financial intermediaries (NBFIs) are facilitators of credit, especially in emerging market economies (EMEs). However, there are certain risks associated with them, such as their unchecked leverage and interconnectedness with the rest of the financial system. In light of this, the present study analyses the impact of the growth of shadow banks on the stability of the banking sector and the overall stability of the financial system. The authors further examine the effect of the growth of finance companies (a type of NBFIs) on financial stability. Design/methodology/approach The study employs data of 11 EMEs (monitored by the Financial Stability Board (FSB)) for"
+   },
+   {
+    "id": "W3127493577",
+    "year": 2020,
+    "title": "Macroprudential due-diligence framework for shadow banking entities",
+    "abstract": "Addressing the need for greater transparency and control over the shadow banking system, this paper designs a macroprudential tool that serves to ensure greater financial stability through identifying and managing systemic risk posed by the shadow banking investment funds. In particular, the paper investigates potential crisis contagion channels within the shadow banking system by analysing the interconnectedness of the shadow banking investment funds and highlighting the links within the internal structures of the investment funds and securitisation vehicles, as well as external relationships with credit institutions. The paper proposes a due-diligence tool for monitoring and controlling th"
+   },
+   {
+    "id": "W4394584858",
+    "year": 2024,
+    "title": "Financial Crisis Prevention and Repression in India and Brazil",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::deregulation || social equity::pre2020": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:\"deregulation\" \"social equity\"",
+   "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:deregulation social equity",
+   "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:deregulation AND (\"social equity\" OR \"distributional effects\" OR \"equity impacts\" OR inequality)",
+   "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:(deregulation OR liberalization) AND (equity OR \"social welfare\" OR poor OR \"low-income\") AND (distribution OR distributional)",
+   "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:\"social equity\" AND (deregulation OR privatization OR \"market liberalization\")"
+  ],
+  "papers": [
+   {
+    "id": "W7552310",
+    "year": 2007,
+    "title": "Distribution Effects of Labour Deregulation",
+    "abstract": "The uneven impact of labour deregulation reforms on the distribution, particularly the job security and relative incomes of unskilled workers, are discussed. The four responses of economists to the situation are analysed, and it is suggested that the economic solution which integrates efficiency and equity is most suited to mitigate the distribution effects of labour deregulation."
+   },
+   {
+    "id": "W2243448603",
+    "year": 1995,
+    "title": "Port privatization, labour reform and social equity",
+    "abstract": "Governments of the ECLAC region have promulgated labour regimes which support port workers\u2019 desire for stable wages and job security, isolate them from market signals and create cargo-handling monopolies. The advent of a global economy, the introduction of export-led growth policies, the acquisition of advanced cargo-handling equipment and electronic information systems, and the participation of private interests in the offer of port services permit enterprises to compare, purchase and employ raw materials, labour and service inputs worldwide, and have transformed the traditional concept of competition between comparable finished goods into input-to-final product competition."
+   },
+   {
+    "id": "W1979152096",
+    "year": 2006,
+    "title": "Industrial Relations Systems, Economic Efficiency and Social Equity in the 1990s",
+    "abstract": "A feature of many European countries after World War II was the kind of institutional arrangements that developed between capital and labour. A central question in the literature concerns whether neo-liberal competitive labour markets or organized corporatist labour markets are more efficient. In this paper the economic and social outcomes from these different market arrangements are compared for a number of OECD countries from the 1980s to the end of the 20th century. Although, in the 1990s strongly corporatist countries remain a great deal more egalitarian than liberal market economies, the evidence from this paper indicates that the latter have outperformed countries with corporatist type"
+   }
+  ]
+ },
+ "C::accelerometer || google street view::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accelerometer\" \"google street view\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accelerometer google street view",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accelerometer OR accelerometry) AND (\"Google Street View\" OR \"street view\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"Google Street View\" OR \"street view\") AND (physical activity OR \"built environment\") AND (accelerometer OR accelerometry OR \"objectively measured\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"Street View\" OR \"street-level imagery\") AND accelerometer-measured"
+  ],
+  "papers": [
+   {
+    "id": "W4312104676",
+    "year": 2022,
+    "title": "NEIGHBORHOOD WALKABILITY INFLUENCES ASSOCIATIONS BETWEEN PHYSICAL ACTIVITY AND GAIT MEASURES IN OLDER ADULTS",
+    "abstract": "Neighborhood walkability can influence physical activity and of older adults. Residential neighborhoods of participants (N=186, 77\u00b16 years, 70% females) were audited for walkability using Google Street View. Factor analysis categorized neighborhood walkability as high, medium, and low. Gait quality was derived from a 4-m instrumented walkway (pace, variability, walk-ratio) and accelerometry signals at the lower back during a 6-minute walk test (adaptability, similarity, and smoothness). Activity was step-count from seven-day actigraphy. We studied associations between gait variables and step-count across high, medium, and low walkability neighborhoods using linear regression (age and sex as "
+   },
+   {
+    "id": "W4405966911",
+    "year": 2024,
+    "title": "FACTORS ASSOCIATED WITH OBJECTIVELY MEASURED LIFE-SPACE AND GREEN SPACE IN AGING ADULTS",
+    "abstract": "Life-space is an important aging health outcome, and measurement of the life space allows for a better characterization of participants\u2019 environments than their home address. We developed a mobile phone application to passively capture life-space in older adults and sampled Google street view images from participants\u2019 life-space to characterize the environments where they spent their time. We recruited 82 participants aged 65 and older from the REasons for Geographic And Racial Differences in Stroke (REGARDS) study. They were followed for 2 weeks and invited to complete nightly mobile questionnaires. We measured features of the built environment that capture walkability (sidewalks, benches, "
+   },
+   {
+    "id": "W3173435107",
+    "year": 2021,
+    "title": "DEVELOPMENT OF PANORAMIC VIRTUAL TOURS SYSTEM BASED ON LOW COST DEVICES",
+    "abstract": "The virtual visit is a simulation of reality that allows virtually changing time or placing. Unlike this, virtual reality offers the possibility to associate the real world with the virtual world, while ensuring interactivity and an improvement in prospecting the reality. One of the most used form of virtual reality is the 360\u00b0 panoramic imagery and video, currently in the market we can find many providers of panoramic cameras, going from costly professional cameras to the low cost consumer grade cameras. In addition, many software providers offers the virtual tours creation and visualisation, to our knowledge, only google street view offers full mapping functionalities, but the data capture"
+   }
+  ]
+ },
+ "C::credit cycles || trade integration::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"credit cycles\" \"trade integration\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:credit cycles trade integration",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"credit cycle\" OR \"credit cycles\" OR \"financial cycles\" OR \"credit boom\") AND (\"trade integration\" OR \"trade openness\" OR \"trade linkages\" OR \"trade intensity\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(credit OR financial) AND (cycles OR synchronization) AND (trade AND (integration OR linkages))",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"financial integration\" AND \"trade integration\" AND (credit cycles OR \"business cycle synchronization\")"
+  ],
+  "papers": [
+   {
+    "id": "W3125826772",
+    "year": 2020,
+    "title": "Institutions, economic openness and credit cycles: An international evidence",
+    "abstract": "This study aims at investigating the influence of institutions and economic openness on credit cycles in a global sample. Six institutional quality indicators combined with net inward FDI and trade openness are collected to estimate, respectively, the effects of institutions and economic openness on credit cycles. Our panel data covers 60 economies, including 32 low- and middle-income economies (LMEs) and 28 high-income economies (HIEs), the data ranging between 2003 and 2017. Although better institutions tend to stimulate credit growth, they significantly stabilize credit cycles. These findings are documented with significant results in LMEs while it is less obvious in HIEs."
+   },
+   {
+    "id": "W4286007726",
+    "year": 2022,
+    "title": "Are emerging economies\u2019 credit cycles synchronized? Fresh evidence from time\u2013frequency analysis",
+    "abstract": "Purpose To the best of our knowledge, no study has examined credit cycle synchronizations in the context of emerging economies. Studying the credit cycles synchronization across BRICS (Brazil, Russia, India, China and South Africa) countries is crucial given the magnitude of trade and financial integration among member counties. The enormity of the trade and financial linkages among BRICS countries and growth spillovers from emerging economies to advanced and low-income countries provide the rationale and motivation to study the synchronization of credit cycles across BRICS. Design/methodology/approach The study investigates the credit cycles coherence across BRICS economies from 1996Q2 to 2"
+   },
+   {
+    "id": "W3176117063",
+    "year": 2020,
+    "title": "The Financial Driver of Business Cycle Synchronization",
+    "abstract": "This paper measures the impact of financial integration on business cycle synchronization (BCS) using a multivariate factorial approach. By allowing bilateral financial integration to load both on de facto quantity and price measures, positive and strong indirect effects of financial integration are found on BCS, running through real channels such as trade integration and structural similarity."
+   }
+  ]
+ },
+ "C::built environment interventions || soft environment::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"built environment interventions\" \"soft environment\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:built environment interventions soft environment",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"built environment\" AND intervention*) AND (\"soft\" AND (intervention* OR measures OR environment) AND (behaviour OR behavior OR \"travel\"))",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"hard measures\" OR \"infrastructure interventions\") AND (\"soft measures\" OR \"soft interventions\" OR \"soft environment\") AND (walking OR cycling OR physical activity)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"soft environment\" AND \"built environment\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"built environment\" OR \"physical environment\") AND (\"soft environment\" OR \"social environment\") AND interventions"
+  ],
+  "papers": [
+   {
+    "id": "W7206564584",
+    "year": 2024,
+    "title": "Impact of Built and Social Environment Interventions on Children's Active Transportation and Outdoor Play in Nova Scotia",
+    "abstract": "Introduction: Healthy movement behaviours, including regular physical activity and reduced sedentary time, are important for children\u2019s health and well-being. However, Nova Scotian children fail to meet national 24-hour movement guidelines, necessitating increased opportunities for active transportation (AT) and outdoor play. Movement-friendly communities are crucial in supporting these behaviours. \u201cLet\u2019s Get Moving Nova Scotia\u201d is an action plan to create an active and healthier population. Related investments have enhanced built and social environments in communities in the province and are being assessed in the \u201cCommunities on the Move\u201d evaluation. During phases 1 and 2 of the evaluation,"
+   },
+   {
+    "id": "W4378529494",
+    "year": 2023,
+    "title": "Social and built environment interventions to prevent alcohol, tobacco, and legal cannabis use: a scoping review",
+    "abstract": "Eligibility criteria: We will use the following inclusion criteria: 1) Document must mention by name or describe at least one intervention, strategy, program or policy to prevent alcohol, tobacco and legal cannabis use. 2) Document must contain enough information for the researchers to determine if the intervention, strategy, program or policy was aimed at modifying the social and/or built environment. 3) Intervention, strategy, program or policy must have been aimed at modifying the social and/or built environment, using the following definitions: Social environment: \u201c\u2026the immediate physical surroundings, social relationships, and cultural milieus within which defined groups of people funct"
+   },
+   {
+    "id": "W4381661939",
+    "year": 2023,
+    "title": "The Impact of the Built Environment and Social Environment on Physical Activity: A Scoping Review",
+    "abstract": "This scoping review aims to provide an overview of the current state of physical activity research, focusing on the interplay between built and social environments and their respective influences on physical activity. We comprehensively searched electronic databases to identify relevant studies published between 2000 and 2022. A total of 35 articles have been reviewed based on the research question. The review found that built and social environments influence physical activity, and consideration of people's perceptions of their surroundings can provide further insight. The literature was summarized, and recommendations were made for future research. Findings suggest that interventions targe"
+   }
+  ]
+ },
+ "C::global economic governance || trade policy countermeasures::post2019": {
+  "status": "ok",
+  "job": "main_C_0067",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"global economic governance\" \"trade policy countermeasures\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:global economic governance trade policy countermeasures",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"global economic governance\" OR \"global governance\" OR WTO) AND (\"trade policy\" OR tariffs OR \"trade war\") AND (countermeasures OR retaliation OR \"retaliatory\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"global economic governance\") AND (trade war OR \"trade conflict\" OR protectionism)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"trade policy\" AND countermeasures AND (\"global governance\" OR multilateral OR WTO)"
+  ],
+  "papers": [
+   {
+    "id": "W3070869840",
+    "year": 2020,
+    "title": "Challenges in Global Economic Governance",
+    "abstract": "This chapter provides a brief history of international economic co-operation in the post-World War Two era. It outlines the shape and institutional structure of the contemporary international economic order, with specific reference to the respective roles of the International Monetary Fund (IMF), the World Bank, and the World Trade Organization. The chapter examines the principal challenges to these three pillars of contemporary global economic governance as they have struggled to improve both their effectiveness and their legitimacy in managing recent crises. It summarizes the main challenges to the evolving architecture of global economic governance. When it comes to the gradual developmen"
+   },
+   {
+    "id": "W3152971567",
+    "year": 2021,
+    "title": "WTO Reform: Multilateral Control over Unilateral Retaliation \u2013 Lessons from the US-China Trade War",
+    "abstract": ""
+   },
+   {
+    "id": "W4286541185",
+    "year": 2022,
+    "title": "Does Trade Retaliation Work? How Members Learned Effective Retaliation at the WTO and Applied Those Strategies to the Trump Tariffs",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::external environment || neighbourhood built environment::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"external environment\" \"neighbourhood built environment\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:external environment neighbourhood built environment",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"external environment\" OR \"outdoor environment\" OR \"surrounding environment\") AND (\"neighbourhood built environment\" OR \"neighborhood built environment\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"neighbourhood built environment\" AND (external OR outdoor OR \"physical environment\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"neighborhood built environment\" OR \"neighbourhood built environment\") AND (\"external environment\" OR \"environmental factors\") AND (older adults OR children OR health)"
+  ],
+  "papers": [
+   {
+    "id": "W3136731761",
+    "year": 2021,
+    "title": "Older Adults\u2019 Views of the Connections between Neighbourhood Built Environment and Health in Singapore",
+    "abstract": ""
+   },
+   {
+    "id": "W3035275901",
+    "year": 2020,
+    "title": "Neighbourhood built Environment, physical activity, and physical health among older adults in Singapore: A simultaneous equations approach",
+    "abstract": ""
+   },
+   {
+    "id": "W4393003141",
+    "year": 2024,
+    "title": "A THEMATIC REVIEW OF NEIGHBOURHOOD BUILT ENVIRONMENT FACTORS THAT AFFECT THE SENSE OF COMMUNITY",
+    "abstract": "Communities, being vital to human existence, provide members with a sense of identity and purpose. The physical environment of these communities plays a critical role in shaping this sense of belonging, warranting further investigation into this relationship. Despite some research indicating that the built environment influences the local community feeling, the specific aspects and their degree of influence remain largely unknown. This study aims to identify which physical features exert the most impact, and what factors need to be currently addressed. This study conducts a thematic analysis to explore how the built environment of a neighbourhood affects community sentiment, focusing on arti"
+   }
+  ]
+ },
+ "C::new york city transit || trimet::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"new york city transit\" \"trimet\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:new york city transit trimet",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"New York City Transit\" OR \"NYCT\" OR \"MTA New York\") AND (TriMet OR Portland)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TriMet OR \"Tri-County Metropolitan Transportation District\") AND (\"New York\" OR NYC OR MTA)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TriMet OR Portland) AND (\"New York City\" AND (subway OR bus OR transit)) AND (agencies OR comparison OR benchmarking)"
+  ],
+  "papers": []
+ },
+ "C::foreign exchange reserves || sterilization::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"foreign exchange reserves\" \"sterilization\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:foreign exchange reserves sterilization",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"foreign exchange reserves\" AND (sterilization OR sterilisation OR sterilized OR sterilised) AND (intervention OR \"monetary policy\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(reserve accumulation OR \"reserve accumulation\") AND sterilization AND (cost OR \"capital inflows\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"sterilized intervention\" OR \"sterilised intervention\" OR \"sterilization policy\") AND reserves"
+  ],
+  "papers": [
+   {
+    "id": "W4388004334",
+    "year": 2023,
+    "title": "Analysis of the effectiveness of sterilised intervention policies in China",
+    "abstract": "With the change in the scale of China's foreign exchange reserves, in order to withdraw the base currency and reduce the expansion of the money supply and inflationary pressure caused by the increase in foreign exchange reserves, the scale of sterilised intervention by the central bank has also expanded. In this paper, the sterilisation coefficient and the offset coefficient are used to analyse the effectiveness of the sterilised intervention policy in China. The results show that the change in the scale of foreign exchange reserves has caused great trouble for the implementation of monetary policy in China. However, due to the reasonable use of sterilised intervention policy and sterilisati"
+   },
+   {
+    "id": "W3097165870",
+    "year": 2020,
+    "title": "Efficiency of Sterilization Policies by the State Bank of Vietnam",
+    "abstract": "This study aims to evaluate the effectiveness of sterilization in Vietnam. We estimate a simultaneous equation by using Two-Stage least squares (2SLS) regression analysis. The time-series data was collected for the first quarter of 2004 to the fourth quarter of 2018. In particular, the effectiveness of sterilization is considered in terms of dollarized economy, since making the transition from a centrally planned to a market economy system, the Vietnamese economy has remained in a state of dollarization. In addition, we also assess whether the global financial crisis had an impact on the sterilization effectiveness of the State Bank of Vietnam (SBV). On the basis of the estimated sterilizati"
+   },
+   {
+    "id": "W4400972883",
+    "year": 2024,
+    "title": "Conducting Unconventional Monetary Policy with Foreign Exchange Reserves",
+    "abstract": ""
+   }
+  ]
+ },
+ "C::general agreement on trade in services || total factor productivity::post2019": {
+  "status": "error",
+  "error": "some queries failed after retries (runner report); empty list is not evidence of absence",
+  "job": "main_C_0068"
+ },
+ "C::carbon tax || track access charges::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"carbon tax\" \"track access charges\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:carbon tax track access charges",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"carbon tax\" OR \"carbon pricing\" OR \"CO2 tax\") AND (\"track access charge\" OR \"track access charges\" OR \"infrastructure charges\" OR \"rail infrastructure charging\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"track access charges\" OR \"track access charge\") AND (rail OR railway) AND (freight OR modal shift OR external costs)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"carbon tax\" OR \"carbon price\") AND (rail freight OR railway) AND (modal shift OR competitiveness)"
+  ],
+  "papers": [
+   {
+    "id": "W4393203421",
+    "year": 2023,
+    "title": "Energy Transition of Rail Transport: Assessing the competitiveness of decarbonized rail alternatives",
+    "abstract": "This paper provides a method to measure the competitiveness of decarbonized rail alternatives. As there is not, to our knowledge, a standard method to evaluate the competitiveness of decarbonized rail alternatives compared to existing solutions, we proposed one. The uniqueness of this new approach comes from the fact that we are considering simultaneously both the economic equation and the environmental balance, two topics usually treated separately even though they are interdependent. To demonstrate the relevance of this method, we apply it on a real use case. Our analysis do not consider only one type of decarbonized solutions but cover all rail alternatives. This economic approach, albeit"
+   },
+   {
+    "id": "W3128895274",
+    "year": 2021,
+    "title": "The potential of high-speed rail freight in Europe: how is a modal shift from road to rail possible for low-density high value cargo?",
+    "abstract": "Purpose A fully electrified transport chain offers considerable potential for CO2 savings. In this paper, we examine the conditions necessary to introduce a fully electrified, large-scale, high-speed rail freight transport system in Europe in addition to high-speed passenger trains, aiming to shift goods transport from road to rail. We compare a novel high-speed rail freight concept with road-based lorry transport for low-density high value goods to estimate the potential for a modal shift from road to rail in 2030. Methods To characterize the impacts of different framework conditions, a simulation tool was designed as a discrete choice model, based on random utility theory, with integrated "
+   }
+  ]
+ },
+ "C::adolescents || travel time variability::post2019": {
+  "status": "error",
+  "error": "some queries failed after retries (runner report); empty list is not evidence of absence",
+  "job": "main_C_0068"
+ },
+ "C::light rail vehicles || washington metropolitan area transit authority::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"light rail vehicles\" \"washington metropolitan area transit authority\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:light rail vehicles washington metropolitan area transit authority",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"WMATA\" OR \"Washington Metropolitan Area Transit Authority\") AND (\"light rail\" OR \"rail vehicles\" OR railcars OR \"rail cars\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(WMATA OR \"Washington Metro\") AND (railcar OR \"rail car\" OR 7000-series OR \"rolling stock\" OR \"light rail vehicle\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"light rail vehicles\" AND (Washington OR WMATA OR \"Metro\")"
+  ],
+  "papers": []
+ },
+ "C::congestion propagation || vehicle restrictions::post2019": {
+  "status": "ok",
+  "job": "main_C_0068",
+  "queries": [
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"congestion propagation\" \"vehicle restrictions\"",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:congestion propagation vehicle restrictions",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"congestion propagation\" OR \"congestion spreading\" OR \"queue spillback\" OR \"congestion spillover\") AND (restriction OR restrictions OR \"license plate\" OR \"odd-even\" OR \"driving restriction\" OR \"vehicle restriction\")",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"vehicle restriction\" OR \"vehicle restrictions\" OR \"driving restrictions\" OR \"traffic restriction policy\") AND (congestion OR \"traffic network\") AND (propagation OR spread OR spillover)",
+   "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"congestion propagation\" AND (policy OR restrictions OR \"traffic control\")"
+  ],
+  "papers": [
+   {
+    "id": "W4396753221",
+    "year": 2024,
+    "title": "Spatial and Time Spillovers of Driving Restrictions: Causal Evidence from Lima's Pico Y Placa",
+    "abstract": ""
+   },
+   {
+    "id": "W4200245094",
+    "year": 2021,
+    "title": "Spatial and Time Spillovers of Driving Restrictions: Causal Evidence from Limas Pico y Placa Policy",
+    "abstract": "Driving restrictions are popular interventions in rapidly urbanizing developing countries. Their relatively inexpensive implementation appeals to the pressing need to reduce traffic congestion and pollution. Their effectiveness however, remains contested. Using high frequency data from the community-based driving directions app Waze, we evaluate the causal effect on traffic congestion of Lima's Pico y Placa driving restriction policy introduced in 2019. We find small improvements in traffic congestion for the policy's directly targeted areas. However, those improvements are offset by time and spatial spillovers in the opposite direction in the aggregate. Speed improved by 2 percent during th"
+   }
+  ]
  }
 }

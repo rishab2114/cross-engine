@@ -1,0 +1,131 @@
+{
+ "results": [
+  {
+   "item_id": "Ifde7c1da",
+   "candidates": [
+    "W4285384756",
+    "W4385498784"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"barriers to walking\" \"reliability statistics\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:barriers to walking reliability statistics",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"barriers to walking\" OR \"walking barriers\" OR \"barriers to walk\") AND (reliability OR \"test-retest\" OR \"Cronbach\" OR validity)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(walking OR pedestrian) AND (barriers) AND (questionnaire OR scale OR instrument) AND (reliability OR psychometric)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"barriers to walking\" AND (scale OR measure OR questionnaire)"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I2b08f703",
+   "candidates": [
+    "W4385152388"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"agricultural freight\" \"texas department of transportation\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:agricultural freight texas department of transportation",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"agricultural freight\" OR \"farm products\" OR \"grain transportation\" OR \"agricultural transportation\") AND (\"Texas Department of Transportation\" OR TxDOT)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(TxDOT OR \"Texas Department of Transportation\") AND (agriculture OR agricultural OR farm OR crop OR cotton OR grain) AND (freight OR truck OR roads)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:Texas AND (agricultural OR agriculture) AND freight AND (highway OR roads OR \"farm-to-market\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(agricultural OR farm) AND freight AND Texas"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iddec8dbd",
+   "candidates": [
+    "W4386328659",
+    "W3127493577",
+    "W4394584858"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"crisis prevention\" \"shadow banking\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:crisis prevention shadow banking",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"crisis prevention\" OR \"preventing crises\" OR \"financial stability\") AND (\"shadow banking\" OR \"shadow banks\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"shadow banking\" OR \"shadow banks\") AND (regulation OR macroprudential OR prevention) AND (crisis OR crises)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"shadow banking\" AND (\"crisis prevention\" OR \"crisis management\" OR \"early warning\")"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ic61cdf3c",
+   "candidates": [
+    "W7552310",
+    "W2243448603",
+    "W1979152096"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:\"deregulation\" \"social equity\"",
+    "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:deregulation social equity",
+    "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:deregulation AND (\"social equity\" OR \"distributional effects\" OR \"equity impacts\" OR inequality)",
+    "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:(deregulation OR liberalization) AND (equity OR \"social welfare\" OR poor OR \"low-income\") AND (distribution OR distributional)",
+    "OpenAlex works filter=publication_year:1900-2019,title_and_abstract.search:\"social equity\" AND (deregulation OR privatization OR \"market liberalization\")"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I4ffe1b69",
+   "candidates": [
+    "W4312104676",
+    "W4405966911",
+    "W3173435107"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"accelerometer\" \"google street view\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:accelerometer google street view",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(accelerometer OR accelerometry) AND (\"Google Street View\" OR \"street view\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"Google Street View\" OR \"street view\") AND (physical activity OR \"built environment\") AND (accelerometer OR accelerometry OR \"objectively measured\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"Street View\" OR \"street-level imagery\") AND accelerometer-measured"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ia529c567",
+   "candidates": [
+    "W3125826772",
+    "W4286007726",
+    "W3176117063"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"credit cycles\" \"trade integration\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:credit cycles trade integration",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"credit cycle\" OR \"credit cycles\" OR \"financial cycles\" OR \"credit boom\") AND (\"trade integration\" OR \"trade openness\" OR \"trade linkages\" OR \"trade intensity\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(credit OR financial) AND (cycles OR synchronization) AND (trade AND (integration OR linkages))",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"financial integration\" AND \"trade integration\" AND (credit cycles OR \"business cycle synchronization\")"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I26a08e60",
+   "candidates": [
+    "W7206564584",
+    "W4378529494",
+    "W4381661939"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"built environment interventions\" \"soft environment\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:built environment interventions soft environment",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"built environment\" AND intervention*) AND (\"soft\" AND (intervention* OR measures OR environment) AND (behaviour OR behavior OR \"travel\"))",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"hard measures\" OR \"infrastructure interventions\") AND (\"soft measures\" OR \"soft interventions\" OR \"soft environment\") AND (walking OR cycling OR physical activity)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"soft environment\" AND \"built environment\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"built environment\" OR \"physical environment\") AND (\"soft environment\" OR \"social environment\") AND interventions"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ib17a01b1",
+   "candidates": [
+    "W3070869840",
+    "W3152971567",
+    "W4286541185"
+   ],
+   "queries": [
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"global economic governance\" \"trade policy countermeasures\"",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:global economic governance trade policy countermeasures",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"global economic governance\" OR \"global governance\" OR WTO) AND (\"trade policy\" OR tariffs OR \"trade war\") AND (countermeasures OR retaliation OR \"retaliatory\")",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:(\"global economic governance\") AND (trade war OR \"trade conflict\" OR protectionism)",
+    "OpenAlex works filter=publication_year:2020-2024,title_and_abstract.search:\"trade policy\" AND countermeasures AND (\"global governance\" OR multilateral OR WTO)"
+   ],
+   "error": null
+  }
+ ]
+}
