@@ -1,0 +1,35 @@
+{
+ "n_pairs": 169,
+ "n_labelled": 169,
+ "methods": {
+  "abs": {
+   "hits": 4,
+   "slots": 90,
+   "cross_hits": 2,
+   "cross_slots": 10,
+   "q_any": 4,
+   "precision_at_3": 0.044
+  },
+  "facet": {
+   "hits": 7,
+   "slots": 90,
+   "cross_hits": 2,
+   "cross_slots": 26,
+   "q_any": 5,
+   "precision_at_3": 0.078
+  },
+  "union": {
+   "hits": 6,
+   "slots": 90,
+   "cross_hits": 2,
+   "cross_slots": 15,
+   "q_any": 6,
+   "precision_at_3": 0.067
+  }
+ },
+ "label_counts": {
+  "same_mechanism": 8,
+  "same_topic_only": 79,
+  "unrelated": 82
+ }
+}
