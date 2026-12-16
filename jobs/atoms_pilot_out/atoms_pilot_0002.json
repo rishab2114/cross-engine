@@ -1,0 +1,44 @@
+{"items": [
+{"id": "W2054218932", "atoms": [
+{"type": "mechanism", "span": "If this is the case, then a change in the exchange rate parity among major currencies will affect the trade balance.", "label": "denomination mismatch makes parity changes affect trade balance"}
+]},
+{"id": "W2069368110", "atoms": [
+{"type": "purpose", "span": "The study evaluated the impacts of such marginal-cost vehicle miles traveled (VMT) fees on travel behavior, revenue generation, equity, pollution, and greenhouse gas emissions in Maryland", "label": "evaluate impacts of marginal-cost mileage fees"},
+{"type": "method", "span": "The full marginal cost of auto and truck travel in different time periods on all roadways in Maryland was estimated.", "label": "estimate marginal costs by time period"},
+{"type": "mechanism", "span": "In theory, vehicles should be assessed a user fee equivalent to the full marginal cost not borne by users.", "label": "fee equal to unborne marginal cost"}
+]},
+{"id": "W2069857416", "atoms": [
+{"type": "purpose", "span": "By evaluating the Malaysian consumption patterns, this article measures capital mobility in Malaysia with three main trading countries, namely the United States, Japan and Singapore.", "label": "measure Malaysian capital mobility"},
+{"type": "mechanism", "span": "Since the consumption models are based on a high degree of capital mobility, there is some evidence that this condition is met in the Malaysian data.", "label": "consumption correlation indicates capital mobility"}
+]},
+{"id": "W2089159151", "atoms": [
+{"type": "purpose", "span": "This paper argues that catalytic development around transit hubs needs to be bespoke in response to local opportunities and constraints", "label": "bespoke transit hub development"},
+{"type": "mechanism", "span": "in a sprawled city, a focus on interchange functions (e.g. between feeder transit services and metropolitan rail) over TOD in some locations may add more to regional resilience.", "label": "interchange focus improves regional resilience"},
+{"type": "method", "span": "Perth is offered as the case study city in this respect.", "label": "Perth case study"}
+]},
+{"id": "W2089824358", "atoms": [
+{"type": "purpose", "span": "In this research, we develop several coordinated scheduling models by combining vehicle fleet routing and timetable setting.", "label": "coordinated bus routing and timetable models"},
+{"type": "method", "span": "To evaluate the models, we perform a case study using real operating data from two Taiwan inter-city bus carriers.", "label": "case study with Taiwan carrier data"}
+]},
+{"id": "W2089908718", "atoms": [
+{"type": "purpose", "span": "this paper finds evidence that similar results are found with positively autocorrelated autoregressive series or long moving averages.", "label": "spurious regression with stationary series"}
+]},
+{"id": "W2091313118", "atoms": [
+{"type": "method", "span": "This research presents the results of simulation studies and a mathematical analysis of this bilevel optimization problem.", "label": "simulation and analysis of bilevel optimization"},
+{"type": "mechanism", "span": "Iterative optimization, where traffic control is adjusted as soon as traffic conditions change, generally does not lead to a system optimum.", "label": "iterative control ignores traveler reaction"},
+{"type": "purpose", "span": "Methods are therefore necessary that allow for the optimization of traffic control while taking into account that traffic flows will change as a result of traffic control.", "label": "optimize traffic control anticipating traveler response"}
+]},
+{"id": "W2097894386", "atoms": [
+{"type": "purpose", "span": "This paper aims to account for important factors influencing bicycle use and focuses in particular on differences between 20 selected German municipalities with considerable variation in their bicycle mode share.", "label": "explain municipal differences in bicycle use"},
+{"type": "method", "span": "These effects are modelled using an instrumental variable approach.", "label": "instrumental variable for social network effects"},
+{"type": "mechanism", "span": "It is shown that social network effects increase the probability of cycling for shopping and recreational trip purposes, but not for school, work or errands.", "label": "social network effects raise leisure cycling"}
+]},
+{"id": "W2106480801", "atoms": [
+{"type": "purpose", "span": "This study tests whether the organic growth rates of United Kingdom (UK) life insurance firms are independent of size, as predicted by Gibrat's (1931) Law of Proportionate Effects.", "label": "test Gibrat's Law in life insurance"}
+]},
+{"id": "W2111117069", "atoms": [
+{"type": "purpose", "span": "Using floating car data (FCD) of Beijing taxi in 2010, this study discusses the influence of road network conditions and traffic status to taxi drivers route choice behaviors.", "label": "taxi route choice determinants"},
+{"type": "method", "span": "Second, map matching and K-shortest paths are used to construct the trajectories and the sets of alternate routes", "label": "map matching and K-shortest paths"},
+{"type": "method", "span": "Finally, route choice model for taxi drivers based on Multinomial Logit (MNL) Model is estimated.", "label": "multinomial logit route choice model"}
+]}
+]}

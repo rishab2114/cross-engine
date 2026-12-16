@@ -1,12 +1,20 @@
 {
  "papers_in_set": 120,
- "papers_extracted": 0,
- "atoms_proposed": 0,
- "atoms_verified": 0,
- "faithfulness_verbatim": null,
- "papers_with_atom": 0,
- "papers_with_mechanism": 0,
- "papers_with_all_three": 0,
- "problems": [],
- "n_problems": 0
+ "papers_extracted": 120,
+ "atoms_proposed": 241,
+ "atoms_verified": 240,
+ "faithfulness_verbatim": 0.9959,
+ "papers_with_atom": 114,
+ "papers_with_mechanism": 46,
+ "papers_with_all_three": 28,
+ "problems": [
+  {
+   "file": "atoms_pilot_0008.json",
+   "id": "W3116948978",
+   "type": "method",
+   "error": "span is not verbatim in the abstract",
+   "span": "In the third step we have rated the studied countries by means of the PROMETHEE "
+  }
+ ],
+ "n_problems": 1
 }
