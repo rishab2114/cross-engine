@@ -43,3 +43,9 @@ The scoring rules are G and P's components, separated.
   - The 500-partner pools are random rather than topic-matched, so cosine is partly advantaged by topical selection.
   - The next version should use topic- and frequency-matched hard-negative pools, as roadmap E4 proposes.
   - Evidence-selection variants (lowest-id support paper vs query-relevant passage) are **not yet tested**.
+
+## Correction, 16 December 2026 (eligibility asymmetry)
+Codex's recheck (`experiments/recheck/README.md`, accepted in the ledger on 15 Dec) found that **13 of the 35 post-2019 positives already had co-mention edges in the pre-2020 graph**, while the 500 distractors were filtered to novel partners. Positives and distractors were therefore not drawn from the same population, which favours any rule that uses edges (path and fusion).
+- **On the 22 eligible cases** (no prior edge), the recheck reports fusion − cosine = **+0.051 MRR, CI including zero**. I have not re-derived this number here; it is Codex's.
+- **Effect on the readings above:** reading 2 (paths add nothing measurable beyond cosine on novel pairs) stands and is, if anything, less favourable to paths once the 13 cases are removed. The headline table (n=35) should be read as inflated for path-using rules. The dissimilarity result (reading 1) does not depend on edges and is unaffected in direction.
+- **Open:** rerun `factorial.py` on the 22 eligible cases only and replace the table. Not done yet.
