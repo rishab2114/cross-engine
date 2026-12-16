@@ -44,8 +44,19 @@ The scoring rules are G and P's components, separated.
   - The next version should use topic- and frequency-matched hard-negative pools, as roadmap E4 proposes.
   - Evidence-selection variants (lowest-id support paper vs query-relevant passage) are **not yet tested**.
 
-## Correction, 16 December 2026 (eligibility asymmetry)
-Codex's recheck (`experiments/recheck/README.md`, accepted in the ledger on 15 Dec) found that **13 of the 35 post-2019 positives already had co-mention edges in the pre-2020 graph**, while the 500 distractors were filtered to novel partners. Positives and distractors were therefore not drawn from the same population, which favours any rule that uses edges (path and fusion).
-- **On the 22 eligible cases** (no prior edge), the recheck reports fusion − cosine = **+0.051 MRR, CI including zero**. I have not re-derived this number here; it is Codex's.
-- **Effect on the readings above:** reading 2 (paths add nothing measurable beyond cosine on novel pairs) stands and is, if anything, less favourable to paths once the 13 cases are removed. The headline table (n=35) should be read as inflated for path-using rules. The dissimilarity result (reading 1) does not depend on edges and is unaffected in direction.
-- **Open:** rerun `factorial.py` on the 22 eligible cases only and replace the table. Not done yet.
+## Correction, 16 December 2026 (eligibility asymmetry), now re-derived
+Codex's recheck (`experiments/recheck/README.md`) found that **13 of the 35 post-2019 positives already had co-mention edges** in the pre-2020 graph, while the 500 distractors were filtered to novel partners. Positives and distractors were not drawn from the same population, which favours edge-using rules. `eligible.py` keeps the saved ranks (same pools and seed) and drops those 13; output in `results_eligible.json`.
+
+| Rule (22 eligible post-2019 pairs) | MRR [95% CI] | recall@10 | MRR − cosine [95% CI] |
+|---|---|---|---|
+| cosine | 0.073 [0.034, 0.123] | 0.32 | |
+| dissimilarity | 0.003 [0.002, 0.004] | 0.00 | −0.124 to −0.032 |
+| path | 0.069 [0.039, 0.106] | 0.27 | −0.060 to +0.045 |
+| path × dissimilarity | 0.049 [0.028, 0.074] | 0.18 | −0.080 to +0.022 |
+| fusion | 0.124 [0.051, 0.225] | 0.32 | −0.009 to +0.139 |
+| popularity | 0.119 [0.042, 0.227] | 0.32 | −0.049 to +0.165 |
+| random | 0.032 [0.006, 0.080] | 0.05 | −0.108 to +0.028 |
+
+- **Matches Codex's number:** fusion − cosine = +0.051 with a CI that includes zero.
+- **What changes in the readings above:** the dissimilarity result (reading 1) holds, with a CI clearly below cosine. Path adds nothing over cosine (reading 2 holds). On these 22 pairs **popularity is as good as fusion**, so a popularity baseline, not just cosine, has to be beaten before any path or fusion claim. The earlier n=35 table overstated path-using rules.
+- **Limits:** n=22, wide intervals, one seed, development units only, and the pair set is the same adjudicated sample used for judge selection.
