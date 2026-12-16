@@ -138390,12 +138390,14 @@
   ]
  },
  "C::gps data || theory of planned behavior::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0075",
-  "failed_ids": [
-   "W4283278055"
+  "queries": [
+   "GPS data \"theory of planned behavior\"",
+   "GPS tracking theory of planned behaviour",
+   "GPS travel behaviour intention planned behavior survey"
   ],
-  "resolved": [
+  "papers": [
    {
     "id": "W4281764637",
     "year": 2022,
@@ -138407,18 +138409,17 @@
     "year": 2024,
     "title": "A review of travel behavioural pattern using GPS dataset: A systematic literature review",
     "abstract": "In the last few years, the Global positioning system (GPS) has been used to study travel patterns with the advancement of data collection techniques. A GPS device precisely records the time and the location data of an individual travel. The accuracy of travel studies is usually improved by integrating travel surveys or travel activity diaries with GPS data. GPS surveys are implemented to replace paper-based techniques and reduce human error on trip-misreporting issues. Several reviews have been performed previously on GPS travel studies. Still, a detailed systematic review on the comparison of different modes and methods on the entire procedure of GPS data processing has not been thoroughly "
+   },
+   {
+    "id": "W4283278055",
+    "year": 2022,
+    "title": "The MOBIS dataset: a large GPS dataset of mobility behaviour in Switzerland",
+    "abstract": "This article presents the MOBIS dataset and underlying survey methods used in its collection. The MOBIS study was a nation-wide randomised controlled trial (RCT) of transport pricing in Switzerland, utilising a combination of postal recruitment, online surveys, and GPS tracking. 21,571 persons completed the first online survey, and 3680 persons completed 8 weeks of GPS tracking. Many continued tracking for over a year after the study was completed. In the field experiment, participants participated through the use of a GPS tracking app, Catch-my-Day, which logged their daily travel on different transport modes and imputed the trip segments and modes. The experiment lasted 8 weeks, bookended "
    }
-  ],
-  "lookup_rounds": 2,
-  "queries": [
-   "GPS data \"theory of planned behavior\"",
-   "GPS tracking theory of planned behaviour",
-   "GPS travel behaviour intention planned behavior survey"
-  ],
-  "error": "lookup failed for ['W4283278055']"
+  ]
  },
  "C::economies of scale || its deployment::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W3123452279",
@@ -138426,7 +138427,7 @@
    "W3007675830"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "economies of scale deployment",
    "\"economies of scale\" in the deployment of",
@@ -138435,7 +138436,7 @@
   "error": "lookup failed for ['W3123452279', 'W4405612367', 'W3007675830']"
  },
  "C::environmental impact of freight transport || network rail::pre2020": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W1943368676",
@@ -138449,7 +138450,7 @@
     "abstract": ""
    }
   ],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "environmental impact of freight transport network rail",
    "rail freight environmental impact Network Rail",
@@ -138458,14 +138459,14 @@
   "error": "lookup failed for ['W1943368676', 'W2971925271']"
  },
  "C::industry portfolios || small open economy::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W4402127876",
    "W4206269448"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "industry portfolios small open economy",
    "industry portfolio returns small open economy stock market",
@@ -138474,7 +138475,7 @@
   "error": "lookup failed for ['W4402127876', 'W4206269448']"
  },
  "C::cross-shareholding || foreign institutional investors::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W3035307420",
@@ -138482,7 +138483,7 @@
    "W4385066344"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "cross-shareholding foreign institutional investors",
    "cross-shareholdings foreign institutional ownership",
@@ -138491,7 +138492,7 @@
   "error": "lookup failed for ['W3035307420', 'W4210297871', 'W4385066344']"
  },
  "C::civil law || leniency programs::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W4400152997",
@@ -138499,7 +138500,7 @@
    "W4407390440"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "civil law leniency programs",
    "leniency program cartel civil law countries",
@@ -138508,14 +138509,14 @@
   "error": "lookup failed for ['W4400152997', 'W4245482899', 'W4407390440']"
  },
  "C::industrial clusters || years of schooling::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W3122040232",
    "W7104382271"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "industrial clusters years of schooling",
    "industrial agglomeration education years of schooling",
@@ -138524,14 +138525,14 @@
   "error": "lookup failed for ['W3122040232', 'W7104382271']"
  },
  "C::information economics || property valuation::pre2020": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0075",
   "failed_ids": [
    "W2150835485",
    "W2293401305"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "information economics property valuation",
    "asymmetric information real estate property valuation appraisal",
@@ -138540,7 +138541,7 @@
   "error": "lookup failed for ['W2150835485', 'W2293401305']"
  },
  "C::buffer time || congestion measurement::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W3203996020",
@@ -138548,7 +138549,7 @@
    "W3110674559"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=buffer time congestion measurement; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=buffer time travel time reliability road congestion measure; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
@@ -138566,7 +138567,7 @@
   "papers": []
  },
  "C::tramway construction || walking behavior::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W4382786817"
@@ -138585,7 +138586,7 @@
     "abstract": "Sustainable urban mobility transitions require various measures that impact peoples\u2019 everyday lives. Implementing these measures, such as transport infrastructure projects, requires public acceptance. However, there is a lack of research on how sustainable urban mobility transitions impact commuters\u2019 emotional experiences. This study aims to understand the formation of emotional commuting experiences and to analyse the impact of the introduction of a tramway on those experiences. The findings are mainly based on qualitative data (33 interviews) but also on quantitative data on the participants\u2019 commuting behaviour collected in a Finnish city, Tampere, which launched a new tramline a couple o"
    }
   ],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=tramway construction walking behavior; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=tramway construction impact on pedestrian walking behaviour; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
@@ -138594,7 +138595,7 @@
   "error": "lookup failed for ['W4382786817']"
  },
  "C::cost reduction || cycling frequency::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W4280646623",
@@ -138602,7 +138603,7 @@
    "W4308919472"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=cost reduction cycling frequency; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=cycling cost reduction bicycle use frequency; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
@@ -138611,7 +138612,7 @@
   "error": "lookup failed for ['W4280646623', 'W3212767642', 'W4308919472']"
  },
  "C::cancer care costs || risk sharing::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W4390128013",
@@ -138619,7 +138620,7 @@
    "W3129260666"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=cancer care costs risk sharing; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=risk sharing oncology drugs cost cancer care payment; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
@@ -138628,7 +138629,7 @@
   "error": "lookup failed for ['W4390128013', 'W4403565771', 'W3129260666']"
  },
  "C::information overload || research methodology::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W4380482123",
@@ -138636,7 +138637,7 @@
    "W4281557298"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=information overload research methodology; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=information overload research methods methodology literature; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31"
@@ -138644,7 +138645,7 @@
   "error": "lookup failed for ['W4380482123', 'W4381548764', 'W4281557298']"
  },
  "C::new orleans || traffic congestion detection::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W3051488370",
@@ -138658,7 +138659,7 @@
     "abstract": "This study evaluates the multimodal linkages to and opportunities for proposed terminal sites for a potential future passenger rail connection between Baton Rouge and New Orleans, Louisiana. The project included a comprehensive analysis of recent planning processes and documents and distribution of a statewide survey aimed at understanding ridership potential (including non-work trips) and the needs of likely users, the results of which were modeled to illuminate key considerations for service design and station area planning. This study finds a strong foundation for, and support of, the proposed rail service, but distinct deficiencies in the current multimodal transportation environment con"
    }
   ],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=New Orleans traffic congestion detection; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=New Orleans congestion; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
@@ -138667,7 +138668,7 @@
   "error": "lookup failed for ['W3051488370', 'W4285276818']"
  },
  "C::basic research || walking promotion::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0076",
   "failed_ids": [
    "W4400932394",
@@ -138675,7 +138676,7 @@
    "W4307246743"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "search=basic research walking promotion; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
    "search=walking promotion basic research; filter=from_publication_date:2020-01-01,to_publication_date:2024-12-31",
@@ -138684,7 +138685,7 @@
   "error": "lookup failed for ['W4400932394', 'W7126698850', 'W4307246743']"
  },
  "C::cargo capacity || price elasticity::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0077",
   "failed_ids": [
    "W4362470837",
@@ -138692,7 +138693,7 @@
    "W7250303874"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "air cargo capacity price elasticity [2020-2024]",
    "freight capacity demand price elasticity [2020-2024]",
@@ -138701,14 +138702,14 @@
   "error": "lookup failed for ['W4362470837', 'W4283651737', 'W7250303874']"
  },
  "C::air travel || planning time index::post2019": {
-  "status": "lookup_error",
+  "status": "error",
   "job": "main_C_0077",
   "failed_ids": [
    "W4308461074",
    "W4367309501"
   ],
   "resolved": [],
-  "lookup_rounds": 2,
+  "lookup_rounds": 3,
   "queries": [
    "air travel planning time index [2020-2024]",
    "air travel planning horizon booking time [2020-2024]",
