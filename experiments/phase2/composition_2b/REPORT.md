@@ -24,7 +24,7 @@ The rule required A to beat R on schema pass rate **and** swap survival with int
 2. Evidence budgets are matched in characters, not information. The A arm is truncated per paper at about 500 characters and often cuts a span mid-way; the R arm used only about 2,190 characters.
 3. Runners reported that later job files within an arm were terser than early ones (R and A arms). Output length drifted with position in the runner's session, which is a confound that I cannot separate from arm effects here.
 4. "Numbers found in evidence" counts digit strings, including years and source indices, so it is a weak grounding proxy. A is highest (86/88) partly because atom text quotes more numbers.
-5. Ten T and R/A answers were written by subagents of the same model family that wrote the atoms; labels and generator are not independent.
+5. All 120 answers were written by subagents of the same model family that wrote the atoms; generator and extractor are not independent.
 
 ## What would change this
 A calibrated source-sensitivity test (base-vs-base rerun to set a noise floor, then swap), at least 60 questions, a second generator family, and blind human ratings of whether each proposal actually depends on the cited sources. None of that exists yet.
