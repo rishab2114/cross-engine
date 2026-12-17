@@ -136,7 +136,25 @@ def test_c_lookup_failures_exhaust_to_error(env, monkeypatch):
     monkeypatch.setattr(mr, "_lookup", lambda wid: (_ for _ in ()).throw(TimeoutError("x")))
     store = {}
     for _ in range(mr.MAX_ATTEMPTS):
+        store, _ = mr.c_candidates(store, count_rounds=True)  # the `jobs` command counts rounds
+    assert store[f"C::{u}"]["status"] == "error"
+
+
+def test_read_only_calls_do_not_exhaust_lookup_retries(env, monkeypatch):
+    u = "a || b::post2019"
+    _c_job({u: {"candidates": ["W1"]}})
+    monkeypatch.setattr(mr, "_lookup", lambda wid: (_ for _ in ()).throw(TimeoutError("x")))
+    store = {}
+    for _ in range(mr.MAX_ATTEMPTS * 3):  # repeated `status` calls
         store, _ = mr.c_candidates(store)
+    assert store[f"C::{u}"]["status"] == "lookup_error"
+
+
+def test_missing_candidates_key_is_an_error_not_a_miss(env, monkeypatch):
+    u = "a || b::post2019"
+    _c_job({u: {"queries": ["q"]}})
+    monkeypatch.setattr(mr, "_lookup", lambda wid: {"id": wid, "year": 2021})
+    store, _ = mr.c_candidates({})
     assert store[f"C::{u}"]["status"] == "error"
 
 

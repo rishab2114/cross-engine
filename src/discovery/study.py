@@ -483,7 +483,9 @@ def label_ideas(qset: str, kind: str = "judge", store_name: str = "pair_candidat
                 r[f"{w}_match"] = None
                 r[f"{w}_judged"] = False
             else:
-                r[f"{w}_match"] = bool(j["match"])
+                if not isinstance(j["match"], bool):  # "false" is truthy and None falsy: neither is a judgment (bug-hunt B3)
+                    raise ValueError(f"non-boolean match {j['match']!r} for {w}")
+                r[f"{w}_match"] = j["match"]
                 r[f"{w}_judged"] = True
                 r[f"{w}_relation"] = j.get("relation")
                 r[f"{w}_paper"] = j.get("paper_id")

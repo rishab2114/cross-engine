@@ -55,12 +55,17 @@ def _fmt(works: list[dict]) -> list[dict]:
 SEL = "id,title,publication_year,abstract_inverted_index"
 
 
+def _nocomma(q: str) -> str:
+    """A comma ends an OpenAlex filter value, so it must not appear inside a search expression (bug-hunt C7)."""
+    return q.replace(",", " ")
+
+
 def search_A(a: str, b: str, window: str) -> list[dict]:
     wa, wb = _words(a), _words(b)
     if not wa or not wb:
         return []
     q = "(" + " AND ".join(wa) + ") AND (" + " AND ".join(wb) + ")"
-    d = oa.get("works", {"filter": f"title_and_abstract.search:{q},{WINDOWS[window]}", "per_page": TOPK,
+    d = oa.get("works", {"filter": f"title_and_abstract.search:{_nocomma(q)},{WINDOWS[window]}", "per_page": TOPK,
                          "sort": "relevance_score:desc", "select": SEL})
     return _fmt(d.get("results", []))
 
@@ -90,7 +95,7 @@ def search_B(a: str, b: str, window: str) -> list[dict]:
     def grp(c):
         terms = [clean_concept(t).replace('"', "") for t in [c] + near_synonyms(c)]
         return "(" + " OR ".join(f'"{t}"' for t in dict.fromkeys(terms) if t) + ")"
-    d = oa.get("works", {"filter": f"title_and_abstract.search:{grp(a)} AND {grp(b)},{WINDOWS[window]}",
+    d = oa.get("works", {"filter": f"title_and_abstract.search:{_nocomma(grp(a) + ' AND ' + grp(b))},{WINDOWS[window]}",
                          "per_page": TOPK, "sort": "relevance_score:desc", "select": SEL})
     return _fmt(d.get("results", []))
 

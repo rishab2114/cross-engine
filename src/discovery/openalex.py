@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
+import os
 import time
 from pathlib import Path
 
@@ -36,6 +38,7 @@ def _cache_path(url: str, params: dict) -> Path:
 COST_LOG = CACHE.parent / "openalex_costs.jsonl"
 DAILY_CAP_USD = 0.90          # free mode: stay inside the $1/day free allowance
 _last_remaining_usd: float | None = None
+_last_remaining_day: str | None = None   # UTC date the reading belongs to; a new day discards it
 
 
 class BudgetExceeded(RuntimeError):
@@ -59,11 +62,16 @@ def spent_today_usd() -> float:
     return total
 
 
+def _utc_day() -> str:
+    import datetime as _dt
+    return _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%d")
+
+
 def check_budget() -> None:
     spent = spent_today_usd()
     if spent >= DAILY_CAP_USD:
         raise BudgetExceeded(f"OpenAlex daily cap reached: ${spent:.3f} logged today >= ${DAILY_CAP_USD:.2f}")
-    if _last_remaining_usd is not None and _last_remaining_usd <= 1.0 - DAILY_CAP_USD:
+    if _last_remaining_usd is not None and _last_remaining_day == _utc_day() and _last_remaining_usd <= 1.0 - DAILY_CAP_USD:
         raise BudgetExceeded(f"OpenAlex account reports only ${_last_remaining_usd:.3f} left today")
 
 
@@ -80,13 +88,22 @@ def _log_cost(path: str, params: dict, cost: str | None) -> None:
             "singleton" if "/" in path.strip("/") else "list")
         try:
             billed = float(cost)
+            if not math.isfinite(billed) or billed < 0:  # "nan"/"inf"/negative would disable the cap
+                raise ValueError(cost)
         except (TypeError, ValueError):
             billed = ESTIMATED_COST_USD[kind]
+            cost = None  # logged as estimated
         with COST_LOG.open("a") as fh:
             fh.write(json.dumps({"t": time.time(), "kind": kind, "cost_usd": billed,
                                  **({} if cost is not None else {"estimated": True})}) + "\n")
     except (OSError, ValueError, TypeError) as exc:
         raise BudgetExceeded("Cannot record OpenAlex cost. Stop and reconcile the ledger.") from exc
+
+
+def _ends_with_newline(path: Path) -> bool:
+    with path.open("rb") as fh:
+        fh.seek(-1, 2)
+        return fh.read(1) == b"\n"
 
 
 def log_external(source: str, n_searches: int, t: float) -> bool:
@@ -101,6 +118,8 @@ def log_external(source: str, n_searches: int, t: float) -> bool:
                 continue
     COST_LOG.parent.mkdir(parents=True, exist_ok=True)
     with COST_LOG.open("a") as fh:
+        if COST_LOG.stat().st_size and not _ends_with_newline(COST_LOG):
+            fh.write("\n")  # a truncated earlier line must not swallow this record
         fh.write(json.dumps({"t": t, "kind": "search", "cost_usd": round(n_searches * ESTIMATED_COST_USD["search"], 6),
                              "estimated": True, "external": n_searches, "source": source}) + "\n")
     return True
@@ -117,21 +136,28 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
     url = f"{BASE}/{path.lstrip('/')}"
     cp = _cache_path(url, params)
     if use_cache and cp.exists():
-        return json.loads(cp.read_text())
+        try:
+            return json.loads(cp.read_text())
+        except ValueError:
+            pass  # truncated cache file: refetch rather than failing this key forever
     delay = 1.0
     for attempt in range(retries):
         check_budget()
         try:
             r = requests.get(url, params=params, timeout=60)
-            global _last_remaining_usd
+            global _last_remaining_usd, _last_remaining_day
             try:
-                _last_remaining_usd = float(r.headers.get("X-RateLimit-Remaining-USD"))
+                rem = float(r.headers.get("X-RateLimit-Remaining-USD"))
+                if math.isfinite(rem):
+                    _last_remaining_usd, _last_remaining_day = rem, _utc_day()
             except (TypeError, ValueError):
                 pass
             if r.status_code == 200:
                 data = r.json()
                 CACHE.mkdir(parents=True, exist_ok=True)
-                cp.write_text(json.dumps(data))  # keep the paid response even if the ledger write then fails
+                tmp = cp.with_name(f".{cp.name}.tmp{os.getpid()}")
+                tmp.write_text(json.dumps(data))
+                os.replace(tmp, cp)  # atomic; keep the paid response even if the ledger write then fails
                 _log_cost(path, params, r.headers.get("X-RateLimit-Cost-USD"))
                 return data
             if r.status_code in (429, 500, 502, 503, 504):
@@ -151,6 +177,7 @@ def get(path: str, params: dict | None = None, use_cache: bool = True, retries: 
 def sample_works(filter_str: str, n: int, seed: int, select: str = WORK_SELECT) -> list[dict]:
     """Fixed-seed random sample of up to n works matching filter (no ranking by citations)."""
     out: list[dict] = []
+    seen_ids: set = set()
     page = 1
     while len(out) < n:
         data = get("works", {
@@ -160,7 +187,11 @@ def sample_works(filter_str: str, n: int, seed: int, select: str = WORK_SELECT) 
         res = data.get("results", [])
         if not res:
             break
-        out.extend(res)
+        new = [w for w in res if w["id"] not in seen_ids]
+        if not new:
+            break  # a page of only repeats: stop instead of looping
+        seen_ids.update(w["id"] for w in new)
+        out.extend(new)
         page += 1
     # de-duplicate (OpenAlex sampling can repeat across pages)
     seen, uniq = set(), []

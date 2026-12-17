@@ -19,3 +19,6 @@ Source: `docs/CROSS_ENGINE_EXECUTION_ROADMAP_2026-12-10.md` section 5. Each row 
 - Engineering prototypes may proceed without reviewers. Scientific claims may not.
 - No Phase 2 result so far shows an advantage over simple baselines. No claim of discovery value is supported.
 - Inconclusive differences are reported as inconclusive, not as equivalence.
+
+## Addendum 17 Dec: Phase 2B-lite
+E6 now has a controlled representation test (`experiments/phase2/composition_2b/REPORT.md`): 120 generations, three evidence representations at matched character budget. Schema pass 0.35 (titles) / 0.20 (sentences) / 0.35 (atoms); every paired interval includes zero. The swap-survival metric was 0/20 in every arm and does not discriminate. Atoms are not shown to help composition; the pre-declared stopping rule keeps the atom-plus-graph arm unbuilt.

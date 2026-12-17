@@ -14,3 +14,6 @@ Building planners, memory and connectors on a representation that has not shown 
 
 ## What would reopen it
 A Phase 2 result that beats the strongest simple baseline on an independent, frozen set, with intervals excluding zero. Until then Phase 3 stays a design note.
+
+## Update 17 Dec
+Phase 2B-lite (20 questions, 120 generations) found no detectable difference between atom, sentence and title evidence on schema pass rate (all paired intervals include zero), and its source-swap metric was uninformative. The gate is still not met; Phase 3 is not started.

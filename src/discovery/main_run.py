@@ -209,13 +209,15 @@ def _in_window(x: dict, w: str) -> bool:
     return bool(x.get("year")) and ((x["year"] <= 2019) if w == "pre2020" else (2020 <= x["year"] <= 2024))
 
 
-def c_candidates(store: dict) -> tuple[dict, dict]:
+def c_candidates(store: dict, count_rounds: bool = False) -> tuple[dict, dict]:
     """Parse C searcher outputs into C lists; returns the store and per-unit attempt tracking.
 
     Each candidate id is resolved by a free OpenAlex lookup. A failed lookup is kept as a retryable
     `lookup_error` (ids that resolved are kept); the unit only becomes `ok` once every id is resolved, and
     MAX_ATTEMPTS failed lookup rounds make it an `error` that the planner retries with a new search. An explicit
-    `"error"` from the searcher is an error, never an empty list. An empty candidate list is a genuine miss."""
+    `"error"` from the searcher is an error, never an empty list. A result with no `candidates` list is an error too
+    (bug-hunt A1); only an explicit empty list is a genuine miss. Lookup rounds are counted only when `count_rounds`
+    is set (the `jobs` command), so repeated read-only `status` calls cannot exhaust the retries (bug-hunt A5)."""
     track = {}
     for p, op in _job_outputs(K_C):
         idm = llm.read_meta(K_C, p.stem)["id_map"]
@@ -253,7 +255,10 @@ def c_candidates(store: dict) -> tuple[dict, dict]:
             if r.get("error"):
                 store[k] = {"status": "error", "error": str(r["error"])[:300], "job": p.stem}
                 continue
-            ids = [str(x).rsplit("/", 1)[-1] for x in (r.get("candidates") or [])[:3]]
+            if not isinstance(r.get("candidates"), list):
+                store[k] = {"status": "error", "error": "searcher result has no candidates list", "job": p.stem}
+                continue
+            ids = [str(x).rsplit("/", 1)[-1] for x in r["candidates"][:3]]
             got = {x["id"]: x for x in prev.get("resolved", [])} if prev.get("job") == p.stem else {}
             failed = []
             for wid in ids:
@@ -264,7 +269,8 @@ def c_candidates(store: dict) -> tuple[dict, dict]:
                 except Exception as exc:
                     failed.append(wid)
             w = u.rsplit("::", 1)[1]
-            rounds = (prev.get("lookup_rounds", 0) + 1) if prev.get("job") == p.stem else 1
+            base = prev.get("lookup_rounds", 0) if prev.get("job") == p.stem else 0
+            rounds = base + 1 if (count_rounds or base == 0) else base
             if failed:
                 store[k] = {"status": "lookup_error" if rounds < MAX_ATTEMPTS else "error", "job": p.stem,
                             "failed_ids": failed, "resolved": list(got.values()), "lookup_rounds": rounds,
@@ -275,10 +281,10 @@ def c_candidates(store: dict) -> tuple[dict, dict]:
     return store, track
 
 
-def facts() -> tuple[dict, dict]:
+def facts(count_rounds: bool = False) -> tuple[dict, dict]:
     """unit -> facts (A, A_paper, C, C_paper, J1) from the store and the judge outputs; plus work tracking."""
     store = _store()
-    store, c_track = c_candidates(store)
+    store, c_track = c_candidates(store, count_rounds)
     jdump(STORE, store)
     A, C = _lists(store, "A"), _lists(store, "C")
     j0a, t0a = _judged(K_J0A, A, quote=False)
@@ -394,7 +400,7 @@ def jobs(max_c_units: int | None = None) -> dict:
     """Queue every job needed now, including bounded retries. C searcher jobs are capped by `max_c_units`."""
     reconcile_c_spend()
     manifest.require(judge="J0", matcher="D")  # the main run measures only with the frozen pipeline
-    F, W = facts()
+    F, W = facts(count_rounds=True)
     made, exhausted = {}, []
     # 1-2. J0 on every A list and every C list with candidates (first attempts and retries)
     for kind, lists, done, track in ((K_J0A, W["A"], W["j0a"], W["t0a"]), (K_J0C, W["C_lists"], W["j0c"], W["t0c"])):
@@ -466,10 +472,12 @@ def reconcile_c_spend() -> int:
         if not out.exists():
             continue
         try:
-            res = json.loads(out.read_text()).get("results", [])
-        except ValueError:
+            res = llm.parse_json(out.read_text()).get("results", [])  # same lenient parse as c_candidates
+        except Exception:
             continue
-        q = sum(len(r.get("queries") or []) for r in res if isinstance(r, dict))
+        if not isinstance(res, list):
+            continue
+        q = sum(len(r["queries"]) for r in res if isinstance(r, dict) and isinstance(r.get("queries"), list))
         n += oa.log_external(f"{K_C}_out/{out.name}", q, out.stat().st_mtime)
     return n
 
