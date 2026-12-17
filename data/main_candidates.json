@@ -138419,148 +138419,238 @@
   ]
  },
  "C::economies of scale || its deployment::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W3007675830",
-   "W4366324585"
+  "queries": [
+   "economies of scale deployment",
+   "economies of scale technology deployment cost learning"
   ],
-  "resolved": [
+  "papers": [
    {
     "id": "W4405612367",
     "year": 2024,
     "title": "Learning, economies of scale, and knowledge gap effects on power generation technology cost improvements",
     "abstract": "Cost reductions are essential for accelerating clean technology deployment. Because multiple factors influence costs, traditional one-factor learning models, solely relying on cumulative installed capacity as an explanatory variable, may oversimplify cost dynamics. In this study, we disentangle learning and economies of scale effects at unit and project levels and introduce a knowledge gap concept to quantify rapid technological change's impact on costs. Our results show that a substantial proportion of cost declines in several technologies is attributable to economies of scale rather than learning processes. Thus, relying on one-factor learning may underestimate cost declines during upscali"
+   },
+   {
+    "id": "W3007675830",
+    "year": 2020,
+    "title": "Unraveling the Historical Economies of Scale and Learning Effects for Desalination Technologies",
+    "abstract": "As a technology develops and matures, both economies of scale and the lessons learned through experience drive down the cost over time. This article analyzes and separates the effects of economies of scale and learning through experience on historical cost reductions for three mature desalination technologies: multi\u2010effect distillation (MED), multi\u2010stage flash (MSF) distillation, and reverse osmosis (RO). The analysis suggests that learning has been the dominant driver for cost reductions, with learning rates of 23%, 30%, and 12% for MED, MSF, and RO, respectively, when the effects of scale are removed. The highest influence of economies of scale is found for MED, with an exponential scale c"
+   },
+   {
+    "id": "W4366324585",
+    "year": 2022,
+    "title": "Scaling up hydrogen production in France: learning rates versus economies of scale strategies",
+    "abstract": "This paper offers an insight into the infrastructure of hydrogen production in order to achieve a clear vision for electrolyzer planning and to avoid the possibility of huge sunk costs at an early stage. By means of a power plant dispatching model, we evaluate the potential for hydrogen production in France using the residual load of renewables and nuclear power after generating sufficient power to meet the electricity demand. Our results show that intermittency in generation is passed on through electrolyzers, leading to low capacity factors and unclear business models. Installing decentralized multiple electrolyzers with learning rates seems a better strategy than installing a few large el"
    }
-  ],
-  "lookup_rounds": 1,
-  "queries": [
-   "economies of scale deployment",
-   "economies of scale technology deployment cost learning"
-  ],
-  "error": "lookup failed for ['W3007675830', 'W4366324585']"
+  ]
  },
  "C::environmental impact of freight transport || network rail::pre2020": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W1943368676",
-   "W4243429321",
-   "W2883508702"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "environmental impact of freight transport network rail",
    "rail freight environmental impact Network Rail",
    "Network Rail freight emissions",
    "freight transport environmental impact railway network"
   ],
-  "error": "lookup failed for ['W1943368676', 'W4243429321', 'W2883508702']"
+  "papers": [
+   {
+    "id": "W1943368676",
+    "year": 2016,
+    "title": "Environmental Impact Assessment of Rail Freight Intermodality",
+    "abstract": "2011) seeks to achieve an efficient and sustainable balance between the various transport modes. Environmental impact studies on intermodality transport show that rail freight transport is the land-based transport that has a higher environmental performance compared to intermodal road-rail and all-road transport (Fries and Hellweg, 2014), especially when electrified railway is used (Spielmann and Scholz, 2005). Life Cycle Assessment (LCA) methodology allows us to model as best as possible the environmental impacts of several pollutants in numerous categories. For other categories such as accident damages, noise impact and land use, new developments have to be performed. For the environmental"
+   },
+   {
+    "id": "W4243429321",
+    "year": 2017,
+    "title": "Rail freight",
+    "abstract": "Rail freight is generally viewed positively in terms of its contribution to society and the environment but is often seen as uneconomic by those requiring the use of freight transport services. While it is often possible to ascertain the cost side of rail freight transport, it is more challenging to identify the pricing policies due to a lack of transparency and commercial confidentiality concerns. This chapter examines the key factors influencing the economics of rail freight activity, starting with a general overview of the nature and structure of the rail freight cost base, followed by an assessment of the economics of different types of rail freight operation. It considers the important "
+   },
+   {
+    "id": "W2883508702",
+    "year": 2018,
+    "title": "Life cycle assessment: Assessing the environmental impact in the railway maintenance",
+    "abstract": "The railway sector plays an important role in the European transport sector and its environmental sustainability is a highly important issue today recognized by all the main stakeholders, including the European Commission. EU-28 railway transport network consisted of 220,000 km of railway lines in 2013. Such a big railway transport network requires maintenance. Maintenance of a railway infrastructure is a resource- and cost-demanding activity that has as well a considerable impact on the environment. This paper presents the results of the environmental assessment of an innovative new product which aims to decrease the environmental impact of the railway maintenance processes. Life cycle asse"
+   }
+  ]
  },
  "C::industry portfolios || small open economy::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4206269448",
-   "W3175296037",
-   "W3096467330"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "industry portfolios small open economy",
    "industry portfolio returns small open economy asset pricing"
   ],
-  "error": "lookup failed for ['W4206269448', 'W3175296037', 'W3096467330']"
+  "papers": [
+   {
+    "id": "W4206269448",
+    "year": 2021,
+    "title": "The analysis of investment into industries based on portfolio managers",
+    "abstract": "The main goal of each investor when investing capital is to recover funds. The current market brings unlimited opportunities in creating an investment strategy. This strategy is highly dependent on the investor's preferences, his attitude to risk, financial capacity, expected return, self-interest, and many other factors that determine what is best for the investor. For this reason, the submitted work concerns investors who will comply with strict restrictions. In this way, an investment strategy for a selected group of investors can be created. The paper focuses on investors in Slovakia. The art of investment decisions to make the greatest possible return is portfolio management. The studie"
+   },
+   {
+    "id": "W3175296037",
+    "year": 2021,
+    "title": "NOWCASTING GDP GROWTH IN A SMALL OPEN ECONOMY",
+    "abstract": "Nowcasting, that is, forecasting the current economic conditions, is a key ingredient for decision making, but it is complex, even more so for a small open economy, due to the higher volatility of its GDP. In this paper, we review the required steps, taking Luxembourg as an example. We consider both standard and alternative indicators, used as inputs in several nowcasting methods, including various factor and machine learning models. Overall, mixed frequency dynamic factor models and neural networks perform well, both in absolute terms and in relative terms with respect to a benchmark autoregressive model. The gains are larger during problematic times, such as the financial crisis and the re"
+   },
+   {
+    "id": "W3096467330",
+    "year": 2021,
+    "title": "Local, Regional, or Global Asset Pricing?",
+    "abstract": "Analyzing several developed and emerging international markets, I test the ability of global, regional, and local models to explain a large set of 134 cross-sectional anomalies. My main finding is that both global and regional factor models create substantially larger average absolute alphas than local factor models. Annual (absolute) anomaly portfolio alphas are on average 1.7 and 1.1 percentage points higher, respectively, with global and regional than with local factor models. Even for the most recent period, there is no evidence of a catch-up of global and regional factor models. There is substantial potential for international diversification of anomaly strategies."
+   }
+  ]
  },
  "C::cross-shareholding || foreign institutional investors::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W3087582084",
-   "W4210297871",
-   "W3135124459"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "cross-shareholding foreign institutional investors",
    "cross-shareholdings foreign investors",
    "cross shareholding foreign institutional ownership Japan",
    "foreign institutional investors unwinding of cross-shareholdings"
   ],
-  "error": "lookup failed for ['W3087582084', 'W4210297871', 'W3135124459']"
+  "papers": [
+   {
+    "id": "W3087582084",
+    "year": 2020,
+    "title": "Does Regulation Matter?: Effects of Corporate Governance Reforms on Relational Shareholding in Japan",
+    "abstract": "Through Abenomics, new regulations based on the \"comply or explain\" principle were introduced to alter the deep-rooted relational shareholding ( seisaku-hoyu ) practice among Japanese firms. The stewardship code encourages institutional investors to engage in corporate management, and one of the indicators of such engagement is the management of a firm's financial policy, such as the firm's policies for securities holdings and payouts. Regarding relational shareholding, the Corporate Governance Code introduced stricter corporate disclosure requirements, including guidelines for the self-assessment of the appropriateness and economic rationale for relational shareholding. We explore the conse"
+   },
+   {
+    "id": "W4210297871",
+    "year": 2022,
+    "title": "Financialisation in the context of cross-shareholding in Japan: The performative pursuit of better corporate governance",
+    "abstract": ""
+   },
+   {
+    "id": "W3135124459",
+    "year": 2021,
+    "title": "The Changing Role of Foreign Investors in Tokyo Stock Price Formation",
+    "abstract": ""
+   }
+  ]
  },
  "C::civil law || leniency programs::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W4245482899",
-   "W7216390110",
-   "W4407390440"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "civil law leniency programs",
    "leniency program civil law jurisdictions",
    "leniency programme civil law countries cartel",
    "leniency program private enforcement civil law"
   ],
-  "error": "lookup failed for ['W4245482899', 'W7216390110', 'W4407390440']"
+  "papers": [
+   {
+    "id": "W4245482899",
+    "year": 2021,
+    "title": "Leniency Policies in the Prosecution of Economic Crimes and Corruption: Consensual Justice and Search for Truth in Brazilian and German Law",
+    "abstract": "Based on empirical research, the book develops a critical analysis of the use of leniency policies in Brazil. Drawing on a comparative perspective with German Law, the book shows how the current practice of leniency policies in Brazil jeopardizes fundamental guarantees of criminal procedure. The book also draws on a growing body of economic literature to assert that leniency agreements have serious \u2013 albeit unnoticed \u2013 side effects and may lead to significant negative externalities. The book rejects the association of leniency policies with the ideal of \u201cconsensual justice\u201d and affirms that these mechanisms represent a form of privatization of investigative and prosecutorial activities, expl"
+   },
+   {
+    "id": "W7216390110",
+    "year": 2023,
+    "title": "Leni\u00eancia antitruste e o private enforcement: o papel colaborador do cade em tempos de consensualiza\u00e7\u00e3o",
+    "abstract": "The increasing complexity of anti-competitive infractions required the incorporation of new investigation mechanisms by public enforcement, leading to the creation of the brazilian leniency program, regulated by Federal Law n\u00ba. 12,529/2011 and by the Internal Regulations of the Administrative Council for the Defense of Competition (CADE). The aforementioned Law also regulated private enforcement, allowing civil reparation action by those harmed by competitive damages. In practice, it is observed that private prosecution faces resistance in public, especially regarding the confidentiality of leniency agreements. Using the deductive method, a bibliographical review of the relevant doctrine and"
+   },
+   {
+    "id": "W4407390440",
+    "year": 2024,
+    "title": "The Impact of Leniency Policy on Private Enforcement of Competition Law: The EU Provisions and the Albanian Approach",
+    "abstract": "The scope of this paper encompasses an analysis of the leniency policy introduced by the European Union (EU) public enforcement of competition law and its interaction with private enforcement of competition law, particularly focusing on the approach and challenges of Albania as an EU candidate country. The purpose of this study is to examine the nature, characteristics, and effectiveness of the EU leniency policy within the context of competition law enforcement. It investigates how the leniency policy affects private enforcement of competition law, particularly in relation to evidence disclosure and joint and several liability. Even though private and public enforcement of competition law a"
+   }
+  ]
  },
  "C::industrial clusters || years of schooling::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W2142091116",
-   "W4385382163",
-   "W7143915252"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "industrial clusters years of schooling",
    "industrial cluster education years of schooling human capital",
    "industrial agglomeration schooling",
    "industrial clusters education attainment"
   ],
-  "error": "lookup failed for ['W2142091116', 'W4385382163', 'W7143915252']"
+  "papers": [
+   {
+    "id": "W2142091116",
+    "year": 2024,
+    "title": "Education and training deficits in industrial clusters: Empirical evidence that management can use to rectify the Skills gap in auckland precinct",
+    "abstract": "Tertiary institutions should seek continuous feedback from industries to keep track of the needs of businesses to provide education and training. In designing programmes and upgrading curricula, there are important factors to bear in mind so that programmes 'cater' for all levels of learners. The Auckland City Council financed this study, focussing on Auckland's Rosebank Business Precinct (ARBP). Surrounding communities, particularly Maori, Pacific peoples and recent migrants, experience disparities in employment. The target population were 500+ businesses operating on Rosebank Road. A total of 529 businesses were identified. Interviews with 102 companies with a 36-question questionnaire wer"
+   },
+   {
+    "id": "W4385382163",
+    "year": 2023,
+    "title": "The impact of industrialization on secondary schooling during the industrial revolution: evidence from nineteenth-century France",
+    "abstract": ""
+   },
+   {
+    "id": "W7143915252",
+    "year": 2020,
+    "title": "Roles of Human Capital Growth on Industrial Development in Thailand",
+    "abstract": "Although Thailand has advanced the industrial and socioeconomic development but turned to delay the necessary investment on human capital. Thus, this study hypothesized that transitional of human capital development in Thailand during 1980-2010 was inactive to support advanced industries and yields higher growth. Firstly, this study applied the neoclassical augmented human capital Solow-Swan Growth Model. We concentrated human capital investment intensity in key industries; agricultures, light manufacturing, heavy manufacturing, public utilities and constructions and trade and services sector. Empirically, it ensured that the more education and competence labor has, the more efficiency and s"
+   }
+  ]
  },
  "C::information economics || property valuation::pre2020": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W3038409093",
-   "W2735076026",
-   "W2167063708"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "information economics property valuation",
    "information asymmetry property valuation",
    "asymmetric information real estate appraisal valuation",
    "information economics real estate valuation"
   ],
-  "error": "lookup failed for ['W3038409093', 'W2735076026', 'W2167063708']"
+  "papers": [
+   {
+    "id": "W3038409093",
+    "year": 2019,
+    "title": "INFORMATION ASYMMETRY AND MASS APPRAISAL",
+    "abstract": "In the article, we propose a new method of valuation based on market value coefficients which we have called the Szczecin algorithm of mass appraisal (SAMWN). This algorithm takes into account the idea that it is possible to measure the effects of both immeasurable and measurable variables which have not been directly included in the valuation. It is therefore a proposal to solve the problem of asymmetry of information in the mass appraisal. The article discusses the procedure of estimating the property value in the process of mass appraisal, in which the attribute related to location and fashion is not included a priori."
+   },
+   {
+    "id": "W2735076026",
+    "year": 2017,
+    "title": "Sources and reliability of property market information for property valuation practice in Ghana",
+    "abstract": "Purpose Adequate reliable property market data are critical to the production of professional and ethical valuations as well as better real estate transaction decision-making. However, the availability of reliable property market information represents a major barrier to improving valuation practices in Ghana and it is regarded as a key challenge. The purpose of this paper is to investigate the sources and reliability of property market information for valuation practice in Ghana. The aim is to provide input into initiatives to address the availability of reliable property market data challenges. Design/methodology/approach A mixed methods research approach is used. The study, thus, relies o"
+   },
+   {
+    "id": "W2167063708",
+    "year": 2010,
+    "title": "Need for disclosure regarding property valuations in financial reports according to IFRS",
+    "abstract": "\u2013 The purpose of the article is to discuss how the demand for disclosure regarding property valuation in financial reports can be fulfilled., \u2013 The starting point is the generally established methods for property valuation and the different types of data that they need. From this it is deduced what kind of information that it is necessary to supply., \u2013 An important conclusion from the research reported in this paper is that disclosure regarding applied methods, significant assumptions in property valuations and statements about the connections between appraised values and market evidence needs refinement in financial reports, according to International Financial Reporting Standards (IFRS). A"
+   }
+  ]
  },
  "C::buffer time || congestion measurement::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4286494298",
-   "W3112968276",
-   "W3110674559"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "buffer time congestion measurement",
    "buffer time index travel time reliability congestion measure"
   ],
-  "error": "lookup failed for ['W4286494298', 'W3112968276', 'W3110674559']"
+  "papers": [
+   {
+    "id": "W4286494298",
+    "year": 2022,
+    "title": "Evaluation of travel time reliability in urban areas using mobile navigation applications in Jordan",
+    "abstract": "This study aims to assess the Travel Time Reliability (TTR) in urban areas in Irbid city, Jordan, using a mobile application (Ultra GPS Logger), which retains the current location, speed, and time every three seconds. The study evaluated the TTR at the Origin-Destination (OD) level and the segment level. Each OD was divided into several segments with different interruption types to determine which segments have the lowest reliability and the most extended delay. The evaluation was based on several measures according to the Federal Highway Administration (FHWA), such as the buffer time, Buffer Index (BI), Travel Time Index (TTI), 95th percentile, standard deviation, and Coefficient of Variati"
+   },
+   {
+    "id": "W3112968276",
+    "year": 2020,
+    "title": "Examining the Impact of Adverse Weather on Travel Time Reliability of Urban Corridors in Shanghai",
+    "abstract": "Travel time reliability (TTR) is widely used to evaluate transportation system performance. Adverse weather condition is an important factor for affecting TTR, which can cause traffic congestions and crashes. Considering the traffic characteristics under different traffic conditions, it is necessary to explore the impact of adverse weather on TTR under different conditions. This study conducted an empirical travel time analysis using traffic data and weather data collected on Yanan corridor in Shanghai. The travel time distributions were analysed under different roadway types, weather, and time of day. Four typical scenarios (i.e., peak hours and off-peak hours on elevated expressway, peak h"
+   },
+   {
+    "id": "W3110674559",
+    "year": 2020,
+    "title": "Systemic evaluation of spatio-temporal variations in travel time reliability due to a toll road over time",
+    "abstract": "This paper evaluates the effectiveness of toll roads in reducing congestion and improving travel time reliability on streets within its vicinity, over time. The data, from the year 2013 to 2017, for the Triangle Expressway in the city of Raleigh, North Carolina was used in the systemic evaluation process. The spatial and temporal variations in the travel time distributions on the toll road, parallel route, and near-vicinity cross-streets (in a 2-mile buffer) were evaluated. The average travel time (ATT), the 95th percentile travel time (or planning time, PT), the buffer time (BT), and the buffer time index (BTI) were computed for each link by the day-of-the-week and the time-of-the-day. Thou"
+   }
+  ]
  },
  "C::overconfidence || passenger information::post2019": {
   "status": "ok",
@@ -138573,12 +138663,13 @@
   "papers": []
  },
  "C::tramway construction || walking behavior::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4402990211"
+  "queries": [
+   "tramway construction walking behavior",
+   "tram line impact on pedestrian walking"
   ],
-  "resolved": [
+  "papers": [
    {
     "id": "W4398767405",
     "year": 2024,
@@ -138586,74 +138677,104 @@
     "abstract": "Sustainable urban mobility transitions require various measures that impact peoples\u2019 everyday lives. Implementing these measures, such as transport infrastructure projects, requires public acceptance. However, there is a lack of research on how sustainable urban mobility transitions impact commuters\u2019 emotional experiences. This study aims to understand the formation of emotional commuting experiences and to analyse the impact of the introduction of a tramway on those experiences. The findings are mainly based on qualitative data (33 interviews) but also on quantitative data on the participants\u2019 commuting behaviour collected in a Finnish city, Tampere, which launched a new tramline a couple o"
    },
    {
+    "id": "W4402990211",
+    "year": 2024,
+    "title": "The Arrival of the Tramway in Algeria: What Impacts on the City? Case Studies of the Oran and Constantine Tramways",
+    "abstract": "With the introduction of tramway systems in major cities, the Algerian government aims to promote the urban transport sector and foster opportunities for development within the urban fabric through the transitions and effects of tramway projects. Oran and Constantine, the capital cities of Western and Eastern Algeria respectively, are two regional metropolises that catalyze dynamic growth in their surrounding territories by providing employment opportunities and essential services. The implementation of tramway lines in Oran and Constantine has led to several significant changes: an enhancement of the transportation network, a revitalization of neighborhoods traversed by the tramway, and shi"
+   },
+   {
     "id": "W4287815805",
     "year": 2020,
     "title": "Direct and spillover effects of a new tramway line on the commercial vitality of peripheral streets. A synthetic-control approach",
     "abstract": "In cities, the creation of public transport infrastructure such as light rails can cause changes on a very detailed spatial scale, with different stories unfolding next to each other within a same urban neighborhood. We study the direct effect of a light rail line built in Florence (Italy) on the retail density of the street where it was built and and its spillover effect on other streets in the treated street's neighborhood. To this aim, we investigate the use of the Synthetic Control Group (SCG) methods in panel comparative case studies where interference between the treated and the untreated units is plausible, an issue still little researched in the SCG methodological literature. We fram"
    }
-  ],
-  "lookup_rounds": 1,
-  "queries": [
-   "tramway construction walking behavior",
-   "tram line impact on pedestrian walking"
-  ],
-  "error": "lookup failed for ['W4402990211']"
+  ]
  },
  "C::cost reduction || cycling frequency::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4395451273",
-   "W4281748762"
+  "queries": [
+   "cost reduction cycling frequency",
+   "bike cost reduction cycling frequency incentive"
   ],
-  "resolved": [
+  "papers": [
+   {
+    "id": "W4395451273",
+    "year": 2024,
+    "title": "Who owns bikes and e-bikes? Insights from a cycling survey in Australia",
+    "abstract": "Cycling provides numerous mental and physical health benefits, and owning a bike is a prerequisite for engaging in cycling activities in most cases. Using data from a 2022 cycling survey (n = 2065), this paper examines bike ownership in Sydney, Australia, including conventional and e-bikes. We find being male, younger age, higher education and income levels, and pos-itive attitude contribute to bike ownership, while paying rent, living in apartments and having foreign origin reduce the likelihood of owning a bike. Young adults aged 25\u201334 have lower conventional bike ownership than adjacent age groups, but reported highest e-bike ownership, and access to shared bikes among all age groups. E-b"
+   },
    {
     "id": "W3136041234",
     "year": 2021,
     "title": "The rise of the e-bike: Towards an extension of the practice of cycling?",
     "abstract": "E-bikes are bicycles with a battery-powered motor assisting the rider. With sales rising rapidly in many countries, e-bikes are likely to become a key component of a transition towards a low-carbon mobility. However, there is a scarcity of research into either the similarities or the differences between the practice of e-cycling and conventional cycling. The paper proposes a theoretical framework to address (e-)cycling based on the notions of motility (individuals\u2019 cycling potential) and bikeability (spaces\u2019 hosting potential). The framework is applied to a large-scale survey (14,000 bike commuters in Switzerland). The analysis shows that the e-bike makes it possible to overcome some of the "
+   },
+   {
+    "id": "W4281748762",
+    "year": 2022,
+    "title": "Why people fail to bike the talk: Car dependence as a barrier to cycling",
+    "abstract": "Antecedent conditions of cycling have been extensively studied, yet barriers that prevent individuals from choosing bicycle transportation are less known. The present study, conducted on a sample of individuals who were both cyclists and drivers (N = 280), investigated whether dependence on car transportation significantly reduces cycling frequency. It also assessed the predictive validity of a larger set of cycling determinants that included moral, objective environmental, demographic and car-related variables. Responses were analyzed using a structural equation modeling approach. Results show that moral considerations do little to predict cycling frequency and that car-related factors such"
    }
-  ],
-  "lookup_rounds": 1,
-  "queries": [
-   "cost reduction cycling frequency",
-   "bike cost reduction cycling frequency incentive"
-  ],
-  "error": "lookup failed for ['W4395451273', 'W4281748762']"
+  ]
  },
  "C::cancer care costs || risk sharing::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W4385186003",
-   "W4379281151",
-   "W3129260666"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "cancer care costs risk sharing",
    "risk-sharing agreements cancer drugs cost",
    "risk sharing oncology costs",
    "managed entry agreements cancer care costs"
   ],
-  "error": "lookup failed for ['W4385186003', 'W4379281151', 'W3129260666']"
+  "papers": [
+   {
+    "id": "W4385186003",
+    "year": 2023,
+    "title": "Implementing outcomes-based risk-sharing agreements: an integrative review of applications in blood cancer in the UK and beyond",
+    "abstract": "INTRODUCTION: Outcomes-based risk-sharing agreements (OBRSA) have been increasingly used worldwide to manage uncertainty in value assessments. This review aimed to summarize motivations, barriers, and facilitators to implementing OBRSAs with a specific focus on therapies for hematological cancer. AREAS COVERED: An integrative review was conducted based on a scoping of existing reviews on the topic and reports published by UK NICE. Findings from 16 articles and 10 reports were summarized and categorized into three themes: applications in blood cancer drugs, motivations for adoption, and barriers and facilitators to implementation. EXPERT OPINION: There was a dissociation between the theoretic"
+   },
+   {
+    "id": "W4379281151",
+    "year": 2023,
+    "title": "Evaluation of a risk-sharing agreement for atezolizumab treatment in second- and third-line NSCLC patients: A strategy in order to improve access in low income countries.",
+    "abstract": "e18683 Background: A targeted treatment approach using anti-PDL1 agents can maximize clinical benefits. However, this type of treatment is expensive, resulting in barriers to treatment access. PD-L1 expression is a predictor of outcomes for patients treated with immune checkpoint inhibitors. There is extensive evidence about the clinical benefits maintained in patients who respond to immunotherapy treatment. The aim of this study is to evaluate the economic implications of implementing a risk-sharing agreement (RSA) for atezolizumab in non-small cell lung cancer patients (NSCLC). Methods: We developed a prospective cost analysis of a RSA for atezolizumab as a second-line (or above) therapy i"
+   },
+   {
+    "id": "W3129260666",
+    "year": 2021,
+    "title": "How Risky Is That Risk Sharing Agreement? Mean-Variance Tradeoffs and Unintended Consequences of Six Common Risk Sharing Agreements",
+    "abstract": "Background. Pharmaceutical risk sharing agreements (RSAs) are commonly used to manage uncertainties in costs and/or clinical benefits when new drugs are added to a formulary. However, existing mathematical models of RSAs ignore the impact of RSAs on clinical and financial risk. Methods. We develop a model in which the number of patients, total drug consumption per patient, and incremental health benefits per patient are uncertain at the time of the introduction of a new drug. We use the model to evaluate the impact of six common RSAs on total drug costs and total net monetary benefit (NMB). Results. We show that, relative to not having an RSA in place, each RSA reduces expected total drug co"
+   }
+  ]
  },
  "C::information overload || research methodology::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4381548764",
-   "W4281557298",
-   "W4307244592"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "information overload research methodology",
    "information overload methodological challenges research methods"
   ],
-  "error": "lookup failed for ['W4381548764', 'W4281557298', 'W4307244592']"
+  "papers": [
+   {
+    "id": "W4381548764",
+    "year": 2023,
+    "title": "Dealing with information overload: a comprehensive review",
+    "abstract": "Information overload is a problem that is being exacerbated by the ongoing digitalization of the world of work and the growing use of information and communication technologies. Therefore, the aim of this systematic literature review is to provide an insight into existing measures for prevention and intervention related to information overload. The methodological approach of the systematic review is based on the PRISMA standards. A keyword search in three interdisciplinary scientific databases and other more practice-oriented databases resulted in the identification of 87 studies, field reports, and conceptual papers that were included in the review. The results show that a considerable numb"
+   },
+   {
+    "id": "W4281557298",
+    "year": 2022,
+    "title": "Information overload: a concept analysis",
+    "abstract": "Purpose With the shift to an information-based society and to the de-centralisation of information, information overload has attracted a growing interest in the computer and information science research communities. However, there is no clear understanding of the meaning of the term, and while there have been many proposed definitions, there is no consensus. The goal of this work was to define the concept of \u201cinformation overload\u201d. In order to do so, a concept analysis using Rodgers' approach was performed. Design/methodology/approach A concept analysis using Rodgers' approach based on a corpus of documents published between 2010 and September 2020 was conducted. One surrogate for \u201cinformati"
+   },
+   {
+    "id": "W4307244592",
+    "year": 2022,
+    "title": "Tackling the Information Overload",
+    "abstract": "Vogler and Meissner provide an overview of the growing amount of research in the field of crisis communication conducted with automated content analysis. They show which particular set of methods is applied, which research interests are pursued, and then structure the existing research according to the four primary areas of crisis communication: organizational crises, public health crises, disasters, and political crises. In addition to the potential benefits of automated content analysis, Vogler and Meissner discuss two major problems of the method: missing analytical depth and insufficient validity. They argue that manual labor is still crucial for validating, analyzing, and making sense o"
+   }
+  ]
  },
  "C::new orleans || traffic congestion detection::post2019": {
   "status": "ok",
@@ -138667,59 +138788,89 @@
   "papers": []
  },
  "C::basic research || walking promotion::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4400932394",
-   "W4210838182",
-   "W3111208906"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "basic research walking promotion",
    "basic research evidence walking promotion intervention"
   ],
-  "error": "lookup failed for ['W4400932394', 'W4210838182', 'W3111208906']"
+  "papers": [
+   {
+    "id": "W4400932394",
+    "year": 2024,
+    "title": "A Grounded Theory of Walking for Health Promotion in Older Urban Adults",
+    "abstract": "BACKGROUND AND OBJECTIVES: Walking enhances the health, quality of life, and independence of older adults. However, a global decline in urban walking necessitates a re-evaluation of segmented, quantitative approaches to policies and theoretical frameworks in geriatric medicine for promoting walking among older adults. This study conceptualized the perceptions, experiences, and behaviors regarding walking, from a health promotion perspective, among older urban adults. RESEARCH DESIGN AND METHODS: Pedestrian-friendly communities were explored for older adults in Seoul, South Korea, using a grounded theory. Thirty-eight older adults actively engaged in walking were recruited between July and De"
+   },
+   {
+    "id": "W4210838182",
+    "year": 2022,
+    "title": "Effectiveness of Financial Incentives for a Pedometer-Based Walking Promotion Program",
+    "abstract": "Physical inactivity contributes significantly to poor health and the onset of disease. Physical inactivity is also associated with severe economic burdens. Japan\u2019s Ministry of Health, Labor and Welfare (MHLW) cites the provision of various health promotion incentives aimed at health-indifferent groups, which are made up of individuals less interested in health promotion. This study investigated the relationship between medical costs and a pedometer-based walking program providing monetary incentives based on daily step counts. The study sample included 16,816 citizens aged 40\u201375 years who lived in Takaishi City and were enrolled in the NIH from October 2016 to March 2018. The results of the "
+   },
+   {
+    "id": "W3111208906",
+    "year": 2020,
+    "title": "Understanding the walking behaviour of older adults in walking groups.",
+    "abstract": "Background: Older adults are one of the least active groups within the population. Despite well documented health benefits of being physically active, older adults in the main are not sufficiently active to enjoy such health benefits. Walking is the most popular form of physical activity (PA) for older adults, and is the most promising form of PA to reduce inactivity. Group based walking is also known to be popular with older adults because it offers enhanced social opportunities. Understanding why older adults start and especially continue to walk in groups is important to effectively promote walking in this age group. Paths for All (PfA) is a Scottish charity that champions walking, and wa"
+   }
+  ]
  },
  "C::cargo capacity || price elasticity::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0131",
-  "failed_ids": [
-   "W4362470837",
-   "W7208525040",
-   "W4388840125"
-  ],
-  "resolved": [],
-  "lookup_rounds": 1,
   "queries": [
    "cargo capacity price elasticity",
    "air cargo capacity price elasticity of demand freight rates"
   ],
-  "error": "lookup failed for ['W4362470837', 'W7208525040', 'W4388840125']"
+  "papers": [
+   {
+    "id": "W4362470837",
+    "year": 2023,
+    "title": "The impact of security oversight on air cargo price and demand",
+    "abstract": ""
+   },
+   {
+    "id": "W7208525040",
+    "year": 2021,
+    "title": "Price Elasticity of Luggage in Switzerland Optimizing Airlines\u2019 Ancillary Revenues",
+    "abstract": "Airlines around the world change their luggage models affecting significantly customer experi-ence and their behavior. Prices of airfares erode what forces airlines to unbundle luggage from the base airfare. Airlines therefore offer cheaper airfares and realize ancillary revenues. This thesis investigates the use of a base ticket option without any luggage apart from a personal item. It aims to elaborate the price elasticity for different ticket options used by various airlines. To evaluate the price elasticity of luggage a choice-based conjoint analysis with over 200 partic-ipants in the German-speaking part of Switzerland is conducted. The analysis of the results shows the importance of di"
+   },
+   {
+    "id": "W4388840125",
+    "year": 2023,
+    "title": "STUDY OF THE ELASTICITY OF CUSTOMER DEMAND FOR THE PRICE OF THE USE OF FREIGHT WAGONS",
+    "abstract": "Pricing for the service of using freight cars using data from past periods reduces the income of JSC \u00abUkrzaliznytsia\u00bb. The transition to the market price of the service will allow the company to increase demand and income from the use of freight cars."
+   }
+  ]
  },
  "C::air travel || planning time index::post2019": {
-  "status": "lookup_error",
+  "status": "ok",
   "job": "main_C_0132",
-  "failed_ids": [
-   "W4367309501",
-   "W3087486933"
-  ],
-  "resolved": [
-   {
-    "id": "W4283701218",
-    "year": 2022,
-    "title": "Travel time reliability in transportation networks: A review of methodological developments",
-    "abstract": ""
-   }
-  ],
-  "lookup_rounds": 1,
   "queries": [
    "air travel planning time index",
    "planning time index airport flight",
    "planning time index air travel reliability",
    "planning time index flight delay"
   ],
-  "error": "lookup failed for ['W4367309501', 'W3087486933']"
+  "papers": [
+   {
+    "id": "W4367309501",
+    "year": 2023,
+    "title": "Impact of COVID-19\u2013Related Travel Restrictions on the Environment and Travel Time Reliability",
+    "abstract": "This study analyzes the effect of the restrictions in traffic movement enforced in order to combat the spread of coronavirus on air quality and travel time reliability under heterogeneous and laneless traffic conditions. A comparative analysis was conducted to examine quantity of pollutants, average travel time distributions (TTD), and their associated travel time reliability (TTR) metrics during the COVID-19 pandemic, postpandemic, and during partial restrictions. Pollutants data (PM2.5, NO2, and NOX) and travel time data for selected locations from Chennai City in India were collected for a sample period of one week using Wi-Fi sensors and state-run air quality monitoring stations. It was "
+   },
+   {
+    "id": "W3087486933",
+    "year": 2020,
+    "title": "Travel Time Reliability to Airport: Review and Assessment",
+    "abstract": "Researches related to travel time reliability (TTR) and variability were commenced in the late 70s and still are regarded as few of the indefinite fields in travel time related studies. Former outlines the probability of reachability and the latter, one of the least explored areas, highlights the inconsistency of travel time. According to the definitions of reliability stated in different studies, researchers always preferred to rationalize it as measure of user perception. This paper reviews the existing researches on network TTR, user based TTR, variability, and travel behaviour with special reference to airport access. It also compares mean variance and scheduling models, studied and asse"
+   },
+   {
+    "id": "W4283701218",
+    "year": 2022,
+    "title": "Travel time reliability in transportation networks: A review of methodological developments",
+    "abstract": ""
+   }
+  ]
  }
 }
