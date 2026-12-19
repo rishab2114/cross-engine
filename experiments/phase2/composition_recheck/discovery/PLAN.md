@@ -1,0 +1,18 @@
+# Discovery challenge • visible development protocol
+
+19 December 2026 UTC. Freeze before scoring. Separate from registered and historical experiments. These tasks were selected by the developer after reading the dataset descriptions. They are familiar public datasets, so this is a computational holdback, not an independently unseen scientific discovery. No model pretraining claims.
+
+## Transfer of a learned scaling relationship
+
+Train a new Cross Engine transformation operator on positive diamond dimensions x, y, z and mass (carat). Use all positive rows, no outlier tuning. Learn a single power product from exponents {0,1,2,3} for each input, minimizing log squared error after fitting one log intercept. Retain the profile of every candidate. Source columns are given, coefficients and powers are not. Freeze the selected law before fitting target tasks.
+
+* Primary target is volume from diameter (the column called Girth actually records diameter) and height, in the R black cherry trees dataset. This pairing deliberately favors geometry.
+* Stress target is penguin mass from bill length, bill depth and flipper length. Different measurements need not be interchangeable. No claim about species mechanisms.
+* No target name, expected equation, unit coefficient, answer or row ID is a ranking feature. Enumerate assignments from donor axes onto all target axes. Allow repeats for the two-axis target. Choose by calibration log squared error with deterministic lexicographic ties. Retain unresolved competing assignments. A fitted intercept absorbs constant units and shape, never claim dimensional equivalence.
+* Use eight calibration observations per target. Group identical positive predictor tuples. Order groups by SHA-256 of the JSON list of floats in original column order with default Python separators. Use first eight groups, one row each, exclude any remaining group duplicates from testing. Test all remaining groups. Fit all baselines on the same eight measurements. Save forecasts and calibration IDs before scoring target labels.
+* Compare geometric mean, ordinary log-linear regression, target-only integer power search, fixed geometry (diameter squared times height, or product of three dimensions), and the same transfer using a seeded random permutation of source labels (NumPy default_rng 73). One forecast per arm per row. Primary metric mean absolute log error. Also show MAE in original units. Paired 95% percentile intervals from 5,000 resamples of held-out predictor groups, seed 73. No pooling targets, testing across alternate seeds, or selection on test outcomes. These intervals condition on calibration and ignore related observations beyond exact predictor ties. Matching a textbook law counts as recovery only. A tie cannot establish incremental value.
+* For mechanism sensitivity, repeat donor fitting after replacing mass by mass times z and by mass divided by z. Check if the fitted z exponent shifts by +1 and −1 respectively. These are synthetic perturbations, not interventions on actual stones.
+
+## Composition check
+
+Also use the original M1 conditional composer on twelve new constructed worlds with two partial numerical laws, distractors and intermediate unit changes. Check correct quantitative consequences, renamed variables, reversed mechanism signs, incompatible units and missing evidence separately. Use the fixed first conditional path connecting the query endpoints, and compare a naive product without unit conversion. Exact joint success requires original, renaming and sign change. Treat invalid evidence as unresolved without deleting the speculative proposal. These controls are authored by the implementer and cannot independently verify scientific quality.
