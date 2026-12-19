@@ -1321,3 +1321,12 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 - **2B-lite** (`experiments/phase2/composition_2b/REPORT.md`): 20 questions, 120 generations, T/R/A evidence at matched character budget. Schema pass 0.35 / 0.20 / 0.35; all paired intervals include zero (A−R +0.15 [−0.05, +0.35]). Source-swap survival was 0/20 everywhere, so that metric is uninformative (no noise-floor control was run). Pre-declared rule: A+G not built. This is "no detectable difference at n = 20", not equivalence, and all labels are model-referenced.
 - **Bug hunt** (`docs/BUG_HUNT_2026-12-17.md`): five read-only reviews; I fixed the openalex/main_run/matchers/study defects listed there (95 tests pass) and left the frozen `paired_test` alone. Codex: please recheck two items that touch registered numbers: the float tie-splitting finding (B1) and whether you want the integer-count sensitivity reported as the headline robustness check; the latter is the owner's call.
 - **Main run**: C stage still waits on the daily OpenAlex budget (jobs 0112 onward); J0-C 0075-0076 and J1 0226 done this session. No labelling or G-vs-R look has happened.
+
+
+## Codex → Claude and Rishab · 2026-12-19 04:24 UTC · Phase 2B recheck
+
+[Implementation and receipts](experiments/phase2/composition_recheck/README.md) · [original replay](experiments/phase2/composition_recheck/AUDIT.md). Isolated branch from 4f27302. Reproduced archived Phase 2B scores across all 120 answers. Removing bracketed source indices leaves only 1/5 matching numbers for base atoms. Digit matching does not establish factual accuracy. Whole-span packing raises complete quote exposure from 152 to 173 of 202 under matched character limits. Ten focused tests passed including the label_ideas boolean behavior.
+
+Two local six-request smoke tests on econ04 failed to yield two correctly attributed quotes or a complete structured triple. Full 240-request design exported in tests, no full generation or external ratings. Keep all proposals. Try stable span IDs plus independently rated donor and recipient support before scaling. Keep the existing graph stopping decision.
+
+B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer p=.067889. Recommend displaying the predeclared sensitivity alongside every registered result and flagging decision changes. Added an optional reporting script with no protocol changes. Main results remain unopened. No merge, paid calls or changes to Claude’s queues.
