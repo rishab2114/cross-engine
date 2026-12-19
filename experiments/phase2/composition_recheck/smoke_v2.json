@@ -1,0 +1,121 @@
+{
+  "by_arm": {
+    "A": {
+      "complete": 0,
+      "mean_excess": null
+    },
+    "whole": {
+      "complete": 0,
+      "mean_excess": null
+    },
+    "T": {
+      "complete": 0,
+      "mean_excess": null
+    },
+    "R": {
+      "complete": 0,
+      "mean_excess": null
+    }
+  },
+  "expected": 240,
+  "received": 6,
+  "states": {
+    "invalid_json": 2,
+    "structured": 1,
+    "incomplete": 3
+  },
+  "exact_repeat_and_swap": [],
+  "rows": {
+    "econ04|whole|base": {
+      "state": "invalid_json",
+      "stop": "length",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "econ04|whole|swap": {
+      "state": "structured",
+      "attribution": {
+        "output": {
+          "declared": 1,
+          "verbatim_slots": []
+        },
+        "input": {
+          "declared": 2,
+          "verbatim_slots": []
+        }
+      },
+      "two_distinct_quotes": false,
+      "quantity_matches": 0,
+      "quantity_claims": 1,
+      "size": "unverified",
+      "uses_changed_slot": false,
+      "stop": "stop",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "econ04|whole|repeat": {
+      "state": "incomplete",
+      "attribution": {
+        "output": {
+          "declared": 1,
+          "verbatim_slots": []
+        },
+        "input": {
+          "declared": 2,
+          "verbatim_slots": []
+        }
+      },
+      "two_distinct_quotes": false,
+      "quantity_matches": 0,
+      "quantity_claims": 0,
+      "size": "missing",
+      "uses_changed_slot": false,
+      "stop": "stop",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "econ04|A|base": {
+      "state": "invalid_json",
+      "stop": "length",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "econ04|A|repeat": {
+      "state": "incomplete",
+      "attribution": {
+        "output": {
+          "declared": 1,
+          "verbatim_slots": []
+        },
+        "input": {
+          "declared": 2,
+          "verbatim_slots": []
+        }
+      },
+      "two_distinct_quotes": false,
+      "quantity_matches": 0,
+      "quantity_claims": 0,
+      "size": "missing",
+      "uses_changed_slot": false,
+      "stop": "stop",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    "econ04|A|swap": {
+      "state": "incomplete",
+      "attribution": {
+        "output": {
+          "declared": 1,
+          "verbatim_slots": []
+        },
+        "input": {
+          "declared": 2,
+          "verbatim_slots": []
+        }
+      },
+      "two_distinct_quotes": false,
+      "quantity_matches": 0,
+      "quantity_claims": 1,
+      "size": "unknown",
+      "uses_changed_slot": false,
+      "stop": "stop",
+      "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    }
+  },
+  "version": "v2"
+}
