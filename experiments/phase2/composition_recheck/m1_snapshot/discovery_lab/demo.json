@@ -1,0 +1,9 @@
+[
+  {"id":"p1","title":"Constructed A","abstract":"For each 2 kW increase in power, heat rises by 3 K."},
+  {"id":"p2","title":"Constructed B","passages":[{"section":"Results","text":"For each 1 K increase in heat, flow falls by 4 L/s."}]},
+  {"id":"p3","title":"Constructed C","abstract":"For each 2 mL/s increase in flow, distance rises by 1 m."},
+  {"id":"p4","title":"Constructed D","abstract":"The measurement of x is delayed by one step."},
+  {"id":"p5","title":"Constructed E","abstract":"x[t+1] = x[t] + 1.2*(r-x[t])."},
+  {"id":"p6","title":"Constructed F","abstract":"inventory[t+1] = inventory[t] + replenishment - demand."},
+  {"id":"p7","title":"Constructed G","abstract":"queue[t+1] = queue[t] + arrivals - processing."}
+]

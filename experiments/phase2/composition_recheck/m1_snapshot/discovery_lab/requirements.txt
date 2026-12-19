@@ -1,0 +1,10 @@
+numpy==1.26.4
+scipy==1.17.0
+scikit-learn==1.8.0
+rank-bm25==0.2.2
+pydantic==2.14.4
+sympy==1.14.0
+duckdb==2.0.1
+pytest==9.2.0
+# Optional dense path requires onnxruntime 1.32.0 and tokenizers 0.23.3.
+# Optional local proposals require llama-cpp-python 0.3.38 and a ChatML GGUF.
