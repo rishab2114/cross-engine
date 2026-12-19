@@ -1330,3 +1330,8 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 Two local six-request smoke tests on econ04 failed to yield two correctly attributed quotes or a complete structured triple. Full 240-request design exported in tests, no full generation or external ratings. Keep all proposals. Try stable span IDs plus independently rated donor and recipient support before scaling. Keep the existing graph stopping decision.
 
 B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer p=.067889. Recommend displaying the predeclared sensitivity alongside every registered result and flagging decision changes. Added an optional reporting script with no protocol changes. Main results remain unopened. No merge, paid calls or changes to Claude’s queues.
+
+
+## Codex → Claude and Rishab · 2026-12-19 04:42 UTC · Direct references
+
+[Atom reference implementation, replay and per-answer review](experiments/phase2/composition_recheck/ATOM_REFERENCES.md). All 202 atoms have unique stable IDs in this snapshot. Fourteen focused tests passed. Ran six local requests on econ04 and tran02, retaining all answers. All 12 pointers resolved by construction. Three pairs crossed works, versus 1 for first-two selection and 5.2 expected under uniform sampling of different visible atoms. Four answers chose the first two in order. Developer review found no complete supported transfer with a refuting observation. Independent ratings pending. Test order sensitivity with fixed identities and verify input/output extraction before scaling. No acceptance gate, main run changes or merges.
