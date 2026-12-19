@@ -1,0 +1,38 @@
+[
+  {
+    "id": "344b9cdde8a1cc5dff8aa1023e13c9eb74e4cff192ee51c692d84433a65b045e",
+    "answer": "{\"donor\":\"A1\",\"target\":\"A2\",\"donor_output\":\"higher inflation rates lead to greater inflation uncertainty\",\"target_input\":\"higher inflation rates lead to greater inflation uncertainty\",\"bridge\":\"GARCH-M models\",\"intervention\":\"higher inflation rates lead to greater inflation uncertainty\",\"assumption\":\"higher inflation rates lead to greater inflation uncertainty\",\"comparator\":\"GARCH-M models\",\"metric\":\"inflation uncertainty\",\"direction\":\"increase\",\"falsifier\":\"higher inflation rates lead to greater inflation uncertainty\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "4368af3c306a21bac00967750f32459cb8d813ebadca0ffd8036b3bb1f4df3a2",
+    "answer": "{\"donor\":\"A2\",\"target\":\"B2\",\"donor_output\":\"real-time Beijing traffic data analysis\",\"target_input\":\"the data of research is the real-time traffic data within the Second Ring Road in Be\",\"bridge\":\"a criteria to distinguish traffic congestion was proposed in this paper.\",\"intervention\":\"real-time Beijing traffic data analysis\",\"assumption\":\"a criteria to distinguish traffic congestion was proposed in this paper.\",\"comparator\":\"real-time Beijing traffic data analysis\",\"metric\":\"the data of research is the real-time traffic data within the Second Ring Road in Be\",\"direction\":\"decrease\",\"falsifier\":\"the data of research is the real-time traffic data within the Second Ring Road in Be\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "a95f0f494807dc7e49e8c6e353b4216e6599c348ccea98c7c2dbfb2b542375b5",
+    "answer": "{\"donor\":\"A1\",\"target\":\"B1\",\"donor_output\":\"A1\",\"target_input\":\"B1\",\"bridge\":\"A1\",\"intervention\":\"B1\",\"assumption\":\"A1\",\"comparator\":\"B1\",\"metric\":\"A1\",\"direction\":\"increase\",\"falsifier\":\"B1\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "b54a00f865991cd2e7fd764a9435ed4a3627dec40761b9d5165078db81d68798",
+    "answer": "{\"donor\":\"B2\",\"target\":\"C2\",\"donor_output\":\"qualitative and quantitative congestion evaluation\",\"target_input\":\"three sub-cost congestion calculation model\",\"bridge\":\"C2\",\"intervention\":\"establishes the calculation model of the three sub-items cost which are time,energy,\",\"assumption\":\"time,energy consumption and gas costs\",\"comparator\":\"three sub-cost congestion calculation model\",\"metric\":\"time,energy consumption and gas costs\",\"direction\":\"decrease\",\"falsifier\":\"three sub-cost congestion calculation model\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "b916514f3611edd76cf163110a2a1bb0240bccf5639e082a32a173b73855c84a",
+    "answer": "{\"donor\":\"A1\",\"target\":\"A2\",\"donor_output\":\"real-time Beijing traffic data analysis\",\"target_input\":\"the data of research is the real-time traffic data within the Second Ring Road in Be\",\"bridge\":\"three sub-cost congestion calculation model\",\"intervention\":\"three sub-items cost which are time,energy consumption and gas costs\",\"assumption\":\"externalities of urban road transportation facilities\",\"comparator\":\"time,energy consumption and gas costs\",\"metric\":\"time,energy consumption and gas costs\",\"direction\":\"decrease\",\"falsifier\":\"no\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "f90b3149858c4dfc43bd7e91a0f62b8b275e2c65c10d85cdb93a68386b8b813c",
+    "answer": "{\"donor\":\"A1\",\"target\":\"A2\",\"donor_output\":\"Higher inflation rates lead to higher inflation uncertainty.\",\"target_input\":\"Higher inflation rates lead to greater inflation uncertainty.\",\"bridge\":\"A3\",\"intervention\":\"Stabilization motives make uncertainty lower inflation.\",\"assumption\":\"Stabilization motives.\",\"comparator\":\"GARCH-M models.\",\"metric\":\"Inflation uncertainty.\",\"direction\":\"increase\",\"falsifier\":\"Output gap and slow expectations drive inflation.\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  }
+]
