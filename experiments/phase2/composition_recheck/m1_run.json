@@ -1,0 +1,48 @@
+{
+  "question": "Which interventions change congestion or inflation, and under what conditions?",
+  "input_hash": "7068fa8fe7f1b4441c5ba4a371413cc4e2f9575c0490353685d86dfae9f22358",
+  "records": 100,
+  "works": 100,
+  "spans": 673,
+  "mapped_spans": 8,
+  "transformations": {
+    "procedure": 7,
+    "signed": 1
+  },
+  "proposals": {
+    "unresolved": 56,
+    "inferred analogy only": 28,
+    "speculative": 2
+  },
+  "operators": {
+    "sequence": 56,
+    "analogy": 28,
+    "random": 1,
+    "ranked": 1
+  },
+  "seed": 13,
+  "elapsed_s": 85.30263526300001,
+  "models": [
+    "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  ],
+  "code": {
+    "test_m1.py": "16051aed8655adcc2bf289f5fbf75b20454ffc2f971af64504658dddf7ef40d0",
+    "interventions.py": "cb0e577ab0fd8ebbcbde7cfaf9d27296cc57c0d7a340b2cc4e5271dc5984cc51",
+    "check_math.py": "22bcf02eabf552fb6b313ca6a76c390fdb8487431a1bfa02daf93bbbdafa7f7f",
+    "bindings.py": "484750dd31d5a91bb9039ce04e9f24ed0d7b9942cc91dceb824e0301316e9401",
+    "episode.py": "f32a019790e5a7de345969ca257a02a4f1c1d81c15ad2825bc01286ae4e440bc",
+    "reasoning.py": "dd27086f2f01c951d529a29a090265daffc8796da94e06811ad54514d7a4d675",
+    "alignment.py": "fdbaba20004ced3177193faa65ca32541589c8b5cfda9b3f8b3ff91f93a11cf9",
+    "representation.py": "fe95d292ca5526d19074c60e68d1c59d9c33b412f645fba30e56bacea3b9a8d6"
+  },
+  "outputs": {
+    "portfolio.jsonl": "e8979404f2d2eb80162f444f1702ef0fd6335241e4bab66051792e23c141dcfc",
+    "records.duckdb": "c78cfc31038754b04563541c9d4db987bb352ff60ca642b8a05aaa13c4ca2212",
+    "bridges.json": "0c604e5b9cfe16bc0434a95e3e1d5ee3187f0329ceed43c360c193896dc0440c",
+    "rankings.json": "b7f8f71ab689b1748b7fdaef7ae47f93972fe2fb744671b3cb5f66834826826f",
+    "bindings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "external_calls": 0,
+  "stage": "visible development"
+}

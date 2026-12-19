@@ -1,0 +1,174 @@
+{
+  "stage": "spent development",
+  "model_calls": "replayed",
+  "works": 100,
+  "passages": 673,
+  "mapped": 8,
+  "m1_proposals": {
+    "unresolved": 56,
+    "inferred analogy only": 28,
+    "speculative": 2
+  },
+  "controls": {
+    "check_math": {
+      "affine_cases": 81,
+      "feedback_cases": 41,
+      "errors": []
+    },
+    "interventions": {
+      "cases": {
+        "control": 12,
+        "rename": 12,
+        "sign": 12,
+        "wrong unit": 12,
+        "other owner": 12,
+        "scope": 12,
+        "conflict": 12,
+        "remove": 12,
+        "scale": 12,
+        "unknown assumption": 12
+      },
+      "errors": []
+    }
+  },
+  "phase2_atoms": 202,
+  "original": {
+    "same_work": 3,
+    "distinct": 3
+  },
+  "order": {
+    "tran02|refs|base": [
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "B1",
+        "B2"
+      ]
+    ],
+    "econ04|refs|base": [
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "D2",
+        "B2"
+      ]
+    ],
+    "econ04|refs|repeat": [
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "D2",
+        "D2"
+      ]
+    ],
+    "tran02|refs|repeat": [
+      [
+        "A2",
+        "B2"
+      ],
+      [
+        "B2",
+        "E2"
+      ]
+    ]
+  },
+  "chains": 3,
+  "ranker_same_top": false,
+  "scierc_replayed": true,
+  "human_review": "pending",
+  "forecast_metrics": {
+    "origins": 102,
+    "positive_forward": 102,
+    "negative_reverse": 102,
+    "inflation": {
+      "ar": {
+        "mae": 1.700763791903651,
+        "delta": 0.0,
+        "block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "persistence": {
+        "mae": 1.828725490196078,
+        "delta": 0.12796169829242757,
+        "block95": [
+          -0.0503026926709743,
+          0.3124561383707643
+        ]
+      },
+      "unrestricted": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      },
+      "reverse_only": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      },
+      "joint": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      }
+    },
+    "forward_vs_error_ar": {
+      "mae": 1.3345604038373546,
+      "delta": 0.07930435819228637,
+      "block95": [
+        -0.0395596798869178,
+        0.24994614909567597
+      ]
+    },
+    "uncertainty": {
+      "constant": {
+        "mae": 1.4156243960524006,
+        "delta": 0.0,
+        "block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forward": {
+        "mae": 1.3345604038373546,
+        "delta": -0.08106399221504565,
+        "block95": [
+          -0.13815253381938614,
+          -0.01655836166251465
+        ]
+      },
+      "recent": {
+        "mae": 1.2739023045609592,
+        "delta": -0.14172209149144163,
+        "block95": [
+          -0.4134486696388378,
+          0.13831412557078754
+        ]
+      },
+      "error_ar": {
+        "mae": 1.2552560456450685,
+        "delta": -0.16036835040733202,
+        "block95": [
+          -0.27958399401329403,
+          -0.06558224136108877
+        ]
+      }
+    }
+  }
+}

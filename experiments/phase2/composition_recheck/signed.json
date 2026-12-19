@@ -1,0 +1,198 @@
+{
+  "blob": "25175f7f706edeabe68d9791da0700fb60c93dbe",
+  "atoms": 202,
+  "edges": [
+    {
+      "uid": "1ba0a96c3650e0bd32dd46d6977f2a8416e000d2bfc012c9e9598b59813b8b07",
+      "work": "W2062936426",
+      "x": "negative output gap",
+      "y": "inflation",
+      "sign": -1,
+      "clause": "A negative output gap reduces inflation",
+      "conditions": "unresolved",
+      "status": "inferred from wording"
+    },
+    {
+      "uid": "dbff8c01b58ed6854ccd8ca2193765be1a0500fffa57d643e9607ed4f1a9e0ff",
+      "work": "W2093689735",
+      "x": "inflation rates",
+      "y": "inflation uncertainty",
+      "sign": 1,
+      "clause": "higher inflation rates lead to greater inflation uncertainty",
+      "conditions": "unresolved",
+      "status": "inferred from wording"
+    },
+    {
+      "uid": "f821d1b1c1d31106bb8bf9d844fa9eb052d130130abc7197f6e8ef6fa7c6c8f3",
+      "work": "W2093689735",
+      "x": "inflation uncertainty",
+      "y": "inflation",
+      "sign": -1,
+      "clause": "effect of inflation uncertainty on inflation is found to be negative",
+      "conditions": "unresolved",
+      "status": "inferred from wording"
+    },
+    {
+      "uid": "0afb0acfeab20d15d99321719075dc3880d5d2e4611461da71b626d3dfead2f7",
+      "work": "W2263203570",
+      "x": "inflation",
+      "y": "inflation uncertainty",
+      "sign": 1,
+      "clause": "increased inflation raises inflation uncertainty",
+      "conditions": "unresolved",
+      "status": "inferred from wording"
+    }
+  ],
+  "paths": [
+    {
+      "support": [
+        "1ba0a96c3650e0bd32dd46d6977f2a8416e000d2bfc012c9e9598b59813b8b07",
+        "0afb0acfeab20d15d99321719075dc3880d5d2e4611461da71b626d3dfead2f7"
+      ],
+      "path": [
+        "negative output gap",
+        "inflation",
+        "inflation uncertainty"
+      ],
+      "sign": -1,
+      "status": "speculative",
+      "assumptions": [
+        "comparable measures",
+        "lag order",
+        "stable populations",
+        "no confounding"
+      ]
+    },
+    {
+      "support": [
+        "f821d1b1c1d31106bb8bf9d844fa9eb052d130130abc7197f6e8ef6fa7c6c8f3",
+        "0afb0acfeab20d15d99321719075dc3880d5d2e4611461da71b626d3dfead2f7"
+      ],
+      "path": [
+        "inflation uncertainty",
+        "inflation",
+        "inflation uncertainty"
+      ],
+      "sign": -1,
+      "status": "speculative",
+      "assumptions": [
+        "comparable measures",
+        "lag order",
+        "stable populations",
+        "no confounding"
+      ]
+    },
+    {
+      "support": [
+        "0afb0acfeab20d15d99321719075dc3880d5d2e4611461da71b626d3dfead2f7",
+        "f821d1b1c1d31106bb8bf9d844fa9eb052d130130abc7197f6e8ef6fa7c6c8f3"
+      ],
+      "path": [
+        "inflation",
+        "inflation uncertainty",
+        "inflation"
+      ],
+      "sign": -1,
+      "status": "speculative",
+      "assumptions": [
+        "comparable measures",
+        "lag order",
+        "stable populations",
+        "no confounding"
+      ]
+    }
+  ],
+  "signs": [
+    1,
+    -1
+  ],
+  "metrics": {
+    "origins": 102,
+    "positive_forward": 102,
+    "negative_reverse": 102,
+    "inflation": {
+      "ar": {
+        "mae": 1.700763791903651,
+        "delta": 0.0,
+        "block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "persistence": {
+        "mae": 1.828725490196078,
+        "delta": 0.12796169829242757,
+        "block95": [
+          -0.0503026926709743,
+          0.3124561383707643
+        ]
+      },
+      "unrestricted": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      },
+      "reverse_only": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      },
+      "joint": {
+        "mae": 1.7881889915340097,
+        "delta": 0.08742519963035922,
+        "block95": [
+          0.035705226013482465,
+          0.15035559052434846
+        ]
+      }
+    },
+    "forward_vs_error_ar": {
+      "mae": 1.3345604038373546,
+      "delta": 0.07930435819228637,
+      "block95": [
+        -0.0395596798869178,
+        0.24994614909567597
+      ]
+    },
+    "uncertainty": {
+      "constant": {
+        "mae": 1.4156243960524006,
+        "delta": 0.0,
+        "block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forward": {
+        "mae": 1.3345604038373546,
+        "delta": -0.08106399221504565,
+        "block95": [
+          -0.13815253381938614,
+          -0.01655836166251465
+        ]
+      },
+      "recent": {
+        "mae": 1.2739023045609592,
+        "delta": -0.14172209149144163,
+        "block95": [
+          -0.4134486696388378,
+          0.13831412557078754
+        ]
+      },
+      "error_ar": {
+        "mae": 1.2552560456450685,
+        "delta": -0.16036835040733202,
+        "block95": [
+          -0.27958399401329403,
+          -0.06558224136108877
+        ]
+      }
+    }
+  }
+}

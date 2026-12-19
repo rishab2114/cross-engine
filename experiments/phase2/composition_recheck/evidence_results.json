@@ -1,0 +1,120 @@
+{
+  "inputs": {
+    "m1-test.json": "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1",
+    "transfer.all.json": "daba0b0c3ba7fad70dd314bc716da1eae1e656bf7d29a7ed5ef02d9a8a949d4a",
+    "orders.json": "f87af4c7ae5b1f557786aca84a86a5f79fe15f9f01ad5a5c67ff51f3fc8006fc"
+  },
+  "candidates": 3150,
+  "sources": 84,
+  "works": 12,
+  "rankings": {
+    "unranked": {
+      "directed": {
+        "total": 982,
+        "top20": 0,
+        "precision20": 0.0,
+        "recall20": 0.0,
+        "ndcg20": 0.0,
+        "first_rank": 143
+      },
+      "typed": {
+        "total": 5,
+        "top20": 0,
+        "precision20": 0.0,
+        "recall20": 0.0,
+        "ndcg20": 0.0,
+        "first_rank": 1971
+      }
+    },
+    "typed": {
+      "directed": {
+        "total": 982,
+        "top20": 6,
+        "precision20": 0.3,
+        "recall20": 0.006109979633401222,
+        "ndcg20": 0.30764418326126347,
+        "first_rank": 3
+      },
+      "typed": {
+        "total": 5,
+        "top20": 4,
+        "precision20": 0.2,
+        "recall20": 0.8,
+        "ndcg20": 0.4820304494229843,
+        "first_rank": 4
+      }
+    },
+    "exact": {
+      "directed": {
+        "total": 982,
+        "top20": 5,
+        "precision20": 0.25,
+        "recall20": 0.0050916496945010185,
+        "ndcg20": 0.24071142658750166,
+        "first_rank": 3
+      },
+      "typed": {
+        "total": 5,
+        "top20": 0,
+        "precision20": 0.0,
+        "recall20": 0.0,
+        "ndcg20": 0.0,
+        "first_rank": 850
+      }
+    },
+    "lexical": {
+      "directed": {
+        "total": 982,
+        "top20": 5,
+        "precision20": 0.25,
+        "recall20": 0.0050916496945010185,
+        "ndcg20": 0.24904557391393214,
+        "first_rank": 3
+      },
+      "typed": {
+        "total": 5,
+        "top20": 0,
+        "precision20": 0.0,
+        "recall20": 0.0,
+        "ndcg20": 0.0,
+        "first_rank": 914
+      }
+    },
+    "dense": {
+      "directed": {
+        "total": 982,
+        "top20": 7,
+        "precision20": 0.35,
+        "recall20": 0.007128309572301426,
+        "ndcg20": 0.3103929045960111,
+        "first_rank": 3
+      },
+      "typed": {
+        "total": 5,
+        "top20": 0,
+        "precision20": 0.0,
+        "recall20": 0.0,
+        "ndcg20": 0.0,
+        "first_rank": 37
+      }
+    },
+    "typed_dense": {
+      "directed": {
+        "total": 982,
+        "top20": 6,
+        "precision20": 0.3,
+        "recall20": 0.006109979633401222,
+        "ndcg20": 0.3237531138928304,
+        "first_rank": 1
+      },
+      "typed": {
+        "total": 5,
+        "top20": 4,
+        "precision20": 0.2,
+        "recall20": 0.8,
+        "ndcg20": 0.6110441047175732,
+        "first_rank": 1
+      }
+    }
+  }
+}

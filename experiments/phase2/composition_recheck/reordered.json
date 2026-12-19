@@ -1,0 +1,26 @@
+[
+  {
+    "id": "095b629093b5a62b131cb603627424c9327e2b529fe92767bc6f46fd468d5154",
+    "answer": "{\"donor\":\"D2\",\"target\":\"D2\",\"donor_output\":\"projections of household forecasts on realized inflation\",\"target_input\":\"D2\",\"bridge\":\"output gap\",\"intervention\":\"lower inflation\",\"assumption\":\"higher inflation\",\"comparator\":\"realized inflation\",\"metric\":\"output gap\",\"direction\":\"increase\",\"falsifier\":\"negative output gap\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "3d8102af6dc894a7878b738580435c39426075a88ff866320b057464e423e0eb",
+    "answer": "{\"donor\":\"B2\",\"target\":\"E2\",\"donor_output\":\"E2\",\"target_input\":\"B2\",\"bridge\":\"E3\",\"intervention\":\"E2\",\"assumption\":\"E2\",\"comparator\":\"C2\",\"metric\":\"C2\",\"direction\":\"decrease\",\"falsifier\":\"C2\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "694562ef6a88b8f893db018aa18c40a5221468acf8cf13cb2d53c0558dd831d8",
+    "answer": "{\"donor\":\"D2\",\"target\":\"B2\",\"donor_output\":\"D2 \",\"target_input\":\"B2 \",\"bridge\":\"output gap\",\"intervention\":\"lower inflation\",\"assumption\":\"higher inflation\",\"comparator\":\"realized inflation\",\"metric\":\"inflation dynamics\",\"direction\":\"increase\",\"falsifier\":\"higher inflation\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  },
+  {
+    "id": "dddd06febca613db38abf9e6d8e8f157cb7cf72be34ca3e727d64a1d0930cbce",
+    "answer": "{\"donor\":\"B1\",\"target\":\"B2\",\"donor_output\":\"real-time Beijing traffic data analysis\",\"target_input\":\"The data of research is the real-time traffic data within the Second Ring Road in Be\",\"bridge\":\"E2\",\"intervention\":\"Quasi-public goods\",\"assumption\":\"externalities\",\"comparator\":\"congestion\",\"metric\":\"cost\",\"direction\":\"decrease\",\"falsifier\":\"congestion cost is not quantified\"}",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "stop": "stop"
+  }
+]
