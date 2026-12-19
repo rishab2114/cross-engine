@@ -1,0 +1,57 @@
+{
+  "trees": {
+    "degree_three": {
+      "powers": [
+        2,
+        1
+      ],
+      "mean_abs_log_error": 0.07370343237243035,
+      "mae": 1.953918436971801
+    },
+    "single_cube": {
+      "powers": [
+        3,
+        0
+      ],
+      "mean_abs_log_error": 0.1690031092697479,
+      "mae": 4.361876169607358
+    },
+    "last_axis_cube": {
+      "powers": [
+        0,
+        3
+      ],
+      "mean_abs_log_error": 0.37705392257577985,
+      "mae": 10.079589669860507
+    }
+  },
+  "penguins": {
+    "degree_three": {
+      "powers": [
+        1,
+        0,
+        2
+      ],
+      "mean_abs_log_error": 0.11739857606686052,
+      "mae": 488.7519661216289
+    },
+    "single_cube": {
+      "powers": [
+        0,
+        0,
+        3
+      ],
+      "mean_abs_log_error": 0.08610447630953628,
+      "mae": 349.87445042249726
+    },
+    "last_axis_cube": {
+      "powers": [
+        0,
+        0,
+        3
+      ],
+      "mean_abs_log_error": 0.08610447630953628,
+      "mae": 349.87445042249726
+    }
+  }
+}

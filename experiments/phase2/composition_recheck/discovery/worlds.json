@@ -1,0 +1,844 @@
+{
+  "checks": {
+    "m1": {
+      "joint": 12,
+      "conflict": 12,
+      "missing": 12
+    },
+    "naive": {
+      "joint": 2,
+      "conflict": 12,
+      "missing": 12
+    }
+  },
+  "rows": [
+    {
+      "world": 0,
+      "variant": "original",
+      "expected": "1/900",
+      "m1": "1/900",
+      "naive": "10/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "ecf0d9707f7638dc2d5f03fcf42ae59539fb2e2adb4d079d38a13dd1e78d54b4"
+        ],
+        [
+          "8ec325c0a2a4a8929cf3d15fb71cd3df9f0a905fcfdf64eb7d764655a73d3483"
+        ]
+      ]
+    },
+    {
+      "world": 0,
+      "variant": "rename",
+      "expected": "1/900",
+      "m1": "1/900",
+      "naive": "10/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "9feb07cea8843d45d1165bf0bb84df348c2561d7dad256c7276a9f0223eb70a6"
+        ],
+        [
+          "16c8e832830f94c205ec18fd51520fc7bda0941bcd68b639bee27e111560b8c8"
+        ]
+      ]
+    },
+    {
+      "world": 0,
+      "variant": "intervene",
+      "expected": "-1/900",
+      "m1": "-1/900",
+      "naive": "-10/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "ecf0d9707f7638dc2d5f03fcf42ae59539fb2e2adb4d079d38a13dd1e78d54b4"
+        ],
+        [
+          "b7afe6bd27d8bda9701aaef957dbba8d4b29de146305cc3babc69909d30475ee"
+        ]
+      ]
+    },
+    {
+      "world": 0,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 0,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 1,
+      "variant": "original",
+      "expected": "-2500",
+      "m1": "-2500",
+      "naive": "-5/2",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "a70040c7715a5a48e4894a006910cbae98ee71df66c0b178c6bc7b765480044d"
+        ],
+        [
+          "2286caede542fb65a1a5eceba81676c951da992b43e41783acba7f9fdcb34a72"
+        ]
+      ]
+    },
+    {
+      "world": 1,
+      "variant": "rename",
+      "expected": "-2500",
+      "m1": "-2500",
+      "naive": "-5/2",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "1577b55b0578fc7b35d1d195cd20cf2e486fcb74d4a239a93c77bc0828903fae"
+        ],
+        [
+          "e41696c06a29af796113b2313dab416daf90dd8caff4e1d1951a1c5d8617cb67"
+        ]
+      ]
+    },
+    {
+      "world": 1,
+      "variant": "intervene",
+      "expected": "2500",
+      "m1": "2500",
+      "naive": "5/2",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "a70040c7715a5a48e4894a006910cbae98ee71df66c0b178c6bc7b765480044d"
+        ],
+        [
+          "5bc40b86e25c8f3a2970448e01564a951cdc745083b175ab3fcf6e9af599e257"
+        ]
+      ]
+    },
+    {
+      "world": 1,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 1,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 2,
+      "variant": "original",
+      "expected": "-100/3",
+      "m1": "-100/3",
+      "naive": "-10/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c9553754557b5aacf3eb997e17e09bdb580810836bb72d6e94aa377b2c606b46"
+        ],
+        [
+          "e513da4a453ba01e4a710c1cc861f2c36933422e503d2fc5d9eaebdd85d8da17"
+        ]
+      ]
+    },
+    {
+      "world": 2,
+      "variant": "rename",
+      "expected": "-100/3",
+      "m1": "-100/3",
+      "naive": "-10/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "b79b08e8ae9ca5a92be4ad4ab794758cb1683ca74babeb3411911b003f9d09e4"
+        ],
+        [
+          "3bc51cc24d8382cf2151ad18eb93e04e1c9f921308e622ad2d894769f8dbcea1"
+        ]
+      ]
+    },
+    {
+      "world": 2,
+      "variant": "intervene",
+      "expected": "100/3",
+      "m1": "100/3",
+      "naive": "10/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c9553754557b5aacf3eb997e17e09bdb580810836bb72d6e94aa377b2c606b46"
+        ],
+        [
+          "c644c41891721a20584364afbd876f704570b6351def9f8bc48e2972353482fa"
+        ]
+      ]
+    },
+    {
+      "world": 2,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 2,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 3,
+      "variant": "original",
+      "expected": "2/9",
+      "m1": "2/9",
+      "naive": "2/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c8b8b9d892479f6b6a1ceb6d882a2153c0daf61db104db9ac528488ad3b51c47"
+        ],
+        [
+          "f2968ed08035e9a93a2e81fb8954ba2dc9fe9315024a761f42997d17c028ff0f"
+        ]
+      ]
+    },
+    {
+      "world": 3,
+      "variant": "rename",
+      "expected": "2/9",
+      "m1": "2/9",
+      "naive": "2/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "48c58c2f1383cc683ae4a1491697ab14a1f4bb56782ae53551039f7fb5445ad3"
+        ],
+        [
+          "347e854d301a9a531cb89f6c6eee521155f1b99a1f6c9a94876f108f8b14b6b6"
+        ]
+      ]
+    },
+    {
+      "world": 3,
+      "variant": "intervene",
+      "expected": "-2/9",
+      "m1": "-2/9",
+      "naive": "-2/9",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c8b8b9d892479f6b6a1ceb6d882a2153c0daf61db104db9ac528488ad3b51c47"
+        ],
+        [
+          "2d8abc8cd9f3a5d1f0500a6031799f8dc306286e484ef87d63c5a0d71feeff77"
+        ]
+      ]
+    },
+    {
+      "world": 3,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 3,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 4,
+      "variant": "original",
+      "expected": "1/6",
+      "m1": "1/6",
+      "naive": "3/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "12df922a4a701e20e86cb36e1758f9d23bd3587b458768fee7cf5368121d1302"
+        ],
+        [
+          "70183f8026760e0017cc449d8b3402f3d18bd76a9a9509c8adce2f8bb8447837"
+        ]
+      ]
+    },
+    {
+      "world": 4,
+      "variant": "rename",
+      "expected": "1/6",
+      "m1": "1/6",
+      "naive": "3/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "1cc3ace0f8d4fa69139ddc6d2906910b14b22941b1f0c4c65b716d5e4e0d06d4"
+        ],
+        [
+          "bfb7927b2cd4d91d0df188e7cce7d476414232a5721992f63917da0e2b9628ea"
+        ]
+      ]
+    },
+    {
+      "world": 4,
+      "variant": "intervene",
+      "expected": "-1/6",
+      "m1": "-1/6",
+      "naive": "-3/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "12df922a4a701e20e86cb36e1758f9d23bd3587b458768fee7cf5368121d1302"
+        ],
+        [
+          "076c14862381bd307eaab3669e2979f0bde14316e814b8987690ded918a52827"
+        ]
+      ]
+    },
+    {
+      "world": 4,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 4,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 5,
+      "variant": "original",
+      "expected": "-7/48000",
+      "m1": "-7/48000",
+      "naive": "-7/48",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c939c66b62312d85f550d77845da1c0b7b0c88f39e7d1cb3ac86f1d950cfd6b7"
+        ],
+        [
+          "15931cb341860b340ff2aff26d4f8b7f0b8da15a1dc95717f09900b59e0330cd"
+        ]
+      ]
+    },
+    {
+      "world": 5,
+      "variant": "rename",
+      "expected": "-7/48000",
+      "m1": "-7/48000",
+      "naive": "-7/48",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "dff7a26c7788e93c123b8b1d2ac1bff1383232bbcb5594eef6ce8395bec09aa4"
+        ],
+        [
+          "71c417b4bf9c5b31b982af7dcd12eccffa0c277967460285440710bbaaabc6e5"
+        ]
+      ]
+    },
+    {
+      "world": 5,
+      "variant": "intervene",
+      "expected": "7/48000",
+      "m1": "7/48000",
+      "naive": "7/48",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "c939c66b62312d85f550d77845da1c0b7b0c88f39e7d1cb3ac86f1d950cfd6b7"
+        ],
+        [
+          "2ba9e074dbd9dce9ad05512fd0aed26adb0285df9ec1c6ee4fc150df3ad5baf4"
+        ]
+      ]
+    },
+    {
+      "world": 5,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 5,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 6,
+      "variant": "original",
+      "expected": "-7/3200",
+      "m1": "-7/3200",
+      "naive": "-35/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "3d71a923f4e086a089826cbe33a0c5b629961fc52fb643ff1c48e440c39b0d25"
+        ],
+        [
+          "687a0687a0497a11fa3b9d1e81bd1d47e28747ab9086f5807c64aa5b011b2423"
+        ]
+      ]
+    },
+    {
+      "world": 6,
+      "variant": "rename",
+      "expected": "-7/3200",
+      "m1": "-7/3200",
+      "naive": "-35/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "787694599ab6605147004cf65bb96b82b32afae037efa8923b3bd2b3894e633e"
+        ],
+        [
+          "29aea8c033344a9fb29505c3e6c2fd830e3078aad7fba059edefff9508471660"
+        ]
+      ]
+    },
+    {
+      "world": 6,
+      "variant": "intervene",
+      "expected": "7/3200",
+      "m1": "7/3200",
+      "naive": "35/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "3d71a923f4e086a089826cbe33a0c5b629961fc52fb643ff1c48e440c39b0d25"
+        ],
+        [
+          "a244012b6870156a8ed7f07bef09694c703b83162513e0f847f84f60d53b9a13"
+        ]
+      ]
+    },
+    {
+      "world": 6,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 6,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 7,
+      "variant": "original",
+      "expected": "8000/3",
+      "m1": "8000/3",
+      "naive": "8/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "1b6b3a9084eb8d79e2b42a16174f1cc0f1c5ef6a62264146a3813119c0d3f0e0"
+        ],
+        [
+          "36e83d7e48fd0ad01cc71e574962a68b4aa70a587e9fb160ea6f141f69068eaa"
+        ]
+      ]
+    },
+    {
+      "world": 7,
+      "variant": "rename",
+      "expected": "8000/3",
+      "m1": "8000/3",
+      "naive": "8/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "567b09743d2070a057bb9a5b50b1409a803aa77ffecb2badfce4b76d3ddcf134"
+        ],
+        [
+          "a8126ea4a10434058c807c00f85961dd99de0e41f6f3c3b0a5a9a38be58b9989"
+        ]
+      ]
+    },
+    {
+      "world": 7,
+      "variant": "intervene",
+      "expected": "-8000/3",
+      "m1": "-8000/3",
+      "naive": "-8/3",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "1b6b3a9084eb8d79e2b42a16174f1cc0f1c5ef6a62264146a3813119c0d3f0e0"
+        ],
+        [
+          "9f81f0b5d7583c08f856d362e7ab9764be2c83443659779baea34d1100ece255"
+        ]
+      ]
+    },
+    {
+      "world": 7,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 7,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 8,
+      "variant": "original",
+      "expected": "80/7",
+      "m1": "80/7",
+      "naive": "8/7",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "ae0937aa53bef7929c206239f4345d62ad12f301c663ee9ea1115f2521a6ed37"
+        ],
+        [
+          "b9527642f957ba52c9440873a688ee665cea61a3ff0335e971c2897a466088d8"
+        ]
+      ]
+    },
+    {
+      "world": 8,
+      "variant": "rename",
+      "expected": "80/7",
+      "m1": "80/7",
+      "naive": "8/7",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "40cc20e2038e0ff44f8f7cb168ed91c4668b2224180bb0c00ac46403d5e49159"
+        ],
+        [
+          "cb81367d138f45836dfc2520a616a6c8d891b142f8541ce79c49e7ace1616745"
+        ]
+      ]
+    },
+    {
+      "world": 8,
+      "variant": "intervene",
+      "expected": "-80/7",
+      "m1": "-80/7",
+      "naive": "-8/7",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "ae0937aa53bef7929c206239f4345d62ad12f301c663ee9ea1115f2521a6ed37"
+        ],
+        [
+          "3ede9cbb760a68f47cdfd75f752e9fc2af47a11f32c61eb3d49d5c0ee7edfa78"
+        ]
+      ]
+    },
+    {
+      "world": 8,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 8,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 9,
+      "variant": "original",
+      "expected": "-7/20",
+      "m1": "-7/20",
+      "naive": "-7/20",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "fd06fb2f75df71c7d1f60806c791f524ae784e7fefcfeab76fc7c72941ee5785"
+        ],
+        [
+          "d98ada89e4ad6e4326eabace744042dde9006e5542e1f396c5edce41374e9fc6"
+        ]
+      ]
+    },
+    {
+      "world": 9,
+      "variant": "rename",
+      "expected": "-7/20",
+      "m1": "-7/20",
+      "naive": "-7/20",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "be2d11c3907c4c2f95dddd27964a5c1ece5918e1d3e6bec720898d44fc5e4c89"
+        ],
+        [
+          "bc5c50c721c41d316d4a182334f8d294b7ae9d1b6c7b8cb507264538cd1e33dc"
+        ]
+      ]
+    },
+    {
+      "world": 9,
+      "variant": "intervene",
+      "expected": "7/20",
+      "m1": "7/20",
+      "naive": "7/20",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "fd06fb2f75df71c7d1f60806c791f524ae784e7fefcfeab76fc7c72941ee5785"
+        ],
+        [
+          "783a9220d75360597e28a1ae44fa19a7d1d13c94041eb0dbaba70c9504cb59ea"
+        ]
+      ]
+    },
+    {
+      "world": 9,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 9,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 10,
+      "variant": "original",
+      "expected": "-1",
+      "m1": "-1",
+      "naive": "-18/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "0ec220af5849bdd7772fc1b87423368116e3e3528f6aea32cddc1847312b5076"
+        ],
+        [
+          "0cb9240c2ca31aff7c18c2ce6c89e6e02f340d0639384461b7e50289e9043011"
+        ]
+      ]
+    },
+    {
+      "world": 10,
+      "variant": "rename",
+      "expected": "-1",
+      "m1": "-1",
+      "naive": "-18/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "8a8c031550c8bb5974c56a4e185fb7ad4bc588f6e5a778c927286cfdd240058c"
+        ],
+        [
+          "36fe60082bb69aa52a4e07e10cf0b85287e3166224ea991acbc37069104079af"
+        ]
+      ]
+    },
+    {
+      "world": 10,
+      "variant": "intervene",
+      "expected": "1",
+      "m1": "1",
+      "naive": "18/5",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "0ec220af5849bdd7772fc1b87423368116e3e3528f6aea32cddc1847312b5076"
+        ],
+        [
+          "08829043369f6a39dd1ad42f8bfb7867471fa6418a5185fb236f2d40f00c5ce5"
+        ]
+      ]
+    },
+    {
+      "world": 10,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 10,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 11,
+      "variant": "original",
+      "expected": "1/16000",
+      "m1": "1/16000",
+      "naive": "1/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "efedb6c5155b79c58ccd5b1a0ae76cdc7f5f3d12dc4979fec8436628a55ec130"
+        ],
+        [
+          "86361dc52d840298cd666ac1738112922265a8358189aa221acbafea07a1d159"
+        ]
+      ]
+    },
+    {
+      "world": 11,
+      "variant": "rename",
+      "expected": "1/16000",
+      "m1": "1/16000",
+      "naive": "1/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "b2a97ce1ca5b13f3c9b64faa54592f06e153eae02204e680878a927d2682303e"
+        ],
+        [
+          "b49cdc180fd020f9968cb3c33dfbce94654f3980e2b4c029254126b6ec3c6ff6"
+        ]
+      ]
+    },
+    {
+      "world": 11,
+      "variant": "intervene",
+      "expected": "-1/16000",
+      "m1": "-1/16000",
+      "naive": "-1/16",
+      "portfolio": 18,
+      "conditional": 1,
+      "support": [
+        [
+          "efedb6c5155b79c58ccd5b1a0ae76cdc7f5f3d12dc4979fec8436628a55ec130"
+        ],
+        [
+          "61074827697e19f285e607e4fb6f9bfb6a1981b5f3db61f4f6f6dd29a65b6679"
+        ]
+      ]
+    },
+    {
+      "world": 11,
+      "variant": "conflict",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    },
+    {
+      "world": 11,
+      "variant": "missing",
+      "expected": null,
+      "m1": null,
+      "naive": null,
+      "portfolio": 18,
+      "conditional": 0
+    }
+  ]
+}
