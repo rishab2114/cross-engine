@@ -1,0 +1,65 @@
+{
+  "T": {
+    "same_job": 1,
+    "swap_survival": 0,
+    "base_pass": 7,
+    "swap_pass": 5,
+    "prediction_says_guess": 20,
+    "evidence_chars": 50080,
+    "raw_total": 71,
+    "raw_matched": 65,
+    "no_indices_total": 9,
+    "no_indices_matched": 0
+  },
+  "R": {
+    "same_job": 5,
+    "swap_survival": 0,
+    "base_pass": 4,
+    "swap_pass": 4,
+    "prediction_says_guess": 20,
+    "evidence_chars": 45991,
+    "raw_total": 64,
+    "raw_matched": 60,
+    "no_indices_total": 6,
+    "no_indices_matched": 1
+  },
+  "A": {
+    "same_job": 4,
+    "swap_survival": 0,
+    "base_pass": 7,
+    "swap_pass": 5,
+    "prediction_says_guess": 20,
+    "evidence_chars": 42800,
+    "raw_total": 88,
+    "raw_matched": 86,
+    "no_indices_total": 5,
+    "no_indices_matched": 1,
+    "total_spans": 202,
+    "complete_spans": 152,
+    "papers_with_loss": 39
+  },
+  "synthetic": {
+    "n": 120,
+    "wins": 70,
+    "mean_rate_change": 0.016666666666666666,
+    "rates": {
+      "p": 0.0062979642095329314,
+      "magnitudes": [
+        0.1,
+        0.10000000000000003
+      ]
+    },
+    "counts": {
+      "p": 0.06788915486182899,
+      "magnitudes": [
+        1.0
+      ]
+    },
+    "difference_first": {
+      "p": 0.06788915486182899,
+      "magnitudes": [
+        0.1
+      ]
+    }
+  }
+}
