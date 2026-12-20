@@ -1,0 +1,7349 @@
+{
+  "000ba70d9c5d4d301e1ed9720442e088485a642abc11aa8e8f5a55632beb292f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "001465e43b26dbc3061652f4b060b5ab18ce50b9583d47123f7572dde617b711": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0098ce88e5388d5ce47eda0fde5fef8286415068a665a71271a9b86628481425": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "unspecified_direction",
+    "spans": []
+  },
+  "00a13d7aabf4086a808d1ecca135049be1dd55ed9b82a093deb62f4a7ed31c61": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "00bbc205f7724957868355db4260d04b3dced0cd97ece27b5488027533c30f37": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "00c1cb0a721424e41bec97f3c28a0a39b775f0796fd496723ca254bc12c7d1cd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "01059baabcdf3f566ebed44080d2bbd4aea31d94b761cfe96932a15c5593b137": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0161ceddf2b41006f9d7c431ebd429e939757ab5a15eeea4da2c92c1c2b63705": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "01660d63952d52bb3aa2fc22ababff51709e0481fea8e81f9c3737a0bc67b177": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "01aef093d3d2755c2c82b7cfb7b0fa4c2685fc0b6cea7af6eed7667111c92fca": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "02250d3f4771593c0e7e887716a04c404c4e5384aade460b4b6d9a3ff3af1a7c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "02d4de82a546813096e1997baed38083c266c688306815e560e8ff8a763caa2b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "02def87ea3d8f2bae04100ec6ff563a71a8f011376aedba841fb0fc3aadc46a2": {
+    "flags": [],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        134,
+        156
+      ],
+      [
+        183,
+        212
+      ]
+    ]
+  },
+  "033dbefc7092cca8fdb075b865399bf134d941e50617fa656103247a35c4e89a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "035f3ccd6a206af9214b72c2df8bc803b19c73adbeccf908f245830a9edf2eef": {
+    "flags": [],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        915,
+        940
+      ],
+      [
+        961,
+        995
+      ]
+    ]
+  },
+  "036544479b60ae2be6a69108bcc6e9021a537a08e74eb42b4f5485e228747020": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "03758ce20d09f3e1bfe40094685351c938c7c604683174d9e24e7e0bbc2c4aa8": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "0385a6e2da950f504279dbfc39cab50a2363e2d40ac228bbb0e95ac4c4a7ebb6": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "038afe9c89180ef25e2947905ff4bec908fa0a222ff1664728c8d4187bf5d4c6": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "0397503bfc6080a10d7d0b69a3822c91540abc3bed1d16e2fb5f8ad110db8636": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        542,
+        563
+      ]
+    ]
+  },
+  "0470481c9c5951b6ed6b68fcb680f4b4d3698e7df9a66111d734615c50c33444": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "04fe394ffc1828836c322a3017af40f0e650cc15fd6ede6ec3764e1159905d2c": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "0517d85006f8430295f7c36f553757f7b48d6e852d82d05731ac88ccea830ae5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "053cf936620600a28e59a73f4efad6141dd218574cdd7412c8b7202568e7ea9a": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "054b0c5d810eb02502991f497a70ee9c63a689dab8ca15c21d2203299b29907b": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "0554bd53e506c5dc7f44e10e26d55333c4a1ca027b807c2bfcc5900b1d8dbfaf": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "05be3f96a2b5e6037445b3652b306e3a9b40f8b8d1e99ca18ea7a25c3afc6bc7": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "0625b5009b06b9926a40e4e47827d65eb9ee327ea4c67987349693d65ffedd77": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "067084eeff2f66bb55bf252a6250429b1b866a392598303afd4de1c50db2d5d8": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "0684c4a169b4e76e8f929ba15ed20fc970bee861d69a5330e76bc4eb9aa92b1f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "06b7971f0648c68b19d23adb0195502ce6f6d3e18bfd548673b60379e0a45825": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "06c52144eec1e2f1441b99e381235b779c4c5954b6a821db217b7477d920da4c": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "06d0875cc936592194bf7d9dfa0816bd823ada8e77cd3a4515b402a170480386": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "071f7aa7f098052636b24cdbaf4c1f5218a5d8fe08572760a21e3c2be7a4cbc5": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0826a9e9ddf5e9d0a948869254e4453033e76ef48ec680689877c0bf3ede8642": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "087a9ad0ef38c6e41a516a390e3c4f668552ea86723595a645feacff54e82a46": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "08cec1235059b495b5c18fa29b915f3c57b5d4cfa2ac20a0dda4756bc69e52ef": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "093927d68ca9b5c7e138eaa45a52fa534853533aadfb58a59b19d44956a25cba": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0986cc611c51b2498d8fe3c0155b24d7944a0321d844e646af94f0b1aac7f632": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0a35ee91054fe702d2a8267c10979368fcdd695fba68b112742e6e9a3de34945": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0a39203de3342fde9ae14e820c6984fbee4ed22c96da462b5d08bd67febe3ee4": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0a415db451e1832dc7bc9fb34ba6280c56916f88e8572db838aaf1c1f8b8ecde": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0a73c243313f7c56bac6acd4f0f64d5d8956d7adac914313b1f0e07238940335": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0a7401b8f1880ff6a61f5d4ec36a47de13fd88773eabb1907f02ea47b78840d3": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0aa8566cb7b31a454bfe41c27d77a094b6e61fad8164da2b9d5680cabf0643d9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0b651332248c7199bb9228fb2eff4a730a554d3afd02a128d8dbd7f197816a25": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0b675edb939866fb9fb23fda68d0310fc62c9fcebaa98ccbf326dc853721edda": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "0b995b5da09ba51110b100dbaf3a5da44ebb0ef8723a17fdbf31deb31536a248": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1270,
+        1305
+      ],
+      [
+        1337,
+        1371
+      ]
+    ]
+  },
+  "0be53727cd1a199a570d5230f280b55ec8b5d5944a1439c9e6365cdb9f7ec06c": {
+    "flags": [
+      "modal_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0be7f1a7e552d470d694333b1d341ef67f87b3b179774ef507332b715f867b30": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "explicit_pair",
+    "spans": [
+      [
+        930,
+        966
+      ],
+      [
+        971,
+        978
+      ]
+    ]
+  },
+  "0bfda5ed096f78aeef00956c5947e5916f9882f36f90ff8c265a02a28b7bfef3": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "0c09ec1870148d1d99fb416c6bbc1885d345628e6b4e71c33f4116b816b63a22": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0c88358dc3d33d9ab7e92228fef7fd52a6b8b10efc086d29a70c89386419562c": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0c9b0612f7ca641bada85da674fc0dabb8d4a713ede4970d5a5fde4a758dc7da": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0c9d8cd22bedd892a47674f01eadaa183cbebcc232ceae015af63dfb727503b9": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0cc3cd419210a5631dd50af64191ab029e8aa1f3b2feb2d0303bae01e95dd3d4": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "0da1c7c6a815ebe8ed7e033d3cc435cd13a5d8af5effaadc63882723834d337b": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "0da241cb454c3eea90a633b4833139fa3afd91089a9abfa48e0f3aaf3b81d11b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        487,
+        506
+      ],
+      [
+        451,
+        462
+      ]
+    ]
+  },
+  "0de49a716479ce29913a259eff7bbec6c266a77b56a46596796d31cf2ce751c7": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "0ef109bdd1b9be6d50f533b35936f65990c250c92b2994356861821323affa0f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "10e992656846e07409feb5c96a78f977e4b8a8e792acceaac500d0069a429de3": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        859,
+        873
+      ]
+    ]
+  },
+  "10f3523385e4e32a82eb274f9639ca1885a79127dc65b8c8fe0910a2a48d8f34": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "10f9de98e7ddce12db76c6ace54e2ba8dadae35ed2b540e72b1f418460ab03c8": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1105ec956f0a9946cbfe1f36de5be2e8b0774320b297120a1718b75d430f067e": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1114d75298cb12b70404fec307b6a9d6b24e4b102e4f56e272e530bb772d3f4f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "112e4c6cd9444ee2a50dcc9a7ecd564ca1f58b8c3c450770a77ae448f979b10f": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "113d70f6e18ca6c1bfb27fd532cd9334bbcef82823f0fdde88b149760185eb56": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "11639381f84502ca1054cb309c2625c91b6840bea5c2ad53c6d96e8147e5218e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "11c8fff5dcece8f81a508d6f816228514c0c2886961214cb15850fbbffffa665": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "11e5e443716c4b862eecb62b4fb98bc8874d513b3eb18f173e21661c3bd85238": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "11fafe2e262df35bc59d8df937e46f2bfb9bf31570346647c0a0e51de166ef41": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "128ed6d4054ca5e75c0c7bd2aed486cc1efeeb00a6c20725243e0fa3beeea301": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "12ceae1f78fc62d03a42f0fff2b15bf46046d1d6d5e4a7807eed22876fe7002a": {
+    "flags": [],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        398,
+        413
+      ]
+    ]
+  },
+  "12d318f9ae4c1491a655f1f2a255f5d55dd0633fc43205cc4417d3e57836742b": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1432,
+        1465
+      ],
+      [
+        1497,
+        1545
+      ]
+    ]
+  },
+  "134eff1ca98e09247fa12fb28a2b731e2c19b5b34bf0f609880c3f783c6acfc1": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "13b170505e78673e43f850bfee39c8073c2136d21a64841a0a2d5815fb883273": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "13ca68ff6d9f5346cb53d69536c58865c89f641412fb823afc3dbc9586221815": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        252,
+        277
+      ],
+      [
+        286,
+        305
+      ]
+    ]
+  },
+  "14c0803a992bafb184319199c4ae16d2cce80a79fd77ad215fb7c27571c55fd7": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        1130,
+        1181
+      ]
+    ]
+  },
+  "156e8ec0939cb77a83f49a4e4ad5bd835daf92d57b0da47048aee4f1fcf6dc60": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "15791ac47d5cfb7fa11b207935333b3966619c9473422b9f01943d1b3972b994": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "159b02bbc35e76f02cb30ac4e914d5c34ef63dadff196a9f8df904118eeca5e9": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "15f6e64629ea20dc64b83247d1e0ea6986bca86aabceaf32806b70f76f762b47": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "160a411327fddb2a8f466ad98c0f4d64281d25df4ae31ad41bae9a09c94d0973": {
+    "flags": [
+      "modal_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "165dcb6e8e30ffba019dbcf4e79e792544e26a0af50e8da572c8deb455177b98": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "16772873919ffeaf01ebed4147578827d8761a22efd7215468aaba8233c9f423": {
+    "flags": [
+      "negation_cues",
+      "attribution_review",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1685a34a2d897ab30d8cb1c37229c5ba3a036fdcce59790f8c72d7cb31b82141": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "16c9ea75865ebdc407b8d6c1524e1df89cdc21995358914ecb680b1d0416ae52": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "16e6d8afb51686c34cbaa87bfaf1dd09b33d5cc04b640b32e05bdbfdd0ca6081": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "16fcb3ca98b31130e69045f1b9e6536cab3e0d0b1ae2502a32961137614b192d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "170a10d59bb1bf6510ae642d4cf2e3ad371743db22928f6af8bb3c11a236b686": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "17322b8f21a7dbf50472081bcf31cd8668c4bd56d1e3294af38669afb499aa99": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "17881acaf3c84e4faa4e1587cf3f6c2f167e1e0b5a42f1f0e6413baf18e28ec6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "17fc92a252c78611cf391e14cdfa4a9cf77871e914a7590e0dcac6eb6ce6b68f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "180e115280d2b941dfe404b0da53a6ec3b5e575304c265ca0d65614fcc382871": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "185e6bf2522eeec3b89d96fa6384dc9f764b4084dec810833ec3a6f5dae1abac": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "18994cbed439b1e18bff1bcf0da73776e15486a0d0bb30dc05f6b81f171bf069": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "189fa40b843df7ee7b182e1966bec7cd8ea1c969c3ba78c754ef2f02652e06c1": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "190e0b22fd3f4420f746c6742eb86046d90455c1a1609881353ba972fee150e2": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1952e50a6356c480393643368cac6d83de209d80df621c5a6eb6298181988a5b": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "19798c4d1080cd41a025adc3c156abdc5e89d5473f65d7a1b01994603c014d80": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "19a6d8826a5f9fda467aa4b0a1ad0feab79eb12b5859c664eaebff4e053878f6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "19bc75e5ba2a6a43d178c9bc96be51b34512c5d0fa2c1420917516871bb21b20": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "19ce3ada0db955caa1b2ca5d66716bd8875ddb7d59ba58723a330d19311b5682": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        344,
+        352
+      ],
+      [
+        363,
+        372
+      ]
+    ]
+  },
+  "1a030d54d0ec0dc461df525659f9ee1d3502a449048a571349719426ed2d8edb": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1a29e78bcc1189efbbe398301b7ffa4c6d289bee2d506264d16704aa802581d5": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        398,
+        407
+      ],
+      [
+        427,
+        438
+      ]
+    ]
+  },
+  "1a2bab5d0fdbd752e88ee5919018ed456fa9b59dc9752c7e3aa06f4e594e5e7b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1a3e11ef2955e83de6b80ea03da048ebe9006a6545df3ae7568fbc9314438138": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1a53be024dc55a90aab98c6ce51cd356df6024995804e5211d65c7a4ca9e272c": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "1a9840019a62e4333f7536a851026e15576d21fc33ebb477e587beacc177847b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1a9df203c8408ff616cd8ab43cde4a610d279016e52d6b920713a03cad5280b0": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1b058ec70de3c63651a3fc5c1aa46afabcc04113b6a8c5b2f2a0fa894d010466": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1b137ff60a2bbbe4829e3ae979e7eda43e8d1223cd2ae0194d9805b1dd85ea03": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "1b24f146ac1b3234d2989c47499121cb7e78faea50b39c49a9146b66a9f20403": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1b5912a829d6022c2e042a65cfaa1271ab3f227bb3dc0d110b562b95dbf2a588": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "1bf0e8993d80c3309a36587627e1770f675fe4876565062d1c1c4424b53c1954": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "1c3c8cf56cec04c6193f95d0f701923ffba34308fcf1cf450af5dc4233928c06": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1c607f02c99f3fc9f9e3db4c621c39af8acf0491b4790b840e5c95f6ef604c30": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1ca2a15134ee6f43bcd7b89a19e7b072b107bbf89728a90aecbc73917c43e29a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "1cffb90e077192efbe0e3b7b0d2bc867a7a2289e97bcc70c410bdf31ce0561db": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "1d56c49d212e0469c51123150d3e1700a7205277663f885a237dd09c00c0daa0": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1dadad5e3ad14b00500ca56b7ff418b52f9afc0fd9dd1c04110827507c90b6e2": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1e3df1c69480f35f96ef04461d909b016928fe75502ca09a681fb86917835677": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1e5b506415c48bc6975f5b7383344dd7a79ce8c496d75ecf6042aa25d0bfa8fd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1ec8caa5000a7ba454b95165b4c3886a729f8a011342685affcd96631efe250e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1f306f9a866efb679efc23c96eae25820d662dcbfb2dd9996a4390183011a74c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1f5bc7f91a40699e3916c1e891766c215fcbdd5e78fe3c52ba2e2ba640795383": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        551,
+        576
+      ],
+      [
+        606,
+        613
+      ]
+    ]
+  },
+  "1f5c7ee90e3c8c659a68c242820621272509666b24f05f04ccf30360d89be63e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1f6d217b8898018c66821ba2055236f5d7b649818c65c66a3205aa1f6fdd5387": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1f81fc8f1e2ce26a481b29177c55da419b359cb1e9ee5d2abaea3f0c2e1e375a": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "1f8391b2454f392779af8b8459e53cb56a4be79f00f970e0ff98ffedd4eb8c56": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "1fbcceca1765bb4c50470c20a463946b873ca20592bd935ac06585c72074fe6c": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1864,
+        1884
+      ],
+      [
+        1931,
+        1958
+      ]
+    ]
+  },
+  "1fff7e902680f7cec012d8a199d9c6c843a8a748dfa0e09841fb003eaa512667": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2033f81fa8f41905892be07d91298a68298842ce6e64998c45f59a305dbe7a61": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "20b00ab5823142d871602c61e9303022fb65baae489dbbbcb1f71b4a31f1613f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "20c9991f7dc89872761f791d116f9448a7e971f0ba31c1ed635bb80aeb97fa0d": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "20e5dee74e75785ae6ef3ca3d888dfba2e160f851def0697fa06b2e2a1841787": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "2185d9202d66ee2e068ec90a7f5b0028f9e6a0b85942b1770b4c94b7222f63d7": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "21bcc7eb926f594ed0eed7bab8314e46ddb60f1e09c7b22a894a3880ce8f3aa7": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "21c620dc193c1f0a409419d25a10e6a57f3a6cf14f26d14b0651d43c3c756cc9": {
+    "flags": [
+      "negation_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "22057a90d7fba51a47459802a7aa46e2b787fde813edd9bbc63fd8cacdef41cc": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "229981948e5feac402d61c1d1e9c65f8fcddf59091f53ecd222171ddff2e98a6": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "22a44182ba2d9354c4f982ca007b8d343c6d292f8f0bf5c05b32b4179b997b0b": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        1927,
+        1934
+      ],
+      [
+        1876,
+        1899
+      ]
+    ]
+  },
+  "22b99908942bbbde579f4cc52b7d8a9807de8362bf0fbfaa33dda321b78b9f08": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "22cbd2163d4bc37b5c52e17a786097e3b3fef3fff466f4d00b136f7c7421886c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "22d33c19314d86634f2590fd590f462284e9c97a9e8f88d32c3264b9ccdae820": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "22d5d4300538f6723b49caa9332fbfd1b6ca9257c1492fe27f9232cb6cda8e1b": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "244fb418a01e8f8d9938c9bf14f0b26f769583e26ebf5b6545a26e2abe3c9207": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "25011ec12e67ef5c16f8029b71e0f5ecb7138158f327579c31e1b0a69f31e16f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "254914eca61bdfc52c2e37a76363c02a74a374bc28c7b493442ab585ff1b89bb": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2551e6d39937b50580aa29f7882838169e90a02020148be3e48fe55c87fe5e50": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "25550c1034407a7acae4405eacb9d9fe385363d02cb3f3648c50c16a6f847aa7": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        778,
+        800
+      ]
+    ]
+  },
+  "258851d3bfed9abccad466597299cd29d59e6fb3efdb3c932dbbd91a625f81f7": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "25ce125d385bf86ea4a2372192121711baae88047e9b3811bfb30367113fba80": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "262b336f84d7785251a69cea8c4be9f8d391a1d304e3baf41ecfbabebe4afb00": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "26822379e27e31586d3669690b67c066da54e0a9f21b21c9d2ad7d1a443ee7f1": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "26e6cb0942c8ff7b7bef3fd48a85cb3dac23858b28c446b93a28cc5135586ba2": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "2736bc9796d8f3c1e9f7c83a7a4317bd00d3392826024eb85d7674f25f0985db": {
+    "flags": [
+      "modal_cues",
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "279dbc4ec77de76c732dfe5b336440ed5ffbd670b2b4fe111fcedb7453640c04": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "283467c3734fa5ec6663b878adb7c7566750af1299ac7a1d0ca2b51eca020da8": {
+    "flags": [
+      "attribution_review",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "283d232157bb8b25868d2b8b0983884a95fa45b15288032d36deb86ce587e841": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "28a0809799417dade33cfbfa007306778dc7e66baf6274b99b29260f78c71ba6": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "28e44682a31990d360a2df62555bf5691ba3421acfe1aa70c016967ecc4fa159": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "29ccfd315359692c5476fb1439f681f7247b612eb178260905a4db81d1c79f64": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "29d62f1e301fc20d9c35b759f56f1dba11c0199aca33d74708e606421a7ee76f": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "29db4676a93af9c66a843547e99043d3e4885e1d63b54c0a2e2dc34554179922": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "2a0c8d8d9167934e8c4e8c458ea60c7f025d498e8ffc3db7f9ec62c043ebc734": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2a100744a1f8adb6f93abe6835792c51e4cd4f41bd1149d248e55a645a8c358b": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2af9cf0068457aba68832834c7ed9578a669ee51e56af2d53b33a2fd2fceec3b": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        781,
+        818
+      ],
+      [
+        746,
+        761
+      ]
+    ]
+  },
+  "2bd21b91ed14704aaa98ff286d64f5d517a47e8018eb4f5c12766766db94ad25": {
+    "flags": [
+      "negation_cues",
+      "attribution_review",
+      "condition_cues"
+    ],
+    "kind": "association",
+    "reason": "explicit_pair",
+    "spans": [
+      [
+        343,
+        360
+      ],
+      [
+        365,
+        375
+      ]
+    ]
+  },
+  "2c39747584867a9b74d4f877af97b21a9bf6829f131707bb294b626dedca038c": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "2d0d3e4f19d90e2449887c6e44a2241307dc07089558d7d1eb47580b0a28ffa7": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "2d6437d0429cecf17e4d96993bbb5cb3ff251cf8e5e6a9ad4bf032e0f88639de": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2d9d093a0cdf9e9bc897061647e03e24035eee4990749a10272a8b8e09f3cc0f": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2dbc3bb4fccf47175939aef53956b05b28fbbd8016de1d0678add68ec84ae8c8": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "2dca200ca360822baaeb29915b76bc1a92a668cef8cb6ed43a485be65ed17cda": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2df7fae42e95735c9a0685707643dfda88bae99ccc41bd134407aaeae37258eb": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2e0984d7492ec6145bb5ee1e0099c402d57e509261a6222ce819736cfe2ac0f7": {
+    "flags": [
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2e4909be8ab654f0317ba7031bd078822703c5946686cf9fa2ab3ea020a2b9b5": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        563,
+        568
+      ],
+      [
+        637,
+        711
+      ]
+    ]
+  },
+  "2e98cb91d2663bb9bd3c748b2a38f8a074d14ef5a080b59f513187c28d2042d0": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2ea004f88120e26194c2ef4646ac95129ac3d9c543954dc579e0e1cafd2100b7": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "2fa5857a4428e3d97d8d252222e34179fe8edd7435498a515e67af8f2c2a75be": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3012dcbcbeeafd5c40bd5e4ec31b9403155e6929719a7e63d0a6eff449715b15": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3019b47cfc22de498125d1e50228ed41080ba21c568d6ce0fec485748496a31c": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "30c718f5dbce7e75e571526ef624c667e0544d015a532077db8b5716e1adc24d": {
+    "flags": [
+      "attribution_review",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "30fd8151acf1c8f38fd8f209054ea7662291fbb4072720d091aa19caefbd3d9c": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "3166a5eeb08f0747128188af47d1793f752476188abfc5090028bc5b08552e68": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "31950d0a8a303d0ada75d4b5b74ad50067c111c11aa0410e43080e87cab375da": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "33027cfb35dba0c17a5d4f9e6db9f611d9cdb15dcf6a7c31f129b14a24b4c8ac": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3362b634b78d1ef606bdce80034683285a1596acdf8a98e00288d44c6c0b29f7": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "337a0288cb274bc000575df37d37abf35f23774d25cb246c6a2fb76104afa172": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "association",
+    "reason": "explicit_pair",
+    "spans": [
+      [
+        539,
+        550
+      ],
+      [
+        555,
+        558
+      ]
+    ]
+  },
+  "33f3c6dd721c0a0387f3f35c281ebea4beb22c2b2276b2f9b6b4be6075be8b66": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "346863cde0f78c6e0ec7587a881d2b950ecb06d1f05032898003e0b3e4a38bda": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "348792896c39f2f65e066e1540da973876106f1734b8d8e041badc9794b66cf0": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "34ac350c62a1cd746fa53501d0c82231e69985e25d3f421c98fe28eaad5b396d": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "34d0cfb37b536ba8ced4290c5c901b5517489c62da41e5670b48312628a47b9a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "34d2c83abac3091bd8c6b116f7cdabfaf8e9010c0b9dea9f5c7e385596e60080": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "352d8d818734add44ab9eb0cf31e420304faef52428e2b1a009e57da27929232": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "354032fc7f57b66440c797f7c9c33547c61e72f7b7c7c8d1e2efce361be090f4": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "354857fd1ccb284f9c32de19c95fcee70a0793902be59346aded743c7a43955e": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "358a9524a320751bf145c4468ee3666607b4887398f80b09f4985a41ed797742": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "35c0276070948a20fd798775c5800e9c123526f84a549e07df244a26071c79fd": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "3679a89f0cc53a1fc0d6da4bfca88a09588ea768fd46efe548ef7a364a2558da": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "367ca109664fb20037ccaa3e18a91050651560be3f2dd1adf609f9b2124cc09b": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "368fc8d3d8ecf3fa8e6586280862459b60d9951eedf152d7bdd364e885443a38": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "36c7bfdb96957cdf7054e8c81c1bea21095e55123b1ba0a8840b6fa8961f0d5f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "3724f4324f2fa91c7e04ab9cc52c9c5a23f8ba99b8386b9b7661e724d7b5cb1b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "377f1435b029005400e25df64dc82039f0ec847bc22b2b55aebf7b089d2b6f53": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "37eed19665f6553e8f92b246aaf9ee8f3f82388f333a75abfdd2bff78ece13fe": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "3878fa437b9505c94b2254b1f519459265303a3f56f1539677eed63a9995c742": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "38dec05ff3d65c84a172ecc238daeb6ba38620eaf0ee11f75d7b280578e23197": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "38dee726277c1bae3d94a7a4149c089184e5ebbb256b50ad432b98da6359cd5f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "39057726e5b033ada40aac5bd29bebcb87359b8c23a5cbdf6272fd23c848d4c1": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "39430f8a413220e0c4829efae059e2f48980a9bddc2ea6d9f9d146564c9f0926": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "39d0268726c3c5b662b7e52d930b94645fe77c08bc474744774fc688d7e7ca37": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "39e37e32e4f466affd5d20341aec6270c4c731c0160ffd1672d88c44f2e11be7": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3a4dbf54726007e65b9e31b484ed82bc2aa0fd629dc255806cb69862bf6d1a29": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3a6d5157c971f879c0304ffb21471fba3e4ef77516e0f4809ea138324daab059": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3a9d7d14f37aebdffcef470136fdd4545da4142d5215107eb50e8be8b3d241d6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "3adc00bb5c4073103f105d4f9d397e3c188b06b506b9960641e5f37b51d7e2fa": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3b0e3c13d440f507e96483cacfab2dfe31f7c37129fbf788d7fcf1de10f9873c": {
+    "flags": [
+      "attribution_review",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3b624fe9c6c361be79e6fe2c2a5f09da580a3e87c1cbeeded2b493c45a627e6f": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "3b6bc1257fc4155e6aaa3d2548186efd8aa7fce0a6a06fe97c73e85c2095d8a0": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3bc64a4615417ed808d47f23de70687a198bbe6173c91decd0fb99746573ec5f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3c7455a3bb5a2391e60c69d20ebc10cf81d1c73a8640b391567816d8e1b56bed": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3c890dc364fd7ba6bfe92e9186c650ad17d2a2751402c23b085b8a43139640ee": {
+    "flags": [],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        805,
+        824
+      ],
+      [
+        879,
+        885
+      ]
+    ]
+  },
+  "3c9be2391aa116ae1c71028177883c42514682cb0f0f94500fed213178256ee4": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3cdcb84c49b5c1c2e74028289088755e71b024ec1a71243ded581aefe17e700c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3d15f4a6c4551424cd4734f682cea2923bbebbc20a6dfb8e1bdfc8e06a2f48ee": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3e27022d17a45edd7993229971427642397514335c09d7464f6f18e311ce67ec": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3e2e04a6ed3e4b4200a87c64cc973ec783a2008bb46f17643451bfa059302479": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3e6f12dd76652fdc14c8b996bcb68be90b46926f5001e26d9774f5f601000304": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3e7639ff4cec13b19e793b0e55fa09c4bab4e86aa814455f161bbd7e2e741673": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3f08594dbb8eda7c8853428e36f68ea39917e2d43559e1b009d41b3d07f247b3": {
+    "flags": [
+      "modal_cues",
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3fa02c0eb19dbba19fad590f866be2974af46272c361486eb8a7575ee9cbfb12": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3faa927864e37e04c216dfda34d57c78a46ffe4a8665328bb6dab74ecaf888f1": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "3ff668a7b31b5349a5d11fa39f32eae7f4d0f0d59ad47696a8714de76880350d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4021f6fde2fd3a1ea960a6ccd73772a501e18b8f9adb7b6c0cfc1664b1156a78": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "413e93cf33435788b4b2492f4cb00478f2702a9f1045f751d937c5a7c45e0a65": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "414da7c6beb0cafda9536680d1da1986f7742ba5bd498f5c2ff685f155e840f4": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "415456671c5bfdd81535ccd2253c02fffefdd1860707aa1b7b71b048688776e1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "41874461a80a7683bafb3fcdc972d6b9488a68de5d7ee2fd9dfd8746a534999c": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "41fcf26f4219fed8c09d63cbb035ddc612a3cb873329734c77c50ba8cb43f983": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "424c7d2d0ae00f6104b3266a8c13ba0591e2ea690a861dd3747b14eb3441bc97": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "42547cc09d6f3a7285ccee07f549cadff1aa32e5565adb08aad90fe9344d7e7e": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4298ff0e5cadcaaf81fc337219e09d02e0cf28f065c9157ca631d1da74776985": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "42e2768490ad89944a5f909358e17f53e5095f4a314cb1d5b94b6aeaf9258ca2": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "430bb863a2263897041249ff8718abb0b74917fed51ab35656848085d5d49fcc": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "435dff813e0ba6f32d06560e6163825ff4f1609fc844f0d4f8d427a58725ad98": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "43d2ec0d0f72b673a82473ed37753cf889169796539e82c4871f5986ba67976a": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "441526a923acb69f77a2b85e27a46c7719fdfd58c72ba85e25740436658d295b": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4490672108148caee44d249be966a5b6c7d8fddb04eb6f0c447327f6d11830dc": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1058,
+        1097
+      ],
+      [
+        1118,
+        1162
+      ]
+    ]
+  },
+  "44f9f4cccd44b0ae9ef80858e2a3d2712664ecb42f6dc3bd4b15f95d56e8b42f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "46241831b7e3537c175aeb5ff35c6851c08d034202262c6874f7b91448cacbbb": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "463a603e0a114656ec70b9a3bee5581a9e8f31515168296373537e1e3e0d6192": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "466240a071715079df20341aa479556c8a7cb256a857e521b94973989d81de0e": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "missing_agent",
+    "spans": []
+  },
+  "47c3d3a0fefc0b7f7be450748dbbce7130acd66368df461ff749dca2620f99e3": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4853843c6ff382ca663753cc1bf4862dbb0fe6cf0dffc3efc747d95a7dea376d": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "48eff0debd4f14b30d1f9d4432a86dc120e97e26670ed0eed12cf75f8e957307": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "49029fde92e12cc07eab14d3194adf9bd05d4ab1e0099e5d8ee58bc674e3e1f9": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "493ba112ccd0ca85f063c9d9b8c6656849ad689641a35d4cd102defac95b6476": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "493c3b5d5a0c23443c43fcbfea5acedad2bb180eac36a562670ff777217fe5cb": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "predictor_not_model",
+    "spans": [
+      [
+        1490,
+        1512
+      ],
+      [
+        1523,
+        1535
+      ]
+    ]
+  },
+  "49ea94e6c2bc2b144be593ff7dcbf2413f8dea5bc18c3269f3b2f8372f943f16": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4a2eefca9dc4833362b3882f8029c3e5a9faa5ed03125b08cf816f9e6481d3e8": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4a6279459fa0ed9aefe7eca79cf4e149165f7d22bcbc69bff84652376b633efe": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4adb8ec0adf0676804d2ca293133b0e42f94108be7781911011bf910530b99be": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        358,
+        377
+      ],
+      [
+        386,
+        395
+      ]
+    ]
+  },
+  "4ae4f3092cef7c3c1a0386c3cb9bdd1aa5e04c0e9ba93be3d71afc3492f0ea9f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4b0952443d646cb6214fc9248886bc1b2d318a221acfe2ddd0e1a1f99f19267d": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4b396b0802407b60aab82fe13921a38add255239a4c2b367e23cdf5ab155f766": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "4b5ea82d6a735a27af44c1d5a8523e4e4831690abf0ea3c5f441faaa2953d2cc": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4c0024c2cf5e1a1b110a84be24dd87af5584a0ca39d7295f37d533191379e046": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "4c4e12708daad74774a5b881ee52002dd4a8f641b896dfaf3a10369a5a265301": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4c4f9f466c9d86efbf50365eaa409a0b229186206ed10e4ca4da45eae01eeb24": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "4cb878f7a029c7a88502ed9653c9750e8c5f35699dd1d4d46728b97ab12d1c5b": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d20116245a5b6467fabc2fa7e828625498014ff29eddcac7d74cc2363f22db2": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d3cfc27fedf1d46d5db2c4314cd8b411ac10654f4e8a16ea108133b361d55dd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d5698a08e5844f30d6e960097d9b3412a2fd7b3aec56b38e10ff38b0017f28d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d6063df2ab92496ea666ea85e6bab5f1167775e00ab53bf02a331dab463b3c8": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d86fc78cc8288403b6bde3846f783d980b11abf9f3871a4ee74ad689a0c01ee": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4d96436a76095cd4cb4a3881d036fc405379a69fb8eb243d7a33e9e58fd07b48": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4da7b4a118b6bbda1851b2b4da98f7db5e712f7068ac9b84c04bc71f7ce36ab9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "4daec758f982699c3e3cfceadf48912bc878bc4eeed4e0ad56654d1dcb65bf7f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4dc4b489f52433578c94b8cf15ffe53d217eb996999325f2180e2371323510bb": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4ea2773943b49b7d19b7889438fe1975090daa8648de353496b7a036f3b3962b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4eaeac8b03a2a55d18fb443dbcc49168142398f51d53a44a89d3d198db2e4757": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4ebbcdc38f760963aa5df9578f29da15b381c2df8c3735625a840ba8a24afd45": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4ecb4d71d045fb39ba8a1aac16475e1c41ca63167d8f798bcd091bfd467b97d2": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4ee3165231510b8aec76a2e3616a8221642e94122dfd9eea84e93513246ddaaf": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "4f8e9b44a8733fbef8c2765d70dcfc9fbae49b6b3e68e9dc478bf749f0b9f650": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        596,
+        610
+      ]
+    ]
+  },
+  "5035e8e05565e0b9aa8a8ecde7a7319441dc30446885a2e3fc5411992ecf9d2e": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "503cee561db552d2371f240c041fa44deaaf77713a5f2ab87ec89f89c06ce934": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "50456026cb59a46f6c2bb9d9840b5262fb6c88cdd5a897d5b8399071af402890": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5046fab6b2c2f12888bc0425645bfdcd8be955df27b71eaa175796515d0531e1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "506b90c86234486336b5461a52c554e5cafb6534ea3a37d07b7ab09ee0c65caf": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5084fc67298bb063d7e95bd83aa4f46cfc1814f1f9185be85bb11d4d788a5e54": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "50904a537cfaa2c1de04a4461f56820b6c88cc58e32cd9215b374eb036693703": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5216301447e79028e35a99d950437a2b47c97559815437002f8d4bfb6c397daa": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        1043,
+        1059
+      ],
+      [
+        1073,
+        1105
+      ]
+    ]
+  },
+  "522ed70faf32af947b98425c08f3f69c914e55c8b41e6b4727f0c024530e5130": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "527ea10efee4f442b236970401aebab9a80efc15c9e5718ece135c6af5a0b571": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "532ed5b6cf86c87df33301aa51be15041689dd6071479d34d622018d25cb162e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "538c6100f09bb3ac5e02648eecb3de072af6d2132bad051190155ec44eab1b3a": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5397c43b1f3a2142a51a52971d34d25dd42ee8ebce5c6f9b708b933b4e6d1621": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "53b7d7e595739748d84d8a328e74393d8d4e05aba33b29f52811ee51acfb08e1": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "542e1ac28acd6b4e65fb2f2ad541220f9ebf149664902f9efc127e2085de0220": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "54dad37b125488ba6bf13dc7ef71cfdb79d35438530f8070e9b1d4684388b4b9": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "5503f26255da9c8453a05a5c55210662775ab459622bdc8cab67bbda55ae0baa": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "551e91f199094d793cc469f5e135b34513110b71607319843315e04adf976fa9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "552658026a65e2dd62af0fa69d90fa7dc5e960bab0258317b94375140c7a1005": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "557f60f38c5298c7773f07027233ad22dc274d0a7349b1a7c752ac254297ee79": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "55a784a52acc0ad7f9e1a2c6791cbeff9f65651f5b8570cc08ec0c4d4fac14e1": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "55dcf0fb4139ab6982e9503d376011514f56e07e93955930ea08123b06e64e9a": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "5641f573380bc4ffd7b147b854dbcd8ebc2a3ae426041c4c184c6085083abe21": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "5648cec35f6b3b0dd067bc533fb702bc44e70064eb92df25df379aaa556efac1": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "567800b6f6f803c9cd6b74c4f35a5510076bfc83cc9c7caea0668ee1ab88317f": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "56867f68c47ed358763a7cf0a091b5f84df4cfc2e83c14823af4fb84a64c7458": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "568d9f274473b981e4e35a9189a557276a0fd23c0223adbaed8f80e8911bcc55": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5691e60f69d540e588a3b922fa026ab21e9be0ff74de9aa7f2c115d0c4e9ab31": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "569617121ed3a128e2e282df905b3d3e8c7480de0121e7c57334e88a3df739f6": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "56bd22c6331de8a4d835aebad983feef6d107f758326fa85e30416c9bc8a313b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "56eae2f85f64959bb70edf8aac896b8c65e09ca79635539d729f72bcbe32c8ac": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "56ecef1eedcc487743a8968c483e6fb582e993c36eac39f4a3f5cb7336b481e8": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "56f78e91a081916ac25ae0b8dfd2fd006b82b3abcc5976cfc3d6ee031c591e0d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "574a977749e459b919d87a47866ecf33d02cb2b2f02097ef0cda45fcfcbd7b77": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "57665dc081ffc26668fd80d68adbe5295af546b83722aeb2cef4c766f5a5dfb6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "57f0183fca84a3550369dc661c4f21d7ea5ffb02832a4bfb321cd682a510e6cb": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5816a69220ff244920882867b1c67d8221c3a1655f20e3aacbd06ce3802942c8": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5892a227cb8ee9474782cfb4faf36aa1d18dacebdc95d312ca9368701f170140": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5937cc903228c7752a8850e4c4d123379722d9d0ffca49765e7159572d2204c4": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "59723ca37a85f41f4ba5c28a2bfa4e683c728734a7065107ebeb4ba0828fb79f": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1177,
+        1209
+      ],
+      [
+        1228,
+        1242
+      ]
+    ]
+  },
+  "59bdd4f96ec764de97cf97292163a3e70ea005fde235b8a27b62a97d51a3f8e9": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        527,
+        541
+      ]
+    ]
+  },
+  "59eba38e85ef769be72854f4cab04d21a536a16bd31dbb4da47072a35eab2215": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5acd9c307b09b9f85adcd05aa10ddc2cd73c575b598554969e48648ef4217e63": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5ad9ad06cdf5ee4c6d8385ddd317ed5c00a5c9cb8bb71d64371ab34b96d50cb0": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5af9186c383df27cb5b3072fb6ce5d8d5dfe7b7157829dac6acda00c57590406": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "5afee472d939d0f2f1a1549b96d35f8c81654b6fe62c80395948e5df9baa4e50": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5b16ed810449da17717682dba16b2b545c35fdf96290532e44bee6c62055bb25": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        300,
+        320
+      ]
+    ]
+  },
+  "5b7e50223e9ee8334ff4f05af662d90cb048a546939eb50b690687d5b6b114fa": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5c12d626564f2487c92cdbd8ab2f9483efdfccbdf59866907337001fbebbc5c4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5c7833fe9810838638f99da30c582e2d0c5ee1256be8fc1364f9c2ddb750fba0": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5c99c69a8920444701b1169f3921c60fdb4a62ceb6c7f671d15eabf6509bb7d9": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "5cfbaec76a63edafebd8cd492268f1e622e66f7cc7c90cd1cd3a2b4c44fdaad3": {
+    "flags": [
+      "modal_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "5d015d9f7c1f6114bbf518746c89de2c0f2f1be758e1345e908854599496679e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5d4728f0dd2abaff6197a21932a033db13468807236518c2e7bae1f333811619": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        725,
+        730
+      ],
+      [
+        763,
+        781
+      ]
+    ]
+  },
+  "5d754ea85c8cf0b5eb2dfb0e82534aa2dae649bb327791c0bc4d3658754c6f14": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5d923a4c6478bb18febad0482fa02c9699bfafc7638c85b405df6cefdaa1d843": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5dab3146ba0e19e2a52bf8b37ed9b858ad6672ce3686f4992cbd2230569f13e3": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "wrong_preposition",
+    "spans": []
+  },
+  "5edc666e49eb6fa7b14331d48c2403240421c92e1e26434395e2abad41fe156c": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "5f73206cff2d4a0cbf2c9f001bf65f21e5fda8d587a68b21e1e69119ad9fcf8a": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        147,
+        162
+      ],
+      [
+        184,
+        216
+      ]
+    ]
+  },
+  "5fac68d6ef8f6fbff0a1f50fcd0c289656525dfc7c3b67e9d5796563e493b4cc": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "5fbe0e213862e0f0736cec3dac5147f27bad9304813b453e9eb6d585b818fc23": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "6003e91beb8c2daa8cbf77a47fb2a825e90a236f02498f8a6b7fcfa19bdaa4be": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6056e05ab6ecdc92bbbe2440442666a027e11a4ab3df9a2966cca9b9cd6c9aa0": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "608c7d069264ea86ea75466ad7f29df11f9cf90af1860af3a38d81ad57b7b270": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "60ad0402a3daa2e5c4a0d3d7bfb2b614cc2227c9f5639191d7b0d9d8431ed51b": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        613,
+        629
+      ]
+    ]
+  },
+  "60e6af8db2a29a6ca156199c58921c909f2ae4ea90ecb1fcd743d2c4d5548c60": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "61091646633c2430729d0e7e4842cc138c8000194506527823f2e1449512724e": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "6115ee26d9fb6b4394522c0b9de16f45c47255c33c081b3cf5535177787451c1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "615ca165e30d7048042fb727825a80ae819bd04a16021659d57f286998b39bf9": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "6244d043a42d55fc3e94427c11f674a1e15f114f1e160d60e777dc635001de3f": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        549,
+        564
+      ]
+    ]
+  },
+  "628dee16c64a682b7719ad18aa18850210665fb202d7adcc583594d579d0d4e4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "62ad8632bcc84d997973a71125d098e8ab23e1a58ab11fa8027ef3c3b21b6089": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "62bf183fb0c3d5c6b42e21a2ca33cb00f28d02b0e7ed2984ec6a61edb35cfecc": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "62d6bb8b9c780efa0f7dd0748413942a40bcc5e73d360a9613e157493323abda": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        1364,
+        1386
+      ],
+      [
+        1402,
+        1406
+      ]
+    ]
+  },
+  "62e4a75e5470fd76302872c03e8df042806693efb47a0d1a8d6becc75e80a339": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "63185bb7f170b925ee2c35f6f1b5ec8aee3b92b3a67c95672c812286e6cb659b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "632844a16d2bbeea08ebbf59d351ec1bd9567ccfa521c883d96e218fa4c92eb0": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "63e5ec8a750d28cb18d6f727a6da6c0e84e83f800df469f3142deab3792553e3": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "648b4ff84f7df39f95e3dd730d12aabeddcebc94cc378174100ced7bc5efc92e": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "64d1234eecf44623adf0d8fbbb161210e9793a1627f6604dc2d2c3189bf9a49a": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "64ea95e96e96f4a24c97524a4674229deeab74c2c6d016216963767e03e1831e": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "6587f19bb8812995ff69add5800966c4d742aeabe37b6d5606b5d3a0e6b1f9c8": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "65c3ef4a185326de576bdeb0983c3edf8a9cc4ff2c6b41e600948f2c19bab0cc": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "667d5b13972fdd501d2622aa3042afbdf7763ba27a6bd9ec41121ed78d8a1577": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "668dc7030f90f24fb0638c1f95b052eec26afe645ff4ed14e652b59b89785575": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "674a7bcff8b9dbeea43592e7698ab0fc4f03f98d6f1a8acfcfb45b5231886122": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "67b0099bae4b09ec060f5a96dd6af01fc36bdb24438d09dd4d7219c7a0880464": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "67db6f628474ffb3a3815eedf47d6f4e1d2133a0dfb2c6fafdf6d5cebfa731a1": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "681388c6803f70f3ee9c63d1243a569f541307a9f51e4c8cfaef79987759948c": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        389,
+        405
+      ],
+      [
+        451,
+        501
+      ]
+    ]
+  },
+  "6813c8506bb4aea36019a349a9f59bb93144eb5e62110a7db5d44e65e2049173": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "683884868a356ee8b340bfe3de1faea1a6b5b499cf14c72b8d8eb9ec9a2f6e7f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "69130984a02555c1e76bbdeec489944fc6b172821cdfdb45071ce7c748e71dc4": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "69362514ca37ca594c3abc897c1b0d378c82b11b720cf98379886dd98e64c98c": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "69558f4017b68de1d266b7fdcd49f3f8259d4106e85cfae1d712974ec148b118": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "696193a65ea21ce1360ba6946b691586e0d261a72b69bcd5ec15e12db60a61e7": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "69a946d108d160cc158799ea5f08e3113500e88e49bc976534e5fb7952f5a5b2": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "69b336bd618fbc34a316c88b07418cb7f9553e5015e7531a5aa588b3e7cb57ea": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "69e3fa1c425eca648745a31812744b4307cadc8b099f0d81de87dddfe16baee9": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6a217e5456e8121cb9aa5ca28c45a3b2dec6a48fa04fcaf2ac527ca8c591e2fd": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6a81058b4c93bd0bbba06b836c2a1751cad2a1f0e49b90f793f310df853e1542": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6af3ae6fe3fd2b1b9f3d425679f83bcca523757bc8af1be463b5a89c148dbf46": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6b63c89a0931a4f82098e6438aabb455573fc95198d96b807c32e04507f128d4": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "6b6820af560cb9f1d50c62e4f7d144f437b2253a6d5bdc556bda4bdba6861d84": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "6b9230c82ad41d194de12249b611a9dfa3af0fd405ebb52f33209e7269655b85": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "6bcf589003084ac7374ea1b5bdef1c2ad25fe7fce7c9bf4dbf4349924f21bf26": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6bfc2166158739d7f6ed6a6b733fbcb4f12fe38955abd0e10dfc0e719e713e93": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "6c49e5b285cf6020f07c8d2027c5c1e455d8e6c4f7e9f9e1c0ff54654489de77": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6c587169219dd5a1fb8d04087d9fe025eb0caadf7838ab5d5a2650d31bb4f104": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6cffbcae5bab16e19ac33f55dcd30f8aa7f99def452d099a612be85a5471e495": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "6d651c85007d7852e194c621a0a4b1accefc527c61f18c036664a36c2fb390c8": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1278,
+        1297
+      ],
+      [
+        1357,
+        1367
+      ]
+    ]
+  },
+  "6d8dd75b3fa058119f91ef8addccaf01353b0eaa0cd4f7eafbd86aeea223606c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6d952c0134c98945fc7e799f96b0dfcebfbe164b4b01a5362e8370424d9cf01e": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6e09f24e6f156f0bfa49963298b1503cf9c80218ddc6d3b841e0859d1545ea13": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "6e240d89d7c0765778426ea774cd4a9b933d9a38a0e7bf7b8872ac1005db79fd": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "6e932c29fa02dfb1b4a766c7c1a7f41aadd5b13e5e5f38124347b43cddf57d8d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "6ea8bbee3baccc662719db22d44d073b8d96781b3efd31af7742feeec490b730": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "6f922b2f7c26340e458c322c5b0c642a19ad8281dcf1539c8551283859460daf": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7066d4b00ee783f30e298ba1db952bbf794901a81900cacd6263a85746a3c1ea": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "715aa6ccddf61920dec3103c8973ea6db8e5a6f4195617e7af829a4a0928fe03": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "716e23c596e8326f9cda42b93838c71b7d521ac872efcf71f867f00912d64c99": {
+    "flags": [],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        186,
+        206
+      ]
+    ]
+  },
+  "71dc98c7893b3e3a7dc046895bc5ebe6ee4ef07c614700a35470232429024569": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "722231ce8f786a221cc411c95cfd837e2660dd3e406350ac4af5350f098f6a29": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "723ad5b42ad9142fbe75b399f0ee13507e39c14ae71495d0f18ade4dda3be11b": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "72af34b8b46fbf6323c2a6c775ceae00a64e1aa0440e0a89c682edb00484d253": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "737429b4baaf66527d5311021b5306f1f86bb43515ae731b1ef51d1172391f9a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7388d0e5f00e8c97f1c2896b74e412ac97d925e97b3af3ef306f945c5ce7e577": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "73b0feeba865b33bff64c85221f37702905ee120a24744aad1f1c74c35b23ec3": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "73d1abd69dc27dde66fd8376d8af520d49048e5a4749e3f81192cc7b66f5df1e": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "745c59da047da7240ec963bc2f81da22e4c013c7f5a0cbec3cd475775cc27160": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "75424f96facb7e3bc6e9f475e7470b4d552ea6a0a62c4425e8b00ff932e73ac6": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "754f6a4a88b16d80efdf7e2aecc9d5b216f6e820c44b7aa816a2cebda9907c07": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "755bc67c098c643cd9cec5e82998932f46ef929dce5dbbefdd087fe29ef105fc": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1426,
+        1445
+      ],
+      [
+        1477,
+        1482
+      ]
+    ]
+  },
+  "75b44d712ddc9c9d58a8f045597d60730fa26720408016fab8b13fa079b3a4e0": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "75ccdd98c77b67ed51d4e22c38bc8164217985d67c954ff0adb6bbf331f62ac6": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "7617508857336bbcfdcd00f09baa30b056f6ba906ad5949a87c25166ccce4aa1": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "763493b3e6f2898afb778541aef7e9a648972133f17b3ce22661cefb093cc62b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7668df686730595993ae2d8a94c565f14a02ba0548e7725410627871db14a4ff": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7695dce271db8001dc1b11f75177f347cf3c7a29a9048748ca2b7113143b53e9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "76b4af9217d6b27f4da1e05d7c0b9c738d696401a08131d9dee3d6137d84b805": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "77d79f5984b70e27103f3926460eba2b97a5b0f89258672bae09d8dde0fa9c75": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "77ec8af1b2fc78ead94eeb5a44803aa0b2e2635cb3e73e2469c4dfdc2a45841d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "77fa3a12ec78546f3e37309d17d6c270519abbe8dc52454be225a39e32b85acc": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "78b0fb86d1dd39bbd1b59abcbaf016540ebb32ef6215e3129285456ce541c056": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "78e1237af8d8235c0bac3d2e512eef56d2f156e1b1f916cec319b4c0d1f585fc": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "78f5a64a09b71594496cdf705a4dc2e93cd5af13e68dc2e9a2d125344be5c8ec": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "799f7d88b48507e95b5d6d8003ceb1fb6f90e97c5ed3f7d452fe8979b01b906e": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7a882d06bae2bbdbb7f808f135f9496db58f18d6dc77a8a74ec39f587c1a5e0e": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "7b7ee619d995183ea0b66a363715a59c5c8ee7199cbadd58e88ba1e51be39b3d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7b8d119f2e152125b7d9d3878db41bb66d4bdb5c5c709a2812b33809c48c772c": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7bac5937c11adfc27be81fdb3d0d5bd1e734e1c765286e71fee16ba7e6a251b0": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7bd558d932f70670b2001c8ca386b2e13664163e5b0d0d2970aeaa5872c4a75a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "7c1983fa46bd477290612abfdc63c5fa54d94c4084ad8404b91e937796b12c87": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7c4d60b27b14a55f70b65de85a3dee45c60c6bdd58f3914ab68f6d733891b3ca": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7c80c750690ab028423f64e3ddd88a9a80eca5e91486f2128cacbec08c6d7383": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7cbe282ea6ab6e59fdc2273b7217954d34615c082525a95629b133e42fd47dc8": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "7d1fa4cf2e88ee8ca2c837a2febefdb42daf6994a1879a391b9dca21bd72613b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7d46896a16361ba3a5cf4407784e9cb9bbd321a09192cabbbc9e6427290b19b9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7dcc2dbc7df346e4781a36889224c6016552ee4547b19254a70270e9040c62a2": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7de8ce763a1bcd4479f72027790b9044a321005d912a6b23f078b5de0668e5b7": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "predictor_not_model",
+    "spans": [
+      [
+        2321,
+        2332
+      ],
+      [
+        2342,
+        2365
+      ]
+    ]
+  },
+  "7f08877096a7d9af19fe6571211ba275b70f6abe4e033422d1e9b0ab84ea8acd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7f38783e693158653e81fb4df853baa418ab08b94716cfd8237669af0c07f555": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "7fa2c650f416b871b3fd4fd3aba079ea7233b9b3b7bdd0c4825a8b37b30bfa28": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "80048d939703f22f8b8a2970d2215ae0cb67f4457d34c84f856eb35c9716bd45": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "807832b1691f2d791bf8aec82eb579bb287aa990b57a4d1055c4bd4d35b45728": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "80b2c28fd08f3e0f8fad76778d3bf031a5391092d5143542c1a9d87553dd57ed": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "80b7fad5a1da62f3bd9a96b651cfbf9a8e4323c00c910fe0c336e68cbbe061e0": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        1112,
+        1120
+      ],
+      [
+        1144,
+        1194
+      ]
+    ]
+  },
+  "80cc694c117b572781b1e9ef6707a457466569507abe43dc064780469d5ecc00": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "80d29e3647b7d458684a31689f2e0cd3b196b4951ab5b51c8c0ccd870952662e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "80d5d396f1004e1bbb0ab4cc66a6bb3bb28b54aeb39208b37cacb31c8b7c6346": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "812277cd58cecbe471c8e982a23000f166a5f0d6e9ba1ae384db8ce615702ebc": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "812347d23c93c766a3a32e5c4482431eba9c9c8a2871494a8f1d3aebb15169f1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "812676ff22b09d4789c5d756ffe721ef97ffbea588182dd626845c4b164e6306": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "816fee81e2693dc2d9a13b29e7f2b41606bde280cb6b95678c7e500e8c58b5bd": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        466,
+        490
+      ],
+      [
+        523,
+        545
+      ]
+    ]
+  },
+  "82c967045e0f8cffdbea374d1f3c7aa858f60bac3c0c6e8cefac822e5f8e5407": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "82eb8ffa38cd42f228e227da9f33eff059307ca87af82a8e513cfe88979901c2": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "82fba18b501c19600263a8e885263dacb9545945a4b78e56507cf00a21e2931b": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "832101b4472c5e7c18a2e3a4784a0ee6af5f5a7d1731b3fff9f527c97a7ea8a1": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "83572f44d5e914161720b8c047adac144088bd9a041df719bf701ae3094aa64f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "83c13f1bd84bd8c6562ad9f0713b43d8467fd643e49a7334392171c1a5de26da": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "845962c90363b6d9a2186a3fb92da393fcab8bc596e0d2b14c7b667426d91fcd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "84bf11279a1940c3a6b4b3bd08f762c4890e30c646a69679c466521882c4a8f1": {
+    "flags": [
+      "attribution_review",
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "84bfd295768b1f04179f16ba0dfa3643f79a18c61cf796a9221de06ed928830f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "84cf32e28dc62191200eca7c0dd30e1e72b95697e88fb4164eef4d24c2d9e7d2": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "84ef074529e19f463b91016464ddaefe326a6cd2ee2e8607f3efc251f6a80d19": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "85390b91efaf31b543922aa4ef0d089eb5a00a1c7a617e26f5e235c4af04dd96": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "854c6296ebc346ee6a16da522e3d3c9aa5d604a90995b8820827d8bf8609c746": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "85db2c77260d023a4a6dd0d1ea7982faba4c50a55c2c6d443df035b8cfca48d4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8635c2fc94e34e4621c387bcaee51602c6e1ceae46c83564331643ce379ddd0c": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8639eccc6837108df33deec3019adf02e17438f5ee8b027cccc6dee122d122b6": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8655033742799c08189120d6e60f6e5899d9db6aa765ea4d58b8fa9c7840c1a2": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8665c99add881214faa11d9f90f3880d7c57ab14e3f806460a425998bfc13362": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "86aa9d7492dd4fca51febedca4b3f9b91a11b2090f5eadbee81707b5ede5a5e1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "86da230e4701db0a9bb288b1d83ce02ee786a132ea3a5a0840a909b8b4e145f7": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "872f4d16663bee46cb56fc17c331b1bcddddb7bd79d1898ae6be752772f47ebe": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "87bc8684c00542f776a05335eac564aadd5a4daf42bec63bc2470b97a6c3ec6d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "888aa4ded33c7eecf57b29d56f98fd1c11b73768d0911e82fda2739f46082c24": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "888e3637865983a0f7e468e41075dbb23b080880cee4f1d5c9455d0a207e703c": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "8a101901f4d519cbe72d92a23580ac08a56b945e986239b4a3784088c1a70e5f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "8a307aabd1ead54fcbea86e65a353aa59da665c8b92ec2ac03bbb7e7ec3fe152": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8a6483cbecb3563f4ee02f1a3cbe56a7b61e90f1c72689e5058d8fbf7fed3b6d": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8a684bf72ad461f21ee87ecd5232ebca270fefd5001d3ba2b310636c712e2204": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8aa92782a06365d6fddd372551fe265e0c2aab11cf5420ae633e2c6073bd89d9": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "8b9eb3522dc756b391d5c5ab5048376592ab1a10b05040c79a6c0e554df60599": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8ba0761e1be98981e8ff0af242fc6c3dc42ecdc38ccb93b1132d56bead9d456c": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        356,
+        395
+      ]
+    ]
+  },
+  "8bb9639a0d32d760403ee8d134d54dcebaa2596e26413bb5c1b980c8dd41441b": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8bbc2104bd817056674b648670c9ce9196ea2175089e4af01f60f88d0f3e8f67": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        987,
+        1010
+      ],
+      [
+        1045,
+        1052
+      ]
+    ]
+  },
+  "8be7bcff40cb6d6181b2f7580a9bd20c7bde70823b9e0493ec251ee27a82de43": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "8bfd18887c0a98564e3795d7a745e9c06619b6722c6b2a7dde5a7fc545ae32e8": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8c1e3f56c2ab33be24a4ec3f2711d039dac439b2cced3c93e1d3b61d92f98294": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8c3d16a1c258823da5e1f91252f0df9d2499d3c45917a94fcafc9e63a978a39a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8c4900508c928047c57216aa5979d8afdf3fa9c5796644dd91c22e4ecef73320": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "8c4a25296e495002016d18e0f8e8882d31cb1e0bf4f2d199de3cfe3d75e6e64f": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8d5ed0b5319d8d39b3b9dad93804eefb9ade50e290bd72651639d2bcb239b347": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8e159d9e5f585278380d9c1dd51bd6495b484690da39d96ec0c8f31803af629f": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8e965053b39c3223d63de8c65c945f8073e047a0325adaa3dd63063dd569645d": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8ec707742d683f7d9beb7c0e81c4e0e48cd5e68755d22c19b68c8922140a33e2": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        184,
+        199
+      ]
+    ]
+  },
+  "8f118ad6a0bc25046a6e64b22fa8082a8761d5fe566e983df20199b85bfc3028": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "8f188c5e62c109375368624f9b885a09853c530f8eabc5be81c93e363c2e9c15": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "8faddf6295fe3653de12002248e5a65e257840e6f9ce47e99462465b6d952224": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "8ffa74c0d0e93fa3a1adaf2b27e7c4a8dd04c37eb43b11970ba29ad3d5e35d87": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "90393491285d1273bacb1cd2cf98a8f303eef4b7746802bd53ffda68f22dd76a": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "90567161f51b368b13ec01a63ffba9029e67431da123aa56933bb36fceb28437": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "90d8f5fd2f086be8598c271ecdf9e5bcd17d69ecc2832817e9526e371a5acca9": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "90e6f19bc2840e4194d013b3c2f9acfd6a493c7fc122a5bf933f8ade495bef02": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        440,
+        467
+      ]
+    ]
+  },
+  "91652394bdd87ba19abf17c0a0bac861a5d7b49fa8d5e8d69571ec8810481f35": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9168488693aef353c556171c8be76b0855d0c2a40a8c8751cfeb3ea6b00928fe": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "91afda3723835aca1f0e09507e634d7bc15f2672e245d8acc6d2034f8bd5fee6": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "924d126be26db200161f040649c3be1993ff954044e5199e2956bf340c3df379": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "92eb32b0577dc1475657a5c9f54e9d2c766ba9fe0bec3e91dcbf622d4c860c68": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9301b41f9825139ab4ab2e145ad6ca2d2fefe90ce6e3258239cdb1ae0d1046fb": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        26,
+        79
+      ],
+      [
+        93,
+        111
+      ]
+    ]
+  },
+  "93125221bcefba4423e34698eb06de5d6a9da173d83008c88e66a049a2631101": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9313fb4b6a8246fb23cd473031e972cae386e64efd2485f14299c012bd601464": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9330d554466a15de7b08be317b7068954d21b5e714b2437855a3ce7d5fc95b0d": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "936a793c85f061aebeeb7544ce4e2b4187931ad42a8ab4f70d7c95f7b073fb23": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "93da1ded196bd8c7186cfd542750db33f8b09494cbd882f3b62f43c4030135fd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "940a0d2a801390bfae8c9927812c959a1584a557c77d9e85fb3ec68b044010ac": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9431a391b8b727ff5145ee5549df5f132ed9663efa46eecd3e458e1fc57c0dba": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "945b778fe6eca5c7cc63b4ff1c8d7551e979c60898ee173f9a0f2d9bcd133b37": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "94cd1a79abd6c5ae7054223ae5e6940d8fe4901f656bb1b4a5e69a1b1baefd3a": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "95c7a94706f9d103deb35b7bacf4d6513ac66d5b89efe916de775dd4b8791bce": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "963383713657903f929e2727447dda3f0fa4444b58ed5bb2ff08e591ba7aa71a": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9651c91ae3cd43e6883a7254e03aed08a0f01aafa179827b37893d559f1daffb": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "96a229706ce35099faeb3fae501dfced37e890095fb4d27d2079af4b358559f1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "96e74e422dac9822dd94839f52413d159bff574eea7f855663d8f1bb61c9c966": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        479,
+        520
+      ]
+    ]
+  },
+  "9723eb7ff60cf7037cf9edcc30ab1916e94f31b8419adee7ef4b35c6ac372b5f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9763bc4d6d8b5bb869c08b1cb80287d39e6c4340487dfff31ffb5712c4f5f1ab": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        592,
+        602
+      ]
+    ]
+  },
+  "978679301d76177112ec44527246fc369d369bf3cdc282fd6973b0c2aac673fd": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "987b4f5245b92d48be89e3d24b1c296f3b64a3d9f716b25506099aa293120ee6": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        339,
+        362
+      ],
+      [
+        392,
+        414
+      ]
+    ]
+  },
+  "98b8c70eb3de4ee6b178313092c56380f07646cf4e92ab61e510fda721f81dd5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "98da25551eac15b16a8a00853bd2592e08ac04b367b868605c6774252d8d6cf6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "98ed799d949bc4945d50a2c3cfd894d3745fccc5390c5554a1b646c30c186078": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9920907ebdde289f56cdb0f100095bd39f140a4294b4be0127d11a82f7a885c4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "99334accc69ca77b0eeb4a8940c72bf74c293e257ce8eaad9a8ae5bcb5c77b13": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "993994bc85aedb6ba44b25acbd275a79b11de6b2be37b344b1de2a0ec85d23f0": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "993f3e8379cd871c593a0c294c029a1b2f1218aa49c3aa3ddfc39f2620e934bf": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9943a13abff32ef4ab30038034d57bf32a0c1b3c52a30eb6bb8655c8ca23ea1f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "99fdb08df28a026af2259f61fef81367ad350edb1e75fd9fd08bc281da1609b5": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "missing_agent",
+    "spans": []
+  },
+  "9a020e58a11818ad1913a2dd2d18629c6afca2eaae477003efaf124466b8eb01": {
+    "flags": [
+      "modal_cues",
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9af589f46bc612cde9d74083c92b45cdd13b8820c9008befaf9e3f3fa9986a76": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9b426637f54d483e3e197b61149a832e1ea273f64fd6808a52df7f3125770d6d": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9b7d2a44a9d22323a43d70efde6f8d39c1a8e2411c19e1c86b612397098bae0f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9bbb6f909c8be7ed347382f536892d051ac4de6473425933353f4da9c0d0c5eb": {
+    "flags": [
+      "modal_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9bc98260490445998a81a6506a394410736f1c1a83e9f77ba435035642b7b0bc": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9bedc7072c6ea34ec14426868833e48f5ecdde832c5aeeed45ccb2e329115ef2": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9c199d6a14ec5288b27bb9f5534e22e652d7ae036b44aeaed2c555e585e1fb7a": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9c2656330a63f74a83c5acb0adc6d4f47b15c3e99a428190db8e2e86f3a9b134": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "9ca276287850ba9a8bb7700a27c127e9caf06ee750e2c5db407c6cf4adc1fcfd": {
+    "flags": [
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "9cc664ab793f93d9d14d87d4878c8f67ac970c4beaf10fda8a664951d05cc200": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "9d9e6d86947c78d63ba4cd07348c00a55fb9547b6458bb119c7096b094c14753": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "9df3fb8b0ca003451e8495b540c9953e4aad71d21ee0c97d7721c07e398e710c": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9df75abd2be6a1800b64d945f11a16b240ddf8f75c504709f161d1fc7e714d57": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        882,
+        910
+      ]
+    ]
+  },
+  "9e517d7f0a0c7a6ff5f0f028f1f1c6464174f6235d862c84daf6cca0c90e510a": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "9e9001b3d5a31e54e161ee2a320e5e28c0cb9c1b67652826d0b1f9f2c906d103": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "9eaa4ebee2e0184ca82e4dc3adaad4203fdf8270a7521e45735170753288b0f0": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "9ffd6db886ad2e9646c301eb959d8995eb70b0f9e499a71d0484f77e63298b32": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        1500,
+        1528
+      ]
+    ]
+  },
+  "a1179d90ba4a84e094357ad9ecd3edb0133a243a90ae68a4e854049f25e6974d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a1c33b4c1b5230651ceb97717e5d606bda026bc1dbf332fca761a37cbfc0925f": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a21e6f8465f451de743ae0e686849eb8601d936317255defb02d912986cee6a9": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "wrong_preposition",
+    "spans": []
+  },
+  "a2a4a54fd07d62b48027eb05aa3de0abb2d906e6ddbcaefc02503cbdd7fe3a69": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a2f74c083e2d2665cf7bd48a43881f29574556756f810bb0a9a297451cca4d6d": {
+    "flags": [],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        247,
+        267
+      ]
+    ]
+  },
+  "a36aab104704f1a5738704223093668b0244f3d0cdba4c66e3818a0c323f47d6": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_measure",
+    "spans": []
+  },
+  "a3bf9fbe0246b9b6e29610d71b97c4f5b989fa70158db0368f1b2a3b0f009e6d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a3de1d640ec478715665aed3e91e35df6c845a4485026ecea4dbe45487f0f5a2": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a3de9786e16df24898925b3b7124fa1743080a03c7f40f5f8c84dd2a2c557ab6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a4031740c8f6be17133ac786764942fddecc18d42b9a91e59c2318012d6a8de5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "a409d017749d69efdfff670e370bfda7d60016cf7424419c0d2ecf3d02939912": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a427256b724e9f4c93a678ccf506dabd00f208ac345f1d7818db37d1f58e4abc": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a435d0428252f8d9dbe8cf3b502b24512d4e992e23499bcce6e9e24e03b06b01": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a43bc3c4971b10234b0908ea5c57f48486d020f8c2c7ac4fcdc5527d3aca101d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a43fd1dde969b4df39df4111fca6d2dfbb42c446860fe8841da19d3f669cc594": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a56e604d2383f4da7fe7ea96b72ac3ac5c4ecd07bf7b504dac0d00edfbab8b27": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "a614788a0ded83dd0c3915705554e85e240a135bd102bd7f15508eceacde97ef": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a62d35cc926b46bc326a2bf0d318cd0593946199d1e9e7301821760b88071f3e": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a639adf14adff8294f5fb4ab569269f27ed80f0436e84a1d81a1a4ab3a3a52ef": {
+    "flags": [
+      "negation_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a65380351f4db18690d51a0465b1d5d0ccef7c7c1fa011bb43e3d2513894064b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a657a42e729bc8e5a5678d55c97fcc264fea05bec8068d0862f4e1e5ee7f0a40": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a76c93040cddabac35c972bf0b47f4ac2618d6e03d415f3fe97cea5d86773cbb": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a7b410fe95324feed9c77c33aa3848906b90148d53ff6e9002799891435853a5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a8305e04e56b33e08003ede27999b4291b9ee2e8e87d5d647b181d2643785f0d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a89b5fe604f1dc4c92ba13a86897b32ab25301ed1402d92040459cfbb2b572a2": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a906ead1f42c9ae5d2e74dea16097f24a030469cf0570c4754722d57a753376e": {
+    "flags": [
+      "modal_cues",
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a90fad17ffe1114e130d2a512407782c73d418872ad46f58b5bb1d5b3b9d2a3a": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "a9373115115c92078696042c3357d9f5f48b47c911aee056feeff6b6666a521e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "a93edc8bf8c4636cf3ea89ecfdd65c84f40d99df3dbb39a340ba8e6d9c224e8e": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "a9d0076751662b9f727802007b244e43068b20169a3370d62bd942ba1cd18b9e": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        1030,
+        1051
+      ]
+    ]
+  },
+  "a9fce702982dd3b163481889fbfd1bc528964b3ce5c56000ad6952e70ac26cc9": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "aa8abb74a59abba985461ec003725a4dae6d268cef25f01a5744b4eabff523cf": {
+    "flags": [
+      "attribution_review",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "aa96e728e7684c95551e970b92d12cc828359fecf4e5e26aa47c0cb0b972b96b": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ab134f938645952bc308c7d04f3e4028df1f43c1c7835caaefd47eabee501402": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ab18dbb834cd27e2972968cb7d4abc5475947183003a0f43ccd4c8ddbccb5ac5": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ab3f904e5870f783b0cc07b32ca9f575da4fa8860d7e3a5aae5670f03fbec517": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ab64580010aeced49a36bcd828869bc622054eedc68a66c116df3ce401908616": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ac436586b3b4170975dbb82634a3f96f573a39003231041ac58fa2bdfd32d00f": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "acd8be85c177f3972b41004945958a811d5516cc8496a959db739c6fc6c1c160": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_measure",
+    "spans": []
+  },
+  "ad12019ec6bfb629267540f3f5e7e65b8d609664919ae55f27aff82ec56ecd34": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        438,
+        453
+      ]
+    ]
+  },
+  "ada1401dcdef19d689c4e302dfda4df4cbe28fbc8a4e7b6e52f86f0457c2c137": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        678,
+        693
+      ]
+    ]
+  },
+  "adabd8daaadb10fbede7b6a21111a8252ee15317abd75016e22c4d5fc4586ccf": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "af6948a33046c6a344082591e553d27af21237fed578201ab2ded3e3d1760a56": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "afcb9f330a220844d4a19c9bd1f54a4587614fcf485effee187be8ff60a360dd": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1132,
+        1145
+      ],
+      [
+        1165,
+        1193
+      ]
+    ]
+  },
+  "afcdc482a6d57241715fc9e92199eabc8ba8ae9a989fdf1a16cf5c1cdc1dbaa5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "afd4dbf9523c07be3efb8ce53b54b8a5ad00d29e1a583a14da72ecca231431a5": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "afe815256e778ee5afca93182c04d040f68d7048c799d47913cac5de310a7480": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b0116723cbf74af0ec7733b652376b51b43abc766574c78fa5389a54b03a6989": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b02ef41aa56be9d9487a5a16b612e9114aa55d4e4dd075aa5282d0df27b0ab6e": {
+    "flags": [],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        217,
+        247
+      ],
+      [
+        291,
+        311
+      ]
+    ]
+  },
+  "b049c1bea9868d8364594e08087d12572a4c1b23b5040537a4592f3870c82023": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b052154c330f36e38880e519c8194ff0a214fec9952d7a3871c32b55523edcee": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b081db936055dd60fa0200100403dfd7bafd0a0b3693fc80980ab3323d814766": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b0f6dfab59ad11da61842f1fb5a4a0ffde989ece15122cc53582fe61128e2413": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b0f87f5736007b807a28a3293c4457ad98f79bd01d22322d098d5f1d4b6ce0b7": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b1745400276d27fef66ae73cd97f748af8cba6b632be1b9a09177e72aabdea6f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b1d51c3babc82c6da469c2c1b31648dca65d2b69414e04f82a844b7e06010bf5": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "b1e51fc36b0c10b380498add79cbd90449aaf4b48ffa352831f3e5e770dfc18c": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b21af44899b6cd7fb71164ab6efa61fde8206f283dbc2c6295452923d77e9197": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b250ad5ea7a00f811c08bdca51503926a52e2ae6043125addfca869502e9da24": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b282953f0428ce266179adf1507c69452312e3bdf0ee40dd82841f16632befd5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b3217673132565de4293ce339b6bd6afc9608b9791474ed1820a7b3dc4d3a175": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "b38bd23b6b54d9de597b2945573fc57f3279bdfffc5e0c28b63e8aa4af585254": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "b39d61fd7c13667d8790ed2f024e4575b440fe0c672f58060c7e734dcafe1dc5": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "b3b0fe8b9e2d0e5c2b1f590185154cd6e08eb85d27e508251f6f6210b38ae161": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b3b1c35d060362aa265c406faef7fc8dc60ab9a096a8c2ebb84ad4c33b3c18d9": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b4119ab3a02aea82d7d0b8600bc5260e94f070259fcfddd14904076f708671f1": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b483c983e71d5267d408eae910cee8b3394762fb89b643c9fd585122aeb2840f": {
+    "flags": [
+      "modal_cues",
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "b4e186db00829336e00f0535a97d565292d73640cb1cf850f0a7470cf05de9fa": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b52b1986bacecd975466f4fb3e5cf0c20d3d2ef7c2d7c980015b8591eecfd61a": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b55c6816cc5af1d53e68c69f7195cf52727ab94f0c4597fa97d7b6d7497bf735": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "b5c59b01ea514742b45fd00d22f69bb3ad2c6b0d8abe47c02c4f9e78adecae2d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b627d3ade5f3f515c49bfef4a3c0726734fbc846da243c371c41b4f52c1d68da": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b68bf2d750370e72904383222cf3527acdcd2f569bf1ffa0bf5963a7b5314d3b": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        200,
+        217
+      ],
+      [
+        240,
+        250
+      ]
+    ]
+  },
+  "b6b76760a74c542eda1b4bc3a2edf2f4abd704430fd93a5c48a8c0cd0962c823": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "b74a5ebc9d87d76117e7882cff12eba722c22dce2807e36b506a4562fa6e98a7": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        25,
+        50
+      ],
+      [
+        71,
+        89
+      ]
+    ]
+  },
+  "b79fa791965b0a926d0542a2d8292b14accdd7d4353426f3755a2ac50a691e99": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "b7ed9931198cb14c58b178e892a67c1647a7039e2c4c61f5c80a05311e5e280b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b8d17cd0f4fbc7a05860e75cc03a4537f48d53121ede533a177b9c5789753a3f": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        4,
+        23
+      ],
+      [
+        85,
+        120
+      ]
+    ]
+  },
+  "b93c726330fb1659e80d1e7c4353d6ad3f62a5e2922bd993e46f23440737acd6": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b965204f6ef70eee4b044f32edce726ac18e89ef9e6c4d52630aa996f09fc57a": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b9768a432546b5b19c1531fe674c6cf185ec8f493f325492f3dd55f082b19642": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b9abb53612928cdedfd197c58f049664305b4731d8754b032d480b47fe065cbe": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "b9b668999cd194fec2718fb8b9a60c819ad25126dcbf46bca17cbb6359120d41": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "b9bd84fca29970afa8bce96c641c623c77c32f06801cdbca2876415f19117369": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        646,
+        667
+      ]
+    ]
+  },
+  "bb5b887d27ab9b137606bb3b38e435d2a054406e0f40dfa57b4b2b5ee311ecef": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bb9409ca392793ec17a331cbd4946c8bbd92efd2a1937bcc104cbc93080fe081": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        298,
+        323
+      ],
+      [
+        336,
+        346
+      ]
+    ]
+  },
+  "bbb216cac8f1d6314bd3c5f55b796bfa4fc1bcb5c1c7936ed50303b906a5edd4": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bbe8580b687f2348d8e34f436e30f7e4cf5bf0670c4ae22027c40098eb617f15": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_measure",
+    "spans": []
+  },
+  "bc1179f5a1b3565028ee48429669bcd0b3af641c3619bbc701d6688054af9644": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "association",
+    "reason": "predictor_not_model",
+    "spans": [
+      [
+        2422,
+        2457
+      ],
+      [
+        2466,
+        2478
+      ]
+    ]
+  },
+  "bc49871b771e0f6de397dce5b349184372d96507e8874a90149fd3dd14a7fbf3": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bc5f16080631b582e5c95039cd8f5e46f8213b8343889a38375a5d9061a4cb5e": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bc7abefa33cdda8ddd8c3f22cd1523a374a3f226faca7fc159cf20d6c6bd9af6": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bc7e029793d727d8335fe1d2deeada84cf3157125954c3deb462c45fe24aa62e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "bc803f80c68554d57136e06c774ee9730ad5acb31296181467cf231bebfbbe36": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bc89e3071303caff95eb2b0d50c9590232a61b84ce4b9c2e299eb8a0c7de69f9": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "bca04b86a628bca022566b8d1b3e3bcb861f1ecacd7c9b8ef0efa5b64a9c3f30": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "bcfa40127d827bd365583ecfac67d4bb1aa5ff41994eedfb232b9a600f3bf712": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bd74cc513bc3c9358462abd5352318fdd4d5e108e86f477462621d551af32476": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "bda2b3735efe78f55096fa416824b788e248372ff3e2154f679dfa621830fd9e": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        983,
+        1031
+      ],
+      [
+        937,
+        956
+      ]
+    ]
+  },
+  "bdbcdeaf133d6de0cc858aa6605d49c69fc7d5a165cdf5dc05122adce03f9f32": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "bef90df57a085c5035e59d64197a445f3ef1ecb88d2e43a84b5383c4e11fcb08": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bf202a27bbf8fc2b68d5b7d6e24b850cd3cd7957be2f6b6b18a0664df13364fa": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "clausal_argument",
+    "spans": []
+  },
+  "bf348bf07d55188bee5462fe7108a768aef453c54a896da79ae665411c29df82": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bf51e082c969533d423afe0c9dd152c11407a203056ed80ea885271825df423a": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "bff9fcf8b74ba568d65565f6579fe58d212f193ca1a0bbf9742e40459ead6a02": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c00d96378164331d189f6aca22061da3761912d56ff86d04fa5e84c98b9ebd8e": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c0ec08b05822e7e9f2238bb1ab2a0dda6bb1ffb050bdb8f66c2a4cb7a7729ad6": {
+    "flags": [],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        615,
+        634
+      ],
+      [
+        660,
+        679
+      ]
+    ]
+  },
+  "c2a0bb16ecddba41dc650294358c0314ca4d6a9aedeb478db1170a26f8aa057a": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c30445cf0f478229ddb695f61588920cb1be3660b6d982a196df902e5aed2e3c": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c36e0294a175be9e3d9f058d49423894767638955512167eb47fc20d039af2e0": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c38aae3806408f1e0bb0227a5fc8bbc8bf6c17554f22bfdc167ed7718fd300b1": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c396b56dc06621d9d8141b6b54d6a715c4e358d3b730098b860e7e154b7c9f19": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c3b3a997cd373f431c01cb408a44d7a9daca5d428319f88f070aa072737cd4a8": {
+    "flags": [
+      "negation_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c443f35adadd72e0f199eef9ce829eaca23a21d72f8cc2277753142fc0a006f2": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "c451cc392d46c2b2ea004ddbe9bbfd2d18bfa15b53691ca8f845002b04218613": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c4a6acd12d897e8e1fd9d6e76ad7fea262a98337ac6db41fc526b2c4793cf467": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c4c5a64c6df88751c54ac97531f2d3bb1788df7e6e59b4ed2bfdc7c0686afffa": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        229,
+        266
+      ],
+      [
+        338,
+        349
+      ]
+    ]
+  },
+  "c5c5846059249393e6a0577b58aa624efd4e39a2e42ee695f84bb3dc14e9e79d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c5dbc2a319428a01fc9bd9fa0c4440631586c0377583e89eaea68e5f98dd668f": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "c5e3eac39251f05407d5f3023be5c502ebda0194b8f6ca006451b617cd9f78d8": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c6ba33cdf8e72ab46d5ecb6d2ae45e31f38aa8526528a7629e021849b9cabeaa": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "c6c63cc0e637d5ee7ca1281507916afb533f5b7d83535e9510240d811424374c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "c6cb40cf1dfca7337120033b9e8f049d64a7e1207aade42414c1b1ebe038d9b2": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "c75d14b007f5b9a78044f26bb4309995ebe5b7d3db5dd39ebcfb36e262c06463": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "c77d0fd94e643d8605e7b55cc6349eaa21dd88e251e45d5f9d93aef390612f27": {
+    "flags": [
+      "attribution_review",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c77f8296ada500bdeeb23f84be73a0284ed24edff18f238167de3d1f2681f844": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c7e8c10b9351ff259c7f01b23bdeec71cd0a1026d5c031080ba863578e54db96": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c83e29903b1dbb27b77bcb23efb042b19c4ed27a028dd1185f17536bc6039930": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c849b23ae120817eb587b7b9b954b0dafc1e8bc37171f8dd55f2ad2cf662e7f2": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c895413b72fafcb9cd64743ed6f26c0ec7ca762fdba55656191459daa4468d16": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c8bec84df1e45b53a9c620d7d87f9f23cb4cc33e485f390edd6ee4b6f7b14686": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c8f98fe3b5c6f13f1eb5626b889c1b927146e84392a161e339bf396c2b87be52": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "c950df2e7d1926678b7b49a57ca15890ea73d65638c11329b26de161c91b576a": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c9881005574bd09f6a112683d07a938de0f24ee282974e8990c353296a2c5e98": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "c9c361eef162a47c170b88abbf54d55ca82a16c8dc057b095e594d83cafa111b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ca733a431cd4080ed46ebe98e64fe85314f22639be762d535ec8321aa0a09ca4": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cafa840e29b915019060c8413e3de9daae204a69ce6a86beeb2216a5bd5b1336": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cafc5b221f755d57bdedaf9b3b0431e4dd3b971ab429ee2754fcaa406bc6bb07": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cb30d78e671ca85ba3b365d189bc37f1a86261bd62a770e99525b896237777dc": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cb33c1dc2ec6fab586a3b57cdcd2aee3fca37048505a9cc86579bca4580ae701": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cbb4f092bfd76510f62ffcdc01fa8d860d61ebd81b1b6d3b9f5d68ad2a1511ac": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        182,
+        201
+      ]
+    ]
+  },
+  "cbe97886c8de25085836b221440c100aa754c92d8994fe347d29de94646430e1": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "cc00b258f8a5ff1be1e14d0c0782d0fa773c4410d5c49415e14f6f08cc8210b2": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cc5dc671925a72d8d786b58091340900e99b8d91e0d153640cc842d2c5e36f54": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cd1e43b018a9388e340e30f5ce665f4858894fcb637572a960e231711c0ec5bc": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cd2ee4b865e70b639b98b971269c0a933b2c3a65b9745e9e568cbda54bc38c04": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cd45e617f6dd1d68c56ad15eae29035838bb517aed3f5901f700802b0b0355cf": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cd6554fa65400a701290c89f33c676b314294f7cda14c7d8bb60e1cc3dc80008": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_measure",
+    "spans": []
+  },
+  "cd84553bc33ed061ac0087caebd4f3b9c6c9aeabc70d705e7cb252d4313df83d": {
+    "flags": [
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cd9a08ddbdbe87be299294dc3981cf19b39dfbb4bda40081772694308f445504": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cdfc7d804b16ce028a9941942dd6731db37d5843520b448eda152f4bd61dcbbb": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ce3454e14e3c8a6eacb661acf7687b19b82f253084f20a08e20e5c1c5bfbd375": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ce396029c38889c13bae9ccdc8d9d4b56dbcac29b225cbb9464dfe6e80fc55dd": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ce58de42e78371f88ece993f52ec74d4082fd0c23c78a8ff74ac514be18c580d": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ce5fa9747065321c582b76e7679ead235292bd85d135ab43e72062a5e4b15fb0": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ce6706178c39cbac6f0d97c4d47df20ed5dc8a07dbd159cb8e3f1b0d55acdc08": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "cf8b6afd2dc9e86e0493d80b4affb3b75d7f5409d38161436cb0983ad979ff95": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cfb1bb336278264199873af8dc7052c81deaf77961f3d8a2e33849285878526a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "cfd0a9e6fe4fb32a606598d4064970e7ffa5314adf73b55610f07efd1c7806a7": {
+    "flags": [],
+    "kind": "output",
+    "reason": "quantified_operand",
+    "spans": [
+      [
+        188,
+        199
+      ]
+    ]
+  },
+  "d01cdaba557b9b1f6ce6e3a5e75de7a56d52e3de44458496dad6248d3eb6ec75": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d04e5acba6cc9d34ee2145fc06ef0fe6478f12b05568a94d19da44c7100cc167": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d130675881f496b6f8ac88e9f7142b35ad1c1ec2dc3afcdf27cb9865707e6dde": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        920,
+        930
+      ],
+      [
+        869,
+        902
+      ]
+    ]
+  },
+  "d136eca78d9e3efbed4bbd61bacfbf0829df4762abd9efdc39a76d89ce975447": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d13aba74a5a8cc8c0fc668d1eabb9109522e253f89cbf95bf9a278ced01edb6a": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d185f43b1ee6d5910cbe9552a560e0799337427e887eb4eba6f2e328ba872ad2": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        777,
+        796
+      ],
+      [
+        804,
+        825
+      ]
+    ]
+  },
+  "d1a706ef732d55c3a077532a329dc983326217a1d02984fb83ace9c473f5c389": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d1f1e5b20d50a0b68b4152a8bca3089828aa1702e6519ee141f03671b924eb9b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d258a4bc4c20520b38ed5cd8e6f10edee9d005e117c06f08622058f9b334ee38": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d298e5c111e4a1b61b94ea64200913cd8b03f5e7ea2aeb34ce03f4399c49d026": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "d3c83dd58f52fc68b8c5ef7792f5836944debf7394deb66006b62658bc6c0ec4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "d3e779d7884a3577e973b17c0fbec0ebc96931f4683b75fa5c6fc384b23cb010": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        953,
+        963
+      ],
+      [
+        980,
+        991
+      ]
+    ]
+  },
+  "d3f4f3bc52a6bfe101d71d91f3a74725f59fd1b217035c3cc2f70b49f1d17618": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "d453913cc577adc40c1c794bf4eb667e2f08420a2752835b790f06078369c68f": {
+    "flags": [],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        0,
+        24
+      ],
+      [
+        44,
+        60
+      ]
+    ]
+  },
+  "d4a48899a1208ed40bfb8f528b2bf31e7f67a125e2c4649a9e6e36f4deb7d210": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d50c7885e0be407e0b2b93f5334f15ee0f22a476c805d84d5b71eedd74389f52": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        197,
+        218
+      ]
+    ]
+  },
+  "d56369382628e08e59e71f054f4f471d2a3d996543be92814d28bb0f0ad2e385": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d60b3e1422998229702c9220f2272f969a2f883e85b9067ce53e369965aca659": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d6316aa94c55281ae6446554f7def9aa3f4f0e569e87e87b947e1a30130de580": {
+    "flags": [
+      "modal_cues",
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "d6eb9b33ad9292b7a0a18398c43dc116ddba68f45ec421931d8f9a3aec81dba2": {
+    "flags": [
+      "modal_cues",
+      "attribution_review",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d80ed4bbb928cff6f4be2faf73f38d74192b4ae5f42c016914d0022f141228b9": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d82ae4d3adda1f42d011c78f65854e8db047dd478598919b8b0158fc59773974": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d83c389189db154e15a867bba20f46952647a450b8025a9473e3c20b1cbfe09e": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d8c2121edb5f39bf3dd877d63a3ad9fc2579bbc20e59409b356db0ff89685993": {
+    "flags": [
+      "negation_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d987a0a0ec4424f7fb6a67dc755c20e0ad173d057b77b42dfe796cea3b498a73": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "d9dbaea9bce7a65434b946270cd70c65c9b1d2f103d6dc1224873b10d40f29c2": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "dab2e48b31f4a62307c18c5e7dc7ae9e5de8790b3686e4e2c9b1d9bfaefc1c55": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "dad12e818ac2b5d1f85e113e322b3be7ddbafed582e2d97ab288922835f8139c": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "dc547b1d12c3b84563ef7943a06d82d5d9cdb9e6f75ea7b31ebb5b509e0ebbe2": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "dc5aaadde356de532d9b8af765bc0d1dc1e452c2d1a2b3c0e530fd0a4e4347f6": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "dc9b154f6a3cb516fb185f480f405294660eae090049398caa9c06b8453cd020": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        142,
+        154
+      ]
+    ]
+  },
+  "dcba97be06c137b3fff660fa18812dcdec1d52db76c35b9447bac0371c5aae0c": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_measure",
+    "spans": []
+  },
+  "dceddbfe5a01b5c0ed45e06538fe0e405b2003b6519d21a76e9504d2b510d49c": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "dcf32605e9d4de262031de1748e988cb9d78d9283bf1b2d87c7f972f0b5cfacc": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "dd00ed57db2a533c44b41a836dd1d42ca7adf48a1c0f6340b859907699799d9c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "dd757438008de6ee1fc64d72bd274cb14b3e1110122055655a1ab7c539be9920": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ddcf2132b57ee78259b875ff52163ed88dfa8d110b556dc4dfc81b99d4ff5178": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "de1e0905cb08c8e3cd1856a98e7711d23cbfffa662eb2c0d88fd97ece389ffc4": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "de6b64f25a9ddf341f9078fa55d4373b09dc2c993f4f4610c26ca57f72310869": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "de73e037e35d7edb2651e506691bf5d6192c1a2a76103c7b6d7e9d106eee7aab": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        4,
+        20
+      ],
+      [
+        87,
+        91
+      ]
+    ]
+  },
+  "df2c9c5afe00fbb081e3477ba275b1ed967407701300eb13bb9d6faabd8a5d4a": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "df64c5cad8eefaa5464779d7ff9068f9b07ee02ee1ef22cdf40e60e4506f975a": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        1303,
+        1318
+      ]
+    ]
+  },
+  "df8e1e729b3f909e35d358ec8892ad559602df028777bf47f4e0e5046f51d54c": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "dfbbcf178756b8da4455ad93ddfb07cabc886f3e33e104da64b6ebb3ed30b772": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "dfd3e3aa25e684351bd3257da5fba234b27f565490120023198e07dd67a9bed8": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e019d18f47f2aa5bfb730107b668b3090669ed2de63697725101709a211d0cec": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e0c3bd0380e1186c0fc1888d3216548f3eccbd3b947e38fae1948496683ca25b": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "e14e5353be21f26f43f4789e259c777a238d8a5be5f6199374a288c780bd94ad": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        934,
+        969
+      ],
+      [
+        986,
+        1000
+      ]
+    ]
+  },
+  "e15cafa2ead443a8bf2c38c527ddebea623e37237fd8cb15f7a59052701508ec": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e16678511055d010eb821839fe0ca2143cbe78fb752fb3f5b0707141f9ae494a": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e1b196db3c823cf3af9769f191df2dd6cf2b1b0e750328d2be533826ea3d86cf": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "e1db1e7e75bb4c9ba1fc814d0592fb5e70a0b43217bbaa905f25f7d8fa20e756": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e2a324a94aa418fa55e5229c3796444700aca753f2b1a23ab5cbf83461123ee6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e34b744dcd5f818080df96c78ec43120215aaab770d0dfa9ae0db86ebf9b75f5": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "e38e468c748298b685e68188b9c231fcfe6db56af384f58cef064d999a70c014": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e3bf551729a74f77bb73ff50f7b68e83d15763f6bd98beb4a14627538bb99a0f": {
+    "flags": [
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e3ddef987beaeb163e8488770de1c63f30db88513fe2fc3e8c66bd59fe16cfac": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "e3ef8b2471cb7361d4f3965c6fe5b8ebdc86b7cf9ef0c4dd7caa119d26a4029b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e44c37303a8b4a01a6762f23ff8f3f565aee1d1449da6b19baa4f0de0b3b43cf": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e5204f3ed894f2d025f0cd5e030990b194018359039058bc110bb1e8b05b931a": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e54911796bf08f054d76c7c1453ecf81944be4a26c732b2b00c0ed182963a2af": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e5ad62b25c0a92f28f10f76da46164d370534b2c5aa4f2952902b7337e49dc27": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "e5bda1022354a09f62306d6ac5d43aec8c9d28585b303160d96e0af43cbb230a": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e5fc9279e6d45b976eebe61449a2c64b35fa7ee9a09be62db3dcab0a3dfed49b": {
+    "flags": [
+      "attribution_review",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e66d9cec09a05f9dbff0d2b0c5368b237cc84694b1e83ad2495bb9332982fefd": {
+    "flags": [
+      "negation_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e66fa0109b5a0893c972bd5af0fcc6fbd266991112b07cce74355e38aceef355": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e77a25f5b589cd7f1424fae1c97cce0f9c14a332d0e1a82214e10db43232467b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e79773f6d8dd9146bd340c5a64493da536c333433b09ac0ed826b195c12fd45e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e80f9c436e35d605f9606c975fe2c5d9bf819465c86c255570dbe4bb0acaef9b": {
+    "flags": [],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        361,
+        379
+      ]
+    ]
+  },
+  "e8108a96828f87b35f9be658eb741f0511b45ec42d78f3abbd5673ef1bc2532d": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e855a293f6a286fa5f9657d782083af870be698070cf22ff5b6b13b086886645": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "influence",
+    "reason": "reverse_syntax",
+    "spans": [
+      [
+        23,
+        42
+      ],
+      [
+        0,
+        7
+      ]
+    ]
+  },
+  "e87d3f613872199b6f52df00315b4bd63ba53a3fe844f12bf8f26212ff026eb8": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e89ef3f1d5921fbff776278bcc4559076b3c67fd93b355e931cf686ea05db1e5": {
+    "flags": [
+      "modal_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e8a272b19c601a9c977cc9e35e923ee9cffc97ded55159a6dd01b202ef17b3f0": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "e8beead31ec30b41620e22344088c354c69c68e4002b48627d171bb81f177b80": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e8d1c7b0e921a7376f26e264d9d07299dd40285f9ff66d688bf9466f1fc1b3f6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e90553db03b75f4a0d67caea481244e3414cdecd8fb256c2032a160c476d7a6d": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e94c7e2c2bfdee26404ce4bac9f965ebb50e4ef9cedc43e66ec4a34d412f07b9": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        409,
+        429
+      ]
+    ]
+  },
+  "e9f4dd91146cc9b0cadf15cfb519f00bbbea7eb5d57753c238764e2ce5a59b1b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "e9ff438dd9eec65a2465f6ec2b7d605f070afd8b6385698a397bad9ee52d295c": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ea32c1179a3ac0a958bae0712007394259a014443bb22cc528bf2ec3470326c5": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "ea3b112d404f1ace6ae2492d934ed996389eccde5512be846d9f1ec7e64aaa08": {
+    "flags": [
+      "unresolved_reference",
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "eaeec081340bc24101c9f68dff41192b05590767a1d10ceb4f192b8cc20a47de": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "eb223158f1e87a7bf8e9e1512761ea6c3732182bdd0f2f3d1813244cb1e81952": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "eb9e9cb9e066b4ba3e048f78dda295c71acf473a7ed65374b293a1668966fb7d": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "eba0b1331806f8266b404c78c719ede9cd3e2d0f2976745843158ce14d9eee16": {
+    "flags": [
+      "attribution_review"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ec6cf83674225b6097914d7cdced9c633d1030b40ec46b7fcf50c2b2bf01be02": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ec9ca8ece92e340df2bccb1c27bca12d033a34c90177ba719599d41946eaea6f": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ecbb441cb4f23377fdf4a3ca2b031879b87531b9dae4f2cbbdc39ab5d0880e37": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ecbdffeee3fc8c7f6cb9e8bf4db6e46cae832002ce0c719333f03ea6d5674c1c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ed0f51a121bb490c8eea703398917a1b41983ff3f1e857c1a8d179ed6005a979": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ed1ef083606ab45fa0e88bf2385dccdba638feda0e9c62c925c02ae59e091722": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "edf3235ed1531eb8791814d1fd652c99c29444ac25951159497703ed3cdab60e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ee10646184ac220e17be91443a673de1d195964a4ed3ad24be9919bd07c51ef9": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "ee3db611ccca42b00f90b2c22818a9e9a3b6650761cca3c78952854a97367a5b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "ee465b6b4edd43db2790858e31102341cb8bf49b078303816c6c5434e5e21d9d": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "generic_or_reference",
+    "spans": []
+  },
+  "eeca6583a09996c7783e4c1fe5ab60bdeafc211c7af61d51a10d0ed15278782e": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ef8e20312ee58fdb67cfa2cce9f48c2ecdfa0bf086f984f668130171e1d380f5": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        964,
+        998
+      ]
+    ]
+  },
+  "efebeeb6253b063c889ab0b1bf87dc5b87eab5f3019d05241010bb9ef6ae4c6c": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "effe8e94e7adafe8b76c11e5ac10e4802b231274157fe0028865ebc6a3a7990e": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f022a456bfbceb8f1fe447dd04baf7673b67aa25830969baadf22db8a46c933c": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f02c3e864c965cf6ee4e74aed21786b4d50b2ced49fc3c0801be3d292888c433": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        805,
+        811
+      ],
+      [
+        819,
+        828
+      ]
+    ]
+  },
+  "f0bdb96c1113573ce17ebc95d5246b879837676e29b9d6aee6cf10fa72b4d480": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f0e728e51dd046706f7d2f8286198d3440fda8bde771da09f46ac8ab593fc406": {
+    "flags": [
+      "possible_question",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "objective_or_uncertain_scope",
+    "spans": []
+  },
+  "f10ba91af970b796fd95200cb8871d640493a07b268e40650dfa2d6b2e8d7e38": {
+    "flags": [
+      "modal_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f237231b4f991c988f42997e20dc3b123fcd911738ebdc3f98152a9957e4573b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f2d4acad189950d31553480dbfe1e10f07d112c3605e23f44a9eb7297efdf44f": {
+    "flags": [
+      "negation_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f2d4fb72365de73a6e3745d5d866c07958c985c5172718f96d527bd954a3034b": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        278,
+        300
+      ],
+      [
+        309,
+        338
+      ]
+    ]
+  },
+  "f36ec7623f4fcd004be0e52244fc08c7b769a5ac97e50580c18098e550c473bf": {
+    "flags": [
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f396166e5ac42bf437d354b8edbb4a7436d1808e8bad9b3036d569bcd805cfd2": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "wrong_preposition",
+    "spans": []
+  },
+  "f59dfb9801e98cec4caff66d2a865c1f30247f01e3512ac778fd2ea141402788": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f5db9c2e79246c64227a7ba9d450e09c709537a84689e750f16713ab937c4424": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f6004b1b6d24e65bc56cf6fa2759f3789d11cb0d0ee22fe9ac7d59169032120e": {
+    "flags": [
+      "modal_cues",
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f60c19cd6ae8857974ead38d338cc137406d5883581879f3db15caaf0315c06c": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f69552867d0ff2468d18a1bdff7ebcc495e37c38d448b2b177ec8b0371420412": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "f6e688bbab62b75251a0e2060a095de2004eb2c67f629c91becaea1e2b056011": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f6f9830d502629e85506ab567c035897365e6b773332376ed5fe4f829db93d1b": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f723a1bb08842c135d22e5802f9b278d5e485da9368621976d00890db6e6634b": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "f736a02f5a9b7f9532b5cf404e98842a752b528047cb47363e66974fbccaa17c": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "unspecified_direction",
+    "spans": []
+  },
+  "f74be74fe3bce2fec5f12ea7d4f1c6de1d75091abb09e63d6ebdc3ba6cfd4878": {
+    "flags": [
+      "unresolved_reference",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f8c78d3f12dfb7456ecfc40d14874470d4308080ac2d5caeef37aefb7356421f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "research_aim",
+    "spans": []
+  },
+  "f917b20e372d31b0b0e96d6778a7c8ad69a17c13df428406c4b9b50f0c52b055": {
+    "flags": [
+      "modal_cues",
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "f96d470c287608549f311aace378f0bf9e91cb08de62d1d3eed032e1ebf1c9ca": {
+    "flags": [
+      "modal_cues",
+      "attribution_review"
+    ],
+    "kind": "association",
+    "reason": "association_cue",
+    "spans": [
+      [
+        1800,
+        1812
+      ],
+      [
+        1882,
+        1892
+      ]
+    ]
+  },
+  "fa7da21faa46423634a5cda76de33bfba639975cfbc749e03fc20113b88ecc6f": {
+    "flags": [
+      "condition_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_specific_operand",
+    "spans": []
+  },
+  "fa978665ad6cff0062d7ad487fb06270535eabef6cf16f246155031eed45f6eb": {
+    "flags": [
+      "unresolved_reference"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fae2ac308ec8af964edf0a7f0ccf5a542864c407e247d27516114b6956d758d1": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        506,
+        527
+      ],
+      [
+        547,
+        571
+      ]
+    ]
+  },
+  "fb7221b11c38d8edf10e649fb53eb9bdaa6220bfe206922a429448e941f195e6": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fb9c7b786af9c83900b3aca7e76bb36e8510b2bb51a1198251c8829e004dc3b6": {
+    "flags": [
+      "possible_question"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fba0199510812c4cd3c20d3fa5bdd1b888d160478527f3052faa2e06e090b919": {
+    "flags": [
+      "modal_cues",
+      "condition_cues",
+      "unresolved_reference"
+    ],
+    "kind": "input",
+    "reason": "method_or_resource",
+    "spans": [
+      [
+        108,
+        136
+      ]
+    ]
+  },
+  "fbea8ddd6c5b94ff5fe40d221b06196130ebe5bfba7a5ede538d0c089e27c736": {
+    "flags": [
+      "modal_cues",
+      "negation_cues",
+      "condition_cues",
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fbfc7a40a76f32ad1822448522d76a2d92951800955665743e87a33f8f4928e2": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "reporting_clause",
+    "spans": []
+  },
+  "fc19b360b7405018190ac0bc686f16fb6b376ddb065a86c068f7723c4369b17d": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fc884f15e92cd1eadb49a42654e7cca12f50aed2d3706d124265c116938f9c0d": {
+    "flags": [
+      "modal_cues"
+    ],
+    "kind": "influence",
+    "reason": "forward_syntax",
+    "spans": [
+      [
+        107,
+        130
+      ],
+      [
+        143,
+        157
+      ]
+    ]
+  },
+  "fc8f7dfb35bf46a217f67778845ef3312ddde49f1eb0db2adb3bb86e4c199489": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "fd58b70a5e48f06f11df2a2cf0cccc884226a0663e006a72f60222dceb0005d5": {
+    "flags": [
+      "inspect_direction"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ff5059ebbf61d587a31db1848976b818a0de823b5abc16bc24214d4222586c40": {
+    "flags": [
+      "negation_cues"
+    ],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ff8a370dbaf24a222aa2f5f9789942da9ab61ea3f658cd652889619fd091b0f6": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  },
+  "ffaac0bfedecc0b93ef401aa84bcb6f9fb208bb765c74a46f5ca7b1031d114d3": {
+    "flags": [],
+    "kind": "unknown",
+    "reason": "no_rule",
+    "spans": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "current": {
+    "association": 25,
+    "influence": 31,
+    "input": 24,
+    "output": 8,
+    "unknown": 772
+  },
+  "digest": "65eedcb99bbeba94fe36ebdf138147462ada617994f3778c2fcc45245d64ea4d",
+  "on_original_unknown": {
+    "association": 22,
+    "influence": 8,
+    "input": 3,
+    "output": 1,
+    "unknown": 709
+  },
+  "previous_hints": {
+    "influence->influence": 23,
+    "influence->unknown": 24,
+    "input->input": 21,
+    "input->unknown": 22,
+    "output->association": 3,
+    "output->output": 7,
+    "output->unknown": 17
+  },
+  "remaining": {
+    "generic_or_reference": 10,
+    "missing_agent": 2,
+    "no_rule": 543,
+    "no_specific_measure": 2,
+    "no_specific_operand": 17,
+    "objective_or_uncertain_scope": 2,
+    "reporting_clause": 82,
+    "research_aim": 51
+  },
+  "total": 860,
+  "works": 100
+}
