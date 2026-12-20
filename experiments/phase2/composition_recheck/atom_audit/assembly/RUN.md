@@ -22,7 +22,7 @@ python report.py
 python -m pytest -q test_m1.py ../interfaces/test_interfaces.py
 ```
 
-Use a fresh worktree copy without routes.json for report.py, which creates that file exclusively. For inference in an empty output folder, run the following with absolute paths to the script and artifacts.
+The reporting script creates local_routes.json and preserves the checked-in receipt. Both the paired scoring and local routing receipt reproduced byte-for-byte in the final replay. For inference in an empty output folder, run the following with absolute paths to the script and artifacts.
 
 ```sh
 python "$CODE/models.py" dy "$ROOT" "$DY" 100

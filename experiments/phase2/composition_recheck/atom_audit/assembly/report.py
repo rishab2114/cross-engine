@@ -1,9 +1,10 @@
 """Compact reproducibility receipts without redistributing source text."""
 
-from assembly import sha, save
-from pathlib import Path
-from collections import Counter
 import json
+from collections import Counter
+from pathlib import Path
+
+from assembly import save, sha
 
 
 def summary(path):
@@ -24,6 +25,6 @@ def summary(path):
 
 if __name__ == "__main__":
     save(
-        Path("routes.json"),
+        Path("local_routes.json"),
         {x: summary(Path(x + ".json")) for x in ("pilot", "full_frames")},
     )
