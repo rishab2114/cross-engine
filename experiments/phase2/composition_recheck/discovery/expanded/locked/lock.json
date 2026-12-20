@@ -1,0 +1,28 @@
+{
+  "calibration": "b362c61e7fad5959dbe8d60e9dfe9511f2cbcda91a98017377014d4be44328b5",
+  "test": "cd3b41d65d14aeb1ea5b19dcf5c6d632203c9bc180273c378cb99f37595a7d33",
+  "n_test": 950,
+  "arms": [
+    "transfer",
+    "cubic",
+    "geometry",
+    "target_only",
+    "regression",
+    "single_cube",
+    "degree_transfer",
+    "mean",
+    "shuffled"
+  ],
+  "hashes": {
+    "8.npy": "20833a53a9bfa05ae28b2081f16e0ad68442c547f963d7917641173ccc043cea",
+    "8.json": "d61942fb87f960008c9d5c6537445ee409c4973dfaca9bb44c2212c57f183f6a",
+    "16.npy": "705e9b3a979639a2cd1c5b3c94e7e931488c8bc30f884a694949278e880b308c",
+    "16.json": "df787a511f90aacdfdbb1b67420b9f9691ced2242201165956f00bf9f255d57f",
+    "32.npy": "e0f72f22cdc7596c8048fd9a3690f846c40abba615bb266a79e7f742748dda12",
+    "32.json": "f0309e71eaa5c55c21f03b180cc97416e7b8939abdfe3f1a3bac43a1a4b268df",
+    "64.npy": "d9ca752380e2c1e0ad14a6e9d351fd206278b479ea3ad095ee495771ea8c897e",
+    "64.json": "68631761c2e5b9032b658e00ca4c241e34d40896f0ac9f951103066e776997ee",
+    "128.npy": "4bff35dbb7320eff12a74f4143d6e40b06048ab72bc41c7f74ac6b44428d0ce8",
+    "128.json": "c1f913d487d8b06949f206241d9d810c3779ae3ee6c1c76a16780bb55d5dea79"
+  }
+}
