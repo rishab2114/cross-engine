@@ -1,0 +1,36 @@
+{
+  "atoms": 860,
+  "bridges": 54,
+  "clustered": 669,
+  "cross_work": 41,
+  "hashes": {
+    "atoms.jsonl": "4deff99759404b0c227e1ec794b2070421dbabe3f2f0749fabac6dfbbe0ee859",
+    "blind.json": "5a0a2f8fcd7d9e144253b9289661951e9770def4535b44dd8d8c87b18461a13a",
+    "bridges.json": "c2da22e5a12ad0ad799e60209b320d853cef00e27e516a2cf2cb6e908bccf918"
+  },
+  "old_unknown": 743,
+  "open_triples": 429,
+  "overlap": {
+    "literature_summary": 23,
+    "needs_context": 163,
+    "no_actionable_mechanism_candidate": 111,
+    "objective": 75,
+    "possible_missed_relation": 34,
+    "speculation_check_support": 19,
+    "unfamiliar_structure_candidate": 347
+  },
+  "parents": 607,
+  "primary": {
+    "literature_summary": 16,
+    "needs_context": 160,
+    "no_actionable_mechanism_candidate": 111,
+    "objective": 60,
+    "possible_missed_relation": 34,
+    "speculation_check_support": 15,
+    "unfamiliar_structure_candidate": 347
+  },
+  "source": "c291d876e8a17c0c926f2554097afda3cd9d81fad9227d43829d61c517a2a298",
+  "training": "a561593cedd2dc3bf6259a6002c5562a9bffeb4cb11d2f6f2d50235706fa8ec6",
+  "vocabulary": "ef838a1f96070200bfae11885a22d4a856d66e3246319756cb39dc025877535e",
+  "works": 100
+}

@@ -1,0 +1,517 @@
+{
+  "B": {
+    "adjacent": {
+      "correct": 7,
+      "f1": 0.052434456928838954,
+      "gold": 251,
+      "precision": 0.4375,
+      "predicted": 16,
+      "recall": 0.027888446215139442
+    },
+    "block5": {
+      "correct": 4,
+      "f1": 0.029304029304029304,
+      "gold": 251,
+      "precision": 0.18181818181818182,
+      "predicted": 22,
+      "recall": 0.01593625498007968
+    },
+    "document": {
+      "correct": 63,
+      "f1": 0.2465753424657534,
+      "gold": 251,
+      "precision": 0.2423076923076923,
+      "predicted": 260,
+      "recall": 0.250996015936255
+    },
+    "section": {
+      "correct": 33,
+      "f1": 0.1924198250728863,
+      "gold": 251,
+      "precision": 0.358695652173913,
+      "predicted": 92,
+      "recall": 0.13147410358565736
+    },
+    "sentence": {
+      "correct": 0,
+      "f1": 0.0,
+      "gold": 251,
+      "precision": 0.0,
+      "predicted": 1,
+      "recall": 0.0
+    }
+  },
+  "D": {
+    "adjacent": {
+      "material_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "metric_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "popularity": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "shared_roles": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "without_material": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      }
+    },
+    "block5": {
+      "material_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "metric_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "popularity": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "shared_roles": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "without_material": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      }
+    },
+    "document": {
+      "material_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "metric_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "popularity": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "shared_roles": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "without_material": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      }
+    },
+    "section": {
+      "material_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "metric_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "popularity": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "shared_roles": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "without_material": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      }
+    },
+    "sentence": {
+      "material_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "metric_only": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "popularity": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "shared_roles": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      },
+      "without_material": {
+        "available": 0,
+        "gold": 251,
+        "hit5": 0,
+        "mrr": 0.0,
+        "queries": 235,
+        "recall5": 0.0
+      }
+    }
+  },
+  "example": {
+    "arguments": {
+      "Material": {
+        "entity": "MultiNLI",
+        "span": [
+          93,
+          94
+        ]
+      },
+      "Method": {
+        "entity": "aESIM",
+        "span": [
+          2,
+          7
+        ]
+      },
+      "Metric": {
+        "entity": "Accuracy",
+        "span": [
+          2719,
+          2720
+        ]
+      },
+      "Task": {
+        "entity": "Natural_Language_Inference",
+        "span": [
+          140,
+          143
+        ]
+      }
+    },
+    "status": "co-occurrence only",
+    "width": 3218,
+    "window": [
+      0,
+      3218
+    ],
+    "work": "007ff2ca5f297b04636699ce4d01ca6d6f21dc77"
+  },
+  "hidden_task": {
+    "adjacent": {
+      "material_only": {
+        "available": 48,
+        "gold": 251,
+        "hit5": 40,
+        "mrr": 0.10488351254480287,
+        "queries": 248,
+        "recall5": 0.1593625498007968
+      },
+      "metric_only": {
+        "available": 48,
+        "gold": 251,
+        "hit5": 39,
+        "mrr": 0.07461277521761392,
+        "queries": 248,
+        "recall5": 0.1553784860557769
+      },
+      "popularity": {
+        "available": 48,
+        "gold": 251,
+        "hit5": 40,
+        "mrr": 0.05347222222222222,
+        "queries": 248,
+        "recall5": 0.1593625498007968
+      },
+      "shared_roles": {
+        "available": 48,
+        "gold": 251,
+        "hit5": 39,
+        "mrr": 0.12299987199180747,
+        "queries": 248,
+        "recall5": 0.1553784860557769
+      },
+      "without_material": {
+        "available": 48,
+        "gold": 251,
+        "hit5": 39,
+        "mrr": 0.07461277521761392,
+        "queries": 248,
+        "recall5": 0.1553784860557769
+      }
+    },
+    "block5": {
+      "material_only": {
+        "available": 53,
+        "gold": 251,
+        "hit5": 33,
+        "mrr": 0.10985197598100824,
+        "queries": 248,
+        "recall5": 0.13147410358565736
+      },
+      "metric_only": {
+        "available": 53,
+        "gold": 251,
+        "hit5": 42,
+        "mrr": 0.09680474095796676,
+        "queries": 248,
+        "recall5": 0.16733067729083664
+      },
+      "popularity": {
+        "available": 53,
+        "gold": 251,
+        "hit5": 31,
+        "mrr": 0.06247294372294372,
+        "queries": 248,
+        "recall5": 0.12350597609561753
+      },
+      "shared_roles": {
+        "available": 53,
+        "gold": 251,
+        "hit5": 42,
+        "mrr": 0.14183162267839686,
+        "queries": 248,
+        "recall5": 0.16733067729083664
+      },
+      "without_material": {
+        "available": 53,
+        "gold": 251,
+        "hit5": 42,
+        "mrr": 0.09680474095796676,
+        "queries": 248,
+        "recall5": 0.16733067729083664
+      }
+    },
+    "document": {
+      "material_only": {
+        "available": 168,
+        "gold": 251,
+        "hit5": 78,
+        "mrr": 0.25684109996087073,
+        "queries": 248,
+        "recall5": 0.3107569721115538
+      },
+      "metric_only": {
+        "available": 168,
+        "gold": 251,
+        "hit5": 139,
+        "mrr": 0.44814425013846476,
+        "queries": 248,
+        "recall5": 0.5537848605577689
+      },
+      "popularity": {
+        "available": 168,
+        "gold": 251,
+        "hit5": 43,
+        "mrr": 0.11322834486494592,
+        "queries": 248,
+        "recall5": 0.17131474103585656
+      },
+      "shared_roles": {
+        "available": 168,
+        "gold": 251,
+        "hit5": 144,
+        "mrr": 0.47741172325674425,
+        "queries": 248,
+        "recall5": 0.5737051792828686
+      },
+      "without_material": {
+        "available": 168,
+        "gold": 251,
+        "hit5": 139,
+        "mrr": 0.44814425013846476,
+        "queries": 248,
+        "recall5": 0.5537848605577689
+      }
+    },
+    "section": {
+      "material_only": {
+        "available": 150,
+        "gold": 251,
+        "hit5": 65,
+        "mrr": 0.2341660115354313,
+        "queries": 248,
+        "recall5": 0.2589641434262948
+      },
+      "metric_only": {
+        "available": 150,
+        "gold": 251,
+        "hit5": 117,
+        "mrr": 0.3780044432012499,
+        "queries": 248,
+        "recall5": 0.46613545816733065
+      },
+      "popularity": {
+        "available": 150,
+        "gold": 251,
+        "hit5": 33,
+        "mrr": 0.10801355883108979,
+        "queries": 248,
+        "recall5": 0.13147410358565736
+      },
+      "shared_roles": {
+        "available": 150,
+        "gold": 251,
+        "hit5": 128,
+        "mrr": 0.44397986562828523,
+        "queries": 248,
+        "recall5": 0.5099601593625498
+      },
+      "without_material": {
+        "available": 150,
+        "gold": 251,
+        "hit5": 117,
+        "mrr": 0.3780044432012499,
+        "queries": 248,
+        "recall5": 0.46613545816733065
+      }
+    },
+    "sentence": {
+      "material_only": {
+        "available": 11,
+        "gold": 251,
+        "hit5": 11,
+        "mrr": 0.04435483870967742,
+        "queries": 248,
+        "recall5": 0.043824701195219126
+      },
+      "metric_only": {
+        "available": 11,
+        "gold": 251,
+        "hit5": 11,
+        "mrr": 0.04435483870967742,
+        "queries": 248,
+        "recall5": 0.043824701195219126
+      },
+      "popularity": {
+        "available": 11,
+        "gold": 251,
+        "hit5": 11,
+        "mrr": 0.04435483870967742,
+        "queries": 248,
+        "recall5": 0.043824701195219126
+      },
+      "shared_roles": {
+        "available": 11,
+        "gold": 251,
+        "hit5": 11,
+        "mrr": 0.04435483870967742,
+        "queries": 248,
+        "recall5": 0.043824701195219126
+      },
+      "without_material": {
+        "available": 11,
+        "gold": 251,
+        "hit5": 11,
+        "mrr": 0.04435483870967742,
+        "queries": 248,
+        "recall5": 0.043824701195219126
+      }
+    }
+  },
+  "source": "b0dfc34d8e12e25d11e4b2bb53ecbe65e0336ef538b06bf34a431aa881344fe5",
+  "task_vs_metric": {
+    "difference": 0.0199203187250996,
+    "interval": [
+      0.004524886877828055,
+      0.04330708661417323
+    ],
+    "works": 66
+  },
+  "works": 66
+}

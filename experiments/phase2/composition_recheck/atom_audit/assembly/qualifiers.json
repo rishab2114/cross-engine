@@ -1,0 +1,71 @@
+{
+  "n": 100,
+  "scores": {
+    "association": {
+      "correct": 101,
+      "f1": 0.6666666666666666,
+      "gold": 161,
+      "precision": 0.7112676056338029,
+      "predicted": 142,
+      "recall": 0.6273291925465838
+    },
+    "attached": {
+      "correct": 33,
+      "f1": 0.2693877551020408,
+      "gold": 169,
+      "precision": 0.4342105263157895,
+      "predicted": 76,
+      "recall": 0.1952662721893491
+    },
+    "epistemic": {
+      "correct": 10,
+      "f1": 0.6060606060606061,
+      "gold": 23,
+      "precision": 1.0,
+      "predicted": 10,
+      "recall": 0.43478260869565216
+    },
+    "evidence": {
+      "correct": 9,
+      "f1": 0.6923076923076923,
+      "gold": 15,
+      "precision": 0.8181818181818182,
+      "predicted": 11,
+      "recall": 0.6
+    },
+    "factor": {
+      "correct": 194,
+      "f1": 0.563953488372093,
+      "gold": 307,
+      "precision": 0.5091863517060368,
+      "predicted": 381,
+      "recall": 0.6319218241042345
+    },
+    "magnitude": {
+      "correct": 36,
+      "f1": 0.6260869565217392,
+      "gold": 74,
+      "precision": 0.8780487804878049,
+      "predicted": 41,
+      "recall": 0.4864864864864865
+    },
+    "oracle_attachment": {
+      "correct": 146,
+      "f1": 0.8902439024390244,
+      "gold": 169,
+      "precision": 0.9182389937106918,
+      "predicted": 159,
+      "recall": 0.863905325443787
+    },
+    "qualifier": {
+      "correct": 3,
+      "f1": 0.08108108108108109,
+      "gold": 48,
+      "precision": 0.11538461538461539,
+      "predicted": 26,
+      "recall": 0.0625
+    }
+  },
+  "test": "6c5a43cf60dccc11f6bc81192093d941afbe0ad3509d4301a2d665e355382a81",
+  "train": "a561593cedd2dc3bf6259a6002c5562a9bffeb4cb11d2f6f2d50235706fa8ec6"
+}

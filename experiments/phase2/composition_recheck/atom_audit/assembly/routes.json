@@ -1,0 +1,39 @@
+{
+  "full_frames": {
+    "alien_source": "9675a6cf30af8cb572129e00511dab857d972cd116ab4b0c219aaaaf0323878f",
+    "complete": 796,
+    "complete_with_relation": 40,
+    "documents": 100,
+    "hash": "b3981cc616ebe43addda80a7500319d39344699a7520ebae02c084d2a78ecf89",
+    "links": 546,
+    "released": 82255,
+    "roles": {
+      "Generic": 106,
+      "Material": 43,
+      "Method": 175,
+      "Metric": 5,
+      "OtherScientificTerm": 121,
+      "Task": 22,
+      "untyped": 28
+    },
+    "routed": 500
+  },
+  "pilot": {
+    "alien_source": "9675a6cf30af8cb572129e00511dab857d972cd116ab4b0c219aaaaf0323878f",
+    "complete": 0,
+    "complete_with_relation": 0,
+    "documents": 3,
+    "hash": "e8589a0e71dfaed3d314c7b180d033ae92e45c5b18cc3bb6d06564a8e1c6a81e",
+    "links": 36,
+    "released": 82255,
+    "roles": {
+      "Generic": 6,
+      "Material": 4,
+      "Method": 13,
+      "OtherScientificTerm": 5,
+      "Task": 4,
+      "untyped": 2
+    },
+    "routed": 34
+  }
+}

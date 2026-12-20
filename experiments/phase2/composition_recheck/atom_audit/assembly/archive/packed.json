@@ -1,0 +1,38 @@
+{
+  "arm": "packed",
+  "documents": 100,
+  "stats": {
+    "all": [
+      1186,
+      1699,
+      1685,
+      0.7009456264775413
+    ],
+    "Method": [
+      330,
+      405,
+      430,
+      0.7904191616766467
+    ],
+    "Task": [
+      179,
+      263,
+      263,
+      0.6806083650190115
+    ],
+    "reachable": 395,
+    "uses": [
+      303,
+      600,
+      533,
+      0.5348631950573698
+    ]
+  },
+  "seconds": 1564.7140470260001,
+  "source": "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1",
+  "weights": {
+    "17tuOqpKDGNtWKioDwjGOVsTKwTntq2gR": "e5a743a18c7b917d7668ca4e551999cee632138736a3bdbed450b974fd90e3f0",
+    "plre.bin": "c9aa70f9b2ec9cb5a696119b9c3321e204b270058e8776923838c6c11e35c0f7",
+    "scivocab.txt": "f0a650346e51ede8996710f79ba65d83fdb8da05b159f17037b74ba4e3a36c6f"
+  }
+}
