@@ -1,0 +1,1920 @@
+[
+  {
+    "uid": "0d3a8e2a1778b14f52c90ea399e9aadd657c7639bc177881bfa693d6e8add8bf",
+    "work": "W1213888076",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "47e92b010cbf7aa4605f623a34b6cc5a84b27844fdd6941f28b1743e20695249",
+    "work": "W1213888076",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "45fd89acc19bfdb3afbe9f0047480814f00da635a1ee5471e620c9db4583ca99",
+    "work": "W1560685586",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "a0b24d7e5bd273c64d122775303cfb9c39fb722298f4fe0b301920014800852b",
+    "work": "W1568697216",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "9bca6df0f8d20e14769d9d5c8f27fcc417c83e1d1660dc86b8a623f6b64e0d8c",
+    "work": "W1568697216",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "8fa4576bf5b6c9c8f19d2002477c373e28da280a1111018095814bc3eec6527f",
+    "work": "W1587114463",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "f2a641ab5154cc23d43db2a888ec1b95c51af6818f7e8cb125377171b0b01117",
+    "work": "W1601897202",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism",
+      "condition"
+    ]
+  },
+  {
+    "uid": "5f28d2276f5cb4ac22cd8a798e78e4070a9338989080d117a5ff9e1ee9d3c8bb",
+    "work": "W1601897202",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "69cb9f57a254907f476020fa4696b319e5ee93d91836ce61bc8478b65ea7bdcb",
+    "work": "W2001571037",
+    "type": "mechanism",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "e6a11925e91f887082e3ee0ff182e2e0b59cb1816301f86e01a5ee067164afd6",
+    "work": "W2001571037",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "8f8fa1ab89c0eff07f76e274abbaa734850a79657488bc73fefb95717e01b486",
+    "work": "W2011795417",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ecfa7746a2ee14cb993266445839b6a7c68c2460221f92983adb8d9a7e834e9d",
+    "work": "W2011795417",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "d9e21bf671dd79e96e011a822e0ef7103d166762c190aa11928782e285873723",
+    "work": "W2011795417",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "finding",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "71a0a49f6e7d5fda0de98733bbdc7b6bd40041cc747b6d7f3603df04171afecb",
+    "work": "W2023029310",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "4ccf4ad7f4dee5de37fbdf8320a37a982ee9662d4e79a1772d41b74199a7489d",
+    "work": "W2023029310",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose"
+    ]
+  },
+  {
+    "uid": "191fda007a6220fb57a6e1bab0af0c76493f1e1050be51b101aea85e03f555af",
+    "work": "W2026442922",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose"
+    ]
+  },
+  {
+    "uid": "3425b0ed9a6fceb7bf35e31a1579316c2ac93b097681bccfcb12d9f02a86f7a8",
+    "work": "W2026442922",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "finding",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "103edac792d32919f441dfa05d7d6369381275d281702367d980690b26cd6e88",
+    "work": "W2030007163",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "2ae86552ce1fdd43ce72dc13e6bc55500e3b086c3c9d36d492de84d1bf73395b",
+    "work": "W2030007163",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "1003e34500d578175bc0d5fca98bbaf798188d2e0f9453af3078b6da942ed299",
+    "work": "W2034475769",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "9dcd5398fac448f6dcfeee654bf8084f6837c38e42c8bde3e16cbe34300cca03",
+    "work": "W2034475769",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "f33adc5e0d15a3bc1187f34b10234418176c6736c44e6a97a5017137c93c2322",
+    "work": "W2036942701",
+    "type": "purpose",
+    "flags": [
+      "possible_reference",
+      "negation_not_in_label"
+    ],
+    "other_cues": [
+      "method",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "a70e3a7d011882f5a5af393eb9ae768c4e0e0b4702540bb9a61f2003ae3ee9d7",
+    "work": "W2036942701",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ef79e3ae8dc065396fb44917d642032ecb791cff2d7c4a0c3c3169e521614967",
+    "work": "W2044558399",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "65fd39ee66fb99926f0482d27cfaa753762feed38db3e96cc93faca622b3eaac",
+    "work": "W2044558399",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "553c60dd93c70eab3d466314274e522b5a5c26bc504ee8237e7d798df075c974",
+    "work": "W2044558399",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "7cefe7b0e7a758bea854eaf9e717fdd5a730293f0c9906c9e97c420cbf180b00",
+    "work": "W2060730485",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose",
+      "condition"
+    ]
+  },
+  {
+    "uid": "45bbee0ba8af6f45a7b67f35ef53cff706119fef2a347b4e526e6456ccc22b32",
+    "work": "W2062936426",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "9969ada2073fd815f45225690298da2af596ca18f4a49bb169bfcd2e0be29b57",
+    "work": "W2062936426",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "1ba0a96c3650e0bd32dd46d6977f2a8416e000d2bfc012c9e9598b59813b8b07",
+    "work": "W2062936426",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "e181b034449912f3106edfaa2bcdf097a25500b50443cf17837f349e9f17675d",
+    "work": "W2063352711",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "4568d4fb15553594d5de7cb797085689b6dacc6bf5939eaf143a9b9f787e02a1",
+    "work": "W2063352711",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "89999e805d4b7080bf53a7654945adb999323ce9f2cc31a1b39c8cb365c68573",
+    "work": "W2063951535",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "2390b030989861935e671bd2d4974e92bc74809178554d96360b59b5c5c3235d",
+    "work": "W2063951535",
+    "type": "mechanism",
+    "flags": [
+      "possible_reference",
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "finding",
+      "condition"
+    ]
+  },
+  {
+    "uid": "bffdbbde9c95cbe4d1e59f8e4b481442937093f1341a00a48626ea318d7c92b0",
+    "work": "W2063951535",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose"
+    ]
+  },
+  {
+    "uid": "80449fe89deb858afbb45fe82fd0bb6c65942897f10f0c02521d925c36360675",
+    "work": "W2075967918",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "b8fb986703c8d69dd77abe10eec825c998ecaae60cae5ea410cb0539eeae213c",
+    "work": "W2075967918",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "2eba64f9a9a082d62a88d981cacd8af9de2e8f0a3ff344dba8b15d8ebc5da227",
+    "work": "W2077297201",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "aed665954dd68381ec057fc2249543971749b8398fe152bbf42be7dfeb297eed",
+    "work": "W2077297201",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "be11ac99ceb0378a3e571e80745229c7ed1e1ae8a41fd258bf5a3a6789d759d9",
+    "work": "W2088850800",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "081376f771181c4d2278df5cecdb48369f19a9c6cec05c93a7f4601fd4be4b3c",
+    "work": "W2088850800",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose"
+    ]
+  },
+  {
+    "uid": "1673e8e344745ba56ceecbcf27d4616cb1d5e3626c09e51c63eaefe08ec92b42",
+    "work": "W2093689735",
+    "type": "purpose",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism",
+      "condition"
+    ]
+  },
+  {
+    "uid": "dbff8c01b58ed6854ccd8ca2193765be1a0500fffa57d643e9607ed4f1a9e0ff",
+    "work": "W2093689735",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "finding",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "f821d1b1c1d31106bb8bf9d844fa9eb052d130130abc7197f6e8ef6fa7c6c8f3",
+    "work": "W2093689735",
+    "type": "mechanism",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "bf919e5b2d375a229e65b2d6d3607314310f9c4a4bd85f4f2c5c7cfdb90e6c41",
+    "work": "W2104534188",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "3f88aa62fe8ed8346fcd3ebde592c23394bafaa3d7108bdfb1fb73089aaf0d95",
+    "work": "W2104534188",
+    "type": "mechanism",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "957698e965b68c3e42beef18e6d009a15dca5dc690342df8bf35b92445faa34d",
+    "work": "W2104786852",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "b0592b6ae8462a331faf153cbfcbd715a02da5ea3ed0c9fc7ee4ad930b48f416",
+    "work": "W2111705533",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "7f3aeebaaef11bdee2b49ae22d9860f799e61e8b669de7c2eb4392af8c0ceb54",
+    "work": "W2111705533",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "finding",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "c1aaa785a8dca1b4b98705a4de2f1f31f3e19a7ba9cde78539d6cf0d31781891",
+    "work": "W2120208506",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "c886d539a70304953e241ed645ef9a757445f3d4f6e3dd471a6be9eba91faebc",
+    "work": "W2120208506",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "cbb6d23a46f5b0bf578bf2415449646be9c1e33350690b16123fdfd611deb1fb",
+    "work": "W2130683235",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "48487af2cbb315e1193a8d0ab82b90d67eff7801c4bd98504a22a241c2eefd51",
+    "work": "W2130683235",
+    "type": "mechanism",
+    "flags": [
+      "negation_not_in_label"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "fabf29dd92d16b9350419f652af8dbe9dd01e5fbbe3e6aebd9c70cd0db583064",
+    "work": "W2141237964",
+    "type": "purpose",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "ed14b2b96c55318b568f0fefebf889d2b3c8bd103d29c49b037730d7523416bc",
+    "work": "W2141237964",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ce4b23ac2ebb76219279853fc0d895895b62617ec3c2c9ff4e3d42c87339bcff",
+    "work": "W2141237964",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "a6836272fc18c7f7e9f0d07ba31a5df5e944230d67669ea3949beda0aa1b7b6b",
+    "work": "W2144759387",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "778b55f22e3a0a5f4d9cea308a3a27b17756e693e2fa0232630af04eac0d6d71",
+    "work": "W2144759387",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "finding",
+      "condition"
+    ]
+  },
+  {
+    "uid": "14af55ebb3800e7caaa1b6acc739957671a0d128f334409ecb4b3e0c68c05853",
+    "work": "W2144759387",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "97fda714b37d0e71c51f6936018b3e95157484be7564d310ebc0af9b8c69f91e",
+    "work": "W2153072042",
+    "type": "purpose",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "3100818d8d9372276e0ad0b23235ce5239be70ec06c79213c910d8d526eb6004",
+    "work": "W2153072042",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose",
+      "condition"
+    ]
+  },
+  {
+    "uid": "56d549dfbc9e48008caeb5255c6c436c529453c3f1abef419ee080f67f51994b",
+    "work": "W2153072042",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "open_right",
+      "split_possessive"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "58d5aaa336c8e468c0da52092c360268dd6df6c842c397d09ce025bbf3cf94ae",
+    "work": "W2156956693",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "41c5b6901715365469bd163377ec0afb4f6620d6d60459a728ef5eb83e0bc50d",
+    "work": "W2156956693",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "fff280f5f47b5494ceca426212c163c30c97bd9df102a8449122e73a173f47f0",
+    "work": "W2161641904",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "321e13a14da12715684d8372ab90177ea2d85840c61ae643b7155821c718075e",
+    "work": "W2161641904",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "efbe47bced4fdf41c751f91b42dfc70fa41aa67c8ec8356cb6dbffb6bea0f0d8",
+    "work": "W2164732919",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "4c1da4c9d1f4a9dd5299574fe9d423d7034a7f3dd8096a61d9285e8f9359f801",
+    "work": "W2164732919",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "c0c2bbaeb1abd0d122e63a69da9570b92e875f00b2735339cdb3b036607da748",
+    "work": "W2164732919",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "f6a3f1d1b8ad5b9cc2281102962e2e8da1df6bcc7b54f7ed03d9145ed3034304",
+    "work": "W2170803264",
+    "type": "purpose",
+    "flags": [
+      "negation_not_in_label"
+    ],
+    "other_cues": [
+      "limitation",
+      "condition"
+    ]
+  },
+  {
+    "uid": "41d5466650624d06f3c2abc6733bcf4b4db39808aa24cf72e202c3cc0086435a",
+    "work": "W2170803264",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "64b2412dc9c0c0ffd55109170144a9ce5cdde8768150c195293fd49afd631ab3",
+    "work": "W2241541904",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "7530c0d754cb9b831cc279f10f126a4f01b9249213b813f5b7a3cf80889e0d57",
+    "work": "W2241541904",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "7e22a2655ab75e29b7bb54eab632150eeb6aaf351ac5a0fe5fb72b4f5cd7d054",
+    "work": "W2241541904",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "ac1ed994a1eb0554e6172453cdc045743994bb1dfebd1ff05bfc970e45b5f2f5",
+    "work": "W2244756639",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "0f733d3f8f1581530a6325bf89689344d91f9f696cff06b27c012eb478026ffb",
+    "work": "W2244756639",
+    "type": "method",
+    "flags": [
+      "hedge_not_in_label",
+      "negation_not_in_label"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "920868ca6b4a2addd59928bc9e6961e804eb3bd0649afa3b3e759a3cd43fbd34",
+    "work": "W2263203570",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "method",
+      "condition"
+    ]
+  },
+  {
+    "uid": "d98367a0b00acd2a8b55103c5c95f6965665b48a190436d6d411a4c0ad9d9ff6",
+    "work": "W2263203570",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose"
+    ]
+  },
+  {
+    "uid": "0afb0acfeab20d15d99321719075dc3880d5d2e4611461da71b626d3dfead2f7",
+    "work": "W2263203570",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "de66e74f858f1561395706f6e0ef34e1cd90e1981783bce61112a9ad81060c5a",
+    "work": "W2283645695",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ffe174ec43faab5dc28d0c8877a5bda2786b0053c43346b0aefcc901d4d5aa9b",
+    "work": "W2283645695",
+    "type": "mechanism",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "3128ace58e9b8837387b9d0cef135a8bf42f904bf3ea255599c9f81ba148dac6",
+    "work": "W2283645695",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "f3388b884a6f4c3afc92d097e6a2afa4625441061ec11806db5bbf5bc5d21807",
+    "work": "W2291473630",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "8b4d0a2ff8ef6203f1b0c6f0c3cb404b2562724875a75f203e98a11b4ce574c9",
+    "work": "W2291473630",
+    "type": "method",
+    "flags": [
+      "negation_not_in_label"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "fff9273ac7477a9ebe35f892c771fac3cbfa2563f36627c4ee3eef7fc1df18b7",
+    "work": "W2291473630",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "8c7f34575622a9d167499dbed0c01e4527ed407feb94fc64dc816d6d24d7be40",
+    "work": "W2317653224",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "d4828be13485756f2842f0349c7ec0a94f2eaa663d5c43237ea6b77c5924f482",
+    "work": "W2317653224",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "5cf3741412eadbd9de6b011fe0c06d7edb234a0f6eac836e63398d71329d11c8",
+    "work": "W2324217101",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "dcf23ad24ce764bcc5ba311871b2070a9b86a67791613a99e5165c2dd113010e",
+    "work": "W2324217101",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "41b218f100354a769ad930c23727556f1d80fd628532fc70fa5ffbefef62b208",
+    "work": "W2331326456",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "fb6a7cd08cbcc4034870f65b7a2159a368bfbec15b384bbab1030cc2968d51ca",
+    "work": "W2331326456",
+    "type": "method",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "5f78425e3fe12521c54fe86ef36f95e129f598d11e0090c143ecb7bdd7377266",
+    "work": "W2347769092",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "7d9ff01de6625b251b70a34ae737fadddcd83fe29f861c8cd1330c854e950175",
+    "work": "W2347769092",
+    "type": "method",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "d2a7da56656de7950aadb22ebbaa5ddc6cf73db04e958fb7c2f4aa69174cf4ad",
+    "work": "W2348822618",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "1fab8d6cf620e93c3d848c345c83034396b357a51aa864150fe9cacdd9791237",
+    "work": "W2348822618",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "8fdd4b77f5572206c3b8978253d161e4f810005ea38df6bc2b774bd55741fbe4",
+    "work": "W2353349927",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "de38bd90148b3f35f383671b66353a88b11be6ea5d5f1b8017c6e6b98937beec",
+    "work": "W2353349927",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "e1a2d618c1ff7f5c8e281bfc9320d84afd19bf5bd91120350c6614568e0d576a",
+    "work": "W2353349927",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "5ecd1e74a68ac55bd607d9412487a44786693ad0eea176e1727bb56d44b78ba0",
+    "work": "W2353613838",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method",
+      "finding",
+      "condition"
+    ]
+  },
+  {
+    "uid": "edc58e9ef880cbd38b0d18f967b812c736eadffcdbe7c6900f56b2d7a1c90baa",
+    "work": "W2353613838",
+    "type": "mechanism",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "e940fa06ced2620e7dc166b297f543d2752b159b1190afbed5211ddb72c061d2",
+    "work": "W2358008394",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "4e2818d24db8eb346f15c5581bccef1e396ef1e06838330c9905d191cc59d055",
+    "work": "W2358008394",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "218d05f890bb07f597e629880a9f8b081aa3add0d0f30e406820c0c0d7037f9e",
+    "work": "W2358443377",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": [
+      "method",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "d311809d2352eb57e6b3bf18c096ff29dea10ac5a2c4a083488dd751da88487c",
+    "work": "W2358443377",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "778b7640232889a0d387c29a1f2c0791ecf1f8499867d73db0156dd34307b856",
+    "work": "W2360147651",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "05fa0c3003df0c7938ad3b0da9a6f923c704d1dbd6ed1f02d1271a86059fa03d",
+    "work": "W2360147651",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "5bd6157f04c739e5d3132bb348b3591cb4bf5cc27a17af2da990a3bf7288f30a",
+    "work": "W2360196040",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "433f71ac9367dd07972b79006f2f2b5e9ba4e3e7de1a54a2d275434881f349dc",
+    "work": "W2361138659",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "985556cf674eef84e58df9a258ef7f6c4779ae7ce4eafb9be32b0be1d37cd0d1",
+    "work": "W2361138659",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "559ab67b66487a1381320d78056bf1bf89d1431662015632899e049e41333aed",
+    "work": "W2361645923",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "limitation"
+    ]
+  },
+  {
+    "uid": "fe4ce230e2f12bc8f496fa37cb087bed720211a9ad0372909498e8b31112bf10",
+    "work": "W2361645923",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "limitation"
+    ]
+  },
+  {
+    "uid": "d5b71148727aeb41cbded4c194a394a7e7686626318987776150eb943bc3e83a",
+    "work": "W2365302738",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "cd15deb90df8b281a22fd0fab6a90bf0641ee395e725756c0badcd2ecc95ac41",
+    "work": "W2365302738",
+    "type": "method",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "9b76589072a132f11f1f3422b0b248c3096b1e5f69279864025433e8a70a7024",
+    "work": "W2365302738",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "open_right",
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "bef372315fd75c3dd4d8225a7216c99b9b79b9556819869105fd9276e48c9220",
+    "work": "W2365862341",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism",
+      "limitation"
+    ]
+  },
+  {
+    "uid": "95007ba658ccb4ce33c011f18594925296781ecc820dbfb82601eefa3f35c791",
+    "work": "W2369080638",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "d14484bf70d7fadea8922418339e978908fa2f94fe416da8610b99a3005eea26",
+    "work": "W2369080638",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "62b23f6ad26c878cee297472393c1edb9a26bfa64b1f037c1f38f4c6485a072e",
+    "work": "W2370813245",
+    "type": "purpose",
+    "flags": [
+      "open_right",
+      "possible_reference",
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "method",
+      "finding"
+    ]
+  },
+  {
+    "uid": "3c6150a30162372d578881bf2e33d2e01550199f542c57f2f72b5bb8cb3b7cf3",
+    "work": "W2370872326",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "af60ece7739889a7a452f2ca9f51265552db91c8fdcb48b0c53eccf894797237",
+    "work": "W2377413184",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "50fe0ff05fb6a50d1e6a0bf02d5ecfa58f6b9908e865a4c9180ffcd22012a485",
+    "work": "W2377920438",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "720c888e0ba207e9fd08c2873b0e49d1e71903dcac268a5945c3e1389d901ad0",
+    "work": "W2381824289",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "93dbc8bc32c18b13114991534aec95115280a76a56964a7dd9a95a84e1499fd7",
+    "work": "W2383431469",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "ee0fa0361fdabb2f199cfe82005c181d2b8ca24675008d61dab2dda0d789817e",
+    "work": "W2383431469",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "da4c2e13f0c794f809d69ff72a1da9d548c84ed5e4f2230aa6495e9a0867b4fc",
+    "work": "W2385287710",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method",
+      "mechanism",
+      "condition"
+    ]
+  },
+  {
+    "uid": "eff2972ec0e59cfa10f4ba681c663bffa5454e8e5ba7a3e07a8832fe33d33433",
+    "work": "W2385287710",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "ba2cbc4393f9787762934e3148b77aafcc04e477e4901d5499e9b482a2bd101f",
+    "work": "W2390981323",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "ed6352bf2eae755a4497f0234ff8c2b8e7827bcdb3e13cc3fe12b8a0d71c8b99",
+    "work": "W2390981323",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "34480d4b154138e7a13d7522df77af2e76c3b461f9cf20b0bc5a44e05fbf4984",
+    "work": "W2390981323",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "4ef07ed22291d5f43eb2929597e2426320ad4f8f68fb46c2d4a37f85557544eb",
+    "work": "W2425980294",
+    "type": "purpose",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "method",
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "25d0493aeabbdefa0a41bd14854a114ef7bd215dcbfc017d532f13e25a614e89",
+    "work": "W2425980294",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "b752a2e0bb153823c4a23bdb3a06bfb123f4f247ad058384c4a66c203b59942d",
+    "work": "W2516131294",
+    "type": "purpose",
+    "flags": [
+      "negation_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "607c907d530975ebc357a221033fe2bd3da78de7e6cf6a54a984aaf4a1a603e3",
+    "work": "W2517158233",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "0f8089e9c5940699be3720d382e5cb7e48c3bd95d02125f5e81710653a3420e6",
+    "work": "W2517158233",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "152af776b43cfa57aa1c0cc735329810a4e579ff1b86a7bcbf2c2e05f03b6526",
+    "work": "W2551544290",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "b180b0bb18db13e4fa7e83198aa35675eee20db8e591aec0a3fa7cc06a0ffee7",
+    "work": "W2551544290",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "c24cd5e92fc925bbf4e311258236124b86dddc26a99302202aa3bf03f0dd21fd",
+    "work": "W2595090433",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "0c0615a27466bb1e8b5b28af30136cc5eb18895b82a88a8826b3a95cf799355b",
+    "work": "W2595090433",
+    "type": "method",
+    "flags": [
+      "open_right",
+      "split_possessive",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "61be14b3659fcefc8175392bdc23a29a065a59f95d1b04e41b480c226fd3ed72",
+    "work": "W2595090433",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "fac686757c37af6e4d097a70e10b7cd3283b0bbc03d66c757721051e76286804",
+    "work": "W2607094173",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right",
+      "negation_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "841de23a7beca6ca19c0b1eab77646afe8e71fe822d16da51aabff57de72d8d4",
+    "work": "W2621466896",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "9791baa934a62692b058b5a5ed7b5dd798c6de566a4f1467d651efb7158e1a97",
+    "work": "W2621466896",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "104aa302dc14a5c3240aff5b552d6a91fb479f96b19ba6b07ad41de439dc2f67",
+    "work": "W2758610088",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "de7642ed20f92aa66b140f97eed26a10162da8784814cd8714d686cf414e3975",
+    "work": "W2758610088",
+    "type": "method",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "f1f905b7e02fe1fd42796fb84a60de47865a9d990ca3a56c81b84e12b75d3282",
+    "work": "W2770686344",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "06169e4c5e27df639aa3908837a665c453623f2c9bc30ac105aebacd008b137f",
+    "work": "W2770686344",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "83150d99aad6a2b7d0bc29c244751c5461ba4744604fb60d52281bcbf556a97a",
+    "work": "W2770686344",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method",
+      "finding"
+    ]
+  },
+  {
+    "uid": "42c1f8d78585e5d8939b55dee8c9f1414042bd29533606e8666b12281782ffcf",
+    "work": "W2784536432",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "008c3781ea8a0aaec9afabd0bc5fc9d545fb226e16c2c4b181611509c6b3be8e",
+    "work": "W2784536432",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "f13177030f077d283457fc759fb0ffce3b26a1fe26cb74011d870e03e9b4e0fd",
+    "work": "W2802508687",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "58f3fd3a063f3759303d3fe2d2401235e3932aaaca9de46feee91e1541f06e41",
+    "work": "W2913858138",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "cf2ce025a457a25c8ed9055b610348016bc869dbbef9731dbeecaa8273a6d5bc",
+    "work": "W2913858138",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "887bdb0baac72c6496e0e6f09ebf05f1752dff2fd60f609e79084e07e860f930",
+    "work": "W2936874490",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "limitation"
+    ]
+  },
+  {
+    "uid": "a48ed4cfcaf71d9f0b549f8c29194c6523b9f73a492cf1739b510a4d63463ae7",
+    "work": "W2940910310",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "50288ec618cdb126edf5c14f3c45dd86f8a5d0c6d50fc7eef800c251d563e1e7",
+    "work": "W2940910310",
+    "type": "mechanism",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "02e51da27bcaa7491260e76ad239ccab4d5f1f33fb1b527c986438334d2605f0",
+    "work": "W2940910310",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "c82ba0dac6b0207dfae5f48ef86b72482197f8434c2b364cbdf82fc5f1ee4a96",
+    "work": "W2948398527",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "2d779345f61ebb57d269afbb6732f8de011b4ae5ce22c5ae3c075ae4fb16087c",
+    "work": "W2948398527",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "d1e2774c26994c155983e42105fffdc2c5ede9c35aa3328f6f7ae9c6428a60d1",
+    "work": "W2950134492",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "3fb65cabd65d9fa7c75c30307a35ccca6d4bebd4d9391fcba7f59764384a47dd",
+    "work": "W2950134492",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "1d9f6475ba3bac876c4ce6100926a7d84d8e417d6ab5dd918ff4f28f4354055c",
+    "work": "W2954291794",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "001953bbb96aed632e43bd9fad3bc358ba5ce1491b6ee4bcdc248e3b211d024d",
+    "work": "W2954291794",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "bd4d4d3a303426e94f8a699d10a433dd4ea05e34936e057b3aae47b5e8706799",
+    "work": "W2964481641",
+    "type": "purpose",
+    "flags": [
+      "possible_reference",
+      "hedge_not_in_label"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "4e4449fb5923e1bca59f60d33384cccf3b460be7728879acf040c9430fc6706a",
+    "work": "W2964481641",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "7ddbdd6cd7eda1c6bfd10ef3f60369816d04593626739fc9f0c9d6ce2f42f3c2",
+    "work": "W2980872886",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "31eb857f20a86813998e26735b6c25f64eb2aa2dce9f5e78cb3c471f4f754b4e",
+    "work": "W2980872886",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "purpose",
+      "condition"
+    ]
+  },
+  {
+    "uid": "c15729f33f6a7ccce42074052595f2be1310b723da2ccfe240f0f6fa507d4978",
+    "work": "W2997598371",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "mechanism",
+      "condition"
+    ]
+  },
+  {
+    "uid": "315ffc8cc5bfc21e5a541a281ed354206b3e4291bab6eae51508d9bc2d5b60bf",
+    "work": "W2997598371",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "d2a5993885f40210725e1e85a5874547bc3134e90e1b355504210cc94c0603d6",
+    "work": "W2997598371",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "06b935fae11d88cbd15478f4af4f6e7b2a3f351deec7a5b9e884855492a8e1ff",
+    "work": "W2998837588",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "a170674bdb876f58ca2b15c6de12445d666544c2fdbc59c5c3cc0155400604c6",
+    "work": "W2998837588",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "c644fb84ba4adc8afa1b5d03e26001d80dc10cc610b09d8787d70aef37749bc6",
+    "work": "W2998837588",
+    "type": "mechanism",
+    "flags": [
+      "open_left",
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "2d52059d432ed3f97cdbdc78dd6a573f14b0b13292b834ee1c81decf57cd7275",
+    "work": "W348757132",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "f86530c6964e6a4f58ccc19bcf558910693549b7a063bcd6253bf9405b1ec45b",
+    "work": "W348757132",
+    "type": "method",
+    "flags": [],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "5c35e57d3ab9b9f9cdb5f0184137c4db8e9e07917887401b68359c0b43b288f1",
+    "work": "W4212978183",
+    "type": "purpose",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "b4631274a609d380585f7a8678a5fb08f3d2de2e457ce60d238ac64f57ba9626",
+    "work": "W4212978183",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "bc69d44958d867107209be1865f998655c70a200523850a689fa469f3ff964e5",
+    "work": "W561798323",
+    "type": "purpose",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "f4eeb4c7365e3407b934be017bd404a1f8c358f020fe70e9b5cb40b8e41bd2bd",
+    "work": "W561798323",
+    "type": "method",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "3ec0a4a6a060f5a19ad4b42fb1db3f7fa383913e478ba78adec2505fe825d40e",
+    "work": "W565055663",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "77789a777fa064cd06b932557d4f7a68ec5bd6e114169b8c20ae49986a1ea203",
+    "work": "W565055663",
+    "type": "mechanism",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "4508e5d4c2c0ed46a1dd7b0b8d7f97d8fe1ed25680fca90318844a766bd8926b",
+    "work": "W565055663",
+    "type": "method",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ea0b689df7557273ab404bc2afd4dcdeae2168f9b44f9315dc8dc6eeec0c83a1",
+    "work": "W595562007",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ac3dcfde0e9afa14135643f06c125aeed44e8cb9ec1cfd3dc8dec6b3c82023c0",
+    "work": "W596673972",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "cb8d149cfa6dd34e3e25bfe4de35970aca55d108c4cc15b9fcc3a05a3008fd31",
+    "work": "W596673972",
+    "type": "method",
+    "flags": [
+      "open_left",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "cc31d3b80616810c68089e5c70e929cfee3008949bb8b995d367256faa175bdb",
+    "work": "W621604714",
+    "type": "purpose",
+    "flags": [
+      "hedge_not_in_label"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "98d79350f145d95b5e6812443c9ebc30b619b49b87f5876148787d8c5aa3afe5",
+    "work": "W637662174",
+    "type": "purpose",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "fd81156451bab15f2eadd7d5f1d4f312f54e5024e91e968c34fc6ece465d8d83",
+    "work": "W639465800",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "3b61fb83e3d8ea5c68c646962ab010e1dd171451271a91ba04ad59ba8ece7fc2",
+    "work": "W640179416",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "a84d35de99f5b02d613fe36f647c07a711e71afae8dfac10f801355b95513017",
+    "work": "W640811873",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "method",
+      "finding"
+    ]
+  },
+  {
+    "uid": "2144a171989aa361651108eb789863dcee74189deaf1217dac899ec4d9de38ba",
+    "work": "W640811873",
+    "type": "mechanism",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "0f737cdc8f8ed32c8cd8e866836869d26934d6c8b7d169b8926ac68e72bb825f",
+    "work": "W640811873",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "accbef2d35e1f65e0221801b3e94d63a8214e509aa8c93879c1dd12944594a84",
+    "work": "W657104885",
+    "type": "purpose",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": [
+      "method"
+    ]
+  },
+  {
+    "uid": "e33a161eb780967d9e1abc2a4b74f47c3facc032cd80ca8b6018f36016210b09",
+    "work": "W657104885",
+    "type": "method",
+    "flags": [
+      "open_right"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "2367e5990ba7106b578dd02d164900c1b78f8b221087cb97922eb3727625f1f8",
+    "work": "W69859380",
+    "type": "purpose",
+    "flags": [
+      "open_left",
+      "open_right"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "aeb964cd50bdbcdc473965f0f5fc2d6a7f55961a1b7e52f46f32249056cfd880",
+    "work": "W69859380",
+    "type": "mechanism",
+    "flags": [
+      "open_left"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "ef5e6146fd3940fe0b32f759c1656b9f464c62243014ce06648d367bf286d584",
+    "work": "W69859380",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "finding"
+    ]
+  },
+  {
+    "uid": "bf6e9688c94edce6c8fac6671b6ccfbbf921f812958c1a85e5b03db52031fa34",
+    "work": "W7112748746",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "ad8ec59209f970cfacc37dbe03b51111a9d3747ea1174e2352b39467e73feea9",
+    "work": "W7233637823",
+    "type": "purpose",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  },
+  {
+    "uid": "cfeb9dad317644409c606298a241eebd6ecb9cc5f7fefa60c90c4452b95d5a68",
+    "work": "W7233637823",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": []
+  },
+  {
+    "uid": "2edb4fb57563be8914d0a273afab9456d6b1c0c72cad949a53c5d1b5ff7c27be",
+    "work": "W7233637823",
+    "type": "method",
+    "flags": [
+      "possible_reference"
+    ],
+    "other_cues": [
+      "condition"
+    ]
+  },
+  {
+    "uid": "3c29741507e3d55ef627eec153ce99dfc2390d0e608d0de5b2f0767fd24a2ab4",
+    "work": "W84352764",
+    "type": "purpose",
+    "flags": [],
+    "other_cues": []
+  },
+  {
+    "uid": "75008fa6a995ce970a8e741ae7bb5c07128228893dfd63f27c9fc6b6e1070ff3",
+    "work": "W84352764",
+    "type": "method",
+    "flags": [
+      "open_right",
+      "possible_reference"
+    ],
+    "other_cues": [
+      "mechanism"
+    ]
+  }
+]

@@ -1,0 +1,1030 @@
+{
+  "ranking": {
+    "cases": [
+      {
+        "n": 918,
+        "qid": "econ04",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "28e44682a31990d360a2df62555bf5691ba3421acfe1aa70c016967ecc4fa159",
+              "77d79f5984b70e27103f3926460eba2b97a5b0f89258672bae09d8dde0fa9c75"
+            ],
+            "query": 0.30964524342015237,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.22357794604367764,
+            "explicit_roles": true,
+            "left": "inflation",
+            "pair": [
+              "4adb8ec0adf0676804d2ca293133b0e42f94108be7781911011bf910530b99be",
+              "d185f43b1ee6d5910cbe9552a560e0799337427e887eb4eba6f2e328ba872ad2"
+            ],
+            "query": 0.2674464534770721,
+            "right": "increased inflation",
+            "roles": [
+              "influence",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 2724,
+        "qid": "econ06",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "25ce125d385bf86ea4a2372192121711baae88047e9b3811bfb30367113fba80",
+              "eb9e9cb9e066b4ba3e048f78dda295c71acf473a7ed65374b293a1668966fb7d"
+            ],
+            "query": 0.5147140947213292,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.030647250831350177,
+            "explicit_roles": true,
+            "left": "to gauge the ex-post estimation of the fiscal policy",
+            "pair": [
+              "5dab3146ba0e19e2a52bf8b37ed9b858ad6672ce3686f4992cbd2230569f13e3",
+              "bf202a27bbf8fc2b68d5b7d6e24b850cd3cd7957be2f6b6b18a0664df13364fa"
+            ],
+            "query": 0.2123555433820727,
+            "right": "monetary policy",
+            "roles": [
+              "influence",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 306,
+        "qid": "econ08",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "283d232157bb8b25868d2b8b0983884a95fa45b15288032d36deb86ce587e841",
+              "b282953f0428ce266179adf1507c69452312e3bdf0ee40dd82841f16632befd5"
+            ],
+            "query": 0.5471745554160232,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "283d232157bb8b25868d2b8b0983884a95fa45b15288032d36deb86ce587e841",
+              "b282953f0428ce266179adf1507c69452312e3bdf0ee40dd82841f16632befd5"
+            ],
+            "query": 0.5471745554160232,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          }
+        }
+      },
+      {
+        "n": 4550,
+        "qid": "econ09",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "22057a90d7fba51a47459802a7aa46e2b787fde813edd9bbc63fd8cacdef41cc",
+              "b049c1bea9868d8364594e08087d12572a4c1b23b5040537a4592f3870c82023"
+            ],
+            "query": 0.39653145743908713,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.4266280739688305,
+            "explicit_roles": true,
+            "left": "care costs",
+            "pair": [
+              "b483c983e71d5267d408eae910cee8b3394762fb89b643c9fd585122aeb2840f",
+              "62d6bb8b9c780efa0f7dd0748413942a40bcc5e73d360a9613e157493323abda"
+            ],
+            "query": 0.19141542862524674,
+            "right": "mean health care costs",
+            "roles": [
+              "influence",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1468,
+        "qid": "econ10",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "2e98cb91d2663bb9bd3c748b2a38f8a074d14ef5a080b59f513187c28d2042d0",
+              "fae2ac308ec8af964edf0a7f0ccf5a542864c407e247d27516114b6956d758d1"
+            ],
+            "query": 0.3335515059470633,
+            "right": "Information asymmetry",
+            "roles": [
+              "unknown",
+              "influence"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "expected bankruptcy cost",
+            "pair": [
+              "fae2ac308ec8af964edf0a7f0ccf5a542864c407e247d27516114b6956d758d1",
+              "df64c5cad8eefaa5464779d7ff9068f9b07ee02ee1ef22cdf40e60e4506f975a"
+            ],
+            "query": 0.18863041473615308,
+            "right": "novel framework",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1256,
+        "qid": "econ14",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "0b675edb939866fb9fb23fda68d0310fc62c9fcebaa98ccbf326dc853721edda",
+              "98da25551eac15b16a8a00853bd2592e08ac04b367b868605c6774252d8d6cf6"
+            ],
+            "query": 0.4946099956953915,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "empirical evidence",
+            "pair": [
+              "1ec8caa5000a7ba454b95165b4c3886a729f8a011342685affcd96631efe250e",
+              "d3e779d7884a3577e973b17c0fbec0ebc96931f4683b75fa5c6fc384b23cb010"
+            ],
+            "query": 0.4431647724907625,
+            "right": "government",
+            "roles": [
+              "output",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1540,
+        "qid": "econ15",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "48eff0debd4f14b30d1f9d4432a86dc120e97e26670ed0eed12cf75f8e957307",
+              "5afee472d939d0f2f1a1549b96d35f8c81654b6fe62c80395948e5df9baa4e50"
+            ],
+            "query": 0.3081482695940493,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "field",
+            "pair": [
+              "d453913cc577adc40c1c794bf4eb667e2f08420a2752835b790f06078369c68f",
+              "fc884f15e92cd1eadb49a42654e7cca12f50aed2d3706d124265c116938f9c0d"
+            ],
+            "query": 0.04146170319775638,
+            "right": "Financial globalization",
+            "roles": [
+              "influence",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 810,
+        "qid": "econ16",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "569617121ed3a128e2e282df905b3d3e8c7480de0121e7c57334e88a3df739f6",
+              "ec9ca8ece92e340df2bccb1c27bca12d033a34c90177ba719599d41946eaea6f"
+            ],
+            "query": 0.3739379176029627,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "569617121ed3a128e2e282df905b3d3e8c7480de0121e7c57334e88a3df739f6",
+              "ec9ca8ece92e340df2bccb1c27bca12d033a34c90177ba719599d41946eaea6f"
+            ],
+            "query": 0.3739379176029627,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1186,
+        "qid": "econ17",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "337a0288cb274bc000575df37d37abf35f23774d25cb246c6a2fb76104afa172",
+              "3faa927864e37e04c216dfda34d57c78a46ffe4a8665328bb6dab74ecaf888f1"
+            ],
+            "query": 0.3139962177971939,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "common results",
+            "pair": [
+              "a36aab104704f1a5738704223093668b0244f3d0cdba4c66e3818a0c323f47d6",
+              "c75d14b007f5b9a78044f26bb4309995ebe5b7d3db5dd39ebcfb36e262c06463"
+            ],
+            "query": 0.21298071124336954,
+            "right": "liquidity constraints",
+            "roles": [
+              "output",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1014,
+        "qid": "econ18",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "1e3df1c69480f35f96ef04461d909b016928fe75502ca09a681fb86917835677",
+              "21bcc7eb926f594ed0eed7bab8314e46ddb60f1e09c7b22a894a3880ce8f3aa7"
+            ],
+            "query": 0.38415185059493945,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "closer or looser business cycles",
+            "pair": [
+              "5f73206cff2d4a0cbf2c9f001bf65f21e5fda8d587a68b21e1e69119ad9fcf8a",
+              "60ad0402a3daa2e5c4a0d3d7bfb2b614cc2227c9f5639191d7b0d9d8431ed51b"
+            ],
+            "query": 0.28160706517367995,
+            "right": "production index",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 836,
+        "qid": "tran02",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "053cf936620600a28e59a73f4efad6141dd218574cdd7412c8b7202568e7ea9a",
+              "d6eb9b33ad9292b7a0a18398c43dc116ddba68f45ec421931d8f9a3aec81dba2"
+            ],
+            "query": 0.6086004117741144,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "congestion cost",
+            "pair": [
+              "6244d043a42d55fc3e94427c11f674a1e15f114f1e160d60e777dc635001de3f",
+              "5fbe0e213862e0f0736cec3dac5147f27bad9304813b453e9eb6d585b818fc23"
+            ],
+            "query": 0.3011474760693489,
+            "right": "economic leverage",
+            "roles": [
+              "output",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1300,
+        "qid": "tran05",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "258851d3bfed9abccad466597299cd29d59e6fb3efdb3c932dbbd91a625f81f7",
+              "41874461a80a7683bafb3fcdc972d6b9488a68de5d7ee2fd9dfd8746a534999c"
+            ],
+            "query": 0.4899313256755836,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.15779991396345996,
+            "explicit_roles": true,
+            "left": "mode choice",
+            "pair": [
+              "b79fa791965b0a926d0542a2d8292b14accdd7d4353426f3755a2ac50a691e99",
+              "d50c7885e0be407e0b2b93f5334f15ee0f22a476c805d84d5b71eedd74389f52"
+            ],
+            "query": 0.3880381509309576,
+            "right": "discrete choice model",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 844,
+        "qid": "tran07",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "503cee561db552d2371f240c041fa44deaaf77713a5f2ab87ec89f89c06ce934",
+              "86aa9d7492dd4fca51febedca4b3f9b91a11b2090f5eadbee81707b5ede5a5e1"
+            ],
+            "query": 0.393775467937652,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "In this regard, contemporary concept of parking management (one of transport subsystems) involves the application of policies which not only solve parking problems but help achieving numerous socio-economic and environment goals of community",
+            "pair": [
+              "a21e6f8465f451de743ae0e686849eb8601d936317255defb02d912986cee6a9",
+              "0554bd53e506c5dc7f44e10e26d55333c4a1ca027b807c2bfcc5900b1d8dbfaf"
+            ],
+            "query": 0.2556785653184223,
+            "right": "means",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1238,
+        "qid": "tran08",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "3878fa437b9505c94b2254b1f519459265303a3f56f1539677eed63a9995c742",
+              "84ef074529e19f463b91016464ddaefe326a6cd2ee2e8607f3efc251f6a80d19"
+            ],
+            "query": 0.45446905239990687,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "large amount",
+            "pair": [
+              "716e23c596e8326f9cda42b93838c71b7d521ac872efcf71f867f00912d64c99",
+              "25550c1034407a7acae4405eacb9d9fe385363d02cb3f3648c50c16a6f847aa7"
+            ],
+            "query": 0.2416775287645715,
+            "right": "intelligent algorithms",
+            "roles": [
+              "output",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 2188,
+        "qid": "tran10",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "ac436586b3b4170975dbb82634a3f96f573a39003231041ac58fa2bdfd32d00f",
+              "b0f6dfab59ad11da61842f1fb5a4a0ffde989ece15122cc53582fe61128e2413"
+            ],
+            "query": 0.44360635633673406,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "13 percent",
+            "pair": [
+              "b68bf2d750370e72904383222cf3527acdcd2f569bf1ffa0bf5963a7b5314d3b",
+              "ef8e20312ee58fdb67cfa2cce9f48c2ecdfa0bf086f984f668130171e1d380f5"
+            ],
+            "query": 0.29950030443911213,
+            "right": "structural equation modeling (SEM)",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1084,
+        "qid": "tran11",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "77ec8af1b2fc78ead94eeb5a44803aa0b2e2635cb3e73e2469c4dfdc2a45841d",
+              "7a882d06bae2bbdbb7f808f135f9496db58f18d6dc77a8a74ec39f587c1a5e0e"
+            ],
+            "query": 0.316527377119931,
+            "right": "environment characteristics",
+            "roles": [
+              "unknown",
+              "input"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "stimulus",
+            "pair": [
+              "9bbb6f909c8be7ed347382f536892d051ac4de6473425933353f4da9c0d0c5eb",
+              "7a882d06bae2bbdbb7f808f135f9496db58f18d6dc77a8a74ec39f587c1a5e0e"
+            ],
+            "query": 0.17135723180779358,
+            "right": "environment characteristics",
+            "roles": [
+              "output",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 2460,
+        "qid": "tran12",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "11c8fff5dcece8f81a508d6f816228514c0c2886961214cb15850fbbffffa665",
+              "64ea95e96e96f4a24c97524a4674229deeab74c2c6d016216963767e03e1831e"
+            ],
+            "query": 0.4303355750290601,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "information",
+            "pair": [
+              "a3de9786e16df24898925b3b7124fa1743080a03c7f40f5f8c84dd2a2c557ab6",
+              "bb9409ca392793ec17a331cbd4946c8bbd92efd2a1937bcc104cbc93080fe081"
+            ],
+            "query": 0.11887515963601586,
+            "right": "higher population density",
+            "roles": [
+              "output",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1394,
+        "qid": "tran16",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "aa96e728e7684c95551e970b92d12cc828359fecf4e5e26aa47c0cb0b972b96b",
+              "edf3235ed1531eb8791814d1fd652c99c29444ac25951159497703ed3cdab60e"
+            ],
+            "query": 0.3191976210389018,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "improving capacity utilization either by sharing vehicles or sharing rides",
+            "pair": [
+              "2e4909be8ab654f0317ba7031bd078822703c5946686cf9fa2ab3ea020a2b9b5",
+              "ee465b6b4edd43db2790858e31102341cb8bf49b078303816c6c5434e5e21d9d"
+            ],
+            "query": 0.19947745480116671,
+            "right": "it",
+            "roles": [
+              "influence",
+              "influence"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1264,
+        "qid": "tran17",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "our understanding",
+            "pair": [
+              "7bd558d932f70670b2001c8ca386b2e13664163e5b0d0d2970aeaa5872c4a75a",
+              "c83e29903b1dbb27b77bcb23efb042b19c4ed27a028dd1185f17536bc6039930"
+            ],
+            "query": 0.4532747022340173,
+            "right": "",
+            "roles": [
+              "influence",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "our understanding",
+            "pair": [
+              "7bd558d932f70670b2001c8ca386b2e13664163e5b0d0d2970aeaa5872c4a75a",
+              "37eed19665f6553e8f92b246aaf9ee8f3f82388f333a75abfdd2bff78ece13fe"
+            ],
+            "query": 0.24299147500482576,
+            "right": "Walking effort",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      },
+      {
+        "n": 1986,
+        "qid": "tran19",
+        "top": {
+          "context": {
+            "bridge": 0.0,
+            "explicit_roles": false,
+            "left": "",
+            "pair": [
+              "4ee3165231510b8aec76a2e3616a8221642e94122dfd9eea84e93513246ddaaf",
+              "9df3fb8b0ca003451e8495b540c9953e4aad71d21ee0c97d7721c07e398e710c"
+            ],
+            "query": 0.2981203256913932,
+            "right": "",
+            "roles": [
+              "unknown",
+              "unknown"
+            ]
+          },
+          "roles": {
+            "bridge": 0.0,
+            "explicit_roles": true,
+            "left": "schoolchildren\u2019s cycling ability",
+            "pair": [
+              "5216301447e79028e35a99d950437a2b47c97559815437002f8d4bfb6c397daa",
+              "1cffb90e077192efbe0e3b7b0d2bc867a7a2289e97bcc70c410bdf31ce0561db"
+            ],
+            "query": 0.04796382797821161,
+            "right": "more progress",
+            "roles": [
+              "influence",
+              "input"
+            ]
+          }
+        }
+      }
+    ],
+    "pairs": 30366,
+    "positive_overlap": {
+      "context": 0,
+      "roles": 4
+    },
+    "questions": 20
+  },
+  "selection": {
+    "cases": [
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "tran02",
+        "target_changed": false,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": false,
+        "qid": "econ16",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": false,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": false,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "tran08",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": false,
+        "qid": "tran05",
+        "target_changed": false,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": false,
+        "qid": "tran17",
+        "target_changed": false,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": false,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": false,
+        "qid": "tran10",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "econ10",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "econ09",
+        "target_changed": false,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": false,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": false,
+        "moved_distinct": false,
+        "moved_first": false,
+        "qid": "tran11",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "tran12",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": false,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": false,
+        "qid": "tran07",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "econ18",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": false,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "econ15",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "tran16",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "econ14",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": false,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "econ04",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": true,
+        "qid": "econ06",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": false,
+        "moved_first": false,
+        "qid": "tran19",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": false,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "econ08",
+        "target_changed": true,
+        "usable": true
+      },
+      {
+        "base_distinct": true,
+        "base_first": true,
+        "changed": true,
+        "disjoint": true,
+        "donor_changed": true,
+        "moved_distinct": true,
+        "moved_first": true,
+        "qid": "econ17",
+        "target_changed": true,
+        "usable": true
+      }
+    ],
+    "change_wilson95": [
+      0.8388698745050667,
+      1.0
+    ],
+    "counts": {
+      "base_distinct": 10,
+      "base_first": 15,
+      "changed": 20,
+      "disjoint": 12,
+      "donor_changed": 18,
+      "moved_distinct": 10,
+      "moved_first": 13,
+      "target_changed": 16,
+      "usable": 20
+    }
+  },
+  "validation": {
+    "anchors_checked": 860,
+    "review": {
+      "association_not_material_output": 3,
+      "generic_or_incomplete": 11,
+      "input_or_acquisition": 1,
+      "measured_or_modelled": 6,
+      "other_outcome_or_aim": 6
+    },
+    "reviewed": {
+      "0a415d": "generic_or_incomplete",
+      "11fafe": "other_outcome_or_aim",
+      "12ceae": "measured_or_modelled",
+      "1ec8ca": "generic_or_incomplete",
+      "354032": "generic_or_incomplete",
+      "493c3b": "association_not_material_output",
+      "4ea277": "input_or_acquisition",
+      "6244d0": "measured_or_modelled",
+      "716e23": "generic_or_incomplete",
+      "75b44d": "generic_or_incomplete",
+      "7de8ce": "association_not_material_output",
+      "8ba076": "measured_or_modelled",
+      "9763bc": "measured_or_modelled",
+      "9bbb6f": "other_outcome_or_aim",
+      "a2f74c": "measured_or_modelled",
+      "a36aab": "generic_or_incomplete",
+      "a3de97": "generic_or_incomplete",
+      "a65380": "generic_or_incomplete",
+      "acd8be": "other_outcome_or_aim",
+      "afcdc4": "generic_or_incomplete",
+      "b4e186": "generic_or_incomplete",
+      "b9768a": "other_outcome_or_aim",
+      "bbe858": "generic_or_incomplete",
+      "bc1179": "association_not_material_output",
+      "cfd0a9": "measured_or_modelled",
+      "ec6cf8": "other_outcome_or_aim",
+      "f022a4": "other_outcome_or_aim"
+    }
+  }
+}

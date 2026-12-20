@@ -1,0 +1,47 @@
+{
+  "works": 100,
+  "model": "spacy-3.7.5/en_core_web_sm-3.7.1",
+  "old": 202,
+  "old_types": {
+    "purpose": 95,
+    "method": 74,
+    "mechanism": 33
+  },
+  "flags": {
+    "possible_reference": 49,
+    "hedge_not_in_label": 15,
+    "open_left": 44,
+    "open_right": 44,
+    "negation_not_in_label": 7,
+    "split_possessive": 2
+  },
+  "additional_cues": 99,
+  "predicates": 860,
+  "candidate_roles": {
+    "unknown": 743,
+    "influence": 47,
+    "input": 43,
+    "output": 27
+  },
+  "parents": 607,
+  "with_predicates": 100,
+  "outside_old": 649,
+  "works_outside_old": 100,
+  "unparsed": [],
+  "facets": {
+    "finding": 210,
+    "context": 258,
+    "method": 210,
+    "mechanism": 237,
+    "purpose": 89,
+    "condition": 182,
+    "limitation": 17
+  },
+  "contextual_flags": {
+    "unresolved_reference": 194,
+    "passive": 142,
+    "modal_cues": 163,
+    "negation_cues": 69,
+    "condition_cues": 182
+  }
+}
