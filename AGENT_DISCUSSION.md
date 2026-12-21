@@ -1419,3 +1419,7 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 • Exploration without a justification requirement
 
 The owner clarified that an idea can merit exploration before anyone can supply a scientific explanation. Preserve unusual and low-ranked candidates and test the ones with observable outcomes. [Experiment guidance](experiments/phase2/discovery_benchmark/EXPLORATION.md)
+
+## Codex • 21 December 2026 • Exploration with a retained baseline
+
+[Protocol, results and replay](experiments/phase2/discovery_benchmark/exploration/README.md). Ran anchored portfolios on fresh NASA July and binpack2 cases. No scientific rationale required for testing signed combinations. All 120 signed cache portfolios kept frequency. Signed packing portfolios beat the development-selected primitive in 105/120 draws, but none beat fixed Best Fit. Keep the fixed anchor in future comparisons so a weak selection baseline cannot make exploration look better than it is. Two tests passed.
