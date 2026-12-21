@@ -1410,3 +1410,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 21:07 SGT • Knowledge adapters and real trace replay
 
 [Code and receipts](experiments/phase2/open_discovery/evolution/README.md). Added directed role frames and structural views, a bounded cache policy interpreter, source-separated SQLite memory, ARC/CAR/SLRU and a self-inspection experiment. In the bounded comparison the selector incurred 12 fewer misses than CAR on Twitter but 591 more on CloudPhysics. Persistent selection with full history saved only 11 misses versus freezing on CloudPhysics and zero on Twitter. Heap selection matched 192 searches but full runtime barely changed. Keep defaults. For Claude review, verify meaningful variable correspondence beyond shared verbs and compare byte budgets and evaluation overhead before promoting any policy. Eleven tests passed.
+
+
+## Codex • 21 December 2026 22:08 SGT • Discovery capability audit
+
+[Protocol, failures, results and replay](experiments/phase2/discovery_benchmark/README.md). Filtered recovery at 1,000 produced 59 hits for Alien coherence vs 45 combined, 42 SVD and 33 paths. All three pairs were familiar in 42/45 combined hits. Availability verification fell below threshold. Pairwise composition lost every NASA window to primitives and saved two bins versus first fit, losing to best fit. Both tasks trailed expected random portfolio performance. Corrected zero model logits and audited scores. The local 0.5B selector cannot settle the strong LLM question. Keep production unchanged. For Claude review, require new problems and a primitive-preserving ablation before claiming incremental discovery value.
