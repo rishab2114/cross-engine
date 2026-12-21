@@ -1,0 +1,885 @@
+{
+  "category": {
+    "binding_only": 1,
+    "both": 5,
+    "span_only": 21
+  },
+  "components": {
+    "arg0_absent": 10,
+    "arg0_boundary": 9,
+    "arg1_absent": 4,
+    "arg1_boundary": 9,
+    "predicate_absent": 8,
+    "predicate_boundary": 4,
+    "qualifier_absent": 19,
+    "qualifier_boundary": 2
+  },
+  "edges": {
+    "arg0": 3,
+    "arg1": 4
+  },
+  "errors": [
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 1,
+      "reference": [
+        [
+          "factor",
+          10,
+          14
+        ],
+        [
+          "association",
+          15,
+          16
+        ],
+        [
+          "factor",
+          16,
+          18
+        ],
+        [
+          "qualifier",
+          18,
+          24
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary"
+      },
+      "record": 3,
+      "reference": [
+        [
+          "factor",
+          8,
+          11
+        ],
+        [
+          "association",
+          15,
+          17
+        ],
+        [
+          "factor",
+          17,
+          18
+        ],
+        [
+          "qualifier",
+          18,
+          22
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "qualifier": "absent"
+      },
+      "record": 13,
+      "reference": [
+        [
+          "factor",
+          20,
+          24
+        ],
+        [
+          "association",
+          26,
+          28
+        ],
+        [
+          "factor",
+          28,
+          30
+        ],
+        [
+          "qualifier",
+          6,
+          19
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg1"
+      ],
+      "category": "binding_only",
+      "missing": {},
+      "record": 19,
+      "reference": [
+        [
+          "factor",
+          10,
+          14
+        ],
+        [
+          "association",
+          7,
+          9
+        ],
+        [
+          "factor",
+          0,
+          5
+        ],
+        [
+          "qualifier",
+          14,
+          20
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 25,
+      "reference": [
+        [
+          "factor",
+          11,
+          13
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          0,
+          3
+        ],
+        [
+          "qualifier",
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg0"
+      ],
+      "category": "both",
+      "missing": {
+        "arg1": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 25,
+      "reference": [
+        [
+          "factor",
+          14,
+          16
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          0,
+          3
+        ],
+        [
+          "qualifier",
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "arg1": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 25,
+      "reference": [
+        [
+          "factor",
+          17,
+          22
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          0,
+          3
+        ],
+        [
+          "qualifier",
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "arg1": "boundary",
+        "predicate": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 26,
+      "reference": [
+        [
+          "factor",
+          15,
+          18
+        ],
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "factor",
+          0,
+          4
+        ],
+        [
+          "qualifier",
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "predicate": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 26,
+      "reference": [
+        [
+          "factor",
+          15,
+          18
+        ],
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "factor",
+          5,
+          6
+        ],
+        [
+          "qualifier",
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "predicate": "absent",
+        "qualifier": "boundary"
+      },
+      "record": 26,
+      "reference": [
+        [
+          "factor",
+          15,
+          18
+        ],
+        [
+          "association",
+          27,
+          28
+        ],
+        [
+          "factor",
+          20,
+          27
+        ],
+        [
+          "qualifier",
+          28,
+          35
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg0",
+        "arg1"
+      ],
+      "category": "both",
+      "missing": {
+        "qualifier": "absent"
+      },
+      "record": 27,
+      "reference": [
+        [
+          "factor",
+          9,
+          15
+        ],
+        [
+          "association",
+          7,
+          9
+        ],
+        [
+          "factor",
+          4,
+          7
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg1": "boundary"
+      },
+      "record": 33,
+      "reference": [
+        [
+          "factor",
+          8,
+          10
+        ],
+        [
+          "association",
+          18,
+          20
+        ],
+        [
+          "factor",
+          20,
+          24
+        ],
+        [
+          "qualifier",
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "boundary"
+      },
+      "record": 33,
+      "reference": [
+        [
+          "factor",
+          11,
+          17
+        ],
+        [
+          "association",
+          18,
+          20
+        ],
+        [
+          "factor",
+          20,
+          24
+        ],
+        [
+          "qualifier",
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "predicate": "absent"
+      },
+      "record": 38,
+      "reference": [
+        [
+          "factor",
+          6,
+          9
+        ],
+        [
+          "association",
+          3,
+          4
+        ],
+        [
+          "factor",
+          0,
+          1
+        ],
+        [
+          "qualifier",
+          10,
+          18
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg1"
+      ],
+      "category": "both",
+      "missing": {
+        "arg0": "absent",
+        "qualifier": "boundary"
+      },
+      "record": 55,
+      "reference": [
+        [
+          "factor",
+          5,
+          8
+        ],
+        [
+          "association",
+          11,
+          12
+        ],
+        [
+          "factor",
+          0,
+          4
+        ],
+        [
+          "qualifier",
+          8,
+          10
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "arg1": "absent",
+        "predicate": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 59,
+      "reference": [
+        [
+          "factor",
+          12,
+          14
+        ],
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "factor",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "arg1": "absent",
+        "predicate": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 59,
+      "reference": [
+        [
+          "factor",
+          12,
+          14
+        ],
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "factor",
+          9,
+          10
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "boundary",
+        "qualifier": "absent"
+      },
+      "record": 59,
+      "reference": [
+        [
+          "factor",
+          16,
+          23
+        ],
+        [
+          "association",
+          24,
+          25
+        ],
+        [
+          "factor",
+          23,
+          26
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent"
+      },
+      "record": 68,
+      "reference": [
+        [
+          "factor",
+          5,
+          6
+        ],
+        [
+          "association",
+          9,
+          10
+        ],
+        [
+          "factor",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 76,
+      "reference": [
+        [
+          "factor",
+          16,
+          21
+        ],
+        [
+          "association",
+          5,
+          7
+        ],
+        [
+          "factor",
+          7,
+          9
+        ],
+        [
+          "qualifier",
+          13,
+          16
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "boundary",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 76,
+      "reference": [
+        [
+          "factor",
+          16,
+          21
+        ],
+        [
+          "association",
+          5,
+          7
+        ],
+        [
+          "factor",
+          10,
+          13
+        ],
+        [
+          "qualifier",
+          13,
+          16
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "boundary",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 77,
+      "reference": [
+        [
+          "factor",
+          0,
+          3
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          12,
+          15
+        ],
+        [
+          "qualifier",
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "qualifier": "absent"
+      },
+      "record": 79,
+      "reference": [
+        [
+          "factor",
+          0,
+          6
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          11,
+          12
+        ],
+        [
+          "qualifier",
+          14,
+          27
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg1"
+      ],
+      "category": "both",
+      "missing": {
+        "qualifier": "absent"
+      },
+      "record": 79,
+      "reference": [
+        [
+          "factor",
+          0,
+          6
+        ],
+        [
+          "association",
+          9,
+          11
+        ],
+        [
+          "factor",
+          13,
+          14
+        ],
+        [
+          "qualifier",
+          14,
+          27
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "boundary",
+        "arg1": "absent",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 88,
+      "reference": [
+        [
+          "factor",
+          4,
+          11
+        ],
+        [
+          "association",
+          20,
+          22
+        ],
+        [
+          "factor",
+          24,
+          26
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [],
+      "category": "span_only",
+      "missing": {
+        "arg0": "absent",
+        "arg1": "absent",
+        "predicate": "absent",
+        "qualifier": "absent"
+      },
+      "record": 88,
+      "reference": [
+        [
+          "factor",
+          12,
+          19
+        ],
+        [
+          "association",
+          20,
+          22
+        ],
+        [
+          "factor",
+          24,
+          26
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "binding": [
+        "arg0"
+      ],
+      "category": "both",
+      "missing": {
+        "qualifier": "absent"
+      },
+      "record": 90,
+      "reference": [
+        [
+          "factor",
+          12,
+          16
+        ],
+        [
+          "association",
+          23,
+          24
+        ],
+        [
+          "factor",
+          24,
+          26
+        ],
+        [
+          "qualifier",
+          8,
+          11
+        ]
+      ]
+    }
+  ],
+  "missed": 27,
+  "total": 33
+}

@@ -1,0 +1,20 @@
+{
+  "exact": {
+    "both": 32,
+    "correct_reference": 41,
+    "correct_source": 55,
+    "proposed": 86
+  },
+  "model": {
+    "both": 77,
+    "correct_reference": 121,
+    "correct_source": 391,
+    "proposed": 811
+  },
+  "selective": {
+    "both": 36,
+    "correct_reference": 50,
+    "correct_source": 57,
+    "proposed": 98
+  }
+}

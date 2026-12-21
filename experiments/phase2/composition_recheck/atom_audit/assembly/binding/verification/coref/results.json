@@ -1,0 +1,103 @@
+{
+  "hashes": [
+    "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3",
+    "61f21b224129e580a654b036ee6fffeeb1a0311f1009a38ea931c13612db040e",
+    "e5a743a18c7b917d7668ca4e551999cee632138736a3bdbed450b974fd90e3f0",
+    "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1"
+  ],
+  "results": {
+    "ner": {
+      "arms": {
+        "exact": {
+          "correct": 47,
+          "precision": 0.6266666666666667,
+          "proposed": 75,
+          "recall": 0.30718954248366015
+        },
+        "model": {
+          "correct": 129,
+          "precision": 0.1951588502269289,
+          "proposed": 661,
+          "recall": 0.8431372549019608
+        },
+        "nearest": {
+          "correct": 30,
+          "precision": 0.0453857791225416,
+          "proposed": 661,
+          "recall": 0.19607843137254902
+        },
+        "selective": {
+          "correct": 62,
+          "precision": 0.6888888888888889,
+          "proposed": 90,
+          "recall": 0.40522875816993464
+        }
+      },
+      "docs": 50,
+      "reachable": 153,
+      "reference": 153
+    },
+    "oracle": {
+      "arms": {
+        "exact": {
+          "correct": 47,
+          "precision": 0.6266666666666667,
+          "proposed": 75,
+          "recall": 0.30718954248366015
+        },
+        "model": {
+          "correct": 129,
+          "precision": 0.1951588502269289,
+          "proposed": 661,
+          "recall": 0.8431372549019608
+        },
+        "nearest": {
+          "correct": 30,
+          "precision": 0.0453857791225416,
+          "proposed": 661,
+          "recall": 0.19607843137254902
+        },
+        "selective": {
+          "correct": 62,
+          "precision": 0.6888888888888889,
+          "proposed": 90,
+          "recall": 0.40522875816993464
+        }
+      },
+      "docs": 50,
+      "reachable": 153,
+      "reference": 153
+    },
+    "predicted": {
+      "arms": {
+        "exact": {
+          "correct": 83,
+          "precision": 0.4797687861271676,
+          "proposed": 173,
+          "recall": 0.289198606271777
+        },
+        "model": {
+          "correct": 184,
+          "precision": 0.13266041816870944,
+          "proposed": 1387,
+          "recall": 0.6411149825783972
+        },
+        "nearest": {
+          "correct": 43,
+          "precision": 0.031002162941600575,
+          "proposed": 1387,
+          "recall": 0.14982578397212543
+        },
+        "selective": {
+          "correct": 87,
+          "precision": 0.5337423312883436,
+          "proposed": 163,
+          "recall": 0.30313588850174217
+        }
+      },
+      "docs": 100,
+      "reachable": 237,
+      "reference": 287
+    }
+  }
+}

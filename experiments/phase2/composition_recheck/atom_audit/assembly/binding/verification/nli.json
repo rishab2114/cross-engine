@@ -1,0 +1,519 @@
+{
+  "counts": {
+    "context": {
+      "contradiction": 2,
+      "entailment": 24
+    },
+    "exact": {
+      "entailment": 18
+    },
+    "partial": {
+      "contradiction": 1,
+      "entailment": 2
+    },
+    "reverse": {
+      "contradiction": 2,
+      "entailment": 56,
+      "neutral": 2
+    },
+    "shuffled": {
+      "contradiction": 18,
+      "neutral": 42
+    },
+    "source": {
+      "contradiction": 5,
+      "entailment": 55
+    },
+    "unclear": {
+      "contradiction": 2,
+      "entailment": 7
+    },
+    "wrong_argument": {
+      "entailment": 4
+    }
+  },
+  "model": "44391a5241a62e0083c1a8899a71e69a092b95aea5ba89e14062925468eceac7",
+  "results": [
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 0,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 0,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 1,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "neutral",
+      "row": 2,
+      "shuffled": "neutral",
+      "source": "contradiction",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "neutral",
+      "row": 2,
+      "shuffled": "neutral",
+      "source": "contradiction",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 3,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 4,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 5,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 6,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 7,
+      "shuffled": "neutral",
+      "source": "contradiction",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 8,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 8,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 9,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 10,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "partial"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 11,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 12,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 13,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 13,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "contradiction",
+      "row": 14,
+      "shuffled": "neutral",
+      "source": "contradiction",
+      "source_match": "partial"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 15,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 15,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 16,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 17,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "wrong_argument"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 18,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 18,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "contradiction",
+      "row": 19,
+      "shuffled": "contradiction",
+      "source": "contradiction",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 20,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "wrong_argument"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 21,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 22,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 23,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 24,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 25,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 25,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 26,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 27,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 28,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "wrong_argument"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 28,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 29,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 30,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 31,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 31,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 32,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "partial"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 32,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 33,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 33,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 34,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 35,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 36,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "wrong_argument"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 36,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "exact"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 37,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 37,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 38,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 39,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 40,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 41,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 42,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 1,
+      "reverse": "entailment",
+      "row": 42,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 2,
+      "reverse": "entailment",
+      "row": 42,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "context"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 43,
+      "shuffled": "contradiction",
+      "source": "entailment",
+      "source_match": "unclear"
+    },
+    {
+      "pair": 0,
+      "reverse": "entailment",
+      "row": 44,
+      "shuffled": "neutral",
+      "source": "entailment",
+      "source_match": "context"
+    }
+  ],
+  "tokenizer": "82139106e603ee4e1d5bc99d056ccbed5a92bc24848b1b5a7137c26e00d0dbf6"
+}
