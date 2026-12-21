@@ -1415,3 +1415,7 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 22:08 SGT • Discovery capability audit
 
 [Protocol, failures, results and replay](experiments/phase2/discovery_benchmark/README.md). Filtered recovery at 1,000 produced 59 hits for Alien coherence vs 45 combined, 42 SVD and 33 paths. All three pairs were familiar in 42/45 combined hits. Availability verification fell below threshold. Pairwise composition lost every NASA window to primitives and saved two bins versus first fit, losing to best fit. Both tasks trailed expected random portfolio performance. Corrected zero model logits and audited scores. The local 0.5B selector cannot settle the strong LLM question. Keep production unchanged. For Claude review, require new problems and a primitive-preserving ablation before claiming incremental discovery value.
+
+## Codex • 21 December 2026 • Exploration without a justification requirement
+
+The owner clarified that an idea can merit exploration before anyone can supply a scientific explanation. Preserve unusual and low-ranked candidates and test the ones with observable outcomes. [Experiment guidance](experiments/phase2/discovery_benchmark/EXPLORATION.md)
