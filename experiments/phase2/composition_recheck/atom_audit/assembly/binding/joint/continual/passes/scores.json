@@ -1,0 +1,3297 @@
+{
+  "pubmed": [
+    {
+      "candidate": "active80",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          10,
+          21,
+          48,
+          0.2898550724637681
+        ],
+        "links": [
+          7,
+          16,
+          57,
+          0.1917808219178082
+        ],
+        "shared": [
+          0,
+          2,
+          18,
+          0.0
+        ],
+        "qualified": [
+          0,
+          6,
+          33,
+          0.0
+        ],
+        "triples": [
+          18,
+          44,
+          114,
+          0.22784810126582278
+        ],
+        "factor": [
+          170,
+          281,
+          307,
+          0.5782312925170068
+        ],
+        "association": [
+          85,
+          111,
+          161,
+          0.625
+        ]
+      },
+      "live": {
+        "spans": [
+          10,
+          21,
+          48,
+          0.2898550724637681
+        ],
+        "links": [
+          7,
+          16,
+          57,
+          0.1917808219178082
+        ],
+        "shared": [
+          0,
+          2,
+          18,
+          0.0
+        ],
+        "qualified": [
+          0,
+          6,
+          33,
+          0.0
+        ],
+        "triples": [
+          18,
+          44,
+          114,
+          0.22784810126582278
+        ],
+        "factor": [
+          170,
+          281,
+          307,
+          0.5782312925170068
+        ],
+        "association": [
+          85,
+          111,
+          161,
+          0.625
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 7,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 18,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 170,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 85,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 7,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 18,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 170,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 85,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 7,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 18,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 170,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 85,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          37,
+          [
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                111,
+                114
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                15,
+                29
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                111,
+                114
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                88,
+                91
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                111,
+                114
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ]
+          ]
+        ],
+        [
+          44,
+          [
+            [
+              [
+                "factor",
+                31,
+                58
+              ],
+              [
+                "association",
+                62,
+                77
+              ],
+              [
+                "factor",
+                78,
+                100
+              ],
+              [
+                "qualifier",
+                101,
+                110
+              ]
+            ]
+          ]
+        ],
+        [
+          78,
+          [
+            [
+              [
+                "factor",
+                0,
+                39
+              ],
+              [
+                "association",
+                53,
+                68
+              ],
+              [
+                "factor",
+                69,
+                83
+              ],
+              [
+                "qualifier",
+                84,
+                98
+              ]
+            ]
+          ]
+        ],
+        [
+          99,
+          [
+            [
+              [
+                "factor",
+                0,
+                35
+              ],
+              [
+                "association",
+                49,
+                62
+              ],
+              [
+                "factor",
+                63,
+                72
+              ],
+              [
+                "qualifier",
+                73,
+                96
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active144",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          10,
+          22,
+          48,
+          0.2857142857142857
+        ],
+        "links": [
+          7,
+          17,
+          57,
+          0.1891891891891892
+        ],
+        "shared": [
+          0,
+          4,
+          18,
+          0.0
+        ],
+        "qualified": [
+          0,
+          12,
+          33,
+          0.0
+        ],
+        "triples": [
+          20,
+          49,
+          114,
+          0.24539877300613497
+        ],
+        "factor": [
+          185,
+          294,
+          307,
+          0.6156405990016639
+        ],
+        "association": [
+          88,
+          115,
+          161,
+          0.6376811594202898
+        ]
+      },
+      "live": {
+        "spans": [
+          10,
+          21,
+          48,
+          0.2898550724637681
+        ],
+        "links": [
+          7,
+          16,
+          57,
+          0.1917808219178082
+        ],
+        "shared": [
+          0,
+          2,
+          18,
+          0.0
+        ],
+        "qualified": [
+          0,
+          6,
+          33,
+          0.0
+        ],
+        "triples": [
+          18,
+          44,
+          114,
+          0.22784810126582278
+        ],
+        "factor": [
+          170,
+          281,
+          307,
+          0.5782312925170068
+        ],
+        "association": [
+          85,
+          111,
+          161,
+          0.625
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 4,
+          "lost": 4,
+          "kept": 6,
+          "removed_wrong": 6,
+          "added_wrong": 7
+        },
+        "links": {
+          "gained": 1,
+          "lost": 1,
+          "kept": 6,
+          "removed_wrong": 6,
+          "added_wrong": 7
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 4
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 4,
+          "added_wrong": 10
+        },
+        "triples": {
+          "gained": 7,
+          "lost": 5,
+          "kept": 13,
+          "removed_wrong": 11,
+          "added_wrong": 14
+        },
+        "factor": {
+          "gained": 33,
+          "lost": 18,
+          "kept": 152,
+          "removed_wrong": 44,
+          "added_wrong": 42
+        },
+        "association": {
+          "gained": 11,
+          "lost": 8,
+          "kept": 77,
+          "removed_wrong": 12,
+          "added_wrong": 13
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 7,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 18,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 170,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 85,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 7,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 18,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 170,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 85,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          33,
+          [
+            [
+              [
+                "factor",
+                47,
+                64
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                47,
+                64
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                69,
+                93
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                69,
+                93
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                98,
+                105
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                98,
+                105
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ]
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                68,
+                69
+              ],
+              [
+                "factor",
+                69,
+                91
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                111,
+                114
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                124,
+                141
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ]
+          ]
+        ],
+        [
+          55,
+          [
+            [
+              [
+                "factor",
+                0,
+                53
+              ],
+              [
+                "association",
+                99,
+                114
+              ],
+              [
+                "factor",
+                115,
+                149
+              ],
+              [
+                "qualifier",
+                27,
+                53
+              ]
+            ]
+          ]
+        ],
+        [
+          61,
+          [
+            [
+              [
+                "factor",
+                0,
+                2
+              ],
+              [
+                "association",
+                21,
+                36
+              ],
+              [
+                "factor",
+                37,
+                40
+              ],
+              [
+                "qualifier",
+                41,
+                105
+              ]
+            ]
+          ]
+        ],
+        [
+          78,
+          [
+            [
+              [
+                "factor",
+                0,
+                39
+              ],
+              [
+                "association",
+                53,
+                68
+              ],
+              [
+                "factor",
+                69,
+                83
+              ],
+              [
+                "qualifier",
+                84,
+                98
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active176",
+      "retained": "active176",
+      "metrics": {
+        "spans": [
+          14,
+          25,
+          48,
+          0.3835616438356164
+        ],
+        "links": [
+          10,
+          20,
+          57,
+          0.2597402597402597
+        ],
+        "shared": [
+          0,
+          8,
+          18,
+          0.0
+        ],
+        "qualified": [
+          2,
+          14,
+          33,
+          0.0851063829787234
+        ],
+        "triples": [
+          22,
+          49,
+          114,
+          0.26993865030674846
+        ],
+        "factor": [
+          184,
+          289,
+          307,
+          0.6174496644295302
+        ],
+        "association": [
+          91,
+          116,
+          161,
+          0.6570397111913358
+        ]
+      },
+      "live": {
+        "spans": [
+          14,
+          25,
+          48,
+          0.3835616438356164
+        ],
+        "links": [
+          10,
+          20,
+          57,
+          0.2597402597402597
+        ],
+        "shared": [
+          0,
+          8,
+          18,
+          0.0
+        ],
+        "qualified": [
+          2,
+          14,
+          33,
+          0.0851063829787234
+        ],
+        "triples": [
+          22,
+          49,
+          114,
+          0.26993865030674846
+        ],
+        "factor": [
+          184,
+          289,
+          307,
+          0.6174496644295302
+        ],
+        "association": [
+          91,
+          116,
+          161,
+          0.6570397111913358
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 5,
+          "lost": 1,
+          "kept": 9,
+          "removed_wrong": 4,
+          "added_wrong": 3
+        },
+        "links": {
+          "gained": 4,
+          "lost": 1,
+          "kept": 6,
+          "removed_wrong": 3,
+          "added_wrong": 3
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 4
+        },
+        "qualified": {
+          "gained": 2,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 2
+        },
+        "triples": {
+          "gained": 5,
+          "lost": 3,
+          "kept": 17,
+          "removed_wrong": 9,
+          "added_wrong": 7
+        },
+        "factor": {
+          "gained": 16,
+          "lost": 17,
+          "kept": 168,
+          "removed_wrong": 28,
+          "added_wrong": 24
+        },
+        "association": {
+          "gained": 7,
+          "lost": 4,
+          "kept": 84,
+          "removed_wrong": 10,
+          "added_wrong": 8
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 7,
+          "lost": 3,
+          "kept": 7,
+          "removed_wrong": 6,
+          "added_wrong": 6
+        },
+        "links": {
+          "gained": 4,
+          "lost": 1,
+          "kept": 6,
+          "removed_wrong": 6,
+          "added_wrong": 7
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 8
+        },
+        "qualified": {
+          "gained": 2,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 4,
+          "added_wrong": 10
+        },
+        "triples": {
+          "gained": 9,
+          "lost": 5,
+          "kept": 13,
+          "removed_wrong": 14,
+          "added_wrong": 15
+        },
+        "factor": {
+          "gained": 34,
+          "lost": 20,
+          "kept": 150,
+          "removed_wrong": 56,
+          "added_wrong": 50
+        },
+        "association": {
+          "gained": 16,
+          "lost": 10,
+          "kept": 75,
+          "removed_wrong": 13,
+          "added_wrong": 12
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 7,
+          "lost": 3,
+          "kept": 7,
+          "removed_wrong": 6,
+          "added_wrong": 6
+        },
+        "links": {
+          "gained": 4,
+          "lost": 1,
+          "kept": 6,
+          "removed_wrong": 6,
+          "added_wrong": 7
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 8
+        },
+        "qualified": {
+          "gained": 2,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 4,
+          "added_wrong": 10
+        },
+        "triples": {
+          "gained": 9,
+          "lost": 5,
+          "kept": 13,
+          "removed_wrong": 14,
+          "added_wrong": 15
+        },
+        "factor": {
+          "gained": 34,
+          "lost": 20,
+          "kept": 150,
+          "removed_wrong": 56,
+          "added_wrong": 50
+        },
+        "association": {
+          "gained": 16,
+          "lost": 10,
+          "kept": 75,
+          "removed_wrong": 13,
+          "added_wrong": 12
+        }
+      },
+      "qualified": [
+        [
+          3,
+          [
+            [
+              [
+                "factor",
+                47,
+                69
+              ],
+              [
+                "association",
+                94,
+                109
+              ],
+              [
+                "factor",
+                110,
+                121
+              ],
+              [
+                "qualifier",
+                122,
+                152
+              ]
+            ],
+            [
+              [
+                "factor",
+                73,
+                89
+              ],
+              [
+                "association",
+                94,
+                109
+              ],
+              [
+                "factor",
+                110,
+                121
+              ],
+              [
+                "qualifier",
+                122,
+                152
+              ]
+            ]
+          ]
+        ],
+        [
+          33,
+          [
+            [
+              [
+                "factor",
+                47,
+                64
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                47,
+                64
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                69,
+                93
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                69,
+                93
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                98,
+                105
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                127,
+                147
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ],
+            [
+              [
+                "factor",
+                98,
+                105
+              ],
+              [
+                "association",
+                111,
+                126
+              ],
+              [
+                "factor",
+                151,
+                158
+              ],
+              [
+                "qualifier",
+                0,
+                45
+              ]
+            ]
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                68,
+                69
+              ],
+              [
+                "factor",
+                69,
+                91
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                111,
+                114
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ],
+            [
+              [
+                "factor",
+                0,
+                3
+              ],
+              [
+                "association",
+                95,
+                110
+              ],
+              [
+                "factor",
+                124,
+                141
+              ],
+              [
+                "qualifier",
+                30,
+                62
+              ]
+            ]
+          ]
+        ],
+        [
+          61,
+          [
+            [
+              [
+                "factor",
+                0,
+                2
+              ],
+              [
+                "association",
+                21,
+                36
+              ],
+              [
+                "factor",
+                37,
+                40
+              ],
+              [
+                "qualifier",
+                41,
+                69
+              ]
+            ]
+          ]
+        ],
+        [
+          78,
+          [
+            [
+              [
+                "factor",
+                0,
+                39
+              ],
+              [
+                "association",
+                53,
+                68
+              ],
+              [
+                "factor",
+                69,
+                83
+              ],
+              [
+                "qualifier",
+                84,
+                98
+              ]
+            ]
+          ]
+        ],
+        [
+          99,
+          [
+            [
+              [
+                "factor",
+                0,
+                35
+              ],
+              [
+                "association",
+                49,
+                62
+              ],
+              [
+                "factor",
+                63,
+                72
+              ],
+              [
+                "qualifier",
+                73,
+                124
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "cord": [
+    {
+      "candidate": "active80",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          10,
+          21,
+          74,
+          0.21052631578947367
+        ],
+        "links": [
+          4,
+          19,
+          81,
+          0.08
+        ],
+        "shared": [
+          0,
+          6,
+          16,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          99,
+          0.02
+        ],
+        "triples": [
+          12,
+          45,
+          170,
+          0.11162790697674418
+        ],
+        "factor": [
+          169,
+          326,
+          355,
+          0.49632892804698975
+        ],
+        "association": [
+          78,
+          107,
+          179,
+          0.5454545454545454
+        ]
+      },
+      "live": {
+        "spans": [
+          10,
+          21,
+          74,
+          0.21052631578947367
+        ],
+        "links": [
+          4,
+          19,
+          81,
+          0.08
+        ],
+        "shared": [
+          0,
+          6,
+          16,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          99,
+          0.02
+        ],
+        "triples": [
+          12,
+          45,
+          170,
+          0.11162790697674418
+        ],
+        "factor": [
+          169,
+          326,
+          355,
+          0.49632892804698975
+        ],
+        "association": [
+          78,
+          107,
+          179,
+          0.5454545454545454
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 12,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 169,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 78,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 12,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 169,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 78,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 12,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 169,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 78,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          60,
+          [
+            [
+              [
+                "factor",
+                24,
+                47
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active144",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          9,
+          20,
+          74,
+          0.19148936170212766
+        ],
+        "links": [
+          5,
+          17,
+          81,
+          0.10204081632653061
+        ],
+        "shared": [
+          0,
+          6,
+          16,
+          0.0
+        ],
+        "qualified": [
+          1,
+          3,
+          99,
+          0.0196078431372549
+        ],
+        "triples": [
+          18,
+          54,
+          170,
+          0.16071428571428573
+        ],
+        "factor": [
+          196,
+          349,
+          355,
+          0.5568181818181818
+        ],
+        "association": [
+          99,
+          140,
+          179,
+          0.6206896551724138
+        ]
+      },
+      "live": {
+        "spans": [
+          10,
+          21,
+          74,
+          0.21052631578947367
+        ],
+        "links": [
+          4,
+          19,
+          81,
+          0.08
+        ],
+        "shared": [
+          0,
+          6,
+          16,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          99,
+          0.02
+        ],
+        "triples": [
+          12,
+          45,
+          170,
+          0.11162790697674418
+        ],
+        "factor": [
+          169,
+          326,
+          355,
+          0.49632892804698975
+        ],
+        "association": [
+          78,
+          107,
+          179,
+          0.5454545454545454
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 2,
+          "lost": 3,
+          "kept": 7,
+          "removed_wrong": 3,
+          "added_wrong": 3
+        },
+        "links": {
+          "gained": 1,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 10,
+          "added_wrong": 7
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 5,
+          "added_wrong": 5
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 2
+        },
+        "triples": {
+          "gained": 8,
+          "lost": 2,
+          "kept": 10,
+          "removed_wrong": 19,
+          "added_wrong": 22
+        },
+        "factor": {
+          "gained": 37,
+          "lost": 10,
+          "kept": 159,
+          "removed_wrong": 59,
+          "added_wrong": 55
+        },
+        "association": {
+          "gained": 31,
+          "lost": 10,
+          "kept": 68,
+          "removed_wrong": 11,
+          "added_wrong": 23
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 12,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 169,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 78,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 10,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 12,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 169,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 78,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          60,
+          [
+            [
+              [
+                "factor",
+                0,
+                7
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ],
+            [
+              [
+                "factor",
+                24,
+                47
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ]
+          ]
+        ],
+        [
+          92,
+          [
+            [
+              [
+                "factor",
+                0,
+                32
+              ],
+              [
+                "association",
+                47,
+                52
+              ],
+              [
+                "factor",
+                53,
+                60
+              ],
+              [
+                "qualifier",
+                61,
+                70
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active176",
+      "retained": "active176",
+      "metrics": {
+        "spans": [
+          10,
+          21,
+          74,
+          0.21052631578947367
+        ],
+        "links": [
+          5,
+          14,
+          81,
+          0.10526315789473684
+        ],
+        "shared": [
+          0,
+          2,
+          16,
+          0.0
+        ],
+        "qualified": [
+          0,
+          3,
+          99,
+          0.0
+        ],
+        "triples": [
+          12,
+          45,
+          170,
+          0.11162790697674418
+        ],
+        "factor": [
+          191,
+          351,
+          355,
+          0.5410764872521246
+        ],
+        "association": [
+          93,
+          123,
+          179,
+          0.6158940397350994
+        ]
+      },
+      "live": {
+        "spans": [
+          10,
+          21,
+          74,
+          0.21052631578947367
+        ],
+        "links": [
+          5,
+          14,
+          81,
+          0.10526315789473684
+        ],
+        "shared": [
+          0,
+          2,
+          16,
+          0.0
+        ],
+        "qualified": [
+          0,
+          3,
+          99,
+          0.0
+        ],
+        "triples": [
+          12,
+          45,
+          170,
+          0.11162790697674418
+        ],
+        "factor": [
+          191,
+          351,
+          355,
+          0.5410764872521246
+        ],
+        "association": [
+          93,
+          123,
+          179,
+          0.6158940397350994
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 1,
+          "lost": 0,
+          "kept": 9,
+          "removed_wrong": 3,
+          "added_wrong": 3
+        },
+        "links": {
+          "gained": 1,
+          "lost": 1,
+          "kept": 4,
+          "removed_wrong": 6,
+          "added_wrong": 3
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 4,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 1,
+          "added_wrong": 2
+        },
+        "triples": {
+          "gained": 3,
+          "lost": 9,
+          "kept": 9,
+          "removed_wrong": 15,
+          "added_wrong": 12
+        },
+        "factor": {
+          "gained": 13,
+          "lost": 18,
+          "kept": 178,
+          "removed_wrong": 28,
+          "added_wrong": 35
+        },
+        "association": {
+          "gained": 7,
+          "lost": 13,
+          "kept": 86,
+          "removed_wrong": 17,
+          "added_wrong": 6
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 3,
+          "lost": 3,
+          "kept": 7,
+          "removed_wrong": 4,
+          "added_wrong": 4
+        },
+        "links": {
+          "gained": 2,
+          "lost": 1,
+          "kept": 3,
+          "removed_wrong": 11,
+          "added_wrong": 5
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 6,
+          "added_wrong": 2
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 3
+        },
+        "triples": {
+          "gained": 8,
+          "lost": 8,
+          "kept": 4,
+          "removed_wrong": 24,
+          "added_wrong": 24
+        },
+        "factor": {
+          "gained": 40,
+          "lost": 18,
+          "kept": 151,
+          "removed_wrong": 71,
+          "added_wrong": 74
+        },
+        "association": {
+          "gained": 29,
+          "lost": 14,
+          "kept": 64,
+          "removed_wrong": 15,
+          "added_wrong": 16
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 3,
+          "lost": 3,
+          "kept": 7,
+          "removed_wrong": 4,
+          "added_wrong": 4
+        },
+        "links": {
+          "gained": 2,
+          "lost": 1,
+          "kept": 3,
+          "removed_wrong": 11,
+          "added_wrong": 5
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 6,
+          "added_wrong": 2
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 3
+        },
+        "triples": {
+          "gained": 8,
+          "lost": 8,
+          "kept": 4,
+          "removed_wrong": 24,
+          "added_wrong": 24
+        },
+        "factor": {
+          "gained": 40,
+          "lost": 18,
+          "kept": 151,
+          "removed_wrong": 71,
+          "added_wrong": 74
+        },
+        "association": {
+          "gained": 29,
+          "lost": 14,
+          "kept": 64,
+          "removed_wrong": 15,
+          "added_wrong": 16
+        }
+      },
+      "qualified": [
+        [
+          10,
+          [
+            [
+              [
+                "factor",
+                130,
+                152
+              ],
+              [
+                "association",
+                19,
+                30
+              ],
+              [
+                "factor",
+                68,
+                126
+              ],
+              [
+                "qualifier",
+                127,
+                152
+              ]
+            ]
+          ]
+        ],
+        [
+          51,
+          [
+            [
+              [
+                "factor",
+                29,
+                57
+              ],
+              [
+                "association",
+                95,
+                103
+              ],
+              [
+                "factor",
+                95,
+                136
+              ],
+              [
+                "qualifier",
+                139,
+                193
+              ]
+            ]
+          ]
+        ],
+        [
+          92,
+          [
+            [
+              [
+                "factor",
+                0,
+                32
+              ],
+              [
+                "association",
+                47,
+                52
+              ],
+              [
+                "factor",
+                53,
+                60
+              ],
+              [
+                "qualifier",
+                61,
+                70
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "cord_raw": [
+    {
+      "candidate": "active80",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          3,
+          8,
+          23,
+          0.1935483870967742
+        ],
+        "links": [
+          1,
+          6,
+          25,
+          0.06451612903225806
+        ],
+        "shared": [
+          0,
+          2,
+          4,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          23,
+          0.08333333333333333
+        ],
+        "triples": [
+          4,
+          12,
+          57,
+          0.11594202898550725
+        ],
+        "factor": [
+          49,
+          92,
+          111,
+          0.4827586206896552
+        ],
+        "association": [
+          17,
+          27,
+          55,
+          0.4146341463414634
+        ]
+      },
+      "live": {
+        "spans": [
+          3,
+          8,
+          23,
+          0.1935483870967742
+        ],
+        "links": [
+          1,
+          6,
+          25,
+          0.06451612903225806
+        ],
+        "shared": [
+          0,
+          2,
+          4,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          23,
+          0.08333333333333333
+        ],
+        "triples": [
+          4,
+          12,
+          57,
+          0.11594202898550725
+        ],
+        "factor": [
+          49,
+          92,
+          111,
+          0.4827586206896552
+        ],
+        "association": [
+          17,
+          27,
+          55,
+          0.4146341463414634
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 3,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 49,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 17,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 3,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 49,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 17,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 3,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 49,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 17,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          31,
+          [
+            [
+              [
+                "factor",
+                24,
+                47
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active144",
+      "retained": "active80",
+      "metrics": {
+        "spans": [
+          4,
+          10,
+          23,
+          0.24242424242424243
+        ],
+        "links": [
+          1,
+          6,
+          25,
+          0.06451612903225806
+        ],
+        "shared": [
+          0,
+          2,
+          4,
+          0.0
+        ],
+        "qualified": [
+          1,
+          2,
+          23,
+          0.08
+        ],
+        "triples": [
+          8,
+          15,
+          57,
+          0.2222222222222222
+        ],
+        "factor": [
+          54,
+          104,
+          111,
+          0.5023255813953489
+        ],
+        "association": [
+          25,
+          38,
+          55,
+          0.5376344086021505
+        ]
+      },
+      "live": {
+        "spans": [
+          3,
+          8,
+          23,
+          0.1935483870967742
+        ],
+        "links": [
+          1,
+          6,
+          25,
+          0.06451612903225806
+        ],
+        "shared": [
+          0,
+          2,
+          4,
+          0.0
+        ],
+        "qualified": [
+          1,
+          1,
+          23,
+          0.08333333333333333
+        ],
+        "triples": [
+          4,
+          12,
+          57,
+          0.11594202898550725
+        ],
+        "factor": [
+          49,
+          92,
+          111,
+          0.4827586206896552
+        ],
+        "association": [
+          17,
+          27,
+          55,
+          0.4146341463414634
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 2,
+          "lost": 1,
+          "kept": 2,
+          "removed_wrong": 1,
+          "added_wrong": 2
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 3,
+          "added_wrong": 3
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 1,
+          "added_wrong": 1
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 1
+        },
+        "triples": {
+          "gained": 4,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 6,
+          "added_wrong": 5
+        },
+        "factor": {
+          "gained": 10,
+          "lost": 5,
+          "kept": 44,
+          "removed_wrong": 14,
+          "added_wrong": 21
+        },
+        "association": {
+          "gained": 10,
+          "lost": 2,
+          "kept": 15,
+          "removed_wrong": 5,
+          "added_wrong": 8
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 3,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 49,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 17,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 3,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "links": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 1,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "factor": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 49,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        },
+        "association": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 17,
+          "removed_wrong": 0,
+          "added_wrong": 0
+        }
+      },
+      "qualified": [
+        [
+          31,
+          [
+            [
+              [
+                "factor",
+                0,
+                7
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ],
+            [
+              [
+                "factor",
+                24,
+                47
+              ],
+              [
+                "association",
+                59,
+                67
+              ],
+              [
+                "factor",
+                68,
+                73
+              ],
+              [
+                "qualifier",
+                74,
+                106
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "candidate": "active176",
+      "retained": "active176",
+      "metrics": {
+        "spans": [
+          5,
+          10,
+          23,
+          0.30303030303030304
+        ],
+        "links": [
+          1,
+          5,
+          25,
+          0.06666666666666667
+        ],
+        "shared": [
+          0,
+          0,
+          4,
+          0.0
+        ],
+        "qualified": [
+          0,
+          1,
+          23,
+          0.0
+        ],
+        "triples": [
+          5,
+          13,
+          57,
+          0.14285714285714285
+        ],
+        "factor": [
+          53,
+          107,
+          111,
+          0.48623853211009177
+        ],
+        "association": [
+          22,
+          34,
+          55,
+          0.4943820224719101
+        ]
+      },
+      "live": {
+        "spans": [
+          5,
+          10,
+          23,
+          0.30303030303030304
+        ],
+        "links": [
+          1,
+          5,
+          25,
+          0.06666666666666667
+        ],
+        "shared": [
+          0,
+          0,
+          4,
+          0.0
+        ],
+        "qualified": [
+          0,
+          1,
+          23,
+          0.0
+        ],
+        "triples": [
+          5,
+          13,
+          57,
+          0.14285714285714285
+        ],
+        "factor": [
+          53,
+          107,
+          111,
+          0.48623853211009177
+        ],
+        "association": [
+          22,
+          34,
+          55,
+          0.4943820224719101
+        ]
+      },
+      "vs_previous_candidate": {
+        "spans": {
+          "gained": 1,
+          "lost": 0,
+          "kept": 4,
+          "removed_wrong": 2,
+          "added_wrong": 1
+        },
+        "links": {
+          "gained": 1,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 3,
+          "added_wrong": 2
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 1,
+          "added_wrong": 1
+        },
+        "triples": {
+          "gained": 0,
+          "lost": 3,
+          "kept": 5,
+          "removed_wrong": 2,
+          "added_wrong": 3
+        },
+        "factor": {
+          "gained": 3,
+          "lost": 4,
+          "kept": 50,
+          "removed_wrong": 7,
+          "added_wrong": 11
+        },
+        "association": {
+          "gained": 0,
+          "lost": 3,
+          "kept": 22,
+          "removed_wrong": 3,
+          "added_wrong": 2
+        }
+      },
+      "vs_previous_live": {
+        "spans": {
+          "gained": 3,
+          "lost": 1,
+          "kept": 2,
+          "removed_wrong": 1,
+          "added_wrong": 1
+        },
+        "links": {
+          "gained": 1,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 3,
+          "added_wrong": 2
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 1
+        },
+        "triples": {
+          "gained": 3,
+          "lost": 2,
+          "kept": 2,
+          "removed_wrong": 6,
+          "added_wrong": 6
+        },
+        "factor": {
+          "gained": 11,
+          "lost": 7,
+          "kept": 42,
+          "removed_wrong": 14,
+          "added_wrong": 25
+        },
+        "association": {
+          "gained": 8,
+          "lost": 3,
+          "kept": 14,
+          "removed_wrong": 5,
+          "added_wrong": 7
+        }
+      },
+      "vs_start": {
+        "spans": {
+          "gained": 3,
+          "lost": 1,
+          "kept": 2,
+          "removed_wrong": 1,
+          "added_wrong": 1
+        },
+        "links": {
+          "gained": 1,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 3,
+          "added_wrong": 2
+        },
+        "shared": {
+          "gained": 0,
+          "lost": 0,
+          "kept": 0,
+          "removed_wrong": 2,
+          "added_wrong": 0
+        },
+        "qualified": {
+          "gained": 0,
+          "lost": 1,
+          "kept": 0,
+          "removed_wrong": 0,
+          "added_wrong": 1
+        },
+        "triples": {
+          "gained": 3,
+          "lost": 2,
+          "kept": 2,
+          "removed_wrong": 6,
+          "added_wrong": 6
+        },
+        "factor": {
+          "gained": 11,
+          "lost": 7,
+          "kept": 42,
+          "removed_wrong": 14,
+          "added_wrong": 25
+        },
+        "association": {
+          "gained": 8,
+          "lost": 3,
+          "kept": 14,
+          "removed_wrong": 5,
+          "added_wrong": 7
+        }
+      },
+      "qualified": [
+        [
+          9,
+          [
+            [
+              [
+                "factor",
+                130,
+                152
+              ],
+              [
+                "association",
+                19,
+                30
+              ],
+              [
+                "factor",
+                68,
+                126
+              ],
+              [
+                "qualifier",
+                127,
+                152
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

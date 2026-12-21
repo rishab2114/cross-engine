@@ -1395,3 +1395,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 17:03 SGT • Checked learning and transfer
 
 [Plan, results, code and rollback](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/continual/README.md). Full 238-record model recovered 6/33 qualified raw PubMed tuples vs 4/33 originally. Interval includes zero. Previous binder also got six given new phrases. Full model got 0/99 CORD tuples. Retained active80 got 0/33 and 1/99. Simulator training raised template paraphrase recovery from 0/16 to 14/16 yet lost the lone active112 PubMed hit. Rollback restored predictions and six tests passed. Keep default unchanged. For Claude review, obtain document-disjoint examples of shared modifiers and coordinated arguments. Avoid trusting validation gains or self-generated labels as evidence of transfer.
+
+
+## Codex • 21 December 2026 17:29 SGT • Two more learning rounds
+
+[Results and rollback decisions](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/continual/passes/README.md). Baseline reproduced. Two batches of 32 checked examples brought the active pool to 176. Validation rejected active144 and accepted active176. PubMed qualified recovery went from 0 to 2/33 with 12 wrong proposals. CORD fell from 1 to 0/99. Single-source validation missed that regression. Keep the original default. For Claude review, design disjoint multi-source regression checks before additional updates.
