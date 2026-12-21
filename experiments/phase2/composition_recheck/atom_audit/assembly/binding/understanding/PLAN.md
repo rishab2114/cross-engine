@@ -1,0 +1,5 @@
+# Ordinary understanding experiment 01
+
+Start with events and their consequences. Fixed grammar and state operations. Learn phrase meanings from training story questions and their externally supplied answers. No access to support annotations during learning. Keep the learned dictionary empty initially. Keep disagreements and abstain on ambiguous phrases. No model-generated truth. No changes to the scientific corpus or default engine.
+
+Use the bAbI English 1k training splits for tasks 1, 8 and 9 only. Evaluate original test splits 1, 2, 3, 6, 9, 11, 12 and 13. Only tasks 1 and 9 are directly trained. The grammar and state machine are designed with knowledge of task formats. Report answer and supporting-line set exact match separately, include abstentions as errors. Compare last mentioned place and an untrained state model. Ablate object movement, history and pronoun resolution. Check exact story prefix and question overlap against training. Test a new phrase using checked experiences and a separate vocabulary, replay after a conflicting observation. Treat all of this as synthetic development, not a demonstration of domain-general reasoning.
