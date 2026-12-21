@@ -1,0 +1,76 @@
+{
+  "all": {
+    "n": 546,
+    "reverse_supported": 10,
+    "supported": 259
+  },
+  "both_endpoints": {
+    "n": 366,
+    "reverse_supported": 6,
+    "supported": 159
+  },
+  "corpus": "7424da64e6214a90e39b09e47a74b3ded57dde86b4a7f848b3625d2c8ecdfbe1",
+  "ideas": "9675a6cf30af8cb572129e00511dab857d972cd116ab4b0c219aaaaf0323878f",
+  "method": {
+    "n": 175,
+    "reverse_supported": 4,
+    "supported": 96
+  },
+  "rankings": {
+    "agreement_type_lexical": {
+      "100": {
+        "n": 100,
+        "reverse_supported": 0,
+        "supported": 73
+      },
+      "200": {
+        "n": 200,
+        "reverse_supported": 3,
+        "supported": 120
+      },
+      "25": {
+        "n": 25,
+        "reverse_supported": 0,
+        "supported": 17
+      },
+      "50": {
+        "n": 50,
+        "reverse_supported": 0,
+        "supported": 35
+      }
+    },
+    "lexical": {
+      "100": {
+        "n": 100,
+        "reverse_supported": 2,
+        "supported": 50
+      },
+      "200": {
+        "n": 200,
+        "reverse_supported": 6,
+        "supported": 98
+      },
+      "25": {
+        "n": 25,
+        "reverse_supported": 1,
+        "supported": 17
+      },
+      "50": {
+        "n": 50,
+        "reverse_supported": 2,
+        "supported": 28
+      }
+    }
+  },
+  "routed": {
+    "n": 500,
+    "reverse_supported": 9,
+    "supported": 232
+  },
+  "source": "b3981cc616ebe43addda80a7500319d39344699a7520ebae02c084d2a78ecf89",
+  "unrouted": {
+    "n": 46,
+    "reverse_supported": 1,
+    "supported": 27
+  }
+}
