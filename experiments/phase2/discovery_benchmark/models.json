@@ -1,0 +1,84 @@
+{
+  "license": "MIT",
+  "files": {
+    "README.md": {
+      "bytes": 3387,
+      "sha256": "99b893c612887d7a806c3ed7e598390a0988458578c048499591dfab125f3a39"
+    },
+    "availability_model/COMPLETE": {
+      "bytes": 44,
+      "sha256": "ae2c7e92d6b9a644f833a2c6c35230d92bbfb26a9f3791f95c8ce9f1e63e8f58"
+    },
+    "availability_model/author_embeddings.pt": {
+      "bytes": 81493636,
+      "sha256": "16bfdf7dcc08a41dea4709d567fbda89f1cfd45c5a365f54f45664765c2a4aa4"
+    },
+    "availability_model/author_id_to_index.json": {
+      "bytes": 1121013,
+      "sha256": "ad4b12e283e60e94db3cee5b1d2cbece76c42241731b09173a8f680f58feb14d"
+    },
+    "availability_model/metrics.jsonl": {
+      "bytes": 31173,
+      "sha256": "2a1f5baf316c583baa90e7661cbf11a4e551f50e94b11c487b78b079324a722e"
+    },
+    "availability_model/model.pt": {
+      "bytes": 104596293,
+      "sha256": "11a6286c3bb50012e3d257aaad2456a192f069269b04aeef3942d7840f44664f"
+    },
+    "availability_model/run_config.json": {
+      "bytes": 407,
+      "sha256": "95a4f2b8c5699579ba44005f074742da766f7f4ccb0afc436c7bbbb2fd4f036b"
+    },
+    "availability_model/token_mapping.json": {
+      "bytes": 18274,
+      "sha256": "e6e8208466749758cf3f8aca0ffb0e4f8e540343d5c88aa4b43c1907bf5b261a"
+    },
+    "coherence_model/model.pt": {
+      "bytes": 171080342,
+      "sha256": "93468cae4555f7e0ce3797a846fcdd2ac44655ed30392e4a03a70ea6b55b68d1"
+    },
+    "coherence_model/token_mapping.json": {
+      "bytes": 18274,
+      "sha256": "2e86436c9835f0136795707de111a53131590b83a0980e2d0b43e7f52a13fe2d"
+    },
+    "LICENSE": {
+      "bytes": 1085,
+      "sha256": "8857d19129eb06e9e9a1b4c86d758ada16d3ec6c990592d096b70fb7404f16e5"
+    },
+    "temporal_availability_model/author_embeddings.pt": {
+      "bytes": 41637487,
+      "sha256": "e08ce94b07ef4c2a7fbe6f5b594b0eb6303635f2cd75b8006f57e7fa9a05dbac"
+    },
+    "temporal_availability_model/author_id_to_index.json": {
+      "bytes": 573669,
+      "sha256": "dbde7cc02899ea4eb6ed505446dde5c0e3074b3d700f68e2afe9e7f1d81167a8"
+    },
+    "temporal_availability_model/model.pt": {
+      "bytes": 104422909,
+      "sha256": "d5ceaa3cc2971c325f8358c467072ef26be9d4f685030061522d5fb81e883691"
+    },
+    "temporal_availability_model/run_config.json": {
+      "bytes": 574,
+      "sha256": "e811b0a665cea29621d19ee3279399d62b1f0bf0401af466e5c7236b47206362"
+    },
+    "temporal_availability_model/token_mapping.json": {
+      "bytes": 13899,
+      "sha256": "3b79a8ee94f0efdfec33b076a3e59a234b6da18e4a47f869a73c42967b063da5"
+    },
+    "temporal_coherence_model/model.pt": {
+      "bytes": 170828438,
+      "sha256": "e52729d4636751cde465f2938d19cf9a17a5fadf590301916f8f226a3f7906ec"
+    },
+    "temporal_coherence_model/run_config.json": {
+      "bytes": 480,
+      "sha256": "b0fc381c90f81654774c937aeedc4d05b07f302047805a3ffff19bd221353a49"
+    },
+    "temporal_coherence_model/token_mapping.json": {
+      "bytes": 13899,
+      "sha256": "3b79a8ee94f0efdfec33b076a3e59a234b6da18e4a47f869a73c42967b063da5"
+    }
+  },
+  "contact_identifiers_replaced": 1208,
+  "author_order": "Explicit author_ids.json preserves original compact row indices; model bank row indices unchanged.",
+  "source_inventory_sha256": "d2ee47a991a9a8f8d7f980232c35f68c448a687fa8c6fa226695955653f2b467"
+}
