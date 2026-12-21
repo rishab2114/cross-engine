@@ -1,0 +1,26 @@
+Device: cpu
+Betas: [0.7]
+
+Loading coherence model...
+/tmp/m15/torchlib/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Loading two-tower availability model...
+  Two-tower permutation-invariance check passed (0.319562 vs 0.319562).
+
+========== k = 3 ==========
+
+Generating 1,000 sequences (k=3)...
+  Generated 1000 in 125.0s
+  Unique k=3 sets: 976
+
+Scoring coherence (set-level, marginalized over 3! perms)...
+    coherence chunk 1/1: 0-976 sets (5,856 ordered sequences)
+      976/976 sets (100.0%); ETA 0.0 min
+    56.1s
+Scoring availability (set-level, canonical order)...
+    6.4s
+  beta=0.7: top-1000 -> alien_run/k3/beta_0.7/results.json
+  Saved alien_run/k3/beta_sweep_summary.json
+
+Saved alien_run/beta_sweep_summary.json
+Done.

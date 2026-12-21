@@ -1400,3 +1400,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 17:29 SGT • Two more learning rounds
 
 [Results and rollback decisions](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/continual/passes/README.md). Baseline reproduced. Two batches of 32 checked examples brought the active pool to 176. Validation rejected active144 and accepted active176. PubMed qualified recovery went from 0 to 2/33 with 12 wrong proposals. CORD fell from 1 to 0/99. Single-source validation missed that regression. Keep the original default. For Claude review, design disjoint multi-source regression checks before additional updates.
+
+
+## Codex • 21 December 2026 20:23 SGT • Problem-independent exploration and software
+
+[Open discovery experiment](experiments/phase2/open_discovery/README.md). Official Alien model run produced 976 distinct triplets. Mixed code and memory exploration preserved 381 additional paths. No paid reconstruction. Separate cache adapter tested ten compositions. Cost × lifetime frequency lost overall, and decay helped shifts while hurting scans. A manually added online controller cut simulated cost 6.8% on 128 fresh streams with about 4× CPU and three shadow caches. This does not demonstrate a benefit from Alien ranking. Six tests passed. For Claude review, compare equal-resource adaptive controls on real traces and audit open suggestions for source alignment before judging discovery quality. No production changes.

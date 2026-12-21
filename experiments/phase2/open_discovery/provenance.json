@@ -1,0 +1,1023 @@
+{
+  "cues": {
+    "cost": [
+      {
+        "source": "8C8F4NmHfz:74439",
+        "phrase": "recomputation cost",
+        "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+      },
+      {
+        "source": "8C8F4NmHfz:74438",
+        "phrase": "recomputation cost",
+        "id": "fe411ac8b8f94d61fd2c5c75268836f702dc3626a0acd35957dc1e462ce867b5"
+      },
+      {
+        "source": "8C8F4NmHfz:74437",
+        "phrase": "cost of recomput",
+        "id": "dee24493df56f0f5cf3f7c2592787c0d7bd73241564776850d78fc950192b962"
+      }
+    ],
+    "fade": [
+      {
+        "source": "Vj48eXaQDM:7112",
+        "phrase": "probability decay",
+        "id": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+      }
+    ],
+    "popular": [
+      {
+        "source": "8C8F4NmHfz:74439",
+        "phrase": "frequency",
+        "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+      },
+      {
+        "source": "gd20oaZqqF:38630",
+        "phrase": "frequency",
+        "id": "2b3d83ef86c0d361bdaa612fc7d4fb1e55f9c8c9986a1f4187a422ef66de911c"
+      },
+      {
+        "source": "conf__emnlp__ZhangHJZYWQ25:28746",
+        "phrase": "frequency",
+        "id": "3ff3ce0c45e8550fd040aa9936e666fad52f38acd02caca87c5b9c962669b3c2"
+      }
+    ],
+    "recent": [
+      {
+        "source": "conf__acl__LiWMCXW25:8787",
+        "phrase": "recency",
+        "id": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      },
+      {
+        "source": "8C8F4NmHfz:74441",
+        "phrase": "recency",
+        "id": "a3799d7f2530c75df244d751273b59b3709d23bfad75ce658d21096d5bea9ef5"
+      },
+      {
+        "source": "conf__emnlp__KangJZB25:57849",
+        "phrase": "recency",
+        "id": "f414ef014d9429193b08fd31bf63117acc2b84dd1bc501b1f1caafeed0f2c473"
+      }
+    ]
+  },
+  "files": {
+    "proposals.json": "d0e38858eb6623b41d5d66763e1cd5d1150387c4cbdce3f8285ecf9c6181b025",
+    "review.json": "a878fef1b8650baa09d62fbca11453cd04963152e24513bada71469eb7b4deaf",
+    "sources.json": "c8a39ab01312399d263a46e983e7d1fac430594909dd5aaa1091f147eb57fa1d",
+    "summary.json": "dd1ef2a50f23cf92de59363cc70a3b416f7c86ffe38d00474eaf8a6d6b148e01",
+    "trial.json": "5e12782f2d762d273a27562bdae7b54ed97bacf173a379e3878da25d401d0d42"
+  },
+  "review": [
+    {
+      "ids": [
+        "fb4fd528ed7ec6f5d5d819549c59a587af1d7cba185cd458291eb618086a2d4a",
+        "e7767bb1e03fdc13122f732d6144567a02856d5aa43a8f3f9ca5ad5a9968be63",
+        "b3a1597b1293585f98f85eb0ab21b9470093797c7725d3f108dd76bc0b4aade1"
+      ],
+      "sources": [
+        "e7564c8fd041be0649e8f0278693f522e659852533d037d73c080c5652bc5ee4",
+        "142",
+        "148"
+      ],
+      "scores": [
+        0.18700806981354637,
+        0.1503152336131902
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "922814903c9d2f81c00331395949d4f1b9ef5cae1c9e30df987271d71f760775",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "bf149efdeb15e44d4cff85b4a8e6f7af710053a2bae4b969e0f2915005a075cf",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.18443424531293914,
+        0.1767448636642603
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "3806a1235bb93ba34c9997942f69f2d28ed83bef425c08278f4d847c68e85dd5",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "b49a3399bdc0f4d74060f96412289b1b2256b328aa62af04de7f99841ad0459a",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.17466379994545606,
+        0.1767448636642603
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "6424c6674e03e764bba5bf90e60a9ad314057ec36e3c61de37dc7440276f1f9e",
+        "3e6d7e4f274f7189b633bdfb802e4d7bf7249593871a30c0dfdbd12b43c99c17",
+        "9f2414c8c019fb5d4bf64aef7db111be77c19b8ca6be3cb6033af44a45503c09"
+      ],
+      "sources": [
+        "4d3b1059a177705dbdc6cffb87fb0e2dea8cf30ccd87f7e9e0c02fd1b2ff2710",
+        "114",
+        "86"
+      ],
+      "scores": [
+        0.14604762400813182,
+        0.16207538498817445
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "ae91380a464bac9799ab5795ebd9f41d82ef7cc6f63083d6cc6add3ac07e3e4a",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "abfd0bd87590cc2ea635515cf2ce8788fba3810d727dc55d09a3f80760f90460"
+      ],
+      "sources": [
+        "e150bb6d74af9570804726133bdfa51fa536cf66f8d2d36daef6781266ace489",
+        "45",
+        "129"
+      ],
+      "scores": [
+        0.13965466345707037,
+        0.1370136465960893
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "f046fc5e598b091fb1a0c9467dbed9cf6501136c590d89b7d4c9c88f0c2f72a0",
+        "c93a16b69066f9b5e6d5785173318a21435ade0f0f5c569d1ee65b71ad3a9f8d",
+        "58cc4321d6a6f69077d23ff70effa0e36f19af0f82b72960a94e5a18906c894b"
+      ],
+      "sources": [
+        "9ffb2a7607eff8339ce3298e7c9a9f4103632bbb3e1b81972f917efd8d39b3c3",
+        "75",
+        "166"
+      ],
+      "scores": [
+        0.11502657145601164,
+        0.16027874675092732
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "a211c7e49f996161ffadf4a08069bc97b19603c8ac2b329b87ffed21944fe9f1",
+        "8faf86944e51f70e139d0cf41fc08fad69204a0005efd422f38a03a65cea5819",
+        "3604220f754a608638e1fccdd4cb751455ae5e777ed4dd0413f1e74ed7edbdda"
+      ],
+      "sources": [
+        "697239d75bc0966524cbb2cad30eccbcce66ed692cafcad9cf20b2486a58db4a",
+        "143",
+        "133"
+      ],
+      "scores": [
+        0.11440555568248996,
+        0.1704378400089052
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "aa05081bd1916cc45bf55fc6261ec7969750943b779f3106579a05324d304d9c",
+        "1a45a5b59285c71e4a6c1eb60653bc3f4c1f60c44949c82746461c3946916789",
+        "e37988d480f18dcfd9f082ff95e58fc1b76a03e654182a4dd46de7f55b9e3deb"
+      ],
+      "sources": [
+        "8cae73e27708cbda6d12345cc3b100cc4a72c91fa3a9279d87a6f980cb37de61",
+        "181",
+        "179"
+      ],
+      "scores": [
+        0.11251972391599692,
+        0.16347905898275322
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "fb4fd528ed7ec6f5d5d819549c59a587af1d7cba185cd458291eb618086a2d4a",
+        "8c9bfab9496ac76d1fe52d32b8e4881083e1474447aef90e3dcd7976c6c14619",
+        "631e0d61115c7e3ce5a39382036ec43b8e0d6ee1f7a519b47aaedbf37c622642"
+      ],
+      "sources": [
+        "e7564c8fd041be0649e8f0278693f522e659852533d037d73c080c5652bc5ee4",
+        "24",
+        "185"
+      ],
+      "scores": [
+        0.10882702082213237,
+        0.1810589728988869
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "a211c7e49f996161ffadf4a08069bc97b19603c8ac2b329b87ffed21944fe9f1",
+        "8faf86944e51f70e139d0cf41fc08fad69204a0005efd422f38a03a65cea5819",
+        "5fc336278fead83312a89f20af6f20c3422a00f9c1e3d66d4afb4158595fc29a"
+      ],
+      "sources": [
+        "697239d75bc0966524cbb2cad30eccbcce66ed692cafcad9cf20b2486a58db4a",
+        "143",
+        "250"
+      ],
+      "scores": [
+        0.10839091500696794,
+        0.19045773352275758
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "63d1398d3a49533dfe6a4aa271d59ecf1b440fedb5bd1508a509d5b7b004d820",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "abfd0bd87590cc2ea635515cf2ce8788fba3810d727dc55d09a3f80760f90460"
+      ],
+      "sources": [
+        "00208947723912b14eb406cda411dd992819e0ee03da953563f17a5c72d88848",
+        "45",
+        "129"
+      ],
+      "scores": [
+        0.10797871933258354,
+        0.1370136465960893
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "f046fc5e598b091fb1a0c9467dbed9cf6501136c590d89b7d4c9c88f0c2f72a0",
+        "c93a16b69066f9b5e6d5785173318a21435ade0f0f5c569d1ee65b71ad3a9f8d",
+        "a6eb8331b9fc0a57881d323d908b7b655d7a20971d2fcb530a0c4067e758fc47"
+      ],
+      "sources": [
+        "9ffb2a7607eff8339ce3298e7c9a9f4103632bbb3e1b81972f917efd8d39b3c3",
+        "75",
+        "252"
+      ],
+      "scores": [
+        0.1035218312180555,
+        0.18588116874965743
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "c3e2c9cadfb7a0ddb62068c41297d35ca85e357f50a66ba6d0389b6872cce149",
+        "4e9d3791a88493e4c985329ee35e86c27aa2b5f2e302eceb7851bb1e0424d971",
+        "c9ef98b9326750c7b87776261df05498011b585da581c243ff033b8ea244d68d"
+      ],
+      "sources": [
+        "ec4387ae8d5f8863c49336be879ed201465155b27f7216cdedc72af49d36842b",
+        "184",
+        "53"
+      ],
+      "scores": [
+        0.10191845150007688,
+        0.19947512644287202
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "c3e2c9cadfb7a0ddb62068c41297d35ca85e357f50a66ba6d0389b6872cce149",
+        "4e9d3791a88493e4c985329ee35e86c27aa2b5f2e302eceb7851bb1e0424d971",
+        "c9ef98b9326750c7b87776261df05498011b585da581c243ff033b8ea244d68d"
+      ],
+      "sources": [
+        "ec4387ae8d5f8863c49336be879ed201465155b27f7216cdedc72af49d36842b",
+        "184",
+        "53"
+      ],
+      "scores": [
+        0.0999241730663839,
+        0.19947512644287202
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "f046fc5e598b091fb1a0c9467dbed9cf6501136c590d89b7d4c9c88f0c2f72a0",
+        "316ef0b3e6fd42e09344cbf90d4e91a677846319967f43887951474745955557",
+        "5b4aba79a439df05a077c0fd8b09ff68c5b9671e62d2db4bb3376cc290600d8c"
+      ],
+      "sources": [
+        "9ffb2a7607eff8339ce3298e7c9a9f4103632bbb3e1b81972f917efd8d39b3c3",
+        "33",
+        "28"
+      ],
+      "scores": [
+        0.09813710881812211,
+        0.16642944920828495
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "c3e2c9cadfb7a0ddb62068c41297d35ca85e357f50a66ba6d0389b6872cce149",
+        "4e9d3791a88493e4c985329ee35e86c27aa2b5f2e302eceb7851bb1e0424d971",
+        "1ceb0f05fa2daa6e48fdf51898b6b5afc749209e44d9669414e4782085c5d5e2"
+      ],
+      "sources": [
+        "ec4387ae8d5f8863c49336be879ed201465155b27f7216cdedc72af49d36842b",
+        "184",
+        "95"
+      ],
+      "scores": [
+        0.09719825990731536,
+        0.16566891965689998
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "3806a1235bb93ba34c9997942f69f2d28ed83bef425c08278f4d847c68e85dd5",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "b49a3399bdc0f4d74060f96412289b1b2256b328aa62af04de7f99841ad0459a",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.0949118689061248,
+        0.14435913540259357
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "a211c7e49f996161ffadf4a08069bc97b19603c8ac2b329b87ffed21944fe9f1",
+        "8faf86944e51f70e139d0cf41fc08fad69204a0005efd422f38a03a65cea5819",
+        "5fc336278fead83312a89f20af6f20c3422a00f9c1e3d66d4afb4158595fc29a"
+      ],
+      "sources": [
+        "697239d75bc0966524cbb2cad30eccbcce66ed692cafcad9cf20b2486a58db4a",
+        "143",
+        "250"
+      ],
+      "scores": [
+        0.09269644810588576,
+        0.19045773352275758
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "4ae890f182e9ec17093f79c65827c1554608f24755a91a89d76bc0063c890172",
+        "653c510a2bedf16b5951d33effaa35763172e91d5522d78e4f07a005a81300c2",
+        "3a9eb5f7105e4fc6f5ab178786cec201739b4c68d0acb2e842e47488e4ae10e5"
+      ],
+      "sources": [
+        "39f71e83a857da43e8d876b15cf0d1f3245aca00b6c12dc7dbd03301e37d8d5b",
+        "226",
+        "246"
+      ],
+      "scores": [
+        0.09124010752970911,
+        0.16835769218947494
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "fb4fd528ed7ec6f5d5d819549c59a587af1d7cba185cd458291eb618086a2d4a",
+        "8c9bfab9496ac76d1fe52d32b8e4881083e1474447aef90e3dcd7976c6c14619",
+        "631e0d61115c7e3ce5a39382036ec43b8e0d6ee1f7a519b47aaedbf37c622642"
+      ],
+      "sources": [
+        "e7564c8fd041be0649e8f0278693f522e659852533d037d73c080c5652bc5ee4",
+        "24",
+        "185"
+      ],
+      "scores": [
+        0.09096950396417217,
+        0.1810589728988869
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "ae91380a464bac9799ab5795ebd9f41d82ef7cc6f63083d6cc6add3ac07e3e4a",
+        "1ff168cb91014d085a24f756ce052b0ab3aafeb85202aff9d571903cfa9918a3",
+        "f649ecf631aa876d4cbbec8863425ecb8559a424a67a3492c1c5ac94d8ec03c4"
+      ],
+      "sources": [
+        "e150bb6d74af9570804726133bdfa51fa536cf66f8d2d36daef6781266ace489",
+        "117",
+        "120"
+      ],
+      "scores": [
+        0.09021236509561995,
+        0.17698847036943713
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "3806a1235bb93ba34c9997942f69f2d28ed83bef425c08278f4d847c68e85dd5",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "b49a3399bdc0f4d74060f96412289b1b2256b328aa62af04de7f99841ad0459a",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.0900957648767208,
+        0.14435913540259357
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "a211c7e49f996161ffadf4a08069bc97b19603c8ac2b329b87ffed21944fe9f1",
+        "8faf86944e51f70e139d0cf41fc08fad69204a0005efd422f38a03a65cea5819",
+        "5fc336278fead83312a89f20af6f20c3422a00f9c1e3d66d4afb4158595fc29a"
+      ],
+      "sources": [
+        "697239d75bc0966524cbb2cad30eccbcce66ed692cafcad9cf20b2486a58db4a",
+        "143",
+        "250"
+      ],
+      "scores": [
+        0.09001079980079005,
+        0.19045773352275758
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "098075031cbf972a7d5647791de0df532888ce82eec2719c53d5d5e5fb796b42",
+        "6a292265d81039be327277dcfd170ec5c66d2764559d56694702bf955ced4b7f",
+        "701a872beb5b1754756578f0f288f2abc0b1ef2376dde1b3c8c549aa3beb7fc9"
+      ],
+      "sources": [
+        "95c24029bda130ee074861897fdcfb0a7b969b07f82b46923c869331fa5c4abb",
+        "73",
+        "56"
+      ],
+      "scores": [
+        0.08999713292014055,
+        0.17173317408892577
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "ae91380a464bac9799ab5795ebd9f41d82ef7cc6f63083d6cc6add3ac07e3e4a",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "d22d875df55e146fb617e173b4bfeaba941d3eb007e3267303f4895839a4d440"
+      ],
+      "sources": [
+        "e150bb6d74af9570804726133bdfa51fa536cf66f8d2d36daef6781266ace489",
+        "45",
+        "235"
+      ],
+      "scores": [
+        0.08881502166998106,
+        0.11260144256683924
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "6424c6674e03e764bba5bf90e60a9ad314057ec36e3c61de37dc7440276f1f9e",
+        "3e6d7e4f274f7189b633bdfb802e4d7bf7249593871a30c0dfdbd12b43c99c17",
+        "8be3916bca0fc5f8939e61abcc372fa95cfc86638c375cf4a043d4f7accdc39e"
+      ],
+      "sources": [
+        "4d3b1059a177705dbdc6cffb87fb0e2dea8cf30ccd87f7e9e0c02fd1b2ff2710",
+        "114",
+        "76"
+      ],
+      "scores": [
+        0.08780363561688335,
+        0.15586263074505957
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "6424c6674e03e764bba5bf90e60a9ad314057ec36e3c61de37dc7440276f1f9e",
+        "3e6d7e4f274f7189b633bdfb802e4d7bf7249593871a30c0dfdbd12b43c99c17",
+        "8be3916bca0fc5f8939e61abcc372fa95cfc86638c375cf4a043d4f7accdc39e"
+      ],
+      "sources": [
+        "4d3b1059a177705dbdc6cffb87fb0e2dea8cf30ccd87f7e9e0c02fd1b2ff2710",
+        "114",
+        "76"
+      ],
+      "scores": [
+        0.08746581898327227,
+        0.15586263074505957
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "00542c13a00e997fa6a6617823a10a22059c4b28538256b9a022ca403c91d396",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "abfd0bd87590cc2ea635515cf2ce8788fba3810d727dc55d09a3f80760f90460"
+      ],
+      "sources": [
+        "cb4cbf7a6c3a829657139c1cd2c89149a6860b81ee46a5263f45f0a680a0c7b2",
+        "45",
+        "129"
+      ],
+      "scores": [
+        0.08712447819111234,
+        0.1370136465960893
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "59c0e70fb6929e96f6ecebef9bf094a20910ffb8521176cfdbdc01dfee805dbf",
+        "ab62258c0e55d00678ecdaf6dd1eedb7b4f1984ade74ffd245d2c7e00e902273",
+        "8b78dfeef328852e380d1c17aa98c41bddc90f77916f1ca415eb368bcd689699"
+      ],
+      "sources": [
+        "a0bba09c056b508dc217453cd9e6568f32a05e8b56c58a8c73555309395404ff",
+        "80",
+        "221"
+      ],
+      "scores": [
+        0.08647152499644599,
+        0.15873140586904688
+      ],
+      "channel": "method"
+    },
+    {
+      "ids": [
+        "f046fc5e598b091fb1a0c9467dbed9cf6501136c590d89b7d4c9c88f0c2f72a0",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "d22d875df55e146fb617e173b4bfeaba941d3eb007e3267303f4895839a4d440"
+      ],
+      "sources": [
+        "9ffb2a7607eff8339ce3298e7c9a9f4103632bbb3e1b81972f917efd8d39b3c3",
+        "45",
+        "235"
+      ],
+      "scores": [
+        0.08424252611411831,
+        0.11260144256683924
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "c3e2c9cadfb7a0ddb62068c41297d35ca85e357f50a66ba6d0389b6872cce149",
+        "4e9d3791a88493e4c985329ee35e86c27aa2b5f2e302eceb7851bb1e0424d971",
+        "c9ef98b9326750c7b87776261df05498011b585da581c243ff033b8ea244d68d"
+      ],
+      "sources": [
+        "ec4387ae8d5f8863c49336be879ed201465155b27f7216cdedc72af49d36842b",
+        "184",
+        "53"
+      ],
+      "scores": [
+        0.08027656922966031,
+        0.19947512644287202
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "59c0e70fb6929e96f6ecebef9bf094a20910ffb8521176cfdbdc01dfee805dbf",
+        "fbc4b096427e7a69b07d105dec4936f2a224049dfa4fc6baa42481616aa10c52",
+        "5fc336278fead83312a89f20af6f20c3422a00f9c1e3d66d4afb4158595fc29a"
+      ],
+      "sources": [
+        "a0bba09c056b508dc217453cd9e6568f32a05e8b56c58a8c73555309395404ff",
+        "121",
+        "250"
+      ],
+      "scores": [
+        0.07828505014638693,
+        0.13684413181450847
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "3806a1235bb93ba34c9997942f69f2d28ed83bef425c08278f4d847c68e85dd5",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "b49a3399bdc0f4d74060f96412289b1b2256b328aa62af04de7f99841ad0459a",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.0775838404475959,
+        0.14435913540259357
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "59c0e70fb6929e96f6ecebef9bf094a20910ffb8521176cfdbdc01dfee805dbf",
+        "fbc4b096427e7a69b07d105dec4936f2a224049dfa4fc6baa42481616aa10c52",
+        "5fc336278fead83312a89f20af6f20c3422a00f9c1e3d66d4afb4158595fc29a"
+      ],
+      "sources": [
+        "a0bba09c056b508dc217453cd9e6568f32a05e8b56c58a8c73555309395404ff",
+        "121",
+        "250"
+      ],
+      "scores": [
+        0.07105908697080884,
+        0.13684413181450847
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "59c0e70fb6929e96f6ecebef9bf094a20910ffb8521176cfdbdc01dfee805dbf",
+        "6d60dd670df14a2abbae3bd72c2e436b66715db9bfb823d5255761e2662f427a",
+        "368f3b56933225b5240979ea5bebec3574e483661ac01d999e0df6c3e5970083"
+      ],
+      "sources": [
+        "a0bba09c056b508dc217453cd9e6568f32a05e8b56c58a8c73555309395404ff",
+        "178",
+        "44"
+      ],
+      "scores": [
+        0.070747375227538,
+        0.22947412030264472
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "922814903c9d2f81c00331395949d4f1b9ef5cae1c9e30df987271d71f760775",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "bf149efdeb15e44d4cff85b4a8e6f7af710053a2bae4b969e0f2915005a075cf",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.06983324384917505,
+        0.14435913540259357
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "922814903c9d2f81c00331395949d4f1b9ef5cae1c9e30df987271d71f760775",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "bf149efdeb15e44d4cff85b4a8e6f7af710053a2bae4b969e0f2915005a075cf",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.06584348055199998,
+        0.14435913540259357
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "6424c6674e03e764bba5bf90e60a9ad314057ec36e3c61de37dc7440276f1f9e",
+        "3e6d7e4f274f7189b633bdfb802e4d7bf7249593871a30c0dfdbd12b43c99c17",
+        "8be3916bca0fc5f8939e61abcc372fa95cfc86638c375cf4a043d4f7accdc39e"
+      ],
+      "sources": [
+        "4d3b1059a177705dbdc6cffb87fb0e2dea8cf30ccd87f7e9e0c02fd1b2ff2710",
+        "114",
+        "76"
+      ],
+      "scores": [
+        0.06378088758756907,
+        0.15586263074505957
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "922814903c9d2f81c00331395949d4f1b9ef5cae1c9e30df987271d71f760775",
+        "94a7e81065df2c3033944e255a998cec7897aee9fc8697a8b3e203c8ec88ddea",
+        "7fbc3f96c86d23cd7e2bdfa77e54bb8d74af47722c71a761290f18941c7c350f"
+      ],
+      "sources": [
+        "bf149efdeb15e44d4cff85b4a8e6f7af710053a2bae4b969e0f2915005a075cf",
+        "232",
+        "180"
+      ],
+      "scores": [
+        0.06351853768595467,
+        0.14435913540259357
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "00542c13a00e997fa6a6617823a10a22059c4b28538256b9a022ca403c91d396",
+        "abfd0bd87590cc2ea635515cf2ce8788fba3810d727dc55d09a3f80760f90460",
+        "5e0c0c03b7f7c88457942d1a3d12c092dae949792510cdf62d85d908929ebd87"
+      ],
+      "sources": [
+        "cb4cbf7a6c3a829657139c1cd2c89149a6860b81ee46a5263f45f0a680a0c7b2",
+        "129",
+        "130"
+      ],
+      "scores": [
+        0.06250252815916915,
+        0.27166734122567165
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "ae91380a464bac9799ab5795ebd9f41d82ef7cc6f63083d6cc6add3ac07e3e4a",
+        "4baa512b2dfdb65ba25733b31be05c037ede32aae4cefd352f4e71de6452e3f8",
+        "a7f931e177b827699aaa7dd91569095a9a9b5ec36bfc58f31140d6a23f970c08"
+      ],
+      "sources": [
+        "e150bb6d74af9570804726133bdfa51fa536cf66f8d2d36daef6781266ace489",
+        "60",
+        "188"
+      ],
+      "scores": [
+        0.06249212586796704,
+        0.24160676312996027
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "00542c13a00e997fa6a6617823a10a22059c4b28538256b9a022ca403c91d396",
+        "c175407c416c43074eaa6ff34b61b739846cd69a07aeec062fe1bf125d8f1a6b",
+        "6849c5b88fb02a5546719b7f7ee2f80852c70e25b5457c37f8879261712bae35"
+      ],
+      "sources": [
+        "cb4cbf7a6c3a829657139c1cd2c89149a6860b81ee46a5263f45f0a680a0c7b2",
+        "34",
+        "21"
+      ],
+      "scores": [
+        0.058697298924496,
+        0.13278013303287142
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "098075031cbf972a7d5647791de0df532888ce82eec2719c53d5d5e5fb796b42",
+        "a5b393dcb6ce9e847594cf81cd39fe37379de10b7e1201d5d5d3b75b35f23b10",
+        "75391d98f604a6f3b3f303b258df410fa095aeb3b41509ce832f7aa67874c2c2"
+      ],
+      "sources": [
+        "95c24029bda130ee074861897fdcfb0a7b969b07f82b46923c869331fa5c4abb",
+        "262",
+        "272"
+      ],
+      "scores": [
+        0.05813109509124167,
+        0.2271350790634843
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "4ae890f182e9ec17093f79c65827c1554608f24755a91a89d76bc0063c890172",
+        "598f14f331a68cd7ba1754c2174db05b4c3b6f325115c61adb9cd42152d94665",
+        "0745f592937c457de13804872f41d9d75188c113d7cc3125488a77861e523216"
+      ],
+      "sources": [
+        "39f71e83a857da43e8d876b15cf0d1f3245aca00b6c12dc7dbd03301e37d8d5b",
+        "96",
+        "97"
+      ],
+      "scores": [
+        0.05709059627636945,
+        0.19257245811579363
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "4ae890f182e9ec17093f79c65827c1554608f24755a91a89d76bc0063c890172",
+        "0be354689935d5b4127f7d43f5c6a8357e352c1bd7e7f0b54bfdfd4c50b998e7",
+        "ac402eb06e0ea58d10df1f7462926bde98ab6b33abc9250e09c85e653fd8cab6"
+      ],
+      "sources": [
+        "39f71e83a857da43e8d876b15cf0d1f3245aca00b6c12dc7dbd03301e37d8d5b",
+        "52",
+        "187"
+      ],
+      "scores": [
+        0.05623554239546266,
+        0.17400135359268676
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "4ae890f182e9ec17093f79c65827c1554608f24755a91a89d76bc0063c890172",
+        "64d8b3769c1cc47b8acf0515b3f375ec61008cead938ce6f861778f138f72f0a",
+        "35f2e47c34b4cdbf6d42487f02b2d532ecede76a2cf308b15cd7986a15b888b2"
+      ],
+      "sources": [
+        "39f71e83a857da43e8d876b15cf0d1f3245aca00b6c12dc7dbd03301e37d8d5b",
+        "89",
+        "62"
+      ],
+      "scores": [
+        0.05511243659423917,
+        0.15831351862545712
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "098075031cbf972a7d5647791de0df532888ce82eec2719c53d5d5e5fb796b42",
+        "6a292265d81039be327277dcfd170ec5c66d2764559d56694702bf955ced4b7f",
+        "701a872beb5b1754756578f0f288f2abc0b1ef2376dde1b3c8c549aa3beb7fc9"
+      ],
+      "sources": [
+        "95c24029bda130ee074861897fdcfb0a7b969b07f82b46923c869331fa5c4abb",
+        "73",
+        "56"
+      ],
+      "scores": [
+        0.054764722738942784,
+        0.14818404353635997
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "aa05081bd1916cc45bf55fc6261ec7969750943b779f3106579a05324d304d9c",
+        "1a45a5b59285c71e4a6c1eb60653bc3f4c1f60c44949c82746461c3946916789",
+        "0c1a9f9ec04353bfc3c0817a39eb57b5420f3de97dc3c4ab85674ba581096b74"
+      ],
+      "sources": [
+        "8cae73e27708cbda6d12345cc3b100cc4a72c91fa3a9279d87a6f980cb37de61",
+        "181",
+        "182"
+      ],
+      "scores": [
+        0.054732921777013825,
+        0.1638168221775757
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "63d1398d3a49533dfe6a4aa271d59ecf1b440fedb5bd1508a509d5b7b004d820",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "d22d875df55e146fb617e173b4bfeaba941d3eb007e3267303f4895839a4d440"
+      ],
+      "sources": [
+        "00208947723912b14eb406cda411dd992819e0ee03da953563f17a5c72d88848",
+        "45",
+        "235"
+      ],
+      "scores": [
+        0.054259397708764485,
+        0.11260144256683924
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "aa05081bd1916cc45bf55fc6261ec7969750943b779f3106579a05324d304d9c",
+        "e41b62ce9a6fa6e673bccdac07b06d396d13691e4b36931fe3693503cb39995f",
+        "43fe57805f1df344b51bef62edfb7e402bd2749939aef7e12bf22d56ea1a3897"
+      ],
+      "sources": [
+        "8cae73e27708cbda6d12345cc3b100cc4a72c91fa3a9279d87a6f980cb37de61",
+        "163",
+        "161"
+      ],
+      "scores": [
+        0.053127204480936704,
+        0.30304942854658284
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "63d1398d3a49533dfe6a4aa271d59ecf1b440fedb5bd1508a509d5b7b004d820",
+        "e6b0f12dbb3f7f45477f49969a2b8f2cf4f0070c1b07396f4d5da737690fa13e",
+        "5eb96331ab564fb3c027ee9fd6379ca1a3406fcfcc1435742ed5de42acac2ac5"
+      ],
+      "sources": [
+        "00208947723912b14eb406cda411dd992819e0ee03da953563f17a5c72d88848",
+        "35",
+        "201"
+      ],
+      "scores": [
+        0.05210866597467725,
+        0.17400809196250833
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "63d1398d3a49533dfe6a4aa271d59ecf1b440fedb5bd1508a509d5b7b004d820",
+        "07a1f29718256dd2a1870ff1a4c9583fea5feabe2da6cd7792f527a9cbc1907b",
+        "d22d875df55e146fb617e173b4bfeaba941d3eb007e3267303f4895839a4d440"
+      ],
+      "sources": [
+        "00208947723912b14eb406cda411dd992819e0ee03da953563f17a5c72d88848",
+        "45",
+        "235"
+      ],
+      "scores": [
+        0.048473453490557934,
+        0.11260144256683924
+      ],
+      "channel": "concept"
+    },
+    {
+      "ids": [
+        "fb4fd528ed7ec6f5d5d819549c59a587af1d7cba185cd458291eb618086a2d4a",
+        "9f3003909d68643d82004f4ae10f670329252c411e339ea0db5870b6db363bf6",
+        "f169c56a6120f05cdc2eba4f359467896e3389398a8e13af2ce1437f4ff5af6c"
+      ],
+      "sources": [
+        "e7564c8fd041be0649e8f0278693f522e659852533d037d73c080c5652bc5ee4",
+        "253",
+        "247"
+      ],
+      "scores": [
+        0.04725524367586523,
+        0.17126941576997007
+      ],
+      "channel": "context"
+    },
+    {
+      "ids": [
+        "aa05081bd1916cc45bf55fc6261ec7969750943b779f3106579a05324d304d9c",
+        "ed2105793be3b86ab5ba0bde0ab55c3f06bca611c2a7c8e95f1cf6aceafbd527",
+        "1209ab10d74fc146f08e19b0b78f9d87b89138c30aecfddf0f1daa2586f3cd25"
+      ],
+      "sources": [
+        "8cae73e27708cbda6d12345cc3b100cc4a72c91fa3a9279d87a6f980cb37de61",
+        "230",
+        "229"
+      ],
+      "scores": [
+        0.04548819603850324,
+        0.19697451836895657
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "00542c13a00e997fa6a6617823a10a22059c4b28538256b9a022ca403c91d396",
+        "98e646172ba7929c60f6cc7930260896dc2280e6852561602fc73ce98a3ed7ec",
+        "b3a1597b1293585f98f85eb0ab21b9470093797c7725d3f108dd76bc0b4aade1"
+      ],
+      "sources": [
+        "cb4cbf7a6c3a829657139c1cd2c89149a6860b81ee46a5263f45f0a680a0c7b2",
+        "147",
+        "148"
+      ],
+      "scores": [
+        0.04501335245757483,
+        0.2056383359720331
+      ],
+      "channel": "problem"
+    },
+    {
+      "ids": [
+        "098075031cbf972a7d5647791de0df532888ce82eec2719c53d5d5e5fb796b42",
+        "77e37e012eaa9d2d09179571ba839242a525d4b36b6e29d6808c43cc89e02177",
+        "d67fc355bfbba4fda739268ae29d5fe97ac959bde5bb9e948825dafe70362d10"
+      ],
+      "sources": [
+        "95c24029bda130ee074861897fdcfb0a7b969b07f82b46923c869331fa5c4abb",
+        "202",
+        "158"
+      ],
+      "scores": [
+        0.03701414689896339,
+        0.27101236185117594
+      ],
+      "channel": "problem"
+    }
+  ]
+}

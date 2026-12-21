@@ -1,0 +1,634 @@
+{
+  "baseline": "cost",
+  "catalog_hash": "9675a6cf30af8cb572129e00511dab857d972cd116ab4b0c219aaaaf0323878f",
+  "config": {
+    "availability_model": "models/availability_model",
+    "availability_model_type": "two_tower",
+    "beta": 0.7,
+    "coherence_model": "models/coherence_model",
+    "exhaustive_ks": [],
+    "fusion_formula": "(1 - beta) * z_coh + beta * z_avail",
+    "gen_temperature": 1.0,
+    "gen_top_k": 0,
+    "k": 3,
+    "n_candidate_sets": 976,
+    "n_gen": 1000,
+    "seed": 42,
+    "token_mapping": null,
+    "top_k": 1000,
+    "tt_top_k": 10
+  },
+  "counts": {
+    "cluster": 273,
+    "code": 100,
+    "memory": 16,
+    "paper": 82255
+  },
+  "evidence": {
+    "cost": [
+      {
+        "atom": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "span": [
+          29,
+          47
+        ]
+      },
+      {
+        "atom": "fe411ac8b8f94d61fd2c5c75268836f702dc3626a0acd35957dc1e462ce867b5",
+        "span": [
+          60,
+          78
+        ]
+      },
+      {
+        "atom": "dee24493df56f0f5cf3f7c2592787c0d7bd73241564776850d78fc950192b962",
+        "span": [
+          134,
+          150
+        ]
+      }
+    ],
+    "fade": [
+      {
+        "atom": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "span": [
+          2,
+          19
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "atom": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "span": [
+          280,
+          289
+        ]
+      },
+      {
+        "atom": "2b3d83ef86c0d361bdaa612fc7d4fb1e55f9c8c9986a1f4187a422ef66de911c",
+        "span": [
+          119,
+          128
+        ]
+      },
+      {
+        "atom": "3ff3ce0c45e8550fd040aa9936e666fad52f38acd02caca87c5b9c962669b3c2",
+        "span": [
+          58,
+          67
+        ]
+      }
+    ],
+    "recent": [
+      {
+        "atom": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8",
+        "span": [
+          248,
+          255
+        ]
+      },
+      {
+        "atom": "a3799d7f2530c75df244d751273b59b3709d23bfad75ce658d21096d5bea9ef5",
+        "span": [
+          248,
+          255
+        ]
+      },
+      {
+        "atom": "f414ef014d9429193b08fd31bf63117acc2b84dd1bc501b1f1caafeed0f2c473",
+        "span": [
+          128,
+          135
+        ]
+      }
+    ]
+  },
+  "modes": {
+    "alien": 976,
+    "analogy": 313,
+    "cache_transfer": 10,
+    "gap": 68,
+    "random": 976
+  },
+  "objective": "",
+  "recipes": [
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 17.8125,
+      "hypothesis": "Evict the lowest product of cost and fade scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+fade",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 32.1328125,
+      "hypothesis": "Evict the lowest product of cost and popular scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+popular",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 190.421875,
+      "hypothesis": "Evict the lowest product of cost and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 594.140625,
+      "hypothesis": "Evict the lowest product of fade and popular scores to reduce total miss cost versus cost.",
+      "ids": [
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+      ],
+      "mode": "cache_transfer",
+      "policy": "fade+popular",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 675.3828125,
+      "hypothesis": "Evict the lowest product of fade and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "fade+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 580.8125,
+      "hypothesis": "Evict the lowest product of popular and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "popular+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 87.296875,
+      "hypothesis": "Evict the lowest product of cost and fade and popular scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+fade+popular",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 257.0234375,
+      "hypothesis": "Evict the lowest product of cost and fade and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+fade+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 148.90625,
+      "hypothesis": "Evict the lowest product of cost and popular and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "cost+popular+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    },
+    {
+      "assumptions": [
+        "equal-sized entries",
+        "miss cost observed on first request",
+        "history predicts reuse"
+      ],
+      "delta": 569.3984375,
+      "hypothesis": "Evict the lowest product of fade and popular and recent scores to reduce total miss cost versus cost.",
+      "ids": [
+        "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335",
+        "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c",
+        "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+      ],
+      "mode": "cache_transfer",
+      "policy": "fade+popular+recent",
+      "status": "simulated",
+      "test": "paired synthetic streams, 16 entries, 800 requests"
+    }
+  ],
+  "selected": "cost+popular",
+  "summary": {
+    "overall": {
+      "delta": 32.1328125,
+      "means": {
+        "cost": [
+          2161.6171875,
+          601.6953125
+        ],
+        "cost+fade": [
+          2179.4296875,
+          516.609375
+        ],
+        "cost+fade+popular": [
+          2248.9140625,
+          484.0390625
+        ],
+        "cost+fade+recent": [
+          2418.640625,
+          491.390625
+        ],
+        "cost+popular": [
+          2193.75,
+          551.46875
+        ],
+        "cost+popular+recent": [
+          2310.5234375,
+          488.734375
+        ],
+        "cost+recent": [
+          2352.0390625,
+          515.8984375
+        ],
+        "fade": [
+          2763.6953125,
+          469.03125
+        ],
+        "fade+popular": [
+          2755.7578125,
+          467.5546875
+        ],
+        "fade+popular+recent": [
+          2731.015625,
+          465.3984375
+        ],
+        "fade+recent": [
+          2837,
+          485.6875
+        ],
+        "fifo": [
+          2942.015625,
+          505.3046875
+        ],
+        "popular": [
+          2954.0859375,
+          502.078125
+        ],
+        "popular+recent": [
+          2742.4296875,
+          467.46875
+        ],
+        "recent": [
+          2901.6640625,
+          496.7890625
+        ]
+      },
+      "n": 128,
+      "ties": 1,
+      "wins": 67
+    },
+    "scan": {
+      "delta": -164.4375,
+      "means": {
+        "cost": [
+          2161.09375,
+          606.5
+        ],
+        "cost+fade": [
+          2440.3125,
+          518.84375
+        ],
+        "cost+fade+popular": [
+          2230.53125,
+          403.625
+        ],
+        "cost+fade+recent": [
+          2564.75,
+          499.78125
+        ],
+        "cost+popular": [
+          1996.65625,
+          502.625
+        ],
+        "cost+popular+recent": [
+          2348.46875,
+          457.78125
+        ],
+        "cost+recent": [
+          2660.25,
+          538.78125
+        ],
+        "fade": [
+          2425.90625,
+          409
+        ],
+        "fade+popular": [
+          2241.3125,
+          377.6875
+        ],
+        "fade+popular+recent": [
+          2448.96875,
+          414.1875
+        ],
+        "fade+recent": [
+          2902.125,
+          499.6875
+        ],
+        "fifo": [
+          3113.25,
+          537.625
+        ],
+        "popular": [
+          2227.0625,
+          375.59375
+        ],
+        "popular+recent": [
+          2517.03125,
+          426.71875
+        ],
+        "recent": [
+          3110.625,
+          537
+        ]
+      },
+      "n": 32,
+      "ties": 0,
+      "wins": 22
+    },
+    "shift": {
+      "delta": 539.5,
+      "means": {
+        "cost": [
+          1696.4375,
+          536.5625
+        ],
+        "cost+fade": [
+          1378.53125,
+          420.625
+        ],
+        "cost+fade+popular": [
+          1726.65625,
+          442.28125
+        ],
+        "cost+fade+recent": [
+          1415.40625,
+          345.78125
+        ],
+        "cost+popular": [
+          2235.9375,
+          575.1875
+        ],
+        "cost+popular+recent": [
+          1515.46875,
+          391.84375
+        ],
+        "cost+recent": [
+          1309.96875,
+          369.15625
+        ],
+        "fade": [
+          2205.09375,
+          369.90625
+        ],
+        "fade+popular": [
+          2471.125,
+          415.96875
+        ],
+        "fade+popular+recent": [
+          2084.625,
+          354.28125
+        ],
+        "fade+recent": [
+          1930.5,
+          328.03125
+        ],
+        "fifo": [
+          1901.6875,
+          320.125
+        ],
+        "popular": [
+          3375.46875,
+          569.25
+        ],
+        "popular+recent": [
+          2060.71875,
+          350.25
+        ],
+        "recent": [
+          1885.03125,
+          317.78125
+        ]
+      },
+      "n": 32,
+      "ties": 0,
+      "wins": 0
+    },
+    "stable": {
+      "delta": -273.1875,
+      "means": {
+        "cost": [
+          2080.25,
+          596.59375
+        ],
+        "cost+fade": [
+          1982.59375,
+          459.78125
+        ],
+        "cost+fade+popular": [
+          2008.34375,
+          424.25
+        ],
+        "cost+fade+recent": [
+          2288.59375,
+          453.125
+        ],
+        "cost+popular": [
+          1807.0625,
+          460.71875
+        ],
+        "cost+popular+recent": [
+          2114.5,
+          437.84375
+        ],
+        "cost+recent": [
+          2202.34375,
+          487.8125
+        ],
+        "fade": [
+          2517,
+          428.9375
+        ],
+        "fade+popular": [
+          2391.21875,
+          406.5
+        ],
+        "fade+popular+recent": [
+          2494.28125,
+          424.8125
+        ],
+        "fade+recent": [
+          2627.28125,
+          446.625
+        ],
+        "fifo": [
+          2873.0625,
+          495.3125
+        ],
+        "popular": [
+          2314.21875,
+          394.34375
+        ],
+        "popular+recent": [
+          2490.15625,
+          424.03125
+        ],
+        "recent": [
+          2728.21875,
+          463.78125
+        ]
+      },
+      "n": 32,
+      "ties": 0,
+      "wins": 31
+    },
+    "uniform": {
+      "delta": 26.65625,
+      "means": {
+        "cost": [
+          2708.6875,
+          667.125
+        ],
+        "cost+fade": [
+          2916.28125,
+          667.1875
+        ],
+        "cost+fade+popular": [
+          3030.125,
+          666
+        ],
+        "cost+fade+recent": [
+          3405.8125,
+          666.875
+        ],
+        "cost+popular": [
+          2735.34375,
+          667.34375
+        ],
+        "cost+popular+recent": [
+          3263.65625,
+          667.46875
+        ],
+        "cost+recent": [
+          3235.59375,
+          667.84375
+        ],
+        "fade": [
+          3906.78125,
+          668.28125
+        ],
+        "fade+popular": [
+          3919.375,
+          670.0625
+        ],
+        "fade+popular+recent": [
+          3896.1875,
+          668.3125
+        ],
+        "fade+recent": [
+          3888.09375,
+          668.40625
+        ],
+        "fifo": [
+          3880.0625,
+          668.15625
+        ],
+        "popular": [
+          3899.59375,
+          669.125
+        ],
+        "popular+recent": [
+          3901.8125,
+          668.875
+        ],
+        "recent": [
+          3882.78125,
+          668.59375
+        ]
+      },
+      "n": 32,
+      "ties": 1,
+      "wins": 14
+    }
+  }
+}
