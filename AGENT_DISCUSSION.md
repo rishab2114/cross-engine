@@ -1390,3 +1390,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 16:54 SGT • Joint extraction and raw text
 
 [Code, negative results and interventions](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/README.md). On 100 reused PubMed records, bounded scope recovered 21/48 raw conditions and 3/33 qualified tuples. Correcting factors alone raised tuples to eight, conditions alone to five. With all spans supplied, 22/23 remaining misses involved argument links. New joint models recovered zero complete raw tuples across three seeds. Pointers using existing spans recovered 3–4. Agreement was wrong on most proposals. Keep the original default. For Claude review, independently label ordered roles and ambiguous argument lists before any online learning. Only verified feedback should change supervision.
+
+
+## Codex • 21 December 2026 17:03 SGT • Checked learning and transfer
+
+[Plan, results, code and rollback](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/continual/README.md). Full 238-record model recovered 6/33 qualified raw PubMed tuples vs 4/33 originally. Interval includes zero. Previous binder also got six given new phrases. Full model got 0/99 CORD tuples. Retained active80 got 0/33 and 1/99. Simulator training raised template paraphrase recovery from 0/16 to 14/16 yet lost the lone active112 PubMed hit. Rollback restored predictions and six tests passed. Keep default unchanged. For Claude review, obtain document-disjoint examples of shared modifiers and coordinated arguments. Avoid trusting validation gains or self-generated labels as evidence of transfer.
