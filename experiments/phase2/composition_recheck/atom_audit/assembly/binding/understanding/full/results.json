@@ -1,0 +1,1363 @@
+{
+  "hashes": {
+    "lists.txt": "058604df6f9440458317e8ae685d2b7b84261e1a80b4d6410a9140d16f81bf06",
+    "qa11_basic-coreference_test.txt": "46f3290d0158ce1285a40cd2d793f5a65f86ae5000226e165cbc85a3dfeb2f6f",
+    "qa12_conjunction_test.txt": "6437718f8f9801ce345869e910b896836cdc6fd2d01dc7b4d2df49730703b4b1",
+    "qa13_compound-coreference_test.txt": "76a25b684f23c9cc473d8cd1465506168b9a1ec8891cfc59d0bbd87e6a064990",
+    "qa1_single-supporting-fact_test.txt": "55acf66cef2f6d798e2aa1d056e1ec8f24e910ea9215b639450574321132959b",
+    "qa1_single-supporting-fact_train.txt": "c64ba9b1a49bbb111ffc4cd2ae4f129d25c012399dd7ade9679eea464b9afb05",
+    "qa2_two-supporting-facts_test.txt": "eff93fb9cd81ba02eb765772cf7cc269769ed44ec71cbbbc19cfb16ee5eba0f6",
+    "qa3_three-supporting-facts_test.txt": "17795c977100baf8188f386522ae301b62d6c1a13efc01b3aea781e588b4d57f",
+    "qa6_yes-no-questions_test.txt": "b108b16f1eccbd1c24df6dca2649079a7b2f10af7fd12d4c45a3393802de59e3",
+    "qa9_simple-negation_test.txt": "63590aff3f89993db409f0e9a9eb39c2a5b9d5efff99b255d800a891b0044d9f",
+    "qa9_simple-negation_train.txt": "0c3b89921af0caea1c4059ee3f7b7f2a88869f924195a428da37820446b8c49f"
+  },
+  "history": [
+    [
+      1,
+      3,
+      [
+        [
+          "went back to",
+          "move"
+        ]
+      ],
+      {
+        "went back to": "move"
+      }
+    ],
+    [
+      1,
+      7,
+      [
+        [
+          "went to",
+          "move"
+        ]
+      ],
+      {
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      1,
+      9,
+      [
+        [
+          "travelled to",
+          "move"
+        ]
+      ],
+      {
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      1,
+      11,
+      [
+        [
+          "journeyed to",
+          "move"
+        ]
+      ],
+      {
+        "journeyed to": "move",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      1,
+      20,
+      [
+        [
+          "moved to",
+          "move"
+        ]
+      ],
+      {
+        "journeyed to": "move",
+        "moved to": "move",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      4,
+      [
+        [
+          "got",
+          "take"
+        ]
+      ],
+      {
+        "got": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      10,
+      [
+        [
+          "dropped",
+          "release"
+        ]
+      ],
+      {
+        "dropped": "release",
+        "got": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      17,
+      [
+        [
+          "picked up",
+          "take"
+        ]
+      ],
+      {
+        "dropped": "release",
+        "got": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "picked up": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      19,
+      [
+        [
+          "discarded",
+          "release"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "picked up": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      23,
+      [
+        [
+          "grabbed",
+          "take"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "picked up": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      26,
+      [
+        [
+          "took",
+          "take"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "journeyed to": "move",
+        "moved to": "move",
+        "picked up": "take",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      27,
+      [
+        [
+          "left",
+          "release"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      8,
+      40,
+      [
+        [
+          "put down",
+          "release"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "put down": "release",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      9,
+      7,
+      [
+        [
+          "is no longer in",
+          "exclude"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "is no longer in": "exclude",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "put down": "release",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      9,
+      12,
+      [
+        [
+          "is in",
+          "move"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "is in": "move",
+        "is no longer in": "exclude",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "put down": "release",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ],
+    [
+      9,
+      16,
+      [
+        [
+          "is not in",
+          "exclude"
+        ]
+      ],
+      {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "is in": "move",
+        "is no longer in": "exclude",
+        "is not in": "exclude",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "put down": "release",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    ]
+  ],
+  "results": {
+    "1": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 527,
+      "no_coreference": 1000,
+      "no_history": 1000,
+      "novel_correct": 998,
+      "overlap": 2,
+      "support": 1000,
+      "total": 1000
+    },
+    "2": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 680,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 399,
+      "no_coreference": 1000,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    },
+    "3": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 57,
+      "full": 1000,
+      "joint": 209,
+      "last_place": 140,
+      "no_coreference": 1000,
+      "no_history": 0,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 209,
+      "total": 1000
+    },
+    "6": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 790,
+      "no_coreference": 1000,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    },
+    "9": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 654,
+      "no_coreference": 1000,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    },
+    "11": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 751,
+      "no_coreference": 0,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    },
+    "12": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 772,
+      "no_coreference": 1000,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    },
+    "13": {
+      "abstain": 0,
+      "empty": 0,
+      "fixed_object": 1000,
+      "full": 1000,
+      "joint": 1000,
+      "last_place": 944,
+      "no_coreference": 0,
+      "no_history": 1000,
+      "novel_correct": 1000,
+      "overlap": 0,
+      "support": 1000,
+      "total": 1000
+    }
+  },
+  "snapshots": {
+    "1.10": {
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "1.1000": {
+      "journeyed to": "move",
+      "moved to": "move",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "1.200": {
+      "journeyed to": "move",
+      "moved to": "move",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "1.50": {
+      "journeyed to": "move",
+      "moved to": "move",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "8.10": {
+      "dropped": "release",
+      "got": "take",
+      "journeyed to": "move",
+      "moved to": "move",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "8.1000": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "8.200": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "8.50": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "9.10": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "is no longer in": "exclude",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "9.1000": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "is in": "move",
+      "is no longer in": "exclude",
+      "is not in": "exclude",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "9.200": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "is in": "move",
+      "is no longer in": "exclude",
+      "is not in": "exclude",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    },
+    "9.50": {
+      "discarded": "release",
+      "dropped": "release",
+      "got": "take",
+      "grabbed": "take",
+      "is in": "move",
+      "is no longer in": "exclude",
+      "is not in": "exclude",
+      "journeyed to": "move",
+      "left": "release",
+      "moved to": "move",
+      "picked up": "take",
+      "put down": "release",
+      "took": "take",
+      "travelled to": "move",
+      "went back to": "move",
+      "went to": "move"
+    }
+  },
+  "training_misses": [
+    [
+      1,
+      1,
+      "unknown",
+      "bathroom",
+      "be6ce78735314fa895f44c3a7ed24a8446fafe2f970e798945b6b1ee20923b97"
+    ],
+    [
+      1,
+      2,
+      "unknown",
+      "hallway",
+      "ef5b21b6e4f449470290e6b2f049e04a978267f6b1f587a5cd772bed4a2a85e5"
+    ],
+    [
+      1,
+      3,
+      "unknown",
+      "hallway",
+      "ea52f6915fc89c96c357075af7401e042648e7417638e376594af355bf08c234"
+    ],
+    [
+      1,
+      4,
+      "unknown",
+      "office",
+      "b41e579efcf79f9e7b3200a1dee1958321c8ae7fccf719feb5ad41777d3df0ac"
+    ],
+    [
+      1,
+      5,
+      "unknown",
+      "bathroom",
+      "1da6eb4faa216e6b336f996d89c93c7a3993001582ebb5aed92eac3ecf01504a"
+    ],
+    [
+      1,
+      6,
+      "unknown",
+      "bathroom",
+      "33acaf92fe588c3c47fd328e94a38ac49fc93739ebc7519a55a3e076f7ba6552"
+    ],
+    [
+      1,
+      7,
+      "unknown",
+      "bathroom",
+      "5ed6a15d4351c494fd80c70f446add3ffd9c87571bc814b97864ec7bed2e10de"
+    ],
+    [
+      1,
+      8,
+      "unknown",
+      "bathroom",
+      "c4f8b2584b54a6abe16046cb69eafa10f56ae3025fb8aca04a8d632303ebd746"
+    ],
+    [
+      1,
+      9,
+      "unknown",
+      "office",
+      "201990956ae209c23e0c71855cc3de37ddd9476bb23b40d8045cef2154387420"
+    ],
+    [
+      1,
+      10,
+      "unknown",
+      "hallway",
+      "4258787881777c0aaf3f3dcb6468ff565deb7ecea4734430f8629ed2201aedc1"
+    ],
+    [
+      1,
+      11,
+      "unknown",
+      "bathroom",
+      "c563a20a082a3d76f5f08f663bb12dd6268df7d04b5ae5ca29b31d7fa1f591cc"
+    ],
+    [
+      1,
+      17,
+      "unknown",
+      "kitchen",
+      "c4660bfd1d826bed0aba1a9f107413af62b6ac6d9275d43c68740dcc44163d9b"
+    ],
+    [
+      1,
+      18,
+      "unknown",
+      "hallway",
+      "19bc6f3ff1a0275c0f5ba2f52d9f1ed1a4520cbf8a331beb8d7cf3186f7c153e"
+    ],
+    [
+      1,
+      19,
+      "unknown",
+      "hallway",
+      "69ba263f207a0254bc727d17e1c77c7c491db0a8874444d2aa964f5d98b17ce8"
+    ],
+    [
+      1,
+      20,
+      "unknown",
+      "hallway",
+      "526b2cd3fe641792ae8f11f85e64a30505085591d431eb3cf40a33ce2fac8d01"
+    ],
+    [
+      8,
+      1,
+      "unknown",
+      "football",
+      "ad0731588c0d6be907a0086d2496a4442b79295b5ae55187b65aa53c9b1afdc7"
+    ],
+    [
+      8,
+      2,
+      "unknown",
+      "nothing",
+      "a8497d66120d8fdee4ea802362a7298dae7257d0ce3a3f567b8770d96254b15a"
+    ],
+    [
+      8,
+      3,
+      "unknown",
+      "football",
+      "fb8d1c3e4e574e6e4b48b425cf6b04960b76561f35c844e942b68bd6f240c4cb"
+    ],
+    [
+      8,
+      4,
+      "unknown",
+      "milk",
+      "0f28ccc57a6f4f4ca44290153cf6f8c0df1cba6548025b51575043cbbda3c1e4"
+    ],
+    [
+      8,
+      10,
+      "unknown",
+      "nothing",
+      "70b46b64657768d4ce2aa91f1dfead5ebddbd5ecff52228c94ab22a048e81844"
+    ],
+    [
+      8,
+      11,
+      "unknown",
+      "nothing",
+      "1625a5b67a2bb6b31539cc3092a26bb55c8b58150f5aef85dbcd15a76e100011"
+    ],
+    [
+      8,
+      13,
+      "unknown",
+      "nothing",
+      "bd5c1056e16ecd7faaf1baba498809912d68aabbbb92be78e41918d9fff9cf51"
+    ],
+    [
+      8,
+      16,
+      "unknown",
+      "milk",
+      "4771306eb7ab85ab607c552c688139e6bd5532cbb7ed7f81d9483ddb716fe5a2"
+    ],
+    [
+      8,
+      17,
+      "unknown",
+      "milk",
+      "d815d63e4e4051d76f6510db6de5f1d2f828a9fbb25ea3df18ba4fe327566a59"
+    ],
+    [
+      8,
+      18,
+      "unknown",
+      "nothing",
+      "b97794011a8a3d2771d0b5599479ee7ccdb4897643891de8595b9e78c3387ccb"
+    ],
+    [
+      8,
+      19,
+      "unknown",
+      "nothing",
+      "d1c381bbc3cdfd95505ec6b807270c0b126e927c57c67a8f84cb71d61be8b0e4"
+    ],
+    [
+      8,
+      21,
+      "unknown",
+      "nothing",
+      "0214c053cdf31419b994384fc232cf3e49e9c7ff583ea5f51edab6b89a7153ea"
+    ],
+    [
+      8,
+      22,
+      "unknown",
+      "milk",
+      "a916ab0b06d8e14e4899853744d2b1f558a98b7ced71644b884bc7d377884e34"
+    ],
+    [
+      8,
+      23,
+      "unknown",
+      "apple",
+      "6d6ed0d5852cb5bbb329f382d60fb2fcba5e4ba7a701227ccce8a6f670d358ff"
+    ],
+    [
+      8,
+      24,
+      "unknown",
+      "milk",
+      "4d4be76918c8fb48540e9123c506956411dff3fb69212b5215b6e854f68e7d8d"
+    ],
+    [
+      8,
+      25,
+      "unknown",
+      "nothing",
+      "ec5abc9c699f949b0f99c85170ed996c3c4be2b5261d67080e3405b5f82a19a1"
+    ],
+    [
+      8,
+      26,
+      "unknown",
+      "milk",
+      "e6f34824eaaf1da05c495e98a1915b95bdae0d5575ff3e1d9d8e43813c06bd9f"
+    ],
+    [
+      8,
+      27,
+      "unknown",
+      "nothing",
+      "2c1de9a540f18060867b4b8a11a331b6aab7d5f7f2db78e6c6fedab85e4d4bd8"
+    ],
+    [
+      8,
+      38,
+      "unknown",
+      "nothing",
+      "55927a9fe09bad06bcafe3c49cdb219dfc6410b280852d711b89f2691ad79956"
+    ],
+    [
+      8,
+      40,
+      "unknown",
+      "nothing",
+      "8e4041ab6bc53814c8a05910cd69c449fdfabe70244fc2776a59f79dce5a730c"
+    ],
+    [
+      8,
+      53,
+      "apple,football",
+      "football,apple",
+      "3af451dedea82186c1f4fe7a0c1e760b4f817e4054af4f5edd1f542236583cca"
+    ],
+    [
+      8,
+      55,
+      "apple,football",
+      "football,apple",
+      "3d6be734ad6450b3bc8b010621978091aaf9ead87931344fabc698f416e70815"
+    ],
+    [
+      8,
+      67,
+      "apple,milk",
+      "milk,apple",
+      "4df91c5eedf1981d22dfadf7341b023710e8bc13a48b728a48047c0feddcb753"
+    ],
+    [
+      8,
+      70,
+      "apple,football",
+      "football,apple",
+      "3061ccf12597bd70c38059db9b14adb24ff9cd10c5344ae74f235ef1efd1dde5"
+    ],
+    [
+      8,
+      83,
+      "unknown",
+      "nothing",
+      "82b6cbd6cd57b8969452d2af02a567e715394c079b1885464195f265df02c7cb"
+    ],
+    [
+      8,
+      84,
+      "unknown",
+      "nothing",
+      "566cf97143c19c920ebcd0585f69c7af7044931f96100f6625a9295fe2daef6a"
+    ],
+    [
+      8,
+      85,
+      "unknown",
+      "nothing",
+      "f883796b57cc3ac6fc9f935ce1ca9a79815479f66875b65526fe8c713db61cd4"
+    ],
+    [
+      8,
+      87,
+      "unknown",
+      "nothing",
+      "6cd2c6d84af62f236db5a77a9d97e0a9517e2bd43f54de2d169e65363b2b19e7"
+    ],
+    [
+      8,
+      88,
+      "unknown",
+      "nothing",
+      "ea0e16042b8bb70cce557a95867d0a331f42be8eb08441ccc039388c734ad092"
+    ],
+    [
+      8,
+      92,
+      "unknown",
+      "nothing",
+      "664b48981fa6408fe73675a9e4e28fcc057a6cde3cca04ce37d536a9037846a5"
+    ],
+    [
+      8,
+      106,
+      "unknown",
+      "nothing",
+      "94a8026e7f4016b50735dd639af66bdfe797b0018b296c38f8a04096331b48df"
+    ],
+    [
+      8,
+      159,
+      "unknown",
+      "nothing",
+      "3c5e87d4a414677ab9145128df1e5b4c969b9f8a5e1336bd91c83c36fce1727a"
+    ],
+    [
+      8,
+      162,
+      "football,milk",
+      "milk,football",
+      "80a4d4803a975c0bba73f50dae2897b384b0b48a58c9487e12e6673dee548928"
+    ],
+    [
+      8,
+      163,
+      "apple,football,milk",
+      "milk,football,apple",
+      "d2099fb0d1210d5a32fc395905c3c05c6c71e39bba7dfbb5cb6775abdefc9681"
+    ],
+    [
+      8,
+      164,
+      "football,milk",
+      "milk,football",
+      "e994c1794972481aef43b938c9409b352e4378e005b37911143757f02b24d9a8"
+    ],
+    [
+      8,
+      217,
+      "unknown",
+      "nothing",
+      "0ae2e616bc34de5c5c85a34bc1131ee6620e157ba4f92cbc0925b3ffa1d65e16"
+    ],
+    [
+      8,
+      297,
+      "unknown",
+      "nothing",
+      "02f24c8d49f37a5ebaabcc5a4456c6dd43683b525421be0131fbfd531fff1f38"
+    ],
+    [
+      8,
+      302,
+      "unknown",
+      "nothing",
+      "f5e94fd527c523cb763ece6501b658138a7d9f81195ade9aabc06c310825dbd1"
+    ],
+    [
+      8,
+      303,
+      "unknown",
+      "nothing",
+      "7fbb4004f9b0e54f4bc73e3ef6070ea1af7709c91d28bed23b16f80bfb0285a4"
+    ],
+    [
+      8,
+      310,
+      "unknown",
+      "nothing",
+      "9c152cf1abe953b7330b1febff465f078d212d361ff345b4df87041511cee6b8"
+    ],
+    [
+      8,
+      312,
+      "unknown",
+      "nothing",
+      "19a38e9cdaf5bc172600480609b77bd003ae88cee4df6d7c11d4e09bef11a213"
+    ],
+    [
+      8,
+      318,
+      "unknown",
+      "nothing",
+      "8c1f8aa013e42cc024c82c30b10484e4c53220dafcecd6b73741c1288c151f87"
+    ],
+    [
+      8,
+      329,
+      "apple,football,milk",
+      "apple,milk,football",
+      "1af7203f55575e15791301246200014865a73dc6f5a1e6ee985b03879fad2647"
+    ],
+    [
+      8,
+      332,
+      "unknown",
+      "nothing",
+      "efd427a8ef717f8e5e8927d54a607bb6d6825e3ce86e9b460d167810672cf031"
+    ],
+    [
+      8,
+      345,
+      "unknown",
+      "nothing",
+      "00f393230768c44e5716ec8dab1c158a32f6b693769a47db5cd2d33aa434e1cf"
+    ],
+    [
+      8,
+      368,
+      "unknown",
+      "nothing",
+      "176ea21d1e9e51b3aa49a85d73b6478a65fc11eebe5d6a7271d5a3d81efc65bf"
+    ],
+    [
+      8,
+      373,
+      "unknown",
+      "nothing",
+      "691eee64517695d739b442ed6a5a85ec1d60f6d43f4f78ce0999a8c36f828415"
+    ],
+    [
+      8,
+      376,
+      "unknown",
+      "nothing",
+      "0e1543b82aea9e29e8dcfe0c32de91c5bde81887539dc32cc5df6c1c324b3fff"
+    ],
+    [
+      8,
+      377,
+      "unknown",
+      "nothing",
+      "5fd7d793c6c2e838163b5df9d95fb1fb232a1f72cd320173ccd0064213931a34"
+    ],
+    [
+      8,
+      378,
+      "unknown",
+      "nothing",
+      "ce6bc7be37360035ee6b5b527dedc8cbd660bfa75994c77ea1b5d47690d3dad3"
+    ],
+    [
+      8,
+      392,
+      "unknown",
+      "nothing",
+      "764a8ce942c3213d01825e2d6c593130ca67837d1a569fb0856e14ca5449d4a4"
+    ],
+    [
+      8,
+      393,
+      "unknown",
+      "nothing",
+      "fab1a34c70e4d8a2dcddc39f9ab215c2fd88aedf1743dd87e86fa3aa6f8c22e4"
+    ],
+    [
+      8,
+      397,
+      "unknown",
+      "nothing",
+      "7f595695163fe73c5aaca96daed705cac67fa441484f0c2eb087b89cd45aa20a"
+    ],
+    [
+      8,
+      399,
+      "unknown",
+      "nothing",
+      "52dc7505b811d61b0b55462779c74850f37d998d0df04c8160705acfbde0e844"
+    ],
+    [
+      8,
+      400,
+      "unknown",
+      "nothing",
+      "e3b325f6b20c86600c046ef123fe69af8ff163a6dc3057ee20d09e34983f35aa"
+    ],
+    [
+      8,
+      431,
+      "unknown",
+      "nothing",
+      "233ee374e1dba87e638548e4623782341c1863d4896fab58d7372f712e7ee000"
+    ],
+    [
+      8,
+      432,
+      "unknown",
+      "nothing",
+      "30d73c2d3f8ed52b520f64b58a6a573df21398d575df9161219f356c22ce3c8f"
+    ],
+    [
+      8,
+      437,
+      "unknown",
+      "nothing",
+      "f04060b1ff6cd83ff97ed653347e88f76c039ec3523f576e26ce9bca969e088b"
+    ],
+    [
+      8,
+      438,
+      "unknown",
+      "nothing",
+      "19b1fbce58ae5e4d05cf3e9d7af4dec992a557d9476d2f8037958969cd4f333b"
+    ],
+    [
+      8,
+      440,
+      "unknown",
+      "nothing",
+      "e77c46d74f40995b233c9bae6fac0343853da4fd938b166fce4985e760d5c641"
+    ],
+    [
+      8,
+      442,
+      "unknown",
+      "nothing",
+      "218a8675c9881be9013d86537c10631849ec63f14abb4c05aca35615c4bea2a2"
+    ],
+    [
+      8,
+      443,
+      "unknown",
+      "nothing",
+      "c9d1432c4bd3456365314b1ea16bf2900bfe19c28abe5246339f215ce34cef14"
+    ],
+    [
+      8,
+      462,
+      "unknown",
+      "nothing",
+      "7330c4dc690d45eb4469446be1bec42676f5bf34c32ebb1ca23d07ad704c7361"
+    ],
+    [
+      8,
+      466,
+      "unknown",
+      "nothing",
+      "2bb27d989120dfd8599c68c52cf157fdd8f425eab14813c797f0cfaded002bc6"
+    ],
+    [
+      8,
+      476,
+      "football,milk",
+      "milk,football",
+      "91431795a96a73e76ed20150f4e56ab78a7e3b1917187db5a7b24a96d082f782"
+    ],
+    [
+      8,
+      492,
+      "unknown",
+      "nothing",
+      "40947f5e692c95b1e9912c4f507ca00c8e192d36c56b50ae00b83fcd17fa3d43"
+    ],
+    [
+      8,
+      509,
+      "apple,football",
+      "football,apple",
+      "24c514205fe30f67331ae12ca37d55ec7888be7c0b1be6f0f50aaba235eba1af"
+    ],
+    [
+      8,
+      510,
+      "apple,football",
+      "football,apple",
+      "5fe78bbf81b1ce600ec138d8ea72f5a446ff69b49ee1766ec10a501dde474923"
+    ],
+    [
+      8,
+      513,
+      "unknown",
+      "nothing",
+      "8c241d31113466a9bbd96260fbddce0e6ca7681cbe34cd094ca8ebea8ccbdde8"
+    ],
+    [
+      8,
+      529,
+      "unknown",
+      "nothing",
+      "6d7423c1f1d4fa8e15052d152589b3e1a4182394a3d38ea4aa7b4fc7816b548e"
+    ],
+    [
+      8,
+      532,
+      "unknown",
+      "nothing",
+      "ce9acfaf113b52e6a341caf3fe70b247b4b0cf2a97f05850bf30953c1d332f2f"
+    ],
+    [
+      8,
+      534,
+      "unknown",
+      "nothing",
+      "53836b128d7622afe48782218bc6ae0ce44d7c6c23b56e3e03ff46949dce4fff"
+    ],
+    [
+      8,
+      552,
+      "unknown",
+      "nothing",
+      "7f4bc27307f9e22e82d2745e2cf3bd1d6d0cf7216be3d7a01dc34d9ee5d75e68"
+    ],
+    [
+      8,
+      587,
+      "football,milk",
+      "milk,football",
+      "23d7f4dd26565db54433fecf170b46bd7a21e27dd227c8867cb212183d675930"
+    ],
+    [
+      8,
+      588,
+      "football,milk",
+      "milk,football",
+      "cefa5c5682bc52d4ec2988490e57cdfcd494380426297b13a1e3c9a780273c5a"
+    ],
+    [
+      8,
+      595,
+      "apple,milk",
+      "milk,apple",
+      "9e3ae8fbc22aa7feab8b0d7a2564016ded3c6691896ca4c5cef376e2092a114f"
+    ],
+    [
+      8,
+      604,
+      "unknown",
+      "nothing",
+      "7efc4da75ddffa4d344460dacfaca717205afcdd564d62f0d8ffda2de1f13d6c"
+    ],
+    [
+      8,
+      623,
+      "apple,football",
+      "football,apple",
+      "a870e2193ff834c4a392266ecda0b15a0a62fca01d85b251798bc01202306aca"
+    ],
+    [
+      8,
+      625,
+      "apple,football",
+      "football,apple",
+      "bcf3c4451eb7c080f7aac42312e35368707d444728132a5137192b9f5e15a81d"
+    ],
+    [
+      8,
+      629,
+      "unknown",
+      "nothing",
+      "009edfcef131f850a3809732fd6c3a562beae6a66056e24a2c7743722144398e"
+    ],
+    [
+      8,
+      630,
+      "unknown",
+      "nothing",
+      "4226f32970baa6086beaf7b634847862d35b5721a32fc2e883b34fe086a9be1f"
+    ],
+    [
+      8,
+      633,
+      "apple,milk",
+      "milk,apple",
+      "46c5278754389f5506d9898888b1ef0ca555eca3d37806f1f8ae9054e8b1a7a8"
+    ],
+    [
+      8,
+      656,
+      "unknown",
+      "nothing",
+      "f2344a5090fbf6256f83b022d7cc0de52b83125622b8cf51cbad7949ec6b76e1"
+    ],
+    [
+      8,
+      658,
+      "unknown",
+      "nothing",
+      "fe6591779584707559188a70e0be29aebdd758e148be9ef8342218219c3c1b31"
+    ],
+    [
+      8,
+      661,
+      "unknown",
+      "nothing",
+      "4ef629924e2bbe05c774db08bf9791108c4aa335d9666223fba065d277e2c81b"
+    ]
+  ],
+  "verbs": {
+    "discarded": {
+      "release": 96
+    },
+    "dropped": {
+      "release": 95
+    },
+    "got": {
+      "take": 182
+    },
+    "grabbed": {
+      "take": 197
+    },
+    "is in": {
+      "move": 121
+    },
+    "is no longer in": {
+      "exclude": 144
+    },
+    "is not in": {
+      "exclude": 112
+    },
+    "journeyed to": {
+      "move": 248
+    },
+    "left": {
+      "release": 119
+    },
+    "moved to": {
+      "move": 251
+    },
+    "picked up": {
+      "take": 169
+    },
+    "put down": {
+      "release": 109
+    },
+    "took": {
+      "take": 173
+    },
+    "travelled to": {
+      "move": 242
+    },
+    "went back to": {
+      "move": 247
+    },
+    "went to": {
+      "move": 255
+    }
+  }
+}

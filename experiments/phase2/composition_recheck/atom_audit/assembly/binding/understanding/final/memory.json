@@ -1,0 +1,368 @@
+{
+  "places": [
+    "bathroom",
+    "hallway",
+    "office"
+  ],
+  "receipts": {
+    "06e3688927719da9e2f18329059ba3e42849e955ec029ae386b055cbddc090fd": {
+      "milk": {
+        "source": "training",
+        "updates": [
+          [
+            "grabbed",
+            "take"
+          ]
+        ]
+      }
+    },
+    "08c5db46d15c09f4a22c44af7fa87b83b6afd2c09af9c05e5192d9f29917c636": {
+      "bathroom": {
+        "source": "training",
+        "updates": [
+          [
+            "journeyed to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "1446e16d0361da7de3f9540f79a8a28432cb6d2da5fbc719ac3d92d422954281": {
+      "milk": {
+        "source": "training",
+        "updates": [
+          [
+            "picked up",
+            "take"
+          ]
+        ]
+      }
+    },
+    "1b6a25a092976124ef17bf011c093d8eee692c1205bbb5d36dec4c84fdf8bff1": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "dropped",
+            "release"
+          ]
+        ]
+      }
+    },
+    "29a061b18c12048c5ddc638e7f2cd1b06de744db28d789c74ca562478a907cc0": {
+      "bathroom": {
+        "source": "training",
+        "updates": [
+          [
+            "moved to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "3cb427e4c61a2c40b235f0f1ee73e46c97fc453d0a850c54f667941d6dee05ba": {
+      "apple": {
+        "source": "training",
+        "updates": [
+          [
+            "grabbed",
+            "take"
+          ]
+        ]
+      }
+    },
+    "3dccdc1e7c35318a46765711d5d8f628acb960321a5ed4e37cc2361091c5338b": {
+      "no": {
+        "source": "training",
+        "updates": [
+          [
+            "is no longer in",
+            "exclude"
+          ]
+        ]
+      }
+    },
+    "4c979c5182888ee2fdcbf3008bc6afc03e6208f5adf53754cf30ebbf9401a026": {
+      "milk": {
+        "source": "training",
+        "updates": [
+          [
+            "picked up",
+            "take"
+          ]
+        ]
+      }
+    },
+    "512519516ec3de6af829526e61933865e52cc8e8f3e70f9005fe439a05e2020a": {
+      "no": {
+        "source": "training",
+        "updates": []
+      }
+    },
+    "591d971d61b751d4cc4f4b0c0cc7f31029d00783c0ff5a5efb174ed7f8f44d49": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "left",
+            "release"
+          ]
+        ]
+      }
+    },
+    "5b2c7f83ee68ebd667eee3388a410f5be78d2d6aff8724caffd87315efba6b63": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "dropped",
+            "release"
+          ]
+        ]
+      }
+    },
+    "5c03f8fa54e3db2e1d00b86d4c06864517ef7cc14b811934ce422089fb91102b": {
+      "yes": {
+        "source": "training",
+        "updates": [
+          [
+            "is in",
+            "move"
+          ]
+        ]
+      }
+    },
+    "5c4c4bf7be663e1749c5a2fea3c7690202586fc22680a6acce22e1294a4a631f": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "put down",
+            "release"
+          ]
+        ]
+      }
+    },
+    "621ea5c2adbfc74bd15524a09073666a78aedc8a8d7d0ea04a196d7250573080": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "discarded",
+            "release"
+          ]
+        ]
+      }
+    },
+    "6266309ab1dfa92f598599d7789eeb4053bed8239c6164e4d83df0d2e29f111c": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "discarded",
+            "release"
+          ]
+        ]
+      }
+    },
+    "64bf85596004a34868a7b7cbc90222081ca9e67f485205720b03e3f66ebe9145": {
+      "office": {
+        "source": "training",
+        "updates": [
+          [
+            "travelled to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "6c2f0d8b0c1447727900927afb953a11081c27b2833e92b0f4e537f185b148d6": {
+      "hallway": {
+        "source": "training",
+        "updates": [
+          [
+            "moved to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "79f14a95a3b0f4515d37cfe81221bf5c600e756e23d8f995220ebe01d46f4c71": {
+      "bathroom": {
+        "source": "training",
+        "updates": [
+          [
+            "journeyed to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "864ac9c4a193d81ebcbc527b097e15c62dfa069f7ff4f4aa313be57845ef9f3d": {
+      "no": {
+        "source": "training",
+        "updates": [
+          [
+            "is not in",
+            "exclude"
+          ]
+        ]
+      }
+    },
+    "90077b10f0560061b8e685f760272c9d6762d3ece1c4c88ecac8b6aa52104bfe": {
+      "football": {
+        "source": "training",
+        "updates": [
+          [
+            "got",
+            "take"
+          ]
+        ]
+      }
+    },
+    "95b65d074442518b568cc7a5bb960b8e08fe7487ff806647bfbacf9f47da1b0d": {
+      "milk": {
+        "source": "training",
+        "updates": [
+          [
+            "got",
+            "take"
+          ]
+        ]
+      }
+    },
+    "98efb0cf90f167cdf04f6bb4dc057709f06dfcab5f25d19a8ed3b6a787985cce": {
+      "hallway": {
+        "source": "training",
+        "updates": [
+          [
+            "went back to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "b40c1897aec35a36138295cb18261b088d8d823f4582c4103429b05194cd5c1d": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "put down",
+            "release"
+          ]
+        ]
+      }
+    },
+    "b4604cd755e43901b0354a6e4ac96b61759b70187f924f2927c02235c818e718": {
+      "hallway": {
+        "source": "training",
+        "updates": [
+          [
+            "went back to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "c0242ae220361bce9550f7b82cb0463ce63aa3a67f19ff60e564d166c672075c": {
+      "office": {
+        "source": "training",
+        "updates": [
+          [
+            "travelled to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "cf92fb3b7b5517cd5d5fe9b392b61238103ba4c5db63eb331a8a06fbc0f5c5a3": {
+      "nothing": {
+        "source": "training",
+        "updates": [
+          [
+            "left",
+            "release"
+          ]
+        ]
+      }
+    },
+    "d33b53e898a1e2b1675410eb24df6067cacecbd44f02fa1ae0ce66361317dbb8": {
+      "bathroom": {
+        "source": "training",
+        "updates": [
+          [
+            "went to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "d63cc88afd18eb29310a9e2e7ce5d2299815780de6fbd93a729fe815eb30b560": {
+      "no": {
+        "source": "training",
+        "updates": [
+          [
+            "is no longer in",
+            "exclude"
+          ]
+        ]
+      }
+    },
+    "d71572a9c2e5cd3b658388bde9d608577253aaed859f32b6ba4c10d712d7aea8": {
+      "milk": {
+        "source": "training",
+        "updates": [
+          [
+            "took",
+            "take"
+          ]
+        ]
+      }
+    },
+    "e10bdd549a862c07b18cd5059547c5eaffde57767f5ff68eee83f785bbfa46f1": {
+      "football": {
+        "source": "training",
+        "updates": [
+          [
+            "took",
+            "take"
+          ]
+        ]
+      }
+    },
+    "eb71fb607a7ab6a5a2db4eb8c19784d37539c308ce00f547a8553622b5254d6a": {
+      "bathroom": {
+        "source": "training",
+        "updates": [
+          [
+            "went to",
+            "move"
+          ]
+        ]
+      }
+    },
+    "ed81075a80d85b304b92514d9c75c065ec1930a3435901434095553daa7af312": {
+      "no": {
+        "source": "training",
+        "updates": [
+          [
+            "is not in",
+            "exclude"
+          ]
+        ]
+      }
+    },
+    "f5fb2e5e6434948a6b74a0a2d073f5379ecb36fb942d916cf147428512c24c87": {
+      "yes": {
+        "source": "training",
+        "updates": [
+          [
+            "is in",
+            "move"
+          ]
+        ]
+      }
+    }
+  },
+  "version": 1
+}

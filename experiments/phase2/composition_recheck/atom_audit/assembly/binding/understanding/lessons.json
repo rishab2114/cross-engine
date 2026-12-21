@@ -1,0 +1,10 @@
+[
+  {"sentences":["Nia walked into the studio."],"question":"Where is Nia?","checked_answer":"studio"},
+  {"sentences":["Omar walked into the library."],"question":"Where is Omar?","checked_answer":"library"},
+  {"sentences":["Rae walked into the greenhouse."],"question":"Where is Rae?"},
+  {"sentences":["Lina lifted the compass."],"question":"What is Lina carrying?","checked_answer":"compass"},
+  {"sentences":["Omar lifted the map."],"question":"What is Omar carrying?","checked_answer":"map"},
+  {"sentences":["Nia lifted the bag.","Nia set down the bag."],"question":"What is Nia carrying?","checked_answer":"nothing"},
+  {"sentences":["Lina lifted the cup.","Lina set down the cup."],"question":"What is Lina carrying?","checked_answer":"nothing"},
+  {"sentences":["Rae walked into the studio.","Rae lifted the sensor.","She walked into the laboratory.","She set down the sensor.","She walked into the courtyard."],"question":"Where is the sensor?"}
+]

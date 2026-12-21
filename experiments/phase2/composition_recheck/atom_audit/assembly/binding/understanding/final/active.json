@@ -1,0 +1,287 @@
+{
+  "arms": {
+    "active": {
+      "answers": {
+        "1": 1000,
+        "2": 1000,
+        "3": 1000,
+        "6": 1000,
+        "9": 1000,
+        "11": 1000,
+        "12": 1000,
+        "13": 1000
+      },
+      "vocabulary": {
+        "discarded": "release",
+        "dropped": "release",
+        "got": "take",
+        "grabbed": "take",
+        "is in": "move",
+        "is no longer in": "exclude",
+        "is not in": "exclude",
+        "journeyed to": "move",
+        "left": "release",
+        "moved to": "move",
+        "picked up": "take",
+        "put down": "release",
+        "took": "take",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    },
+    "random": {
+      "answers": {
+        "1": 631,
+        "2": 98,
+        "3": 20,
+        "6": 628,
+        "9": 607,
+        "11": 530,
+        "12": 491,
+        "13": 405
+      },
+      "vocabulary": {
+        "got": "take",
+        "grabbed": "take",
+        "is in": "move",
+        "is not in": "exclude",
+        "journeyed to": "move",
+        "moved to": "move",
+        "picked up": "take",
+        "took": "take",
+        "travelled to": "move",
+        "went to": "move"
+      }
+    },
+    "sequential": {
+      "answers": {
+        "1": 390,
+        "2": 23,
+        "3": 7,
+        "6": 317,
+        "9": 195,
+        "11": 279,
+        "12": 251,
+        "13": 209
+      },
+      "vocabulary": {
+        "dropped": "release",
+        "got": "take",
+        "is no longer in": "exclude",
+        "travelled to": "move",
+        "went back to": "move",
+        "went to": "move"
+      }
+    }
+  },
+  "replay": {
+    "1": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "2": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "3": {
+      "exact": 209,
+      "predicted": 1000,
+      "reference": 209
+    },
+    "6": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "9": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "11": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "12": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    },
+    "13": {
+      "exact": 1000,
+      "predicted": 1000,
+      "reference": 1000
+    }
+  },
+  "spent": [
+    10,
+    16,
+    7
+  ],
+  "trace": [
+    {
+      "asked": 3,
+      "batch": 0,
+      "change": {
+        "went back to": "move"
+      },
+      "episode": "ea52f6915fc89c96c357075af7401e042648e7417638e376594af355bf08c234",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 0,
+      "change": {
+        "went to": "move"
+      },
+      "episode": "5ed6a15d4351c494fd80c70f446add3ffd9c87571bc814b97864ec7bed2e10de",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 8,
+      "batch": 0,
+      "change": {
+        "travelled to": "move"
+      },
+      "episode": "201990956ae209c23e0c71855cc3de37ddd9476bb23b40d8045cef2154387420",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 9,
+      "batch": 0,
+      "change": {
+        "journeyed to": "move"
+      },
+      "episode": "c563a20a082a3d76f5f08f663bb12dd6268df7d04b5ae5ca29b31d7fa1f591cc",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 10,
+      "batch": 0,
+      "change": {
+        "moved to": "move"
+      },
+      "episode": "526b2cd3fe641792ae8f11f85e64a30505085591d431eb3cf40a33ce2fac8d01",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 4,
+      "batch": 1,
+      "change": {
+        "got": "take"
+      },
+      "episode": "0f28ccc57a6f4f4ca44290153cf6f8c0df1cba6548025b51575043cbbda3c1e4",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 5,
+      "batch": 1,
+      "change": {
+        "dropped": "release"
+      },
+      "episode": "70b46b64657768d4ce2aa91f1dfead5ebddbd5ecff52228c94ab22a048e81844",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 1,
+      "change": {
+        "picked up": "take"
+      },
+      "episode": "d815d63e4e4051d76f6510db6de5f1d2f828a9fbb25ea3df18ba4fe327566a59",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 9,
+      "batch": 1,
+      "change": {
+        "discarded": "release"
+      },
+      "episode": "d1c381bbc3cdfd95505ec6b807270c0b126e927c57c67a8f84cb71d61be8b0e4",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 11,
+      "batch": 1,
+      "change": {
+        "grabbed": "take"
+      },
+      "episode": "6d6ed0d5852cb5bbb329f382d60fb2fcba5e4ba7a701227ccce8a6f670d358ff",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 13,
+      "batch": 1,
+      "change": {
+        "took": "take"
+      },
+      "episode": "e6f34824eaaf1da05c495e98a1915b95bdae0d5575ff3e1d9d8e43813c06bd9f",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 14,
+      "batch": 1,
+      "change": {
+        "left": "release"
+      },
+      "episode": "2c1de9a540f18060867b4b8a11a331b6aab7d5f7f2db78e6c6fedab85e4d4bd8",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 16,
+      "batch": 1,
+      "change": {
+        "put down": "release"
+      },
+      "episode": "8e4041ab6bc53814c8a05910cd69c449fdfabe70244fc2776a59f79dce5a730c",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 4,
+      "batch": 2,
+      "change": {
+        "is no longer in": "exclude"
+      },
+      "episode": "a0fb7fab077d0871f1f12d22a50973087a2a22005290c09ec28a83a3c8e8dab9",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 6,
+      "batch": 2,
+      "change": {
+        "is in": "move"
+      },
+      "episode": "2cdb74e7d9abe729f5370fd42525f27c5f3ed0d6e7c74105571df1849ff3d2c7",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 2,
+      "change": {
+        "is not in": "exclude"
+      },
+      "episode": "6b290a2570df337828fac927835636ed9e8c7a60f1a15e9285808acf701f6583",
+      "old_answer": "unknown",
+      "regressions": 0
+    }
+  ]
+}

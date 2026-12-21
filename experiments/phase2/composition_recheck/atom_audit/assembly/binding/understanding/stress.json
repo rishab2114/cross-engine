@@ -1,0 +1,10 @@
+[
+{"sentences":["Priya went to the plaza."],"question":"Where is Priya?","expected":"plaza"},
+{"sentences":["Priya headed to the plaza."],"question":"Where is Priya?","expected":"plaza"},
+{"sentences":["Priya went to the town square."],"question":"Where is Priya?","expected":"town square"},
+{"sentences":["Priya went to the plaza.","She picked up the key.","She travelled to the park."],"question":"Where is the key?","expected":"park"},
+{"sentences":["Priya went to the plaza.","The key was picked up by Priya."],"question":"Where is the key?","expected":"plaza"},
+{"sentences":["Priya went to the plaza.","Mira went to the shop.","She went to the park."],"question":"Where is Mira?","expected":"unknown"},
+{"sentences":["Priya went to the plaza.","Priya went to the shop."],"question":"Where was Priya before the shop?","expected":"plaza"},
+{"sentences":["Priya went to the plaza.","Priya is no longer in the plaza."],"question":"Where is Priya?","expected":"unknown"}
+]

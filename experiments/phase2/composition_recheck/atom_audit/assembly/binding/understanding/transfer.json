@@ -1,0 +1,195 @@
+{
+  "aliases": {
+    "discarded": "v11",
+    "dropped": "v7",
+    "got": "v5",
+    "grabbed": "v9",
+    "is in": "v10",
+    "is no longer in": "v2",
+    "is not in": "v1",
+    "journeyed to": "v12",
+    "left": "v8",
+    "moved to": "v14",
+    "picked up": "v13",
+    "put down": "v0",
+    "took": "v15",
+    "travelled to": "v3",
+    "went back to": "v6",
+    "went to": "v4"
+  },
+  "disputed": "v14",
+  "feedback": [
+    10,
+    16,
+    7
+  ],
+  "scores": {
+    "n": 8000,
+    "retained": 8000,
+    "unfamiliar_after": 8000,
+    "unfamiliar_before": 0
+  },
+  "seed": 213,
+  "trace": [
+    {
+      "asked": 3,
+      "batch": 0,
+      "change": {
+        "v6": "move"
+      },
+      "episode": "ed4cde1a7027567c48fbf1012154ea1a4bfd98eb96d4655a2896ca1946058334",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 0,
+      "change": {
+        "v4": "move"
+      },
+      "episode": "b6f079aa9decc23ea2e582a4a8bfc4eefaba14a062fff3ca0d0388cebd2f80c5",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 8,
+      "batch": 0,
+      "change": {
+        "v3": "move"
+      },
+      "episode": "a28525348c77ae258f79c6cf2a1172aaa1d1f459189872f84d2ece2480e47c95",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 9,
+      "batch": 0,
+      "change": {
+        "v12": "move"
+      },
+      "episode": "ffc2f54be66b7aeff294183261a9684b05fdcf51b8e7a1c0849220fea1c33764",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 10,
+      "batch": 0,
+      "change": {
+        "v14": "move"
+      },
+      "episode": "1f3681150a300fb3e81442e6cb67f80fa281fb9b918997e4f420d4a322b0ee89",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 4,
+      "batch": 1,
+      "change": {
+        "v5": "take"
+      },
+      "episode": "c1fdb3c9c47caeb271488b2d209731b1747257381aa40442ce88f74e90aef31b",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 5,
+      "batch": 1,
+      "change": {
+        "v7": "release"
+      },
+      "episode": "c32d3494517898efa0886f11c596bd7330043d177d5d79f849802c6aff90384b",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 1,
+      "change": {
+        "v13": "take"
+      },
+      "episode": "2da34a819eba41cadc6409a127948a3c928da71b36dda7401e162d2237767051",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 9,
+      "batch": 1,
+      "change": {
+        "v11": "release"
+      },
+      "episode": "4005b2ed6435211c9ec43df0ccb77ff40d0fc94e0e649dda1624b6d2c5ee1f4c",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 11,
+      "batch": 1,
+      "change": {
+        "v9": "take"
+      },
+      "episode": "e69760ea0ad8a25798a4a5dcc1c56233feb8a25fca344bc6b8bcf57bff8d2c4e",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 13,
+      "batch": 1,
+      "change": {
+        "v15": "take"
+      },
+      "episode": "a09c1dc086af10704d0f6af97edebe413df773e2a6b81affa4ee4814496ebf8f",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 14,
+      "batch": 1,
+      "change": {
+        "v8": "release"
+      },
+      "episode": "08e91b4878a41c353ac7ca2788df92224f46c64afaf1f20d1874ed0f9fb74fa8",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 16,
+      "batch": 1,
+      "change": {
+        "v0": "release"
+      },
+      "episode": "5edabe8dcd8918cad1f81c45d9ba5559830664fae0a22d7c8dee0a8fecbd90df",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 4,
+      "batch": 2,
+      "change": {
+        "v2": "exclude"
+      },
+      "episode": "92fd70a5b7639ee9fd3095cc2fb5b34035db677f0f6574e1260ec6b2ffb4f30f",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 6,
+      "batch": 2,
+      "change": {
+        "v10": "move"
+      },
+      "episode": "67b1ebd56bd14cabdbd5cbe64a0e23c591f7b87a3dcb135a53fe14761e2e88ec",
+      "old_answer": "unknown",
+      "regressions": 0
+    },
+    {
+      "asked": 7,
+      "batch": 2,
+      "change": {
+        "v1": "exclude"
+      },
+      "episode": "8616d0d047d7a5d1477c04d5276805dae7ca33d1ebd7a0783997f797cb9b8c45",
+      "old_answer": "unknown",
+      "regressions": 0
+    }
+  ]
+}
