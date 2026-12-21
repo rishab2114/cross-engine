@@ -1,0 +1,351 @@
+{
+  "records": 100,
+  "source": "6c5a43cf60dccc11f6bc81192093d941afbe0ad3509d4301a2d665e355382a81",
+  "tasks": {
+    "links": {
+      "cnn": {
+        "correct": 16,
+        "f1": 0.37209302325581395,
+        "gold": 57,
+        "precision": 0.5517241379310345,
+        "predicted": 29,
+        "recall": 0.2807017543859649
+      },
+      "cnn_bounded": {
+        "correct": 15,
+        "f1": 0.3488372093023256,
+        "gold": 57,
+        "precision": 0.5172413793103449,
+        "predicted": 29,
+        "recall": 0.2631578947368421
+      },
+      "cnn_coordinated": {
+        "correct": 16,
+        "f1": 0.3595505617977528,
+        "gold": 57,
+        "precision": 0.5,
+        "predicted": 32,
+        "recall": 0.2807017543859649
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          -0.1039545792920701,
+          0.05556693989071029
+        ],
+        "cnn_bounded": [
+          -0.13315556533067754,
+          0.047288554717429064
+        ],
+        "cnn_coordinated": [
+          -0.11280133719537427,
+          0.04306895360884071
+        ],
+        "union": [
+          -0.03423011191355644,
+          0.12316603967168234
+        ],
+        "union_bounded": [
+          -0.05340659089822127,
+          0.15946354650624803
+        ],
+        "union_coordinated": [
+          -0.04336222221068284,
+          0.14337864341989745
+        ]
+      },
+      "prior_base": {
+        "correct": 16,
+        "f1": 0.4,
+        "gold": 57,
+        "precision": 0.6956521739130435,
+        "predicted": 23,
+        "recall": 0.2807017543859649
+      },
+      "union": {
+        "correct": 21,
+        "f1": 0.4375,
+        "gold": 57,
+        "precision": 0.5384615384615384,
+        "predicted": 39,
+        "recall": 0.3684210526315789
+      },
+      "union_bounded": {
+        "correct": 21,
+        "f1": 0.4421052631578947,
+        "gold": 57,
+        "precision": 0.5526315789473685,
+        "predicted": 38,
+        "recall": 0.3684210526315789
+      },
+      "union_coordinated": {
+        "correct": 22,
+        "f1": 0.44,
+        "gold": 57,
+        "precision": 0.5116279069767442,
+        "predicted": 43,
+        "recall": 0.38596491228070173
+      }
+    },
+    "qualified": {
+      "cnn": {
+        "correct": 3,
+        "f1": 0.125,
+        "gold": 33,
+        "precision": 0.2,
+        "predicted": 15,
+        "recall": 0.09090909090909091
+      },
+      "cnn_bounded": {
+        "correct": 3,
+        "f1": 0.12244897959183673,
+        "gold": 33,
+        "precision": 0.1875,
+        "predicted": 16,
+        "recall": 0.09090909090909091
+      },
+      "cnn_coordinated": {
+        "correct": 3,
+        "f1": 0.12244897959183673,
+        "gold": 33,
+        "precision": 0.1875,
+        "predicted": 16,
+        "recall": 0.09090909090909091
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          -0.2755323508894315,
+          0.0016361629758286022
+        ],
+        "cnn_bounded": [
+          -0.27554325859833756,
+          0.0
+        ],
+        "cnn_coordinated": [
+          -0.27554325859833756,
+          0.0
+        ],
+        "union": [
+          -0.27557667713056627,
+          0.0
+        ],
+        "union_bounded": [
+          -0.27778347996089925,
+          0.0
+        ],
+        "union_coordinated": [
+          -0.27778347996089925,
+          0.0
+        ]
+      },
+      "prior_base": {
+        "correct": 6,
+        "f1": 0.23529411764705882,
+        "gold": 33,
+        "precision": 0.3333333333333333,
+        "predicted": 18,
+        "recall": 0.18181818181818182
+      },
+      "union": {
+        "correct": 3,
+        "f1": 0.12244897959183673,
+        "gold": 33,
+        "precision": 0.1875,
+        "predicted": 16,
+        "recall": 0.09090909090909091
+      },
+      "union_bounded": {
+        "correct": 3,
+        "f1": 0.12,
+        "gold": 33,
+        "precision": 0.17647058823529413,
+        "predicted": 17,
+        "recall": 0.09090909090909091
+      },
+      "union_coordinated": {
+        "correct": 3,
+        "f1": 0.12,
+        "gold": 33,
+        "precision": 0.17647058823529413,
+        "predicted": 17,
+        "recall": 0.09090909090909091
+      }
+    },
+    "shared": {
+      "cnn": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 6,
+        "recall": 0.0
+      },
+      "cnn_bounded": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 10,
+        "recall": 0.0
+      },
+      "cnn_coordinated": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 10,
+        "recall": 0.0
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          0.0,
+          0.0
+        ],
+        "cnn_bounded": [
+          0.0,
+          0.0
+        ],
+        "cnn_coordinated": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.0,
+          0.0
+        ],
+        "union_bounded": [
+          0.0,
+          0.38095238095238093
+        ],
+        "union_coordinated": [
+          0.0,
+          0.38095238095238093
+        ]
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": 0.0
+      },
+      "union": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 8,
+        "recall": 0.0
+      },
+      "union_bounded": {
+        "correct": 2,
+        "f1": 0.125,
+        "gold": 18,
+        "precision": 0.14285714285714285,
+        "predicted": 14,
+        "recall": 0.1111111111111111
+      },
+      "union_coordinated": {
+        "correct": 2,
+        "f1": 0.125,
+        "gold": 18,
+        "precision": 0.14285714285714285,
+        "predicted": 14,
+        "recall": 0.1111111111111111
+      }
+    },
+    "spans": {
+      "cnn": {
+        "correct": 18,
+        "f1": 0.46153846153846156,
+        "gold": 48,
+        "precision": 0.6,
+        "predicted": 30,
+        "recall": 0.375
+      },
+      "cnn_bounded": {
+        "correct": 18,
+        "f1": 0.46153846153846156,
+        "gold": 48,
+        "precision": 0.6,
+        "predicted": 30,
+        "recall": 0.375
+      },
+      "cnn_coordinated": {
+        "correct": 18,
+        "f1": 0.46153846153846156,
+        "gold": 48,
+        "precision": 0.6,
+        "predicted": 30,
+        "recall": 0.375
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          -0.07225647835530422,
+          0.10809753344333259
+        ],
+        "cnn_bounded": [
+          -0.07225647835530422,
+          0.10809753344333259
+        ],
+        "cnn_coordinated": [
+          -0.07225647835530422,
+          0.10809753344333259
+        ],
+        "union": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ],
+        "union_bounded": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ],
+        "union_coordinated": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ]
+      },
+      "prior_base": {
+        "correct": 17,
+        "f1": 0.4473684210526316,
+        "gold": 48,
+        "precision": 0.6071428571428571,
+        "predicted": 28,
+        "recall": 0.3541666666666667
+      },
+      "union": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      },
+      "union_bounded": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      },
+      "union_coordinated": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      }
+    }
+  },
+  "wrong_links_between_gold_spans": {
+    "cnn": 0,
+    "cnn_bounded": 1,
+    "cnn_coordinated": 1,
+    "prior_base": 0,
+    "union": 0,
+    "union_bounded": 1,
+    "union_coordinated": 1
+  }
+}

@@ -1,0 +1,880 @@
+{
+  "claims": {
+    "candidates": 6,
+    "links": {
+      "correct": 0,
+      "f1": 0.0,
+      "gold": 57,
+      "precision": 0.0,
+      "predicted": 6,
+      "recall": 0.0
+    },
+    "qualified": {
+      "correct": 0,
+      "f1": 0.0,
+      "gold": 33,
+      "precision": 0.0,
+      "predicted": 6,
+      "recall": 0.0
+    },
+    "rows": [
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 0,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 1,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 2,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 3,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 4,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 5,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 6,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 7,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 8,
+        "true": 0
+      },
+      {
+        "gold": 4,
+        "pred": 0,
+        "row": 9,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 10,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 11,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 12,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 13,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 14,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 15,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 16,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 17,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 18,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 19,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 20,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 21,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 22,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 23,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 24,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 25,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 26,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 27,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 28,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 29,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 30,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 31,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 32,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 33,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 34,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 35,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 36,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 37,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 38,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 39,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 40,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 41,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 42,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 43,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 44,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 45,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 46,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 47,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 48,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 49,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 50,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 51,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 52,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 53,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 54,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 55,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 56,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 57,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 58,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 1,
+        "row": 59,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 60,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 61,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 62,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 63,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 64,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 65,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 66,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 67,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 68,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 69,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 70,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 71,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 72,
+        "true": 0
+      },
+      {
+        "gold": 3,
+        "pred": 0,
+        "row": 73,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 74,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 75,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 76,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 77,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 78,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 79,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 80,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 81,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 82,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 83,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 84,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 1,
+        "row": 85,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 86,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 1,
+        "row": 87,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 88,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 89,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 90,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 91,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 92,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 93,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 94,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 95,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 96,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 97,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 98,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 0,
+        "row": 99,
+        "true": 0
+      }
+    ],
+    "sentences": 6
+  },
+  "cord": {
+    "candidates": 3,
+    "links": {
+      "correct": 0,
+      "f1": 0.0,
+      "gold": 9,
+      "precision": 0.0,
+      "predicted": 3,
+      "recall": 0.0
+    },
+    "qualified": {
+      "correct": 0,
+      "f1": 0.0,
+      "gold": 8,
+      "precision": 0.0,
+      "predicted": 3,
+      "recall": 0.0
+    },
+    "rows": [
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 0,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 1,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 2,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 3,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 4,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 5,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 6,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 7,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 2,
+        "row": 8,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 9,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 10,
+        "true": 0
+      },
+      {
+        "gold": 2,
+        "pred": 1,
+        "row": 11,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 12,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 13,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 14,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 15,
+        "true": 0
+      },
+      {
+        "gold": 0,
+        "pred": 0,
+        "row": 16,
+        "true": 0
+      },
+      {
+        "gold": 1,
+        "pred": 0,
+        "row": 17,
+        "true": 0
+      }
+    ],
+    "sentences": 2
+  },
+  "input": {
+    "candidates": 29,
+    "links": {
+      "correct": 29,
+      "f1": 0.9830508474576272,
+      "gold": 30,
+      "precision": 1.0,
+      "predicted": 29,
+      "recall": 0.9666666666666667
+    },
+    "rows": [
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 0,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 1,
+        "true": 2
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 2,
+        "true": 1
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 3,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 4,
+        "true": 2
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 5,
+        "true": 1
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 6,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 7,
+        "true": 2
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 8,
+        "true": 1
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 9,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 10,
+        "true": 2
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 11,
+        "true": 1
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 12,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 13,
+        "true": 2
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 14,
+        "true": 1
+      },
+      {
+        "gold": 2,
+        "pred": 2,
+        "row": 15,
+        "true": 2
+      },
+      {
+        "gold": 2,
+        "pred": 1,
+        "row": 16,
+        "true": 1
+      },
+      {
+        "gold": 1,
+        "pred": 1,
+        "row": 17,
+        "true": 1
+      }
+    ],
+    "sentences": 18
+  },
+  "sentences": {
+    "candidates": 60,
+    "sentences": 49
+  }
+}

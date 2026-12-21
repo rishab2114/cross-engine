@@ -1,0 +1,351 @@
+{
+  "records": 18,
+  "source": "58ec1e4bdcd97c8ea5a02b2f2d1f335f0949c6c89a42b64e957cb341f4453a9c",
+  "tasks": {
+    "links": {
+      "cnn": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "cnn_bounded": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "cnn_coordinated": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "cnn_bounded": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "cnn_coordinated": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "union": [
+          -0.2,
+          0.0
+        ],
+        "union_bounded": [
+          -0.17433024491848023,
+          0.0
+        ],
+        "union_coordinated": [
+          -0.2,
+          0.0
+        ]
+      },
+      "prior_base": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      },
+      "union": {
+        "correct": 1,
+        "f1": 0.1111111111111111,
+        "gold": 9,
+        "precision": 0.1111111111111111,
+        "predicted": 9,
+        "recall": 0.1111111111111111
+      },
+      "union_bounded": {
+        "correct": 1,
+        "f1": 0.11764705882352941,
+        "gold": 9,
+        "precision": 0.125,
+        "predicted": 8,
+        "recall": 0.1111111111111111
+      },
+      "union_coordinated": {
+        "correct": 1,
+        "f1": 0.1111111111111111,
+        "gold": 9,
+        "precision": 0.1111111111111111,
+        "predicted": 9,
+        "recall": 0.1111111111111111
+      }
+    },
+    "qualified": {
+      "cnn": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "cnn_bounded": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "cnn_coordinated": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          0.0,
+          0.0
+        ],
+        "cnn_bounded": [
+          0.0,
+          0.0
+        ],
+        "cnn_coordinated": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.0,
+          0.0
+        ],
+        "union_bounded": [
+          0.0,
+          0.0
+        ],
+        "union_coordinated": [
+          0.0,
+          0.0
+        ]
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "union": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0
+      },
+      "union_bounded": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0
+      },
+      "union_coordinated": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0
+      }
+    },
+    "shared": {
+      "cnn": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      },
+      "cnn_bounded": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      },
+      "cnn_coordinated": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          0.0,
+          0.0
+        ],
+        "cnn_bounded": [
+          0.0,
+          0.0
+        ],
+        "cnn_coordinated": [
+          0.0,
+          0.0
+        ],
+        "union": [
+          0.0,
+          0.0
+        ],
+        "union_bounded": [
+          0.0,
+          0.0
+        ],
+        "union_coordinated": [
+          0.0,
+          0.0
+        ]
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      },
+      "union": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": null
+      },
+      "union_bounded": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null
+      },
+      "union_coordinated": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": null
+      }
+    },
+    "spans": {
+      "cnn": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "cnn_bounded": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "cnn_coordinated": {
+        "correct": 1,
+        "f1": 0.15384615384615385,
+        "gold": 9,
+        "precision": 0.25,
+        "predicted": 4,
+        "recall": 0.1111111111111111
+      },
+      "delta_vs_prior95": {
+        "cnn": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "cnn_bounded": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "cnn_coordinated": [
+          -0.08391608391608385,
+          0.0
+        ],
+        "union": [
+          -0.16666666666666669,
+          0.0
+        ],
+        "union_bounded": [
+          -0.16666666666666669,
+          0.0
+        ],
+        "union_coordinated": [
+          -0.16666666666666669,
+          0.0
+        ]
+      },
+      "prior_base": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      },
+      "union": {
+        "correct": 1,
+        "f1": 0.11764705882352941,
+        "gold": 9,
+        "precision": 0.125,
+        "predicted": 8,
+        "recall": 0.1111111111111111
+      },
+      "union_bounded": {
+        "correct": 1,
+        "f1": 0.11764705882352941,
+        "gold": 9,
+        "precision": 0.125,
+        "predicted": 8,
+        "recall": 0.1111111111111111
+      },
+      "union_coordinated": {
+        "correct": 1,
+        "f1": 0.11764705882352941,
+        "gold": 9,
+        "precision": 0.125,
+        "predicted": 8,
+        "recall": 0.1111111111111111
+      }
+    }
+  },
+  "wrong_links_between_gold_spans": {
+    "cnn": 0,
+    "cnn_bounded": 0,
+    "cnn_coordinated": 0,
+    "prior_base": 0,
+    "union": 0,
+    "union_bounded": 0,
+    "union_coordinated": 0
+  }
+}

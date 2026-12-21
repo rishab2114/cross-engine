@@ -1,0 +1,78 @@
+{
+  "claims": {
+    "oracle_spans": {
+      "correct": 92,
+      "f1": 0.8720379146919431,
+      "gold": 117,
+      "opposite": 1,
+      "precision": 0.9787234042553191,
+      "predicted": 94,
+      "recall": 0.7863247863247863
+    },
+    "predicted": {
+      "correct": 66,
+      "f1": 0.6839378238341969,
+      "gold": 117,
+      "opposite": 1,
+      "precision": 0.868421052631579,
+      "predicted": 76,
+      "recall": 0.5641025641025641
+    },
+    "predicted_positive": {
+      "correct": 63,
+      "f1": 0.5142857142857142,
+      "gold": 117,
+      "opposite": 13,
+      "precision": 0.4921875,
+      "predicted": 128,
+      "recall": 0.5384615384615384
+    },
+    "prior_positive": {
+      "correct": 89,
+      "f1": 0.6402877697841727,
+      "gold": 117,
+      "opposite": 28,
+      "precision": 0.5527950310559007,
+      "predicted": 161,
+      "recall": 0.7606837606837606
+    }
+  },
+  "cord": {
+    "oracle_spans": {
+      "correct": 15,
+      "f1": 0.75,
+      "gold": 24,
+      "opposite": 0,
+      "precision": 0.9375,
+      "predicted": 16,
+      "recall": 0.625
+    },
+    "predicted": {
+      "correct": 14,
+      "f1": 0.6829268292682927,
+      "gold": 24,
+      "opposite": 0,
+      "precision": 0.8235294117647058,
+      "predicted": 17,
+      "recall": 0.5833333333333334
+    },
+    "predicted_positive": {
+      "correct": 11,
+      "f1": 0.4489795918367347,
+      "gold": 24,
+      "opposite": 5,
+      "precision": 0.44,
+      "predicted": 25,
+      "recall": 0.4583333333333333
+    },
+    "prior_positive": {
+      "correct": 19,
+      "f1": 0.6909090909090909,
+      "gold": 24,
+      "opposite": 5,
+      "precision": 0.6129032258064516,
+      "predicted": 31,
+      "recall": 0.7916666666666666
+    }
+  }
+}

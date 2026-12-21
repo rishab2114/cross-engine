@@ -1,0 +1,302 @@
+{
+  "records": 18,
+  "source": "58ec1e4bdcd97c8ea5a02b2f2d1f335f0949c6c89a42b64e957cb341f4453a9c",
+  "tasks": {
+    "links": {
+      "delta_vs_prior95": {
+        "expanded_base": [
+          -0.16666666666666669,
+          0.0
+        ],
+        "expanded_broadcast": [
+          -0.1777777777777778,
+          0.0
+        ],
+        "expanded_scoped": [
+          -0.1333333333333333,
+          0.0
+        ],
+        "prior_broadcast": [
+          -0.09999999999999998,
+          0.0
+        ],
+        "prior_scoped": [
+          0.0,
+          0.0
+        ]
+      },
+      "expanded_base": {
+        "correct": 1,
+        "f1": 0.13333333333333333,
+        "gold": 9,
+        "precision": 0.16666666666666666,
+        "predicted": 6,
+        "recall": 0.1111111111111111
+      },
+      "expanded_broadcast": {
+        "correct": 1,
+        "f1": 0.13333333333333333,
+        "gold": 9,
+        "precision": 0.16666666666666666,
+        "predicted": 6,
+        "recall": 0.1111111111111111
+      },
+      "expanded_scoped": {
+        "correct": 1,
+        "f1": 0.14285714285714285,
+        "gold": 9,
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.1111111111111111
+      },
+      "prior_base": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      },
+      "prior_broadcast": {
+        "correct": 1,
+        "f1": 0.16666666666666666,
+        "gold": 9,
+        "precision": 0.3333333333333333,
+        "predicted": 3,
+        "recall": 0.1111111111111111
+      },
+      "prior_scoped": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      }
+    },
+    "qualified": {
+      "delta_vs_prior95": {
+        "expanded_base": [
+          0.0,
+          0.0
+        ],
+        "expanded_broadcast": [
+          0.0,
+          0.0
+        ],
+        "expanded_scoped": [
+          0.0,
+          0.0
+        ],
+        "prior_broadcast": [
+          0.0,
+          0.0
+        ],
+        "prior_scoped": [
+          0.0,
+          0.0
+        ]
+      },
+      "expanded_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": 0.0
+      },
+      "expanded_broadcast": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0
+      },
+      "expanded_scoped": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": 0.0,
+        "predicted": 1,
+        "recall": 0.0
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "prior_broadcast": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      },
+      "prior_scoped": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 8,
+        "precision": null,
+        "predicted": 0,
+        "recall": 0.0
+      }
+    },
+    "shared": {
+      "delta_vs_prior95": {
+        "expanded_base": [
+          0.0,
+          0.0
+        ],
+        "expanded_broadcast": [
+          0.0,
+          0.0
+        ],
+        "expanded_scoped": [
+          0.0,
+          0.0
+        ],
+        "prior_broadcast": [
+          0.0,
+          0.0
+        ],
+        "prior_scoped": [
+          0.0,
+          0.0
+        ]
+      },
+      "expanded_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": null
+      },
+      "expanded_broadcast": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": null
+      },
+      "expanded_scoped": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      },
+      "prior_broadcast": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 0,
+        "precision": 0.0,
+        "predicted": 2,
+        "recall": null
+      },
+      "prior_scoped": {
+        "correct": 0,
+        "f1": null,
+        "gold": 0,
+        "precision": null,
+        "predicted": 0,
+        "recall": null
+      }
+    },
+    "spans": {
+      "delta_vs_prior95": {
+        "expanded_base": [
+          -0.11428571428571432,
+          0.0
+        ],
+        "expanded_broadcast": [
+          -0.11428571428571432,
+          0.0
+        ],
+        "expanded_scoped": [
+          -0.11428571428571432,
+          0.0
+        ],
+        "prior_broadcast": [
+          0.0,
+          0.0
+        ],
+        "prior_scoped": [
+          0.0,
+          0.0
+        ]
+      },
+      "expanded_base": {
+        "correct": 1,
+        "f1": 0.14285714285714285,
+        "gold": 9,
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.1111111111111111
+      },
+      "expanded_broadcast": {
+        "correct": 1,
+        "f1": 0.14285714285714285,
+        "gold": 9,
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.1111111111111111
+      },
+      "expanded_scoped": {
+        "correct": 1,
+        "f1": 0.14285714285714285,
+        "gold": 9,
+        "precision": 0.2,
+        "predicted": 5,
+        "recall": 0.1111111111111111
+      },
+      "prior_base": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      },
+      "prior_broadcast": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      },
+      "prior_scoped": {
+        "correct": 1,
+        "f1": 0.18181818181818182,
+        "gold": 9,
+        "precision": 0.5,
+        "predicted": 2,
+        "recall": 0.1111111111111111
+      }
+    }
+  },
+  "wrong_links_between_gold_spans": {
+    "expanded_base": 0,
+    "expanded_broadcast": 0,
+    "expanded_scoped": 0,
+    "prior_base": 0,
+    "prior_broadcast": 0,
+    "prior_scoped": 0
+  }
+}

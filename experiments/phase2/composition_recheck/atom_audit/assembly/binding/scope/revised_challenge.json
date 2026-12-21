@@ -1,0 +1,351 @@
+{
+  "cases": [
+    {
+      "domain": "transport",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "transport",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "transport",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "transport",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "transport",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "transport",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "transport",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    },
+    {
+      "domain": "economics",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "economics",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "economics",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "economics",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "economics",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "economics",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "economics",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    },
+    {
+      "domain": "physics",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "physics",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "physics",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "physics",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "physics",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "physics",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "physics",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    },
+    {
+      "domain": "computing",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "computing",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "computing",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "computing",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "computing",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "computing",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "computing",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    },
+    {
+      "domain": "ecology",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "ecology",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "ecology",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "ecology",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "ecology",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "ecology",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "ecology",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    },
+    {
+      "domain": "materials",
+      "got": "aligned",
+      "wanted": "aligned"
+    },
+    {
+      "domain": "materials",
+      "got": "reversed",
+      "wanted": "reversed"
+    },
+    {
+      "domain": "materials",
+      "got": "negation_conflict",
+      "wanted": "negation_conflict"
+    },
+    {
+      "domain": "materials",
+      "got": "opposed_direction",
+      "wanted": "opposed_direction"
+    },
+    {
+      "domain": "materials",
+      "got": "different_scope",
+      "wanted": "different_scope"
+    },
+    {
+      "domain": "materials",
+      "got": "modality_mismatch",
+      "wanted": "modality_mismatch"
+    },
+    {
+      "domain": "materials",
+      "got": "different_relation",
+      "wanted": "different_relation"
+    }
+  ],
+  "correct": {
+    "aligned": 6,
+    "different_relation": 6,
+    "different_scope": 6,
+    "modality_mismatch": 6,
+    "negation_conflict": 6,
+    "opposed_direction": 6,
+    "reversed": 6
+  },
+  "scope": [
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "transport",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "transport",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "transport",
+      "form": "separate",
+      "scoped": true
+    },
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "economics",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "economics",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "economics",
+      "form": "separate",
+      "scoped": true
+    },
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "physics",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "physics",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "physics",
+      "form": "separate",
+      "scoped": true
+    },
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "computing",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "computing",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "computing",
+      "form": "separate",
+      "scoped": true
+    },
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "ecology",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "ecology",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "ecology",
+      "form": "separate",
+      "scoped": true
+    },
+    {
+      "base": false,
+      "broadcast": true,
+      "domain": "materials",
+      "form": "shared",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "materials",
+      "form": "contrast",
+      "scoped": true
+    },
+    {
+      "base": true,
+      "broadcast": false,
+      "domain": "materials",
+      "form": "separate",
+      "scoped": true
+    }
+  ]
+}

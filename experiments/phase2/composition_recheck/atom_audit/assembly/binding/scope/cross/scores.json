@@ -1,0 +1,42 @@
+{
+  "bounded": {
+    "correct": 1,
+    "f1": 0.06451612903225806,
+    "gold": 30,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.03333333333333333
+  },
+  "no_sharing": {
+    "correct": 1,
+    "f1": 0.06451612903225806,
+    "gold": 30,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.03333333333333333
+  },
+  "preserved": {
+    "correct": 1,
+    "f1": 0.06451612903225806,
+    "gold": 30,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.03333333333333333
+  },
+  "prior_base": {
+    "correct": 0,
+    "f1": 0.0,
+    "gold": 30,
+    "precision": null,
+    "predicted": 0,
+    "recall": 0.0
+  },
+  "prior_plus_shared": {
+    "correct": 0,
+    "f1": 0.0,
+    "gold": 30,
+    "precision": null,
+    "predicted": 0,
+    "recall": 0.0
+  }
+}

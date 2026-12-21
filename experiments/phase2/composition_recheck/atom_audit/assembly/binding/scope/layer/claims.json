@@ -1,0 +1,253 @@
+{
+  "records": 100,
+  "source": "6c5a43cf60dccc11f6bc81192093d941afbe0ad3509d4301a2d665e355382a81",
+  "tasks": {
+    "links": {
+      "bounded": {
+        "correct": 20,
+        "f1": 0.43478260869565216,
+        "gold": 57,
+        "precision": 0.5714285714285714,
+        "predicted": 35,
+        "recall": 0.3508771929824561
+      },
+      "delta_vs_prior95": {
+        "bounded": [
+          -0.06081887077543604,
+          0.1486600253879944
+        ],
+        "no_sharing": [
+          -0.024842484262330093,
+          0.12028180488210626
+        ],
+        "preserved": [
+          -0.03665753385561596,
+          0.14547804873211204
+        ],
+        "prior_plus_shared": [
+          -0.029805410860154462,
+          0.05501914353996969
+        ]
+      },
+      "no_sharing": {
+        "correct": 20,
+        "f1": 0.43956043956043955,
+        "gold": 57,
+        "precision": 0.5882352941176471,
+        "predicted": 34,
+        "recall": 0.3508771929824561
+      },
+      "preserved": {
+        "correct": 21,
+        "f1": 0.4421052631578947,
+        "gold": 57,
+        "precision": 0.5526315789473685,
+        "predicted": 38,
+        "recall": 0.3684210526315789
+      },
+      "prior_base": {
+        "correct": 16,
+        "f1": 0.4,
+        "gold": 57,
+        "precision": 0.6956521739130435,
+        "predicted": 23,
+        "recall": 0.2807017543859649
+      },
+      "prior_plus_shared": {
+        "correct": 17,
+        "f1": 0.40476190476190477,
+        "gold": 57,
+        "precision": 0.6296296296296297,
+        "predicted": 27,
+        "recall": 0.2982456140350877
+      }
+    },
+    "qualified": {
+      "bounded": {
+        "correct": 5,
+        "f1": 0.18181818181818182,
+        "gold": 33,
+        "precision": 0.22727272727272727,
+        "predicted": 22,
+        "recall": 0.15151515151515152
+      },
+      "delta_vs_prior95": {
+        "bounded": [
+          -0.13298758865248225,
+          -0.002018429913166764
+        ],
+        "no_sharing": [
+          -0.0761904761904762,
+          0.0
+        ],
+        "preserved": [
+          -0.0761904761904762,
+          0.0
+        ],
+        "prior_plus_shared": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_sharing": {
+        "correct": 6,
+        "f1": 0.20689655172413793,
+        "gold": 33,
+        "precision": 0.24,
+        "predicted": 25,
+        "recall": 0.18181818181818182
+      },
+      "preserved": {
+        "correct": 6,
+        "f1": 0.20689655172413793,
+        "gold": 33,
+        "precision": 0.24,
+        "predicted": 25,
+        "recall": 0.18181818181818182
+      },
+      "prior_base": {
+        "correct": 6,
+        "f1": 0.23529411764705882,
+        "gold": 33,
+        "precision": 0.3333333333333333,
+        "predicted": 18,
+        "recall": 0.18181818181818182
+      },
+      "prior_plus_shared": {
+        "correct": 6,
+        "f1": 0.23529411764705882,
+        "gold": 33,
+        "precision": 0.3333333333333333,
+        "predicted": 18,
+        "recall": 0.18181818181818182
+      }
+    },
+    "shared": {
+      "bounded": {
+        "correct": 2,
+        "f1": 0.13333333333333333,
+        "gold": 18,
+        "precision": 0.16666666666666666,
+        "predicted": 12,
+        "recall": 0.1111111111111111
+      },
+      "delta_vs_prior95": {
+        "bounded": [
+          0.0,
+          0.40052631578947084
+        ],
+        "no_sharing": [
+          0.0,
+          0.0
+        ],
+        "preserved": [
+          0.0,
+          0.40052631578947084
+        ],
+        "prior_plus_shared": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_sharing": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 6,
+        "recall": 0.0
+      },
+      "preserved": {
+        "correct": 2,
+        "f1": 0.13333333333333333,
+        "gold": 18,
+        "precision": 0.16666666666666666,
+        "predicted": 12,
+        "recall": 0.1111111111111111
+      },
+      "prior_base": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 4,
+        "recall": 0.0
+      },
+      "prior_plus_shared": {
+        "correct": 0,
+        "f1": 0.0,
+        "gold": 18,
+        "precision": 0.0,
+        "predicted": 8,
+        "recall": 0.0
+      }
+    },
+    "spans": {
+      "bounded": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      },
+      "delta_vs_prior95": {
+        "bounded": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ],
+        "no_sharing": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ],
+        "preserved": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ],
+        "prior_plus_shared": [
+          -0.009059325504286569,
+          0.16901681750300362
+        ]
+      },
+      "no_sharing": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      },
+      "preserved": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      },
+      "prior_base": {
+        "correct": 17,
+        "f1": 0.4473684210526316,
+        "gold": 48,
+        "precision": 0.6071428571428571,
+        "predicted": 28,
+        "recall": 0.3541666666666667
+      },
+      "prior_plus_shared": {
+        "correct": 23,
+        "f1": 0.5168539325842697,
+        "gold": 48,
+        "precision": 0.5609756097560976,
+        "predicted": 41,
+        "recall": 0.4791666666666667
+      }
+    }
+  },
+  "wrong_links_between_gold_spans": {
+    "bounded": 1,
+    "no_sharing": 0,
+    "preserved": 1,
+    "prior_base": 0,
+    "prior_plus_shared": 1
+  }
+}

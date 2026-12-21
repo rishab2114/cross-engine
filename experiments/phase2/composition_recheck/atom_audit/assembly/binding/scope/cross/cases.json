@@ -1,0 +1,668 @@
+[
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "transport",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          5,
+          6
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          8,
+          9
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "transport",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          5,
+          6
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          11,
+          12
+        ],
+        [
+          "qualifier",
+          8,
+          10
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "transport",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          5,
+          6
+        ],
+        [
+          "qualifier",
+          0,
+          3
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "economics",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "economics",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          7,
+          9
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "economics",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "physics",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [
+        [
+          [
+            "association",
+            4,
+            5
+          ],
+          [
+            "qualifier",
+            0,
+            2
+          ],
+          "modifier"
+        ]
+      ],
+      "no_sharing": [
+        [
+          [
+            "association",
+            4,
+            5
+          ],
+          [
+            "qualifier",
+            0,
+            2
+          ],
+          "modifier"
+        ]
+      ],
+      "preserved": [
+        [
+          [
+            "association",
+            4,
+            5
+          ],
+          [
+            "qualifier",
+            0,
+            2
+          ],
+          "modifier"
+        ]
+      ],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "physics",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          7,
+          9
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "physics",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "computing",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "computing",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          7,
+          9
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "computing",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "ecology",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "ecology",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          7,
+          9
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "ecology",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "materials",
+    "form": "shared",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          7,
+          8
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "materials",
+    "form": "contrast",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ],
+      [
+        [
+          "association",
+          10,
+          11
+        ],
+        [
+          "qualifier",
+          7,
+          9
+        ],
+        "modifier"
+      ]
+    ]
+  },
+  {
+    "arms": {
+      "bounded": [],
+      "no_sharing": [],
+      "preserved": [],
+      "prior_base": [],
+      "prior_plus_shared": []
+    },
+    "field": "materials",
+    "form": "separate",
+    "gold": [
+      [
+        [
+          "association",
+          4,
+          5
+        ],
+        [
+          "qualifier",
+          0,
+          2
+        ],
+        "modifier"
+      ]
+    ]
+  }
+]
