@@ -1,0 +1,946 @@
+{
+  "cord_raw": {
+    "breakdown": {
+      "joint": {
+        "any_missing": 1,
+        "condition": 1,
+        "partial_condition": 1
+      },
+      "prior": {
+        "any_missing": 1,
+        "arg0": 1,
+        "condition": 1,
+        "no_overlap": 1
+      },
+      "scope": {
+        "any_missing": 1,
+        "arg0": 1,
+        "condition": 1,
+        "no_overlap": 1
+      }
+    },
+    "changed": 0,
+    "metrics": {
+      "agreement": {
+        "qualified": [
+          0,
+          0,
+          1,
+          0.0
+        ]
+      },
+      "disagreement": {
+        "qualified": [
+          0,
+          11,
+          1,
+          0.0
+        ]
+      },
+      "generated": {
+        "qualified": [
+          0,
+          7,
+          1,
+          0.0
+        ]
+      },
+      "generated_scope": {
+        "qualified": [
+          0,
+          4,
+          1,
+          0.0
+        ]
+      },
+      "joint": {
+        "association": [
+          6,
+          11,
+          7,
+          0.6667
+        ],
+        "factor": [
+          10,
+          25,
+          14,
+          0.5128
+        ],
+        "links": [
+          1,
+          17,
+          2,
+          0.1053
+        ],
+        "qualified": [
+          0,
+          8,
+          1,
+          0.0
+        ],
+        "shared": [
+          0,
+          16,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          7,
+          2,
+          0.2222
+        ],
+        "triples": [
+          2,
+          10,
+          6,
+          0.25
+        ]
+      },
+      "prior": {
+        "association": [
+          6,
+          9,
+          7,
+          0.75
+        ],
+        "factor": [
+          9,
+          13,
+          14,
+          0.6667
+        ],
+        "links": [
+          1,
+          2,
+          2,
+          0.5
+        ],
+        "qualified": [
+          0,
+          0,
+          1,
+          0.0
+        ],
+        "shared": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          2,
+          2,
+          0.5
+        ],
+        "triples": [
+          0,
+          0,
+          6,
+          0.0
+        ]
+      },
+      "scope": {
+        "association": [
+          6,
+          9,
+          7,
+          0.75
+        ],
+        "factor": [
+          9,
+          13,
+          14,
+          0.6667
+        ],
+        "links": [
+          1,
+          4,
+          2,
+          0.3333
+        ],
+        "qualified": [
+          0,
+          0,
+          1,
+          0.0
+        ],
+        "shared": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          4,
+          2,
+          0.3333
+        ],
+        "triples": [
+          0,
+          0,
+          6,
+          0.0
+        ]
+      },
+      "union": {
+        "qualified": [
+          0,
+          11,
+          1,
+          0.0
+        ]
+      }
+    },
+    "n": 6
+  },
+  "cord_tokens": {
+    "breakdown": {
+      "joint": {
+        "any_missing": 8,
+        "arg0": 3,
+        "arg1": 1,
+        "condition": 8,
+        "core_exact": 1,
+        "no_overlap": 5,
+        "partial_condition": 3,
+        "predicate": 1
+      },
+      "prior": {
+        "any_missing": 8,
+        "arg0": 3,
+        "arg1": 1,
+        "condition": 8,
+        "core_exact": 3,
+        "no_overlap": 8,
+        "predicate": 2
+      },
+      "scope": {
+        "any_missing": 8,
+        "arg0": 3,
+        "arg1": 1,
+        "condition": 8,
+        "core_exact": 3,
+        "no_overlap": 6,
+        "partial_condition": 2,
+        "predicate": 2
+      }
+    },
+    "changed": 0,
+    "metrics": {
+      "agreement": {
+        "qualified": [
+          0,
+          0,
+          8,
+          0.0
+        ]
+      },
+      "disagreement": {
+        "qualified": [
+          0,
+          25,
+          8,
+          0.0
+        ]
+      },
+      "generated": {
+        "qualified": [
+          0,
+          19,
+          8,
+          0.0
+        ]
+      },
+      "generated_scope": {
+        "qualified": [
+          0,
+          6,
+          8,
+          0.0
+        ]
+      },
+      "joint": {
+        "association": [
+          25,
+          36,
+          31,
+          0.7463
+        ],
+        "factor": [
+          38,
+          97,
+          63,
+          0.475
+        ],
+        "links": [
+          1,
+          32,
+          9,
+          0.0488
+        ],
+        "qualified": [
+          0,
+          77,
+          8,
+          0.0
+        ],
+        "shared": [
+          0,
+          25,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          19,
+          9,
+          0.0714
+        ],
+        "triples": [
+          6,
+          71,
+          33,
+          0.1154
+        ]
+      },
+      "oracle_generator": {
+        "qualified": [
+          2,
+          8,
+          8,
+          0.25
+        ]
+      },
+      "oracle_spans": {
+        "association": [
+          31,
+          31,
+          31,
+          1.0
+        ],
+        "factor": [
+          63,
+          63,
+          63,
+          1.0
+        ],
+        "links": [
+          9,
+          13,
+          9,
+          0.8182
+        ],
+        "qualified": [
+          2,
+          10,
+          8,
+          0.2222
+        ],
+        "shared": [
+          0,
+          8,
+          0,
+          0.0
+        ],
+        "spans": [
+          9,
+          9,
+          9,
+          1.0
+        ],
+        "triples": [
+          10,
+          24,
+          33,
+          0.3509
+        ]
+      },
+      "prior": {
+        "association": [
+          21,
+          25,
+          31,
+          0.75
+        ],
+        "factor": [
+          44,
+          63,
+          63,
+          0.6984
+        ],
+        "links": [
+          1,
+          2,
+          9,
+          0.1818
+        ],
+        "qualified": [
+          0,
+          0,
+          8,
+          0.0
+        ],
+        "shared": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          2,
+          9,
+          0.1818
+        ],
+        "triples": [
+          6,
+          15,
+          33,
+          0.25
+        ]
+      },
+      "scope": {
+        "association": [
+          21,
+          25,
+          31,
+          0.75
+        ],
+        "factor": [
+          44,
+          63,
+          63,
+          0.6984
+        ],
+        "links": [
+          1,
+          8,
+          9,
+          0.1176
+        ],
+        "qualified": [
+          0,
+          1,
+          8,
+          0.0
+        ],
+        "shared": [
+          0,
+          2,
+          0,
+          0.0
+        ],
+        "spans": [
+          1,
+          8,
+          9,
+          0.1176
+        ],
+        "triples": [
+          6,
+          15,
+          33,
+          0.25
+        ]
+      },
+      "union": {
+        "qualified": [
+          0,
+          25,
+          8,
+          0.0
+        ]
+      }
+    },
+    "n": 18
+  },
+  "pubmed_raw": {
+    "breakdown": {
+      "joint": {
+        "any_missing": 33,
+        "arg0": 22,
+        "arg1": 16,
+        "condition": 31,
+        "core_exact": 3,
+        "link_exact": 2,
+        "no_overlap": 10,
+        "partial_condition": 21,
+        "predicate": 5
+      },
+      "prior": {
+        "any_missing": 28,
+        "arg0": 19,
+        "arg1": 14,
+        "binding_only": 1,
+        "condition": 21,
+        "core_exact": 6,
+        "exact": 4,
+        "link_exact": 11,
+        "no_overlap": 19,
+        "partial_condition": 2,
+        "predicate": 12
+      },
+      "scope": {
+        "any_missing": 26,
+        "arg0": 19,
+        "arg1": 14,
+        "binding_only": 4,
+        "condition": 17,
+        "core_exact": 6,
+        "exact": 3,
+        "link_exact": 12,
+        "no_overlap": 15,
+        "partial_condition": 2,
+        "predicate": 12
+      }
+    },
+    "changed": 18,
+    "metrics": {
+      "agreement": {
+        "qualified": [
+          2,
+          13,
+          33,
+          0.087
+        ]
+      },
+      "disagreement": {
+        "qualified": [
+          2,
+          100,
+          33,
+          0.0301
+        ]
+      },
+      "generated": {
+        "qualified": [
+          0,
+          84,
+          33,
+          0.0
+        ]
+      },
+      "generated_scope": {
+        "qualified": [
+          4,
+          29,
+          33,
+          0.129
+        ]
+      },
+      "joint": {
+        "association": [
+          94,
+          168,
+          161,
+          0.5714
+        ],
+        "factor": [
+          179,
+          498,
+          307,
+          0.4447
+        ],
+        "links": [
+          3,
+          116,
+          57,
+          0.0347
+        ],
+        "qualified": [
+          0,
+          186,
+          33,
+          0.0
+        ],
+        "shared": [
+          2,
+          65,
+          18,
+          0.0482
+        ],
+        "spans": [
+          2,
+          90,
+          48,
+          0.029
+        ],
+        "triples": [
+          11,
+          181,
+          114,
+          0.0746
+        ]
+      },
+      "prior": {
+        "association": [
+          96,
+          127,
+          161,
+          0.6667
+        ],
+        "factor": [
+          191,
+          298,
+          307,
+          0.6314
+        ],
+        "links": [
+          13,
+          22,
+          57,
+          0.3291
+        ],
+        "qualified": [
+          4,
+          16,
+          33,
+          0.1633
+        ],
+        "shared": [
+          0,
+          2,
+          18,
+          0.0
+        ],
+        "spans": [
+          15,
+          28,
+          48,
+          0.3947
+        ],
+        "triples": [
+          28,
+          68,
+          114,
+          0.3077
+        ]
+      },
+      "scope": {
+        "association": [
+          96,
+          127,
+          161,
+          0.6667
+        ],
+        "factor": [
+          191,
+          298,
+          307,
+          0.6314
+        ],
+        "links": [
+          18,
+          31,
+          57,
+          0.4091
+        ],
+        "qualified": [
+          3,
+          20,
+          33,
+          0.1132
+        ],
+        "shared": [
+          2,
+          8,
+          18,
+          0.1538
+        ],
+        "spans": [
+          21,
+          39,
+          48,
+          0.4828
+        ],
+        "triples": [
+          28,
+          68,
+          114,
+          0.3077
+        ]
+      },
+      "union": {
+        "qualified": [
+          4,
+          113,
+          33,
+          0.0548
+        ]
+      }
+    },
+    "n": 100
+  },
+  "pubmed_tokens": {
+    "breakdown": {
+      "joint": {
+        "any_missing": 33,
+        "arg0": 24,
+        "arg1": 15,
+        "condition": 31,
+        "core_exact": 3,
+        "link_exact": 2,
+        "no_overlap": 10,
+        "partial_condition": 21,
+        "predicate": 5
+      },
+      "prior": {
+        "any_missing": 26,
+        "arg0": 19,
+        "arg1": 13,
+        "binding_only": 1,
+        "condition": 21,
+        "core_exact": 8,
+        "exact": 6,
+        "link_exact": 11,
+        "no_overlap": 19,
+        "partial_condition": 2,
+        "predicate": 12
+      },
+      "scope": {
+        "any_missing": 24,
+        "arg0": 19,
+        "arg1": 13,
+        "binding_only": 4,
+        "condition": 16,
+        "core_exact": 8,
+        "exact": 5,
+        "link_exact": 12,
+        "no_overlap": 14,
+        "partial_condition": 2,
+        "predicate": 12
+      }
+    },
+    "changed": 0,
+    "metrics": {
+      "agreement": {
+        "qualified": [
+          3,
+          11,
+          33,
+          0.1364
+        ]
+      },
+      "disagreement": {
+        "qualified": [
+          2,
+          109,
+          33,
+          0.0282
+        ]
+      },
+      "generated": {
+        "qualified": [
+          0,
+          92,
+          33,
+          0.0
+        ]
+      },
+      "generated_scope": {
+        "qualified": [
+          5,
+          29,
+          33,
+          0.1613
+        ]
+      },
+      "joint": {
+        "association": [
+          96,
+          175,
+          161,
+          0.5714
+        ],
+        "factor": [
+          180,
+          498,
+          307,
+          0.4472
+        ],
+        "links": [
+          4,
+          136,
+          57,
+          0.0415
+        ],
+        "qualified": [
+          0,
+          226,
+          33,
+          0.0
+        ],
+        "shared": [
+          2,
+          84,
+          18,
+          0.0392
+        ],
+        "spans": [
+          3,
+          97,
+          48,
+          0.0414
+        ],
+        "triples": [
+          14,
+          188,
+          114,
+          0.0927
+        ]
+      },
+      "oracle_generator": {
+        "qualified": [
+          15,
+          45,
+          33,
+          0.3846
+        ]
+      },
+      "oracle_spans": {
+        "association": [
+          161,
+          161,
+          161,
+          1.0
+        ],
+        "factor": [
+          307,
+          307,
+          307,
+          1.0
+        ],
+        "links": [
+          51,
+          54,
+          57,
+          0.9189
+        ],
+        "qualified": [
+          12,
+          36,
+          33,
+          0.3478
+        ],
+        "shared": [
+          14,
+          20,
+          18,
+          0.7368
+        ],
+        "spans": [
+          48,
+          48,
+          48,
+          1.0
+        ],
+        "triples": [
+          43,
+          79,
+          114,
+          0.4456
+        ]
+      },
+      "prior": {
+        "association": [
+          97,
+          128,
+          161,
+          0.6713
+        ],
+        "factor": [
+          193,
+          303,
+          307,
+          0.6328
+        ],
+        "links": [
+          16,
+          23,
+          57,
+          0.4
+        ],
+        "qualified": [
+          6,
+          18,
+          33,
+          0.2353
+        ],
+        "shared": [
+          0,
+          4,
+          18,
+          0.0
+        ],
+        "spans": [
+          17,
+          28,
+          48,
+          0.4474
+        ],
+        "triples": [
+          31,
+          70,
+          114,
+          0.337
+        ]
+      },
+      "scope": {
+        "association": [
+          97,
+          128,
+          161,
+          0.6713
+        ],
+        "factor": [
+          193,
+          303,
+          307,
+          0.6328
+        ],
+        "links": [
+          20,
+          35,
+          57,
+          0.4348
+        ],
+        "qualified": [
+          5,
+          22,
+          33,
+          0.1818
+        ],
+        "shared": [
+          2,
+          12,
+          18,
+          0.1333
+        ],
+        "spans": [
+          23,
+          41,
+          48,
+          0.5169
+        ],
+        "triples": [
+          31,
+          70,
+          114,
+          0.337
+        ]
+      },
+      "union": {
+        "qualified": [
+          5,
+          120,
+          33,
+          0.0654
+        ]
+      }
+    },
+    "n": 100
+  }
+}

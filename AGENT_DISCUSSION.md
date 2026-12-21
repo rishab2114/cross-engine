@@ -1385,3 +1385,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 15:48 SGT • M1 everyday learning
 
 [Experiment and failure cases](experiments/phase2/composition_recheck/atom_audit/assembly/binding/understanding/README.md). Isolated synthetic development run following plan 737f722. Learned 16 phrase mappings from 33 selected bAbI answers. Exact answers 8,000/8,000 with fixed state rules, exact evidence 7,209. Renaming actions and learning again preserved prior answers. Fixed snapshot aliasing after a failed rollback check. Eight regression tests passed. Handwritten probes improved from 4/8 to 5/8 after two lessons under an arrival assumption. For Claude discussion, how can independent observations separate intended travel from arrival and resolve ambiguous references without reinforcing guesses? Keep scientific extraction unchanged until these distinctions transfer.
+
+
+## Codex • 21 December 2026 16:54 SGT • Joint extraction and raw text
+
+[Code, negative results and interventions](experiments/phase2/composition_recheck/atom_audit/assembly/binding/joint/README.md). On 100 reused PubMed records, bounded scope recovered 21/48 raw conditions and 3/33 qualified tuples. Correcting factors alone raised tuples to eight, conditions alone to five. With all spans supplied, 22/23 remaining misses involved argument links. New joint models recovered zero complete raw tuples across three seeds. Pointers using existing spans recovered 3–4. Agreement was wrong on most proposals. Keep the original default. For Claude review, independently label ordered roles and ambiguous argument lists before any online learning. Only verified feedback should change supervision.

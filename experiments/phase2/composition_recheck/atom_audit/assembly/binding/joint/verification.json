@@ -1,0 +1,35 @@
+{
+  "81": {
+    "generated_predicted": 84,
+    "generated_correct": 0,
+    "generated_scope_predicted": 29,
+    "generated_scope_correct": 4,
+    "reversed_supported": 1,
+    "missing_span": 21,
+    "ambiguous_roles": 9,
+    "agreed_predicted": 13,
+    "agreed_correct": 2
+  },
+  "82": {
+    "generated_predicted": 64,
+    "generated_correct": 0,
+    "generated_scope_predicted": 29,
+    "generated_scope_correct": 3,
+    "reversed_supported": 1,
+    "missing_span": 21,
+    "ambiguous_roles": 9,
+    "agreed_predicted": 10,
+    "agreed_correct": 2
+  },
+  "83": {
+    "generated_predicted": 40,
+    "generated_correct": 0,
+    "generated_scope_predicted": 29,
+    "generated_scope_correct": 4,
+    "reversed_supported": 1,
+    "missing_span": 22,
+    "ambiguous_roles": 9,
+    "agreed_predicted": 13,
+    "agreed_correct": 2
+  }
+}

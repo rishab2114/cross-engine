@@ -1,0 +1,73 @@
+{
+  "binding": {
+    "arg0": 3,
+    "arg0+arg1": 9,
+    "arg0+arg1+modifier": 1,
+    "arg1": 7,
+    "arg1+modifier": 2,
+    "correct": 10,
+    "modifier": 1
+  },
+  "missing": {
+    "association+factor": 1,
+    "association+factor+factor": 2,
+    "association+factor+factor+qualifier": 5,
+    "association+factor+qualifier": 4,
+    "factor": 6,
+    "factor+factor+qualifier": 3,
+    "factor+qualifier": 2,
+    "none": 7,
+    "qualifier": 3
+  },
+  "scores": {
+    "association": {
+      "available": 7,
+      "correct": 3,
+      "predicted": 21,
+      "reference": 33
+    },
+    "baseline": {
+      "available": 7,
+      "correct": 3,
+      "predicted": 20,
+      "reference": 33
+    },
+    "factor": {
+      "available": 13,
+      "correct": 8,
+      "predicted": 18,
+      "reference": 33
+    },
+    "factor+association": {
+      "available": 16,
+      "correct": 8,
+      "predicted": 22,
+      "reference": 33
+    },
+    "qualifier": {
+      "available": 10,
+      "correct": 5,
+      "predicted": 20,
+      "reference": 33
+    },
+    "qualifier+association": {
+      "available": 10,
+      "correct": 5,
+      "predicted": 27,
+      "reference": 33
+    },
+    "qualifier+factor": {
+      "available": 21,
+      "correct": 10,
+      "predicted": 20,
+      "reference": 33
+    },
+    "qualifier+factor+association": {
+      "available": 33,
+      "correct": 10,
+      "predicted": 22,
+      "reference": 33
+    }
+  },
+  "tokenization": {}
+}
