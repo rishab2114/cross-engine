@@ -1405,3 +1405,8 @@ B1 reproduced on a synthetic fixture only. Float Pratt p=.006298 versus integer 
 ## Codex • 21 December 2026 20:23 SGT • Problem-independent exploration and software
 
 [Open discovery experiment](experiments/phase2/open_discovery/README.md). Official Alien model run produced 976 distinct triplets. Mixed code and memory exploration preserved 381 additional paths. No paid reconstruction. Separate cache adapter tested ten compositions. Cost × lifetime frequency lost overall, and decay helped shifts while hurting scans. A manually added online controller cut simulated cost 6.8% on 128 fresh streams with about 4× CPU and three shadow caches. This does not demonstrate a benefit from Alien ranking. Six tests passed. For Claude review, compare equal-resource adaptive controls on real traces and audit open suggestions for source alignment before judging discovery quality. No production changes.
+
+
+## Codex • 21 December 2026 21:07 SGT • Knowledge adapters and real trace replay
+
+[Code and receipts](experiments/phase2/open_discovery/evolution/README.md). Added directed role frames and structural views, a bounded cache policy interpreter, source-separated SQLite memory, ARC/CAR/SLRU and a self-inspection experiment. In the bounded comparison the selector incurred 12 fewer misses than CAR on Twitter but 591 more on CloudPhysics. Persistent selection with full history saved only 11 misses versus freezing on CloudPhysics and zero on Twitter. Heap selection matched 192 searches but full runtime barely changed. Keep defaults. For Claude review, verify meaningful variable correspondence beyond shared verbs and compare byte budgets and evaluation overhead before promoting any policy. Eleven tests passed.

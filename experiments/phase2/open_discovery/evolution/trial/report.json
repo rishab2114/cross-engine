@@ -1,0 +1,1553 @@
+{
+  "config": "5630f0df0925a8b66132368092d01c35c690d6cd5f451200ffaa0acee860cc60",
+  "specs": {
+    "fade": {
+      "terms": [
+        "fade"
+      ],
+      "evidence": [
+        {
+          "source": "Vj48eXaQDM:7112",
+          "phrase": "probability decay",
+          "id": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "popular": {
+      "terms": [
+        "popular"
+      ],
+      "evidence": [
+        {
+          "source": "8C8F4NmHfz:74439",
+          "phrase": "frequency",
+          "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "recent": {
+      "terms": [
+        "recent"
+      ],
+      "evidence": [
+        {
+          "source": "conf__acl__LiWMCXW25:8787",
+          "phrase": "recency",
+          "id": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "fade+popular": {
+      "terms": [
+        "fade",
+        "popular"
+      ],
+      "evidence": [
+        {
+          "source": "Vj48eXaQDM:7112",
+          "phrase": "probability decay",
+          "id": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+        },
+        {
+          "source": "8C8F4NmHfz:74439",
+          "phrase": "frequency",
+          "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "fade+recent": {
+      "terms": [
+        "fade",
+        "recent"
+      ],
+      "evidence": [
+        {
+          "source": "Vj48eXaQDM:7112",
+          "phrase": "probability decay",
+          "id": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+        },
+        {
+          "source": "conf__acl__LiWMCXW25:8787",
+          "phrase": "recency",
+          "id": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "popular+recent": {
+      "terms": [
+        "popular",
+        "recent"
+      ],
+      "evidence": [
+        {
+          "source": "8C8F4NmHfz:74439",
+          "phrase": "frequency",
+          "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+        },
+        {
+          "source": "conf__acl__LiWMCXW25:8787",
+          "phrase": "recency",
+          "id": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    },
+    "fade+popular+recent": {
+      "terms": [
+        "fade",
+        "popular",
+        "recent"
+      ],
+      "evidence": [
+        {
+          "source": "Vj48eXaQDM:7112",
+          "phrase": "probability decay",
+          "id": "c8038d7d23ffee87cd581325b1432a935060e62be3e94eb302d4dbca8b2e3335"
+        },
+        {
+          "source": "8C8F4NmHfz:74439",
+          "phrase": "frequency",
+          "id": "2aa9da6134c08a074057fd0b2b941b5717a56cf72ce56315310cf44ef3cf641c"
+        },
+        {
+          "source": "conf__acl__LiWMCXW25:8787",
+          "phrase": "recency",
+          "id": "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+        }
+      ],
+      "operation": "evict_min_sum",
+      "prediction": "fewer misses than ARC at equal resident capacity"
+    }
+  },
+  "traces": {
+    "cloudPhysicsIO.csv": {
+      "rows": 113872,
+      "episodes": [
+        {
+          "start": 0,
+          "unique": 1470,
+          "choice": "recent",
+          "frozen": "recent",
+          "scores": {
+            "ARC": [
+              1881,
+              0.008086
+            ],
+            "SLRU": [
+              2058,
+              0.002675
+            ],
+            "fade": [
+              2270,
+              0.036923
+            ],
+            "popular": [
+              2096,
+              0.042926
+            ],
+            "recent": [
+              2289,
+              0.045276
+            ],
+            "fade+popular": [
+              2077,
+              0.088564
+            ],
+            "fade+recent": [
+              2283,
+              0.023938
+            ],
+            "popular+recent": [
+              2076,
+              0.049589
+            ],
+            "fade+popular+recent": [
+              2149,
+              0.040335
+            ]
+          }
+        },
+        {
+          "start": 7318,
+          "unique": 4073,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              4085,
+              0.009864
+            ],
+            "SLRU": [
+              4085,
+              0.002051
+            ],
+            "fade": [
+              4089,
+              0.033415
+            ],
+            "popular": [
+              4077,
+              0.029422
+            ],
+            "recent": [
+              4089,
+              0.025428
+            ],
+            "fade+popular": [
+              4089,
+              0.043634
+            ],
+            "fade+recent": [
+              4089,
+              0.069762
+            ],
+            "popular+recent": [
+              4089,
+              0.068103
+            ],
+            "fade+popular+recent": [
+              4089,
+              0.036283
+            ]
+          }
+        },
+        {
+          "start": 14636,
+          "unique": 4068,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              4094,
+              0.019887
+            ],
+            "SLRU": [
+              4094,
+              0.004999
+            ],
+            "fade": [
+              4094,
+              0.041973
+            ],
+            "popular": [
+              4073,
+              0.026969
+            ],
+            "recent": [
+              4094,
+              0.027163
+            ],
+            "fade+popular": [
+              4091,
+              0.048395
+            ],
+            "fade+recent": [
+              4094,
+              0.105761
+            ],
+            "popular+recent": [
+              4091,
+              0.03195
+            ],
+            "fade+popular+recent": [
+              4094,
+              0.045142
+            ]
+          }
+        },
+        {
+          "start": 21955,
+          "unique": 3447,
+          "choice": "popular",
+          "frozen": "popular",
+          "scores": {
+            "ARC": [
+              3730,
+              0.046794
+            ],
+            "SLRU": [
+              3778,
+              0.00198
+            ],
+            "fade": [
+              3845,
+              0.247808
+            ],
+            "popular": [
+              3828,
+              0.074408
+            ],
+            "recent": [
+              3847,
+              0.066459
+            ],
+            "fade+popular": [
+              3846,
+              0.250504
+            ],
+            "fade+recent": [
+              3845,
+              0.03828
+            ],
+            "popular+recent": [
+              3847,
+              0.045428
+            ],
+            "fade+popular+recent": [
+              3846,
+              0.038901
+            ]
+          }
+        },
+        {
+          "start": 29273,
+          "unique": 4041,
+          "choice": "popular",
+          "frozen": "popular",
+          "scores": {
+            "ARC": [
+              4060,
+              0.006748
+            ],
+            "SLRU": [
+              4060,
+              0.005598
+            ],
+            "fade": [
+              4073,
+              0.051854
+            ],
+            "popular": [
+              4055,
+              0.038274
+            ],
+            "recent": [
+              4073,
+              0.061265
+            ],
+            "fade+popular": [
+              4069,
+              0.068006
+            ],
+            "fade+recent": [
+              4073,
+              0.018863
+            ],
+            "popular+recent": [
+              4069,
+              0.022981
+            ],
+            "fade+popular+recent": [
+              4073,
+              0.020375
+            ]
+          }
+        },
+        {
+          "start": 36592,
+          "unique": 3935,
+          "choice": "popular",
+          "frozen": "popular",
+          "scores": {
+            "ARC": [
+              4096,
+              0.003364
+            ],
+            "SLRU": [
+              4096,
+              0.00093
+            ],
+            "fade": [
+              4096,
+              0.01737
+            ],
+            "popular": [
+              4094,
+              0.020129
+            ],
+            "recent": [
+              4096,
+              0.017444
+            ],
+            "fade+popular": [
+              4096,
+              0.018618
+            ],
+            "fade+recent": [
+              4096,
+              0.022611
+            ],
+            "popular+recent": [
+              4096,
+              0.017882
+            ],
+            "fade+popular+recent": [
+              4096,
+              0.019476
+            ]
+          }
+        },
+        {
+          "start": 43910,
+          "unique": 4045,
+          "choice": "popular",
+          "frozen": "popular",
+          "scores": {
+            "ARC": [
+              4058,
+              0.005928
+            ],
+            "SLRU": [
+              4058,
+              0.001185
+            ],
+            "fade": [
+              4063,
+              0.01777
+            ],
+            "popular": [
+              4054,
+              0.022959
+            ],
+            "recent": [
+              4063,
+              0.019429
+            ],
+            "fade+popular": [
+              4063,
+              0.020123
+            ],
+            "fade+recent": [
+              4063,
+              0.017401
+            ],
+            "popular+recent": [
+              4063,
+              0.019369
+            ],
+            "fade+popular+recent": [
+              4063,
+              0.023608
+            ]
+          }
+        },
+        {
+          "start": 51228,
+          "unique": 1480,
+          "choice": "popular",
+          "frozen": "popular",
+          "scores": {
+            "ARC": [
+              1902,
+              0.002835
+            ],
+            "SLRU": [
+              2043,
+              0.000843
+            ],
+            "fade": [
+              2224,
+              0.013143
+            ],
+            "popular": [
+              2122,
+              0.012968
+            ],
+            "recent": [
+              2245,
+              0.012822
+            ],
+            "fade+popular": [
+              2058,
+              0.009226
+            ],
+            "fade+recent": [
+              2238,
+              0.014339
+            ],
+            "popular+recent": [
+              2058,
+              0.008148
+            ],
+            "fade+popular+recent": [
+              2137,
+              0.012003
+            ]
+          }
+        },
+        {
+          "start": 58547,
+          "unique": 2572,
+          "choice": "fade+popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              2957,
+              0.003158
+            ],
+            "SLRU": [
+              3046,
+              0.000912
+            ],
+            "fade": [
+              3104,
+              0.019661
+            ],
+            "popular": [
+              3013,
+              0.014864
+            ],
+            "recent": [
+              3121,
+              0.016785
+            ],
+            "fade+popular": [
+              3036,
+              0.015597
+            ],
+            "fade+recent": [
+              3112,
+              0.011766
+            ],
+            "popular+recent": [
+              3041,
+              0.016128
+            ],
+            "fade+popular+recent": [
+              3068,
+              0.014711
+            ]
+          }
+        },
+        {
+          "start": 65865,
+          "unique": 4088,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              4096,
+              0.013533
+            ],
+            "SLRU": [
+              4096,
+              0.001014
+            ],
+            "fade": [
+              4096,
+              0.01937
+            ],
+            "popular": [
+              4092,
+              0.026746
+            ],
+            "recent": [
+              4096,
+              0.019115
+            ],
+            "fade+popular": [
+              4096,
+              0.022687
+            ],
+            "fade+recent": [
+              4096,
+              0.018022
+            ],
+            "popular+recent": [
+              4096,
+              0.017939
+            ],
+            "fade+popular+recent": [
+              4096,
+              0.025562
+            ]
+          }
+        },
+        {
+          "start": 73184,
+          "unique": 4055,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              4089,
+              0.003101
+            ],
+            "SLRU": [
+              4089,
+              0.002562
+            ],
+            "fade": [
+              4090,
+              0.029788
+            ],
+            "popular": [
+              4065,
+              0.02153
+            ],
+            "recent": [
+              4090,
+              0.020775
+            ],
+            "fade+popular": [
+              4083,
+              0.013999
+            ],
+            "fade+recent": [
+              4090,
+              0.022019
+            ],
+            "popular+recent": [
+              4083,
+              0.018634
+            ],
+            "fade+popular+recent": [
+              4090,
+              0.022044
+            ]
+          }
+        },
+        {
+          "start": 80502,
+          "unique": 3213,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              3655,
+              0.00527
+            ],
+            "SLRU": [
+              3718,
+              0.001073
+            ],
+            "fade": [
+              3806,
+              0.022815
+            ],
+            "popular": [
+              3791,
+              0.02085
+            ],
+            "recent": [
+              3808,
+              0.023633
+            ],
+            "fade+popular": [
+              3804,
+              0.020966
+            ],
+            "fade+recent": [
+              3806,
+              0.026268
+            ],
+            "popular+recent": [
+              3806,
+              0.02945
+            ],
+            "fade+popular+recent": [
+              3806,
+              0.024048
+            ]
+          }
+        },
+        {
+          "start": 87820,
+          "unique": 4047,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              4067,
+              0.008341
+            ],
+            "SLRU": [
+              4067,
+              0.006808
+            ],
+            "fade": [
+              4079,
+              0.027244
+            ],
+            "popular": [
+              4061,
+              0.029184
+            ],
+            "recent": [
+              4079,
+              0.021693
+            ],
+            "fade+popular": [
+              4074,
+              0.022311
+            ],
+            "fade+recent": [
+              4079,
+              0.017913
+            ],
+            "popular+recent": [
+              4074,
+              0.05337
+            ],
+            "fade+popular+recent": [
+              4077,
+              0.023793
+            ]
+          }
+        },
+        {
+          "start": 95139,
+          "unique": 3993,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              4082,
+              0.00932
+            ],
+            "SLRU": [
+              4082,
+              0.00101
+            ],
+            "fade": [
+              4084,
+              0.025221
+            ],
+            "popular": [
+              4080,
+              0.026092
+            ],
+            "recent": [
+              4084,
+              0.020419
+            ],
+            "fade+popular": [
+              4083,
+              0.018672
+            ],
+            "fade+recent": [
+              4084,
+              0.017359
+            ],
+            "popular+recent": [
+              4083,
+              0.019311
+            ],
+            "fade+popular+recent": [
+              4083,
+              0.017389
+            ]
+          }
+        },
+        {
+          "start": 102457,
+          "unique": 4054,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              4064,
+              0.003919
+            ],
+            "SLRU": [
+              4064,
+              0.000999
+            ],
+            "fade": [
+              4065,
+              0.017667
+            ],
+            "popular": [
+              4061,
+              0.029849
+            ],
+            "recent": [
+              4065,
+              0.01397
+            ],
+            "fade+popular": [
+              4065,
+              0.019022
+            ],
+            "fade+recent": [
+              4065,
+              0.018397
+            ],
+            "popular+recent": [
+              4065,
+              0.015503
+            ],
+            "fade+popular+recent": [
+              4065,
+              0.026446
+            ]
+          }
+        },
+        {
+          "start": 109776,
+          "unique": 1300,
+          "choice": "popular",
+          "frozen": "fade+popular",
+          "scores": {
+            "ARC": [
+              1804,
+              0.002848
+            ],
+            "SLRU": [
+              1950,
+              0.000795
+            ],
+            "fade": [
+              2115,
+              0.011983
+            ],
+            "popular": [
+              1970,
+              0.013424
+            ],
+            "recent": [
+              2128,
+              0.009108
+            ],
+            "fade+popular": [
+              1926,
+              0.008485
+            ],
+            "fade+recent": [
+              2123,
+              0.016005
+            ],
+            "popular+recent": [
+              1925,
+              0.01064
+            ],
+            "fade+popular+recent": [
+              1997,
+              0.013531
+            ]
+          }
+        }
+      ]
+    },
+    "twitter_cluster52.csv": {
+      "rows": 1000000,
+      "episodes": [
+        {
+          "start": 0,
+          "unique": 1607,
+          "choice": "recent",
+          "frozen": "recent",
+          "scores": {
+            "ARC": [
+              2318,
+              0.00327
+            ],
+            "SLRU": [
+              2337,
+              0.001025
+            ],
+            "fade": [
+              2384,
+              0.015808
+            ],
+            "popular": [
+              2485,
+              0.009722
+            ],
+            "recent": [
+              2407,
+              0.024549
+            ],
+            "fade+popular": [
+              2290,
+              0.011927
+            ],
+            "fade+recent": [
+              2391,
+              0.011207
+            ],
+            "popular+recent": [
+              2284,
+              0.011176
+            ],
+            "fade+popular+recent": [
+              2319,
+              0.009166
+            ]
+          }
+        },
+        {
+          "start": 66393,
+          "unique": 1529,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2197,
+              0.002775
+            ],
+            "SLRU": [
+              2190,
+              0.000939
+            ],
+            "fade": [
+              2253,
+              0.009105
+            ],
+            "popular": [
+              2321,
+              0.011702
+            ],
+            "recent": [
+              2279,
+              0.013026
+            ],
+            "fade+popular": [
+              2168,
+              0.011788
+            ],
+            "fade+recent": [
+              2260,
+              0.010233
+            ],
+            "popular+recent": [
+              2163,
+              0.011101
+            ],
+            "fade+popular+recent": [
+              2206,
+              0.026242
+            ]
+          }
+        },
+        {
+          "start": 132787,
+          "unique": 1534,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2190,
+              0.003041
+            ],
+            "SLRU": [
+              2193,
+              0.000956
+            ],
+            "fade": [
+              2256,
+              0.011974
+            ],
+            "popular": [
+              2314,
+              0.021371
+            ],
+            "recent": [
+              2282,
+              0.015105
+            ],
+            "fade+popular": [
+              2166,
+              0.011453
+            ],
+            "fade+recent": [
+              2265,
+              0.013735
+            ],
+            "popular+recent": [
+              2162,
+              0.011982
+            ],
+            "fade+popular+recent": [
+              2201,
+              0.012072
+            ]
+          }
+        },
+        {
+          "start": 199180,
+          "unique": 1625,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2273,
+              0.003378
+            ],
+            "SLRU": [
+              2294,
+              0.001007
+            ],
+            "fade": [
+              2348,
+              0.01328
+            ],
+            "popular": [
+              2383,
+              0.016663
+            ],
+            "recent": [
+              2371,
+              0.014059
+            ],
+            "fade+popular": [
+              2258,
+              0.018144
+            ],
+            "fade+recent": [
+              2361,
+              0.013281
+            ],
+            "popular+recent": [
+              2254,
+              0.009085
+            ],
+            "fade+popular+recent": [
+              2288,
+              0.010977
+            ]
+          }
+        },
+        {
+          "start": 265574,
+          "unique": 1569,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2262,
+              0.004656
+            ],
+            "SLRU": [
+              2267,
+              0.001468
+            ],
+            "fade": [
+              2323,
+              0.018286
+            ],
+            "popular": [
+              2410,
+              0.016392
+            ],
+            "recent": [
+              2342,
+              0.015406
+            ],
+            "fade+popular": [
+              2243,
+              0.020483
+            ],
+            "fade+recent": [
+              2332,
+              0.011045
+            ],
+            "popular+recent": [
+              2243,
+              0.017621
+            ],
+            "fade+popular+recent": [
+              2266,
+              0.017078
+            ]
+          }
+        },
+        {
+          "start": 331968,
+          "unique": 1539,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2223,
+              0.008505
+            ],
+            "SLRU": [
+              2234,
+              0.002345
+            ],
+            "fade": [
+              2294,
+              0.014638
+            ],
+            "popular": [
+              2413,
+              0.01647
+            ],
+            "recent": [
+              2316,
+              0.014924
+            ],
+            "fade+popular": [
+              2199,
+              0.020908
+            ],
+            "fade+recent": [
+              2307,
+              0.019674
+            ],
+            "popular+recent": [
+              2198,
+              0.018867
+            ],
+            "fade+popular+recent": [
+              2227,
+              0.014756
+            ]
+          }
+        },
+        {
+          "start": 398361,
+          "unique": 1618,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2330,
+              0.006896
+            ],
+            "SLRU": [
+              2335,
+              0.000907
+            ],
+            "fade": [
+              2402,
+              0.016462
+            ],
+            "popular": [
+              2457,
+              0.018105
+            ],
+            "recent": [
+              2431,
+              0.011618
+            ],
+            "fade+popular": [
+              2299,
+              0.015454
+            ],
+            "fade+recent": [
+              2412,
+              0.01201
+            ],
+            "popular+recent": [
+              2304,
+              0.017448
+            ],
+            "fade+popular+recent": [
+              2339,
+              0.012844
+            ]
+          }
+        },
+        {
+          "start": 464755,
+          "unique": 1560,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2275,
+              0.005352
+            ],
+            "SLRU": [
+              2285,
+              0.002925
+            ],
+            "fade": [
+              2333,
+              0.014439
+            ],
+            "popular": [
+              2425,
+              0.019176
+            ],
+            "recent": [
+              2357,
+              0.017332
+            ],
+            "fade+popular": [
+              2229,
+              0.019833
+            ],
+            "fade+recent": [
+              2346,
+              0.013057
+            ],
+            "popular+recent": [
+              2235,
+              0.011798
+            ],
+            "fade+popular+recent": [
+              2262,
+              0.010746
+            ]
+          }
+        },
+        {
+          "start": 531148,
+          "unique": 1627,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2384,
+              0.006117
+            ],
+            "SLRU": [
+              2387,
+              0.001708
+            ],
+            "fade": [
+              2431,
+              0.012198
+            ],
+            "popular": [
+              2534,
+              0.013431
+            ],
+            "recent": [
+              2458,
+              0.010006
+            ],
+            "fade+popular": [
+              2352,
+              0.011587
+            ],
+            "fade+recent": [
+              2447,
+              0.018618
+            ],
+            "popular+recent": [
+              2348,
+              0.017481
+            ],
+            "fade+popular+recent": [
+              2362,
+              0.023325
+            ]
+          }
+        },
+        {
+          "start": 597542,
+          "unique": 1578,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2281,
+              0.003649
+            ],
+            "SLRU": [
+              2283,
+              0.00258
+            ],
+            "fade": [
+              2323,
+              0.013925
+            ],
+            "popular": [
+              2457,
+              0.015722
+            ],
+            "recent": [
+              2365,
+              0.021188
+            ],
+            "fade+popular": [
+              2241,
+              0.014785
+            ],
+            "fade+recent": [
+              2342,
+              0.015746
+            ],
+            "popular+recent": [
+              2246,
+              0.015622
+            ],
+            "fade+popular+recent": [
+              2275,
+              0.018795
+            ]
+          }
+        },
+        {
+          "start": 663936,
+          "unique": 1537,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2292,
+              0.006615
+            ],
+            "SLRU": [
+              2291,
+              0.000997
+            ],
+            "fade": [
+              2330,
+              0.014151
+            ],
+            "popular": [
+              2436,
+              0.013392
+            ],
+            "recent": [
+              2347,
+              0.012543
+            ],
+            "fade+popular": [
+              2261,
+              0.015068
+            ],
+            "fade+recent": [
+              2336,
+              0.019827
+            ],
+            "popular+recent": [
+              2256,
+              0.016815
+            ],
+            "fade+popular+recent": [
+              2276,
+              0.017309
+            ]
+          }
+        },
+        {
+          "start": 730329,
+          "unique": 1594,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2321,
+              0.00727
+            ],
+            "SLRU": [
+              2314,
+              0.004382
+            ],
+            "fade": [
+              2372,
+              0.021355
+            ],
+            "popular": [
+              2400,
+              0.027876
+            ],
+            "recent": [
+              2401,
+              0.018806
+            ],
+            "fade+popular": [
+              2277,
+              0.013272
+            ],
+            "fade+recent": [
+              2387,
+              0.015543
+            ],
+            "popular+recent": [
+              2283,
+              0.01829
+            ],
+            "fade+popular+recent": [
+              2313,
+              0.035163
+            ]
+          }
+        },
+        {
+          "start": 796723,
+          "unique": 1545,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2187,
+              0.005322
+            ],
+            "SLRU": [
+              2202,
+              0.000928
+            ],
+            "fade": [
+              2257,
+              0.019265
+            ],
+            "popular": [
+              2355,
+              0.020437
+            ],
+            "recent": [
+              2282,
+              0.022543
+            ],
+            "fade+popular": [
+              2162,
+              0.018178
+            ],
+            "fade+recent": [
+              2267,
+              0.026742
+            ],
+            "popular+recent": [
+              2160,
+              0.019285
+            ],
+            "fade+popular+recent": [
+              2195,
+              0.026954
+            ]
+          }
+        },
+        {
+          "start": 863116,
+          "unique": 1513,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2257,
+              0.01375
+            ],
+            "SLRU": [
+              2243,
+              0.016636
+            ],
+            "fade": [
+              2306,
+              0.019464
+            ],
+            "popular": [
+              2366,
+              0.012479
+            ],
+            "recent": [
+              2335,
+              0.01113
+            ],
+            "fade+popular": [
+              2224,
+              0.012773
+            ],
+            "fade+recent": [
+              2315,
+              0.010836
+            ],
+            "popular+recent": [
+              2218,
+              0.021246
+            ],
+            "fade+popular+recent": [
+              2247,
+              0.020823
+            ]
+          }
+        },
+        {
+          "start": 929510,
+          "unique": 1606,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2334,
+              0.006325
+            ],
+            "SLRU": [
+              2344,
+              0.002231
+            ],
+            "fade": [
+              2385,
+              0.017801
+            ],
+            "popular": [
+              2456,
+              0.019797
+            ],
+            "recent": [
+              2402,
+              0.01657
+            ],
+            "fade+popular": [
+              2287,
+              0.02016
+            ],
+            "fade+recent": [
+              2393,
+              0.018868
+            ],
+            "popular+recent": [
+              2279,
+              0.01951
+            ],
+            "fade+popular+recent": [
+              2313,
+              0.027265
+            ]
+          }
+        },
+        {
+          "start": 995904,
+          "unique": 1602,
+          "choice": "popular+recent",
+          "frozen": "popular+recent",
+          "scores": {
+            "ARC": [
+              2340,
+              0.004719
+            ],
+            "SLRU": [
+              2341,
+              0.001048
+            ],
+            "fade": [
+              2376,
+              0.018179
+            ],
+            "popular": [
+              2459,
+              0.016402
+            ],
+            "recent": [
+              2397,
+              0.015356
+            ],
+            "fade+popular": [
+              2306,
+              0.020427
+            ],
+            "fade+recent": [
+              2381,
+              0.017997
+            ],
+            "popular+recent": [
+              2301,
+              0.014269
+            ],
+            "fade+popular+recent": [
+              2324,
+              0.014284
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

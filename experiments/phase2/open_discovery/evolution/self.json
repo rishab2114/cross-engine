@@ -1,0 +1,120 @@
+{
+  "sites": [
+    {
+      "function": "rank",
+      "line": 113,
+      "operation": "sorted",
+      "structure": "prefix",
+      "expression": "sorted(ids, key=lambda i: -scores[i])[:limit]"
+    }
+  ],
+  "proposals": [
+    {
+      "adapter": "nsmallest",
+      "source": "Find the n smallest elements in a dataset.\n\nEquivalent to:  sorted(iterable, key=key)[:n]",
+      "target": {
+        "function": "rank",
+        "line": 113,
+        "operation": "sorted",
+        "structure": "prefix",
+        "expression": "sorted(ids, key=lambda i: -scores[i])[:limit]"
+      },
+      "preconditions": [
+        "finite scores",
+        "nonnegative integer limit",
+        "stable order for ties"
+      ],
+      "matches": true,
+      "cases": 60
+    },
+    {
+      "adapter": "nlargest",
+      "source": "Find the n largest elements in a dataset.\n\nEquivalent to:  sorted(iterable, key=key, reverse=True)[:n]",
+      "target": {
+        "function": "rank",
+        "line": 113,
+        "operation": "sorted",
+        "structure": "prefix",
+        "expression": "sorted(ids, key=lambda i: -scores[i])[:limit]"
+      },
+      "preconditions": [
+        "finite scores",
+        "nonnegative integer limit",
+        "stable order for ties"
+      ],
+      "matches": false,
+      "cases": 34
+    }
+  ],
+  "rows": 389,
+  "matched_queries": 192,
+  "end_to_end": {
+    "seconds": [
+      [
+        0.28771982299999976,
+        0.5465511039999997,
+        0.44573921100000025,
+        0.771391178,
+        0.4325760830000007,
+        0.2734803639999992,
+        0.3123542619999995
+      ],
+      [
+        0.427650463,
+        0.5999216220000001,
+        0.7531860519999993,
+        0.45395318699999976,
+        0.19231886800000098,
+        0.21853316300000003,
+        0.2655535620000009
+      ]
+    ],
+    "ratio": 1.011517864298444
+  },
+  "400": {
+    "seconds": [
+      [
+        4.461029999998089e-05,
+        7.260759999994093e-05,
+        2.3912700000039423e-05,
+        2.4892500000106566e-05,
+        2.696540000002301e-05,
+        6.088670000004015e-05,
+        5.453989999999464e-05
+      ],
+      [
+        2.0074500000077933e-05,
+        3.088570000002733e-05,
+        1.912070000003041e-05,
+        2.2077300000056256e-05,
+        8.771380000016649e-05,
+        1.820489999992958e-05,
+        3.472989999995235e-05
+      ]
+    ],
+    "ratio": 2.0206411109994074
+  },
+  "20000": {
+    "seconds": [
+      [
+        0.007585928600000002,
+        0.007537292800000017,
+        0.008649691799999993,
+        0.008510779799999924,
+        0.013255202699999913,
+        0.007352899400000013,
+        0.006925080299999919
+      ],
+      [
+        0.0013533446999998589,
+        0.0014275191999999493,
+        0.0013930308999999142,
+        0.0014968117000000447,
+        0.0032084155999999807,
+        0.001741356500000002,
+        0.001925509400000003
+      ]
+    ],
+    "ratio": 5.06805805967429
+  }
+}

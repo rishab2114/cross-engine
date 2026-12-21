@@ -1,0 +1,295 @@
+{
+  "views": [
+    "concept",
+    "context",
+    "method",
+    "operation",
+    "problem",
+    "roles",
+    "structure"
+  ],
+  "links": [
+    {
+      "source": "history.json#3",
+      "target": "operations.txt:9299-10946",
+      "operation": "turn",
+      "source_verb": [
+        2,
+        6
+      ],
+      "target_verb": [
+        671,
+        678
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#11",
+      "target": "operations.txt:126660-126806",
+      "operation": "have",
+      "source_verb": [
+        148,
+        152
+      ],
+      "target_verb": [
+        111,
+        115
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#12",
+      "target": "operations.txt:126660-126806",
+      "operation": "have",
+      "source_verb": [
+        147,
+        150
+      ],
+      "target_verb": [
+        111,
+        115
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#12",
+      "target": "operations.txt:126660-126806",
+      "operation": "have",
+      "source_verb": [
+        320,
+        324
+      ],
+      "target_verb": [
+        111,
+        115
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#4",
+      "target": "operations.txt:151738-152304",
+      "operation": "keep",
+      "source_verb": [
+        273,
+        278
+      ],
+      "target_verb": [
+        200,
+        204
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#8",
+      "target": "operations.txt:203875-204707",
+      "operation": "produce",
+      "source_verb": [
+        386,
+        394
+      ],
+      "target_verb": [
+        195,
+        204
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#9",
+      "target": "operations.txt:127977-128667",
+      "operation": "change",
+      "source_verb": [
+        237,
+        244
+      ],
+      "target_verb": [
+        403,
+        410
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#9",
+      "target": "operations.txt:67203-68294",
+      "operation": "stop",
+      "source_verb": [
+        398,
+        405
+      ],
+      "target_verb": [
+        1050,
+        1057
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#9",
+      "target": "operations.txt:202844-203435",
+      "operation": "lose",
+      "source_verb": [
+        440,
+        444
+      ],
+      "target_verb": [
+        456,
+        461
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#9",
+      "target": "operations.txt:173714-174500",
+      "operation": "describe",
+      "source_verb": [
+        567,
+        575
+      ],
+      "target_verb": [
+        15,
+        24
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#14",
+      "target": "operations.txt:226709-226960",
+      "operation": "include",
+      "source_verb": [
+        224,
+        232
+      ],
+      "target_verb": [
+        13,
+        21
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#14",
+      "target": "operations.txt:59147-59217",
+      "operation": "get",
+      "source_verb": [
+        260,
+        263
+      ],
+      "target_verb": [
+        13,
+        16
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#14",
+      "target": "operations.txt:59147-59217",
+      "operation": "get",
+      "source_verb": [
+        298,
+        301
+      ],
+      "target_verb": [
+        13,
+        16
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#14",
+      "target": "operations.txt:59147-59217",
+      "operation": "get",
+      "source_verb": [
+        338,
+        341
+      ],
+      "target_verb": [
+        13,
+        16
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#10",
+      "target": "operations.txt:111702-112203",
+      "operation": "reduce",
+      "source_verb": [
+        381,
+        388
+      ],
+      "target_verb": [
+        138,
+        145
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#10",
+      "target": "operations.txt:40789-41668",
+      "operation": "give",
+      "source_verb": [
+        527,
+        531
+      ],
+      "target_verb": [
+        140,
+        146
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#6",
+      "target": "operations.txt:126660-126806",
+      "operation": "have",
+      "source_verb": [
+        539,
+        543
+      ],
+      "target_verb": [
+        111,
+        115
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#6",
+      "target": "operations.txt:179796-180129",
+      "operation": "require",
+      "source_verb": [
+        582,
+        590
+      ],
+      "target_verb": [
+        232,
+        239
+      ],
+      "status": "structural analogy only"
+    },
+    {
+      "source": "history.json#15",
+      "target": "operations.txt:137202-137665",
+      "operation": "bring",
+      "source_verb": [
+        191,
+        198
+      ],
+      "target_verb": [
+        24,
+        31
+      ],
+      "status": "structural analogy only"
+    }
+  ],
+  "counts": {
+    "operations.txt": {
+      "records": 462,
+      "frames": 3177,
+      "two_roles": 793,
+      "conditions": 297,
+      "version": "3bd127698609b428eb8d0287a78957f6b7b260fdb6017282d5698ea4a70974a1"
+    },
+    "history.json": {
+      "records": 16,
+      "frames": 146,
+      "two_roles": 54,
+      "conditions": 8,
+      "version": "b5e8c05d0bb624aaeafe954e74e23af71b1d70e0415fbc20ae233119cec1bd07"
+    }
+  }
+}

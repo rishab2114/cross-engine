@@ -1,0 +1,218 @@
+{
+  "cloudPhysicsIO.csv": {
+    "ARC": {
+      "misses": 28814,
+      "rate": 0.87933349609375
+    },
+    "SLRU": {
+      "misses": 29112,
+      "rate": 0.888427734375
+    },
+    "fade": {
+      "misses": 29439,
+      "rate": 0.898406982421875
+    },
+    "popular": {
+      "misses": 29133,
+      "rate": 0.889068603515625
+    },
+    "recent": {
+      "misses": 29471,
+      "rate": 0.899383544921875
+    },
+    "fade+popular": {
+      "misses": 29167,
+      "rate": 0.890106201171875
+    },
+    "fade+recent": {
+      "misses": 29455,
+      "rate": 0.898895263671875
+    },
+    "popular+recent": {
+      "misses": 29173,
+      "rate": 0.890289306640625
+    },
+    "fade+popular+recent": {
+      "misses": 29282,
+      "rate": 0.89361572265625
+    },
+    "CAR": {
+      "misses": 28819,
+      "rate": 0.879486083984375
+    },
+    "bounded": {
+      "misses": 29410,
+      "rate": 0.89752197265625,
+      "ARC": {
+        "wins": 2,
+        "ties": 2,
+        "mean_delta": 74.5,
+        "interval": [
+          0.375,
+          173.25
+        ]
+      },
+      "CAR": {
+        "wins": 2,
+        "ties": 2,
+        "mean_delta": 73.875,
+        "interval": [
+          0.375,
+          174.625
+        ]
+      },
+      "recent": {
+        "wins": 5,
+        "ties": 2,
+        "mean_delta": -7.625,
+        "interval": [
+          -31.25,
+          12.875
+        ]
+      }
+    },
+    "persistent": {
+      "misses": 29156,
+      "rate": 0.8897705078125,
+      "ARC": {
+        "wins": 5,
+        "ties": 0,
+        "mean_delta": 42.75,
+        "interval": [
+          -3.375,
+          93.75
+        ]
+      },
+      "CAR": {
+        "wins": 5,
+        "ties": 0,
+        "mean_delta": 42.125,
+        "interval": [
+          -3.375,
+          93.25
+        ]
+      },
+      "recent": {
+        "wins": 8,
+        "ties": 0,
+        "mean_delta": -39.375,
+        "interval": [
+          -79.75,
+          -9.25
+        ]
+      }
+    },
+    "frozen": {
+      "misses": 29167,
+      "rate": 0.890106201171875
+    }
+  },
+  "twitter_cluster52.csv": {
+    "ARC": {
+      "misses": 18396,
+      "rate": 0.5614013671875
+    },
+    "SLRU": {
+      "misses": 18405,
+      "rate": 0.561676025390625
+    },
+    "fade": {
+      "misses": 18780,
+      "rate": 0.5731201171875
+    },
+    "popular": {
+      "misses": 19463,
+      "rate": 0.593963623046875
+    },
+    "recent": {
+      "misses": 18987,
+      "rate": 0.579437255859375
+    },
+    "fade+popular": {
+      "misses": 18110,
+      "rate": 0.55267333984375
+    },
+    "fade+recent": {
+      "misses": 18868,
+      "rate": 0.5758056640625
+    },
+    "popular+recent": {
+      "misses": 18091,
+      "rate": 0.552093505859375
+    },
+    "fade+popular+recent": {
+      "misses": 18305,
+      "rate": 0.558624267578125
+    },
+    "CAR": {
+      "misses": 18300,
+      "rate": 0.5584716796875
+    },
+    "bounded": {
+      "misses": 18288,
+      "rate": 0.55810546875,
+      "ARC": {
+        "wins": 7,
+        "ties": 0,
+        "mean_delta": -13.5,
+        "interval": [
+          -20.375,
+          -6.875
+        ]
+      },
+      "CAR": {
+        "wins": 4,
+        "ties": 1,
+        "mean_delta": -1.5,
+        "interval": [
+          -9.5,
+          6.875
+        ]
+      },
+      "recent": {
+        "wins": 8,
+        "ties": 0,
+        "mean_delta": -87.375,
+        "interval": [
+          -97.25,
+          -77.875
+        ]
+      }
+    },
+    "persistent": {
+      "misses": 18091,
+      "rate": 0.552093505859375,
+      "ARC": {
+        "wins": 8,
+        "ties": 0,
+        "mean_delta": -38.125,
+        "interval": [
+          -44,
+          -33.625
+        ]
+      },
+      "CAR": {
+        "wins": 8,
+        "ties": 0,
+        "mean_delta": -26.125,
+        "interval": [
+          -34.875,
+          -18
+        ]
+      },
+      "recent": {
+        "wins": 8,
+        "ties": 0,
+        "mean_delta": -112,
+        "interval": [
+          -119.5,
+          -103.375
+        ]
+      }
+    },
+    "frozen": {
+      "misses": 18091,
+      "rate": 0.552093505859375
+    }
+  }
+}
