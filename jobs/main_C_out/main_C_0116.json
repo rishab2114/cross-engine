@@ -1,0 +1,108 @@
+{
+ "results": [
+  {
+   "item_id": "I4dca2460",
+   "candidates": [
+    "W3090392550",
+    "W3006261283"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22physical+activity+guidelines%22+walkability,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:walkability+AND+%28%22physical+activity+guidelines%22+OR+%22physical+activity+recommendations%22%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I175e93d9",
+   "candidates": [
+    "W1973987365",
+    "W2261082097"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:cycling+bicycle+%22research+gaps%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=bicycling+research+review+knowledge+gaps+and+future+research+agenda&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28cycling+OR+bicycling%29+AND+%28%22research+gaps%22+OR+%22research+needs%22+OR+%22research+agenda%22%29+AND+%28transport+OR+commuting%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I5a6b37f8",
+   "candidates": [
+    "W4384563525",
+    "W4319659482",
+    "W3128302827"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22negative+interest+rates%22+%22New+Keynesian+model%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=negative+interest+rate+policy+in+a+New+Keynesian+DSGE+model&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22negative+interest+rate%22+OR+%22negative+interest+rate+policy%22%29+AND+%28%22New+Keynesian%22+OR+DSGE%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I89d5e2b3",
+   "candidates": [
+    "W7233691762",
+    "W3043928167"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22transportation+planning+process%22+research,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=linking+transportation+research+to+the+transportation+planning+process&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22transportation+planning+process%22+OR+%22transport+planning+process%22%29+AND+%28%22research+program%22+OR+%22research+needs%22%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ifa219a9e",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22credit+rating+migration%22+news+shocks,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=impact+of+macroeconomic+news+shocks+on+credit+rating+transitions&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22rating+transitions%22+OR+%22rating+migration%22%29+AND+%28news+OR+shocks%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iec16b3ac",
+   "candidates": [
+    "W2055034271",
+    "W1974673077",
+    "W2255860179"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22inflation+uncertainty%22+nonparametric,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=nonparametric+estimation+of+inflation+uncertainty&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22inflation+uncertainty%22%29+AND+%28nonparametric+OR+%22non-parametric%22+OR+semiparametric%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I00e04254",
+   "candidates": [
+    "W2537832549",
+    "W1552675697",
+    "W2613422919"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22behavioral+finance%22+%22FDI+inflows%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=behavioral+finance+investor+sentiment+and+foreign+direct+investment+inflows&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22investor+sentiment%22+OR+%22behavioral+finance%22+OR+%22behavioural+finance%22%29+AND+%28%22foreign+direct+investment%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I631a922d",
+   "candidates": [
+    "W4235776620",
+    "W2083086168",
+    "W4231695295"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22traveler+information%22+%22information+asymmetry%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=advanced+traveler+information+systems+imperfect+information+asymmetry+route+choice&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22traveler+information%22+OR+%22traveller+information%22+OR+ATIS%29+AND+%28asymmetric+OR+asymmetry%29+AND+%28drivers+OR+route%29,publication_year:<2020"
+   ],
+   "error": null
+  }
+ ]
+}

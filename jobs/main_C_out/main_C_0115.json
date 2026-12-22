@@ -1,0 +1,110 @@
+{
+ "results": [
+  {
+   "item_id": "I70a473f9",
+   "candidates": [
+    "W2908978596",
+    "W3133609993"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22information+asymmetry%22+%22non-interest+income%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=bank+non-interest+income+and+information+asymmetry&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22information+asymmetry%22+OR+opacity%29+AND+%28%22noninterest+income%22+OR+%22non-interest+income%22%29+AND+bank,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I11d86f99",
+   "candidates": [
+    "W2000581857",
+    "W3041644925",
+    "W2024548060"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22rating+migration%22+elections,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=political+business+cycle+effect+on+sovereign+credit+rating+transitions+elections&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22credit+ratings%22+OR+%22sovereign+ratings%22%29+AND+%28elections+OR+%22electoral+cycle%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Id93ca60e",
+   "candidates": [
+    "W4386552507",
+    "W3162866802",
+    "W4390344584"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22mixture+models%22+%22sample+size+determination%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=sample+size+determination+for+finite+mixture+models+power&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22mixture+model%22+OR+%22latent+class%22+OR+%22latent+profile%22%29+AND+%28%22sample+size%22%29+AND+%28determination+OR+power%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ia9999998",
+   "candidates": [
+    "W2036847188",
+    "W810269537",
+    "W2317123262"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22Children%27s+Health+Insurance+Program%22+outpatient+visits,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=State+Children%27s+Health+Insurance+Program+effect+on+outpatient+care+utilization&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I5ec20053",
+   "candidates": [
+    "W1481404941",
+    "W2940092799",
+    "W2067287476"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22executive+compensation%22+%22Gini+coefficient%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22executive+pay%22+OR+%22CEO+compensation%22+OR+%22executive+compensation%22%29+AND+%28%22Gini%22+OR+%22income+inequality%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I5aabbee8",
+   "candidates": [
+    "W2770030415",
+    "W2484952414",
+    "W2270073216"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22collateralized+loan+obligations%22+%22financial+crisis%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=performance+of+collateralized+loan+obligations+during+the+2008+financial+crisis&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I90c5b5b2",
+   "candidates": [
+    "W2810522111",
+    "W2620935946"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22research+priorities%22+%22level+of+economic+development%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=research+priorities+according+to+countries%27+level+of+economic+development&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22research+priorities%22+OR+%22research+agenda%22%29+AND+%28%22economic+development+level%22+OR+%22income+level+of+countries%22+OR+%22low-income+and+high-income+countries%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ibde2a0a2",
+   "candidates": [
+    "W2883618970",
+    "W2588331604",
+    "W2883023242"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:cycling+bicycle+research+trends+bibliometric,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28cycling+OR+bicycle%29+AND+%28%22research+trends%22+OR+%22literature+review%22+OR+scientometric%29+AND+%28transport+OR+urban%29,publication_year:<2020"
+   ],
+   "error": null
+  }
+ ]
+}

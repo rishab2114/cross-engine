@@ -1,0 +1,106 @@
+{
+ "results": [
+  {
+   "item_id": "Ide51645a",
+   "candidates": [
+    "W3202380683",
+    "W4223578356",
+    "W4294750891"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22theory+of+planned+behavior%22+%22travel+survey%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=theory+of+planned+behavior+applied+to+household+travel+survey+data+mode+choice&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22theory+of+planned+behaviour%22+OR+%22theory+of+planned+behavior%22%29+AND+%28%22travel+survey%22+OR+%22travel+diary%22+OR+%22household+travel%22%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ib83edefa",
+   "candidates": [
+    "W2560560219",
+    "W2301099781",
+    "W3010029852"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:Gibrat%27s+law+liquidity+constraints,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:Gibrat+AND+%28%22financial+constraints%22+OR+%22liquidity+constraints%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I486d9d32",
+   "candidates": [
+    "W3172200326",
+    "W4296129573",
+    "W2999179865"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22marginal+cost+pricing%22+acceptance,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=public+acceptability+of+marginal+cost+pricing+transport+road+pricing&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22marginal+cost+pricing%22+OR+%22congestion+pricing%22%29+AND+%28%22social+acceptance%22+OR+acceptability%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I35104690",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22Asian+financial+crisis%22+financialization,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:financialization+AND+%28%22Asian+crisis%22+OR+%22Asian+financial+crisis%22%29,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=financialization+of+East+Asian+economies+after+the+1997+crisis&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I6e3f2b92",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:inflation+research+bibliometric,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:inflation+AND+%28%22research+trends%22+OR+bibliometric%29+AND+%28monetary+OR+prices%29,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=inflation+literature+survey+of+research+trends&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I054bd5a4",
+   "candidates": [
+    "W4312434046",
+    "W4394725241",
+    "W3087974246"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22sustainable+urban+mobility+plan%22+%22social+media%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22sustainable+urban+mobility+plan%22+OR+SUMP+OR+%22sustainable+mobility+planning%22%29+AND+%28%22social+media%22+OR+Twitter%29,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=social+media+data+for+citizen+participation+in+urban+mobility+planning&filter=publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I7237437d",
+   "candidates": [
+    "W2965969050",
+    "W2090250560",
+    "W30085093"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:tramway+construction+infrastructure+reform,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=tramway+construction+and+infrastructure+reform+history&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28tramway+OR+tramways%29+AND+%28reform+OR+regulation+OR+concession%29+AND+construction,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=tram+network+construction+and+municipal+infrastructure+reform+nineteenth+century&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Idf30889a",
+   "candidates": [
+    "W4400182522",
+    "W4389379250"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:walking+promotion+research+methodology,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=methodological+review+of+research+on+interventions+to+promote+walking&filter=publication_year:2020-2024"
+   ],
+   "error": null
+  }
+ ]
+}

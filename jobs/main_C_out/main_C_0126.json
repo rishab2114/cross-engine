@@ -1,0 +1,18 @@
+{
+ "results": [
+  {
+   "item_id": "Ide7fab4d",
+   "candidates": [
+    "W2281544463",
+    "W2727034557",
+    "W2607645303"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=freight+operators+rail+transit+planning&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=rail+planning+involvement+of+freight+train+operating+companies+shared+passenger+corridors&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=stakeholder+freight+operating+companies+in+urban+rail+transit+planning&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

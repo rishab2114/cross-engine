@@ -1,0 +1,71 @@
+{
+ "results": [
+  {
+   "item_id": "I4876f5a9",
+   "candidates": [
+    "W2996084625",
+    "W1600854212",
+    "W2797758553"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=antitrust+remedies+legal+certainty&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=competition+law+commitments+remedies+legal+certainty&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I2fb1e671",
+   "candidates": [
+    "W2320014267",
+    "W2954033978",
+    "W3121246213"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=household+balance+sheets+employment+decline&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=household+leverage+deleveraging+and+the+fall+in+employment&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ia1deb618",
+   "candidates": [
+    "W2229760966",
+    "W2953460284",
+    "W2144247737"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=knowledge+transfer+athletic+performance&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=knowledge+sharing+transfer+sport+team+performance+athletes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=transfer+of+knowledge+and+athletes%27+performance+coaching&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ib50eb64f",
+   "candidates": [
+    "W1991635852",
+    "W2805139665",
+    "W2337512003"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=financial+reporting+quality+value+of+information&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=value+of+accounting+information+and+financial+reporting+quality&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=value+of+information+under+financial+reporting+quality+model+investors+decision+usefulness&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "If8cb1a26",
+   "candidates": [
+    "W2134433808",
+    "W2338083471",
+    "W2137027765"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=children%27s+independent+mobility+tracking+devices&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=GPS+tracking+mobile+phones+parents+children%27s+independent+mobility&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "results": [
+  {
+   "item_id": "If62f75dc",
+   "candidates": [
+    "W3036247985",
+    "W4399212972",
+    "W4316672613"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=transit-oriented+development+ridership+growth&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=TOD+effect+on+change+in+transit+ridership+over+time&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iab52dcd0",
+   "candidates": [
+    "W3106549157",
+    "W3107203109",
+    "W3184916234"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=residential+self-selection+travel+diary&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=residential+self-selection+built+environment+travel+diary+survey+data&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I0bc2b0e4",
+   "candidates": [
+    "W2950092761",
+    "W2183220799",
+    "W2935420233"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=autonomous+vehicles+scenario+planning&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=self-driving+cars+future+scenarios+transportation+planning&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=scenario+analysis+of+automated+vehicle+futures&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I21e0e745",
+   "candidates": [
+    "W3107571188",
+    "W4389780923",
+    "W4221100748"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=role+of+the+state+value+for+money&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=public-private+partnerships+value+for+money+role+of+government&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=value+for+money+and+the+changing+role+of+the+state&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I0604207a",
+   "candidates": [
+    "W3081424413",
+    "W3021113403",
+    "W3102901715"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=rail+freight+market+research+methodology&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=rail+freight+market+analysis+methods+review&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=rail+freight+market+research+methods+literature+review+modal+shift&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iac46f212",
+   "candidates": [
+    "W3197556164",
+    "W3126821685"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=statutory+interpretation+telecommunications+industry&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=court+interpretation+Telecommunications+Act+statute+carriers&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=statutory+interpretation+of+the+Telecommunications+Act+of+1996&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

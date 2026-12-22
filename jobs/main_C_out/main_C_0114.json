@@ -1,0 +1,109 @@
+{
+ "results": [
+  {
+   "item_id": "I173133f6",
+   "candidates": [
+    "W220980644",
+    "W1636628074"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22fiscal+stance%22+%22policy+formulation%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=fiscal+stance+and+fiscal+policy+formulation&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22fiscal+stance%22%29+AND+%28%22policy+making%22+OR+formulation+OR+%22budget+process%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I34c2f16c",
+   "candidates": [
+    "W2118642082"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22measurement+error%22+%22level+of+economic+development%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=measurement+error+in+measuring+level+of+economic+development+GDP&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I01d7904e",
+   "candidates": [
+    "W3190535327"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:public+perception+%22vehicle+speed+data%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=public+perception+of+speeding+compared+with+measured+vehicle+speed+data&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28perception+OR+perceived%29+AND+%28speeding%29+AND+%28%22speed+data%22%29+AND+%28residents+OR+community+OR+public%29,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=residents+perceptions+of+traffic+speeding+versus+objective+speed+measurements&filter=publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iab4b245f",
+   "candidates": [
+    "W4250717441",
+    "W1991152808",
+    "W2105753640"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22economic+growth%22+%22growth+rate%22+determinants,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22economic+growth%22+AND+%22growth+rate%22+AND+relationship+AND+theory,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=the+concept+of+growth+rate+and+measurement+of+economic+growth&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Id3824c33",
+   "candidates": [
+    "W4312685772",
+    "W4385068300",
+    "W3135661547"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22mobility+practices%22+%22urban+design%22+quality,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=urban+design+quality+and+everyday+mobility+practices+walking&filter=publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22urban+design%22%29+AND+%28%22mobility+practices%22+OR+%22walking+practices%22%29,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I71a5cf97",
+   "candidates": [
+    "W2810081918",
+    "W199049765"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22end-of-life+care%22+%22what-if%22+analysis,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=scenario+what-if+simulation+analysis+of+end-of-life+care&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=simulation+modelling+of+end-of-life+care+services+what-if+scenarios&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I6562d213",
+   "candidates": [
+    "W4281571930",
+    "W4406112803",
+    "W4391652568"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:isochrone+%22population+density%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22isochrone%22+OR+%22isochrones%22%29+AND+%28%22population+density%22%29+AND+accessibility,publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I84ae0d1c",
+   "candidates": [
+    "W2137828763",
+    "W3132471604",
+    "W26330056"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22analyst+coverage%22+winner+loser+portfolios+momentum,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=analyst+coverage+and+momentum:+returns+of+winner+and+loser+portfolios&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=bad+news+travels+slowly:+size,+analyst+coverage+and+momentum+strategies&filter=publication_year:<2020"
+   ],
+   "error": null
+  }
+ ]
+}

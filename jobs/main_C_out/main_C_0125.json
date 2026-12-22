@@ -1,0 +1,102 @@
+{
+ "results": [
+  {
+   "item_id": "I5dad627b",
+   "candidates": [
+    "W2074842748",
+    "W2153181533",
+    "W1975379422"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=transit+fare+policy+outcome+measurement&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=performance+measures+to+evaluate+public+transport+fare+policy+outcomes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=measuring+outcomes+of+fare+changes+public+transport+ridership+equity+evaluation&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ibeb3ceef",
+   "candidates": [
+    "W4400767949",
+    "W4205543213",
+    "W4392553352"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=General+Agreement+on+Trade+in+Services+total+factor+productivity&filter=publication_year%3A2020-2024&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=services+trade+liberalization+GATS+commitments+productivity&filter=publication_year%3A2020-2024&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I2a5e54f6",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?search=board+effectiveness+stock+financing&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=board+of+directors+effectiveness+equity+issuance+financing+choice&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=board+effectiveness+and+equity+financing+of+listed+firms&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Id783d1b6",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?search=adolescents+travel+time+variability&filter=publication_year%3A2020-2024&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=day-to-day+variability+in+adolescents%27+travel+time+to+school&filter=publication_year%3A2020-2024&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=adolescents+school+commute+travel+time+reliability&filter=publication_year%3A2020-2024&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iadd249bb",
+   "candidates": [
+    "W2085255962",
+    "W2131249234",
+    "W2489215946"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=cycling+frequency+temperature&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=effect+of+weather+and+air+temperature+on+bicycle+ridership&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=temperature+and+cycling+frequency+weather+bicycle+commuting&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ia96ad28f",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?search=distance+threshold+medical+practice+management&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=general+practice+catchment+distance+threshold+patients+practice&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=distance+to+GP+surgery+threshold+practice+management&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ic600f95e",
+   "candidates": [
+    "W2068554942",
+    "W2800925970",
+    "W2097806462"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=European+Union+research+funding+freight+transport+modelling&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=EU+framework+programme+projects+freight+transport+models+review&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I8fa45fc3",
+   "candidates": [
+    "W3091849151",
+    "W2788667451",
+    "W2895170793"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=human+mobility+data+sustainable+urban+mobility+plans&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=mobile+phone+data+for+SUMP+sustainable+urban+mobility+planning&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=big+data+human+mobility+traces+to+support+sustainable+urban+mobility+plan&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "results": [
+  {
+   "item_id": "Ie4f87498",
+   "candidates": [
+    "W2153909497",
+    "W2944026715",
+    "W1590741836"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=citizen+participation+public+transport+operations&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=public+involvement+transit+service+planning&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=citizen+participation+in+transit+operations+crowdsourcing+passengers+operational+decisions&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=public+participation+in+bus+route+and+timetable+changes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I523c6d21",
+   "candidates": [
+    "W2885050588",
+    "W1727949835",
+    "W2972255427"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=firm+age+Tobin%27s+q&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=firm+value+and+firm+age+listing+age+Tobin+q&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=%22firm+age%22+AND+%22Tobin%27s+Q%22&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=effect+of+firm+age+on+market+valuation+Tobin%27s+q+listed+firms&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I42b867a0",
+   "candidates": [
+    "W2118351333",
+    "W2100163118",
+    "W1994519853"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=bus+rapid+transit+transit+agencies&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=transit+agency+experience+implementing+bus+rapid+transit+survey+of+agencies&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I64fe2533",
+   "candidates": [
+    "W2358970543",
+    "W2376764280",
+    "W2605450021"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=green+trade+barriers+global+economic+governance&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=green+barriers+to+trade+international+economic+governance&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=%22green+trade+barriers%22&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iee291e99",
+   "candidates": [
+    "W2888498194",
+    "W2779644127",
+    "W2800421439"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=cycling+and+walking+behaviour&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=relationship+between+cycling+and+walking+behavior+association&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I75f5d5c4",
+   "candidates": [
+    "W2961483499",
+    "W3004828477",
+    "W2041578505"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=clinical+trial+cycling+culture&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=randomised+controlled+trial+promoting+cycling+culture&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=cycling+culture+health+intervention+trial+bicycle&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=cycling+culture+randomised+trial+e-bike+intervention&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I1719718c",
+   "candidates": [
+    "W2796594804",
+    "W1569376345",
+    "W2607950227"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=infrastructure+efficiency+transport+mode+choice&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=effect+of+transport+infrastructure+efficiency+on+travel+mode+choice&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ibe225139",
+   "candidates": [
+    "W2582241874",
+    "W2033003068",
+    "W657546049"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=alternative+transportation+transport+system&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=alternative+transportation+systems+integration+into+the+transport+system+sustainable+modes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

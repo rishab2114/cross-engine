@@ -1,0 +1,30 @@
+{
+ "results": [
+  {
+   "item_id": "Ie42a9991",
+   "candidates": [
+    "W2467735618",
+    "W2783296927"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=cycling+infrastructure+type+2+diabetes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=bicycle+lanes+commuting+cycling+diabetes+risk&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=built+environment+bikeability+and+incident+type+2+diabetes&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ie63cbf73",
+   "candidates": [
+    "W622038755",
+    "W2611178083"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?search=tramway+construction+policy+packages&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=tram+light+rail+implementation+policy+packaging+complementary+measures&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?search=policy+measures+accompanying+new+tramway+parking+restrictions+integration+success+French+cities&filter=publication_year%3A%3C2020&per_page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

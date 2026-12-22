@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "item_id": "I86e7e100",
+   "candidates": [
+    "W2027786595",
+    "W2907329185",
+    "W3023890007"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=globalization+athletic+performance&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=globalization+elite+sport+Olympic+success&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=international+migration+of+athletes+and+national+sporting+performance&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=globalisation+of+athletics+world+records+nationality+of+top+performers&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I7461ff04",
+   "candidates": [],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=%22economic+freedom%22+%22financial+liberalization%22&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=determinants+of+financial+liberalization+economic+freedom+index&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=economic+freedom+and+financial+reform+banking+deregulation&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I4bbf85c1",
+   "candidates": [
+    "W4249749240",
+    "W4403846703"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=streetcar+mixed+traffic+operation&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=tram+shared+lane+with+car+traffic+capacity+delay&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=streetcar+travel+speed+reliability+in+mixed+traffic+lanes&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=streetcars+operating+in+mixed+traffic+performance+evaluation&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A2020-2024&search=tramway+integration+with+general+traffic+simulation&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I92b8a788",
+   "candidates": [
+    "W2133477976",
+    "W1539272090",
+    "W1879861823"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=%22fiscal+stance%22+%22policy+process%22&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=determinants+of+fiscal+stance+budgetary+process+institutions&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=fiscal+policy+stance+policy-making+process&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=%22fiscal+stance%22+budgetary+policy-making+actors+decision+process&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I24752572",
+   "candidates": [
+    "W2009051446",
+    "W2134626217",
+    "W2113681235"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=firm+size+Swedish+firms&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=Swedish+companies+size+effect+empirical+study&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=firm+size+and+growth+in+Sweden&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+    "https://api.openalex.org/works?filter=publication_year%3A%3C2020&search=determinants+of+profitability+firm+size+Swedish+SMEs&per-page=8&select=id%2Ctitle%2Cpublication_year%2Cabstract_inverted_index"
+   ],
+   "error": null
+  }
+ ]
+}

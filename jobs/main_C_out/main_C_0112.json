@@ -1,0 +1,114 @@
+{
+ "results": [
+  {
+   "item_id": "I52694d5e",
+   "candidates": [
+    "W2361858381",
+    "W2624870030",
+    "W2384966916"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:credit+guarantee+innovation,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=effect+of+credit+guarantee+scheme+on+firm+innovation+output+patents&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22credit+guarantee%22%29+AND+%28innovation%29+AND+%28patents+OR+R%26D+OR+%22innovation+performance%22%29,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22loan+guarantee%22+OR+%22credit+guarantee%22%29+AND+%28%22firm+innovation%22+OR+patenting+OR+%22innovative+output%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Iff6cb4c5",
+   "candidates": [
+    "W2782180330",
+    "W2965493011",
+    "W2279345855"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22built+environment%22+%22environmental+barriers%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22built+environment%22%29+AND+%28%22environmental+barriers%22%29+AND+%28participation+OR+mobility%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ic3658973",
+   "candidates": [
+    "W4312104686",
+    "W4405961712",
+    "W4402900278"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22managed+care%22+%22patient-centered+care%22,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22managed+care%22%29+AND+%28%22patient-centered%22+OR+%22person-centered%22%29+AND+%28Medicaid+OR+HMO+OR+%22care+plans%22%29,publication_year:2020-2024",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=impact+of+managed+care+plans+on+patient-centered+care&filter=publication_year:2020-2024"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I446bc36c",
+   "candidates": [
+    "W1983954866",
+    "W1562137298",
+    "W3124160272"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22principal-agent%22+%22career+mobility%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=agency+theory+career+concerns+job+mobility+principal+agent&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22agency+theory%22+OR+%22principal+agent%22%29+AND+%28%22job+mobility%22+OR+%22career+concerns%22+OR+%22managerial+mobility%22%29,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22principal-agent%22%29+AND+%28%22labor+mobility%22+OR+%22career+mobility%22+OR+%22employee+turnover%22+OR+promotion%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I78979ccf",
+   "candidates": [
+    "W2085463425",
+    "W2981093400",
+    "W1492587949"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22future+cities%22+transport+exclusion,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=transport-related+social+exclusion+in+future+cities&filter=publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22transport+exclusion%22+OR+%22transport+disadvantage%22%29+AND+%28future+OR+%22smart+city%22%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "Ie41b9772",
+   "candidates": [
+    "W2796655912",
+    "W1981265602",
+    "W2189322217"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22corporate+investment%22+%22foreign+direct+investment%22,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=relationship+between+foreign+direct+investment+and+domestic+corporate+investment+firm-level&filter=publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I91d9eb72",
+   "candidates": [
+    "W2039397637",
+    "W2249534878",
+    "W2944862194"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:cycling+%22sex+differences%22+bicycle,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%28%22sex+differences%22+OR+%22gender+differences%22%29+AND+%28bicycling+OR+%22bicycle+commuting%22+OR+cyclists%29,publication_year:<2020"
+   ],
+   "error": null
+  },
+  {
+   "item_id": "I6d0f09da",
+   "candidates": [
+    "W2883685987",
+    "W2557146819",
+    "W3112678405"
+   ],
+   "queries": [
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&filter=title_and_abstract.search:%22competition+commission+of+india%22+theory,publication_year:<2020",
+    "https://api.openalex.org/works?per-page=8&select=id,title,publication_year,abstract_inverted_index&search=Competition+Commission+of+India+jurisprudence+legal+theory+competition+law&filter=publication_year:<2020"
+   ],
+   "error": null
+  }
+ ]
+}
