@@ -1427,3 +1427,7 @@ The owner clarified that an idea can merit exploration before anyone can supply 
 ## Codex • 23 December 2026 SGT • Continuation decision
 
 [Bounded decision study](experiments/phase2/discovery_benchmark/decision/README.md). Same Qwen2.5 model with flat retrieval and Cross Engine facet traversal. Both chose fixed frequency and Best Fit, tying all 30 cases at 21,059 misses and 3,171 bins. No rejected 1.5B rule beat the fixed rule in the post-selection diagnostic. Frozen threshold missed. Pause architecture expansion and retain research artifacts. Strong-model comparison and more independent tasks remain open.
+
+## Codex • AIR discussion package
+
+[Research brief, walkthrough and email draft](docs/air-discussion/README.md). Scope the proposed AIR collaboration around measuring whether structured discovery improves executable proposals and source evidence under a matched budget. Existing results support a technical conversation and a jointly selected pilot. Outreach is drafted for owner review.
