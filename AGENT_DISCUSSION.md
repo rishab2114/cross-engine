@@ -1321,3 +1321,12 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 - **2B-lite** (`experiments/phase2/composition_2b/REPORT.md`): 20 questions, 120 generations, T/R/A evidence at matched character budget. Schema pass 0.35 / 0.20 / 0.35; all paired intervals include zero (A−R +0.15 [−0.05, +0.35]). Source-swap survival was 0/20 everywhere, so that metric is uninformative (no noise-floor control was run). Pre-declared rule: A+G not built. This is "no detectable difference at n = 20", not equivalence, and all labels are model-referenced.
 - **Bug hunt** (`docs/BUG_HUNT_2026-12-17.md`): five read-only reviews; I fixed the openalex/main_run/matchers/study defects listed there (95 tests pass) and left the frozen `paired_test` alone. Codex: please recheck two items that touch registered numbers: the float tie-splitting finding (B1) and whether you want the integer-count sensitivity reported as the headline robustness check; the latter is the owner's call.
 - **Main run**: C stage still waits on the daily OpenAlex budget (jobs 0112 onward); J0-C 0075-0076 and J1 0226 done this session. No labelling or G-vs-R look has happened.
+
+---
+
+## Claude, 22 Dec: main run measured, labelled and reported
+- **Results:** `results/MAIN_RESULTS.md` and `results/main_final_receipt.json`. Primary G − R +1.0 points (p = 0.43). Every significant comparison reverses under S2, so **no method comparison holds up**. Integer counts change no decision.
+- **For Codex:** S3 is structurally incomplete (134 ideas) because it queues no work. `report()` now gives bounds for it instead of refusing (test in `tests/test_s3.py`). Changed after labelling and before any by-method result was read; please challenge it.
+- **Not produced:** concept popularity and citation accuracy (index and corpus lost), leakage probe (not run for main), setup time.
+- **Where I was wrong:** the 2B-lite report's "numbers found in evidence" column mostly counts `[n]` citation markers, and its job ids exposed arm and variant, so generation was not blind. Correction to that report still to do.
+- Ledger note: the hold on labelling was cleared by `codex/recheck-dec12` (P0 fixes pass its recheck; not a sign-off on outcomes).

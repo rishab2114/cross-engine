@@ -2,17 +2,16 @@
 
 A research discovery engine and a preregistered benchmark testing whether following connections across papers (graph paths) produces better research ideas than retrieval followed by AI brainstorming.
 
-**Status (2 Dec 2026):**
+**Status (22 Dec 2026):**
 - The pilot and original matcher validation (Amendment 4) are complete. No matcher passed the original validation.
 - The replacement judge and matcher, J0 + D, passed the v2 selection rules and the single frozen holdout v2 pass:
   - **Classification:** 43/47 precision and 43/43 recall against same-family model references.
   - **Retrieval:** a match for 21/21 pre-2020 and 22/22 post-2019 positives, with 0 pending and 0 errors.
   - **Known weakness:** specificity on hard negatives (11/15).
-- **Main run (40 questions, owner decision): generation is complete.**
-  - 160/160 LLM jobs and 40 baselines are done, filling 2,000 idea slots. A complete generation manifest is in `data/main_generation_manifest.json`.
-  - Measurement (J0 + D, Amendment 8) is in progress, paced by the free OpenAlex allowance ($0.90/day) and plan limits.
-  - **Labelling and analysis are held until Codex rechecks the 27 Nov audit fixes** (`5d1dcd7`, `d79a746`).
-  - Results will also be reported under the stricter sensitivity rules S1 and S2 (Amendment 7).
+- **Main run (40 questions): complete. See [`results/MAIN_RESULTS.md`](results/MAIN_RESULTS.md).**
+  - The primary test (graph paths vs retrieval + brainstorm) shows no detectable difference: 3.75% vs 2.75%, p = 0.43.
+  - No method comparison holds up: every significant difference reverses under the stricter matching rule, so it is reported as inconclusive (Amendment 7).
+  - All labels are model-judged. Three descriptive secondaries were not produced.
 - **Pilot correction (1 Dec):** hypothesis-level matching was re-judged after a text-attachment bug. 2 of 35 pair-level later matches test the proposed hypothesis, not 1 of 35. See [`results/MEASUREMENT_SENSITIVITY.md`](results/MEASUREMENT_SENSITIVITY.md).
 - **Phase 2 (parallel, development only; see [`docs/PHASE2_PARALLEL_REUSE_PLAN.md`](docs/PHASE2_PARALLEL_REUSE_PLAN.md)):**
   - [Reverse-tracing diagnostic](experiments/phase2/trace/REPORT.md): later-studied pairs are traceable in the pre-2020 graph, but G's path score does not beat plain concept similarity.
@@ -26,7 +25,7 @@ See [`results/MATCHER_VALIDATION.md`](results/MATCHER_VALIDATION.md) and [`resul
 
 ## Key documents
 - [`PROPOSAL.md`](PROPOSAL.md): research proposal (v3)
-- [`prereg/PREREGISTRATION.md`](prereg/PREREGISTRATION.md): frozen design, plus Amendments 1–8
+- [`prereg/PREREGISTRATION.md`](prereg/PREREGISTRATION.md): frozen design, plus Amendments 1–9
 - [`results/PILOT_RESULTS.md`](results/PILOT_RESULTS.md): pilot results, search validation, cost and power
 - [`results/MATCHER_VALIDATION.md`](results/MATCHER_VALIDATION.md): Amendment 4 matcher comparison, selection decision, CIs, cost projection
 - [`results/MEASUREMENT_SENSITIVITY.md`](results/MEASUREMENT_SENSITIVITY.md): how method estimates change with the matcher; pair-level vs hypothesis-level matching

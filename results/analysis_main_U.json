@@ -1,0 +1,657 @@
+{
+ "qset": "main",
+ "n_ideas": 2000,
+ "n_unjudged": 0,
+ "status": "complete",
+ "outcome_note": "Pair-level retrospective match: a later paper explicitly studies the A-B link. It does not show that the generated hypothesis was tested; see the hypothesis-level analysis.",
+ "mean_hit_rate": {
+  "G": 0.0375,
+  "P": 0.10500000000000001,
+  "R": 0.027500000000000004,
+  "RN": 0.1125,
+  "B": 0.035
+ },
+ "outcome_name": "retrospective match rate",
+ "primary_G_vs_R": {
+  "mean_a": 0.0375,
+  "mean_b": 0.027500000000000004,
+  "mean_diff": 0.010000000000000002,
+  "ci95": [
+   -0.019999999999999997,
+   0.037500000000000006
+  ],
+  "p": 0.43349922209294733,
+  "rank_biserial": 0.22875816993464052,
+  "n_questions": 40,
+  "n_nonzero": 17,
+  "wins_a": 10,
+  "wins_b": 7,
+  "ties": 23,
+  "verdict": "no detectable difference"
+ },
+ "key_secondary": {
+  "G_vs_P": {
+   "mean_a": 0.0375,
+   "mean_b": 0.10500000000000001,
+   "mean_diff": -0.0675,
+   "ci95": [
+    -0.10500000000000001,
+    -0.030000000000000006
+   ],
+   "p": 0.0024562826013744096,
+   "rank_biserial": -0.6966666666666667,
+   "n_questions": 40,
+   "n_nonzero": 24,
+   "wins_a": 5,
+   "wins_b": 19,
+   "ties": 16,
+   "verdict": "P beats G"
+  },
+  "G_vs_RN": {
+   "mean_a": 0.0375,
+   "mean_b": 0.1125,
+   "mean_diff": -0.075,
+   "ci95": [
+    -0.1125,
+    -0.0375
+   ],
+   "p": 0.0006181451788274544,
+   "rank_biserial": -0.7292307692307692,
+   "n_questions": 40,
+   "n_nonzero": 25,
+   "wins_a": 4,
+   "wins_b": 21,
+   "ties": 15,
+   "verdict": "RN beats G"
+  }
+ },
+ "other_secondary": {
+  "G_vs_B": {
+   "mean_a": 0.0375,
+   "mean_b": 0.035,
+   "mean_diff": 0.0025,
+   "ci95": [
+    -0.0175,
+    0.022500000000000003
+   ],
+   "p": 0.9555290618883705,
+   "rank_biserial": 0.06666666666666667,
+   "n_questions": 40,
+   "n_nonzero": 14,
+   "wins_a": 7,
+   "wins_b": 7,
+   "ties": 26,
+   "p_holm": 0.9555290618883705,
+   "verdict": "no detectable difference"
+  },
+  "R_vs_B": {
+   "mean_a": 0.027500000000000004,
+   "mean_b": 0.035,
+   "mean_diff": -0.0075000000000000015,
+   "ci95": [
+    -0.0325,
+    0.0175
+   ],
+   "p": 0.29105799822995315,
+   "rank_biserial": -0.2,
+   "n_questions": 40,
+   "n_nonzero": 19,
+   "wins_a": 7,
+   "wins_b": 12,
+   "ties": 21,
+   "p_holm": 0.5821159964599063,
+   "verdict": "no detectable difference"
+  },
+  "RN_vs_B": {
+   "mean_a": 0.1125,
+   "mean_b": 0.035,
+   "mean_diff": 0.0775,
+   "ci95": [
+    0.0425,
+    0.1125
+   ],
+   "p": 0.0002464430323243566,
+   "rank_biserial": 0.8369565217391305,
+   "n_questions": 40,
+   "n_nonzero": 23,
+   "wins_a": 20,
+   "wins_b": 3,
+   "ties": 17,
+   "p_holm": 0.0007393290969730699,
+   "verdict": "RN beats B"
+  }
+ },
+ "integer_count_sensitivity": {
+  "G_vs_R": {
+   "p": 0.43349922209294733,
+   "rank_biserial": 0.22875816993464052,
+   "n_nonzero": 17
+  },
+  "G_vs_P": {
+   "p": 0.0023938157879903354,
+   "rank_biserial": -0.7,
+   "n_nonzero": 24
+  },
+  "G_vs_RN": {
+   "p": 0.0005631116047002348,
+   "rank_biserial": -0.7384615384615385,
+   "n_nonzero": 25
+  },
+  "G_vs_B": {
+   "p": 0.9555290618883705,
+   "rank_biserial": 0.06666666666666667,
+   "n_nonzero": 14,
+   "p_holm": 0.9555290618883705
+  },
+  "R_vs_B": {
+   "p": 0.29105799822995315,
+   "rank_biserial": -0.2,
+   "n_nonzero": 19,
+   "p_holm": 0.5821159964599063
+  },
+  "RN_vs_B": {
+   "p": 0.00024600460730301313,
+   "rank_biserial": 0.8369565217391305,
+   "n_nonzero": 23,
+   "p_holm": 0.0007380138219090393
+  }
+ },
+ "integer_count_decisions": {
+  "by_comparison": {
+   "G_vs_R": {
+    "registered_significant": false,
+    "integer_count_significant": false,
+    "decision_changes": false
+   },
+   "G_vs_P": {
+    "registered_significant": true,
+    "integer_count_significant": true,
+    "decision_changes": false
+   },
+   "G_vs_RN": {
+    "registered_significant": true,
+    "integer_count_significant": true,
+    "decision_changes": false
+   },
+   "G_vs_B": {
+    "registered_significant": false,
+    "integer_count_significant": false,
+    "decision_changes": false
+   },
+   "R_vs_B": {
+    "registered_significant": false,
+    "integer_count_significant": false,
+    "decision_changes": false
+   },
+   "RN_vs_B": {
+    "registered_significant": true,
+    "integer_count_significant": true,
+    "decision_changes": false
+   }
+  },
+  "any_decision_change": false,
+  "rule": "Registered result stands; any change is reported as primary_conclusion_not_robust (Amendment 8)."
+ },
+ "by_field": {
+  "econ": {
+   "G_vs_R": {
+    "mean_a": 0.04,
+    "mean_b": 0.045,
+    "mean_diff": -0.004999999999999999,
+    "ci95": [
+     -0.05,
+     0.039999999999999994
+    ],
+    "p": 0.983858321230081,
+    "rank_biserial": -0.01818181818181818,
+    "n_questions": 20,
+    "n_nonzero": 10,
+    "wins_a": 5,
+    "wins_b": 5,
+    "ties": 10
+   },
+   "G_vs_P": {
+    "mean_a": 0.04,
+    "mean_b": 0.10500000000000001,
+    "mean_diff": -0.065,
+    "ci95": [
+     -0.12,
+     -0.009999999999999998
+    ],
+    "p": 0.04317253508959827,
+    "rank_biserial": -0.6153846153846154,
+    "n_questions": 20,
+    "n_nonzero": 13,
+    "wins_a": 3,
+    "wins_b": 10,
+    "ties": 7
+   },
+   "G_vs_RN": {
+    "mean_a": 0.04,
+    "mean_b": 0.11499999999999999,
+    "mean_diff": -0.075,
+    "ci95": [
+     -0.135,
+     -0.015000000000000003
+    ],
+    "p": 0.022766556893957336,
+    "rank_biserial": -0.6166666666666667,
+    "n_questions": 20,
+    "n_nonzero": 15,
+    "wins_a": 3,
+    "wins_b": 12,
+    "ties": 5
+   }
+  },
+  "tran": {
+   "G_vs_R": {
+    "mean_a": 0.034999999999999996,
+    "mean_b": 0.01,
+    "mean_diff": 0.025,
+    "ci95": [
+     -0.005000000000000002,
+     0.06000000000000001
+    ],
+    "p": 0.22338693973845059,
+    "rank_biserial": 0.5714285714285714,
+    "n_questions": 20,
+    "n_nonzero": 7,
+    "wins_a": 5,
+    "wins_b": 2,
+    "ties": 13
+   },
+   "G_vs_P": {
+    "mean_a": 0.034999999999999996,
+    "mean_b": 0.10500000000000001,
+    "mean_diff": -0.06999999999999999,
+    "ci95": [
+     -0.12000000000000002,
+     -0.02
+    ],
+    "p": 0.02320715527576079,
+    "rank_biserial": -0.7878787878787878,
+    "n_questions": 20,
+    "n_nonzero": 11,
+    "wins_a": 2,
+    "wins_b": 9,
+    "ties": 9
+   },
+   "G_vs_RN": {
+    "mean_a": 0.034999999999999996,
+    "mean_b": 0.11000000000000001,
+    "mean_diff": -0.07500000000000002,
+    "ci95": [
+     -0.125,
+     -0.03
+    ],
+    "p": 0.01012302586263803,
+    "rank_biserial": -0.8727272727272727,
+    "n_questions": 20,
+    "n_nonzero": 10,
+    "wins_a": 1,
+    "wins_b": 9,
+    "ties": 10
+   }
+  }
+ },
+ "descriptives": {
+  "G": {
+   "n_ideas": 400,
+   "mean_ideas_per_question": 10.0,
+   "shortlist_fill_rate": 1.0,
+   "share_with_graph_path": 1.0,
+   "share_studied_by_2019": 0.8475,
+   "share_no_earlier_match": 0.04,
+   "share_later_match_any": 0.7475,
+   "hit_share_of_ideas": 0.0375,
+   "hit_rate_among_no_earlier_match": 0.9375,
+   "share_cooccur_zero_in_corpus": 1.0,
+   "share_unmapped_concepts": 0.0,
+   "mean_log_concept_freq_pre2020": null,
+   "share_cross_field": 0.065,
+   "hit_rate_cross_field": 0.0,
+   "hit_rate_within_field": 0.040106951871657755,
+   "distinct_concepts_per_idea": 1.3975,
+   "mean_post2019_comention_count": null,
+   "mean_pre2020_comention_count": null
+  },
+  "P": {
+   "n_ideas": 400,
+   "mean_ideas_per_question": 10.0,
+   "shortlist_fill_rate": 1.0,
+   "share_with_graph_path": 0.9975,
+   "share_studied_by_2019": 0.5,
+   "share_no_earlier_match": 0.11,
+   "share_later_match_any": 0.465,
+   "hit_share_of_ideas": 0.105,
+   "hit_rate_among_no_earlier_match": 0.9545454545454546,
+   "share_cooccur_zero_in_corpus": 1.0,
+   "share_unmapped_concepts": 0.0,
+   "mean_log_concept_freq_pre2020": null,
+   "share_cross_field": 0.38,
+   "hit_rate_cross_field": 0.13815789473684212,
+   "hit_rate_within_field": 0.0846774193548387,
+   "distinct_concepts_per_idea": 0.8525,
+   "mean_post2019_comention_count": null,
+   "mean_pre2020_comention_count": null
+  },
+  "R": {
+   "n_ideas": 400,
+   "mean_ideas_per_question": 10.0,
+   "shortlist_fill_rate": 1.0,
+   "share_with_graph_path": null,
+   "share_studied_by_2019": 0.9,
+   "share_no_earlier_match": 0.03,
+   "share_later_match_any": 0.7675,
+   "hit_share_of_ideas": 0.0275,
+   "hit_rate_among_no_earlier_match": 0.9166666666666666,
+   "share_cooccur_zero_in_corpus": 0.5425,
+   "share_unmapped_concepts": 0.0,
+   "mean_log_concept_freq_pre2020": null,
+   "share_cross_field": 0.125,
+   "hit_rate_cross_field": 0.02,
+   "hit_rate_within_field": 0.02857142857142857,
+   "distinct_concepts_per_idea": 1.7375,
+   "mean_post2019_comention_count": null,
+   "mean_pre2020_comention_count": null
+  },
+  "RN": {
+   "n_ideas": 400,
+   "mean_ideas_per_question": 10.0,
+   "shortlist_fill_rate": 1.0,
+   "share_with_graph_path": null,
+   "share_studied_by_2019": 0.605,
+   "share_no_earlier_match": 0.12,
+   "share_later_match_any": 0.5675,
+   "hit_share_of_ideas": 0.1125,
+   "hit_rate_among_no_earlier_match": 0.9375,
+   "share_cooccur_zero_in_corpus": 1.0,
+   "share_unmapped_concepts": 0.0,
+   "mean_log_concept_freq_pre2020": null,
+   "share_cross_field": 0.1825,
+   "hit_rate_cross_field": 0.1506849315068493,
+   "hit_rate_within_field": 0.10397553516819572,
+   "distinct_concepts_per_idea": 1.58,
+   "mean_post2019_comention_count": null,
+   "mean_pre2020_comention_count": null
+  },
+  "B": {
+   "n_ideas": 400,
+   "mean_ideas_per_question": 10.0,
+   "shortlist_fill_rate": 1.0,
+   "share_with_graph_path": null,
+   "share_studied_by_2019": 0.885,
+   "share_no_earlier_match": 0.0375,
+   "share_later_match_any": 0.86,
+   "hit_share_of_ideas": 0.035,
+   "hit_rate_among_no_earlier_match": 0.9333333333333333,
+   "share_cooccur_zero_in_corpus": 1.0,
+   "share_unmapped_concepts": 0.0,
+   "mean_log_concept_freq_pre2020": null,
+   "share_cross_field": 0.12,
+   "hit_rate_cross_field": 0.041666666666666664,
+   "hit_rate_within_field": 0.03409090909090909,
+   "distinct_concepts_per_idea": 1.095,
+   "mean_post2019_comention_count": null,
+   "mean_pre2020_comention_count": null
+  }
+ },
+ "judge_agreement": null,
+ "leakage": null,
+ "citation_accuracy": null,
+ "cost": {
+  "G": {
+   "setup_seconds": 0.0,
+   "query_seconds": 385.775,
+   "tokens_in": 261725,
+   "tokens_out": 126441
+  },
+  "P": {
+   "setup_seconds": 0.0,
+   "query_seconds": 219.27900000000005,
+   "tokens_in": 401773,
+   "tokens_out": 143257
+  },
+  "R": {
+   "setup_seconds": 0.0,
+   "query_seconds": 28.517000000000003,
+   "tokens_in": 276243,
+   "tokens_out": 115097
+  },
+  "RN": {
+   "setup_seconds": 0.0,
+   "query_seconds": 27.931,
+   "tokens_in": 278613,
+   "tokens_out": 217193
+  },
+  "B": {
+   "setup_seconds": 0.0,
+   "query_seconds": 9.088000000000003,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  "matching": {
+   "setup_seconds": 0.0,
+   "query_seconds": 0.0,
+   "tokens_in": 431774,
+   "tokens_out": 0
+  },
+  "_setup": {
+   "graph": 2.2,
+   "retrieval_index": 49.6,
+   "concept_centroids": 0.3
+  }
+ },
+ "per_question": {
+  "G": {
+   "econ01": 0.0,
+   "econ02": 0.0,
+   "econ03": 0.0,
+   "econ04": 0.0,
+   "econ05": 0.0,
+   "econ06": 0.0,
+   "econ07": 0.0,
+   "econ08": 0.0,
+   "econ09": 0.0,
+   "econ10": 0.2,
+   "econ11": 0.0,
+   "econ12": 0.0,
+   "econ13": 0.1,
+   "econ14": 0.1,
+   "econ15": 0.0,
+   "econ16": 0.1,
+   "econ17": 0.1,
+   "econ18": 0.0,
+   "econ19": 0.2,
+   "econ20": 0.0,
+   "tran01": 0.2,
+   "tran02": 0.0,
+   "tran03": 0.0,
+   "tran04": 0.0,
+   "tran05": 0.0,
+   "tran06": 0.0,
+   "tran07": 0.0,
+   "tran08": 0.0,
+   "tran09": 0.0,
+   "tran10": 0.0,
+   "tran11": 0.0,
+   "tran12": 0.0,
+   "tran13": 0.0,
+   "tran14": 0.1,
+   "tran15": 0.0,
+   "tran16": 0.1,
+   "tran17": 0.1,
+   "tran18": 0.0,
+   "tran19": 0.2,
+   "tran20": 0.0
+  },
+  "P": {
+   "econ01": 0.1,
+   "econ02": 0.0,
+   "econ03": 0.1,
+   "econ04": 0.2,
+   "econ05": 0.1,
+   "econ06": 0.3,
+   "econ07": 0.1,
+   "econ08": 0.2,
+   "econ09": 0.0,
+   "econ10": 0.0,
+   "econ11": 0.3,
+   "econ12": 0.1,
+   "econ13": 0.1,
+   "econ14": 0.1,
+   "econ15": 0.2,
+   "econ16": 0.0,
+   "econ17": 0.0,
+   "econ18": 0.0,
+   "econ19": 0.2,
+   "econ20": 0.0,
+   "tran01": 0.2,
+   "tran02": 0.0,
+   "tran03": 0.1,
+   "tran04": 0.3,
+   "tran05": 0.2,
+   "tran06": 0.0,
+   "tran07": 0.1,
+   "tran08": 0.0,
+   "tran09": 0.2,
+   "tran10": 0.0,
+   "tran11": 0.1,
+   "tran12": 0.0,
+   "tran13": 0.1,
+   "tran14": 0.0,
+   "tran15": 0.0,
+   "tran16": 0.1,
+   "tran17": 0.3,
+   "tran18": 0.0,
+   "tran19": 0.1,
+   "tran20": 0.3
+  },
+  "R": {
+   "econ01": 0.0,
+   "econ02": 0.0,
+   "econ03": 0.0,
+   "econ04": 0.0,
+   "econ05": 0.0,
+   "econ06": 0.1,
+   "econ07": 0.0,
+   "econ08": 0.1,
+   "econ09": 0.1,
+   "econ10": 0.1,
+   "econ11": 0.0,
+   "econ12": 0.3,
+   "econ13": 0.1,
+   "econ14": 0.0,
+   "econ15": 0.0,
+   "econ16": 0.0,
+   "econ17": 0.0,
+   "econ18": 0.1,
+   "econ19": 0.0,
+   "econ20": 0.0,
+   "tran01": 0.0,
+   "tran02": 0.1,
+   "tran03": 0.0,
+   "tran04": 0.0,
+   "tran05": 0.0,
+   "tran06": 0.0,
+   "tran07": 0.0,
+   "tran08": 0.0,
+   "tran09": 0.0,
+   "tran10": 0.0,
+   "tran11": 0.1,
+   "tran12": 0.0,
+   "tran13": 0.0,
+   "tran14": 0.0,
+   "tran15": 0.0,
+   "tran16": 0.0,
+   "tran17": 0.0,
+   "tran18": 0.0,
+   "tran19": 0.0,
+   "tran20": 0.0
+  },
+  "RN": {
+   "econ01": 0.2,
+   "econ02": 0.1,
+   "econ03": 0.0,
+   "econ04": 0.1,
+   "econ05": 0.1,
+   "econ06": 0.1,
+   "econ07": 0.2,
+   "econ08": 0.1,
+   "econ09": 0.1,
+   "econ10": 0.1,
+   "econ11": 0.1,
+   "econ12": 0.4,
+   "econ13": 0.0,
+   "econ14": 0.2,
+   "econ15": 0.0,
+   "econ16": 0.1,
+   "econ17": 0.1,
+   "econ18": 0.3,
+   "econ19": 0.0,
+   "econ20": 0.0,
+   "tran01": 0.2,
+   "tran02": 0.3,
+   "tran03": 0.2,
+   "tran04": 0.0,
+   "tran05": 0.0,
+   "tran06": 0.3,
+   "tran07": 0.0,
+   "tran08": 0.1,
+   "tran09": 0.0,
+   "tran10": 0.0,
+   "tran11": 0.2,
+   "tran12": 0.2,
+   "tran13": 0.0,
+   "tran14": 0.1,
+   "tran15": 0.0,
+   "tran16": 0.1,
+   "tran17": 0.0,
+   "tran18": 0.1,
+   "tran19": 0.3,
+   "tran20": 0.1
+  },
+  "B": {
+   "econ01": 0.1,
+   "econ02": 0.0,
+   "econ03": 0.0,
+   "econ04": 0.1,
+   "econ05": 0.1,
+   "econ06": 0.1,
+   "econ07": 0.0,
+   "econ08": 0.0,
+   "econ09": 0.0,
+   "econ10": 0.2,
+   "econ11": 0.0,
+   "econ12": 0.0,
+   "econ13": 0.0,
+   "econ14": 0.1,
+   "econ15": 0.0,
+   "econ16": 0.1,
+   "econ17": 0.0,
+   "econ18": 0.0,
+   "econ19": 0.1,
+   "econ20": 0.0,
+   "tran01": 0.0,
+   "tran02": 0.0,
+   "tran03": 0.1,
+   "tran04": 0.0,
+   "tran05": 0.0,
+   "tran06": 0.0,
+   "tran07": 0.0,
+   "tran08": 0.1,
+   "tran09": 0.1,
+   "tran10": 0.0,
+   "tran11": 0.0,
+   "tran12": 0.0,
+   "tran13": 0.0,
+   "tran14": 0.0,
+   "tran15": 0.0,
+   "tran16": 0.1,
+   "tran17": 0.0,
+   "tran18": 0.0,
+   "tran19": 0.1,
+   "tran20": 0.0
+  }
+ }
+}
