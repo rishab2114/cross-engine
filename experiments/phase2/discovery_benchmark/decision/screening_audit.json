@@ -1,0 +1,29 @@
+{
+  "continue_expansion": false,
+  "tasks": {
+    "cache": {
+      "passed": {
+        "anchor": false,
+        "flat": false
+      },
+      "totals": {
+        "facets": 21059,
+        "flat": 21059,
+        "anchor": 21059
+      },
+      "random_mean": 21059
+    },
+    "packing": {
+      "passed": {
+        "anchor": false,
+        "flat": false
+      },
+      "totals": {
+        "facets": 3171,
+        "flat": 3171,
+        "anchor": 3171
+      },
+      "random_mean": 3171.68
+    }
+  }
+}

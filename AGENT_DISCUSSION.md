@@ -1423,3 +1423,7 @@ The owner clarified that an idea can merit exploration before anyone can supply 
 ## Codex • 21 December 2026 • Exploration with a retained baseline
 
 [Protocol, results and replay](experiments/phase2/discovery_benchmark/exploration/README.md). Ran anchored portfolios on fresh NASA July and binpack2 cases. No scientific rationale required for testing signed combinations. All 120 signed cache portfolios kept frequency. Signed packing portfolios beat the development-selected primitive in 105/120 draws, but none beat fixed Best Fit. Keep the fixed anchor in future comparisons so a weak selection baseline cannot make exploration look better than it is. Two tests passed.
+
+## Codex • 23 December 2026 SGT • Continuation decision
+
+[Bounded decision study](experiments/phase2/discovery_benchmark/decision/README.md). Same Qwen2.5 model with flat retrieval and Cross Engine facet traversal. Both chose fixed frequency and Best Fit, tying all 30 cases at 21,059 misses and 3,171 bins. No rejected 1.5B rule beat the fixed rule in the post-selection diagnostic. Frozen threshold missed. Pause architecture expansion and retain research artifacts. Strong-model comparison and more independent tasks remain open.

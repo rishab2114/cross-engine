@@ -1,0 +1,66 @@
+{
+  "model": "qwen2.5-0.5b-instruct",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "trials": {
+    "cache": {
+      "flat": {
+        "prompt": "<|im_start|>system\nReturn only a JSON array. Do not explain.<|im_end|>\n<|im_start|>user\nReduce cache misses for online web requests. Evict minimum weighted score. The score components in order are: last access time, log lifetime frequency, log decayed frequency. Propose three different weight vectors to compete with the default rule. Each integer weight is from -4 through 4 and can be negative. You may submit speculative rules. Reference notes:\nClear the cache and cache statistics\nIn resource-constrained environments hosting multiple AI applications, cache eviction policies can be optimized by using a 'Utility Score' that prioritizes data based on the application's current system state (e.g., foreground vs. background), the recency of access, and the computational 'work' saved by the c<|im_end|>\n<|im_start|>assistant\n",
+        "sources": [
+          "ec066304defd4f0131b5c7df9ab1012cce1932e9cef77f6dacb8218528bdfd69",
+          "9b0af4722d49b64c881f9b9663731b9f25793df8d501b2824814d0b0ac59c9f8"
+        ],
+        "response": "[[-1,1,1],[-2,1,1],[-3,1,1]]",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 161,
+          "completion_tokens": 22,
+          "total_tokens": 183
+        }
+      },
+      "facets": {
+        "prompt": "<|im_start|>system\nReturn only a JSON array. Do not explain.<|im_end|>\n<|im_start|>user\nReduce cache misses for online web requests. Evict minimum weighted score. The score components in order are: last access time, log lifetime frequency, log decayed frequency. Propose three different weight vectors to compete with the default rule. Each integer weight is from -4 through 4 and can be negative. You may submit speculative rules. Reference notes:\nStatistical tokenization algorithms\u2014such as Byte Pair Encoding (BPE)\u2014operate as linguistically blind, greedy data compression mechanisms that iteratively merge high-frequency character or byte sequences to ensure universal text coverage and eliminate out-of-vocabulary errors within a finite vocabulary. Howeve\nStandard sub-word tokenization disrupts the inherent mathematical structure of quantitative data by fracturing multi-digit numbers into arbitrary text fragments that lack compositional logic. To resolve the incompatibility between traditional text processing and numerical reasoning, transformer architectures <|im_end|>\n<|im_start|>assistant\n",
+        "sources": [
+          "e86950d1cfc3ddafddcb8c11706f2b73bb8f65f630b5023fcc3eae6dfcf7d8e7",
+          "0a557e9badf7b6c58288f48d9f494be02676327339c7552aec3610238aeccd75"
+        ],
+        "response": "[[-1,1,1],[-1,1,1],[-1,1,1]]",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 196,
+          "completion_tokens": 22,
+          "total_tokens": 218
+        }
+      }
+    },
+    "packing": {
+      "flat": {
+        "prompt": "<|im_start|>system\nReturn only a JSON array. Do not explain.<|im_end|>\n<|im_start|>user\nReduce bin count for online packing. Select the feasible bin with minimum weighted score. The score components in order are: residual capacity rank, creation order rank, item count rank. Propose three different weight vectors to compete with the default rule. Each integer weight is from -4 through 4 and can be negative. You may submit speculative rules. Reference notes:\nRank order a dataset. The lowest value has rank 1.\n\nTies are averaged so that equal values receive the same rank:\n\n    >>> data = [31, 56, 31, 25, 75, 18]\n    >>> _rank(data)\n    [3.5, 5.0, 3.5, 2.0, 6.0, 1.0]\n\nThe operation is idempotent:\n\n    >>> _rank([3.5, 5.0, 3.5, 2.0, 6.0, 1.0])\n    [3.5, 5.0, 3.5, 2.0\nThe severe VRAM bottlenecks encountered when training massive neural networks are primarily driven by the requirement to store high-precision, per-parameter historical optimizer states, such as momentum and variance. This footprint can be radically reduced by decoupling the optimizer's memory requirements fro<|im_end|>\n<|im_start|>assistant\n",
+        "sources": [
+          "499d66d5a60580a4ccbe3af8509c2ba9e64d79f87d42ce216888e141ab57cd1c",
+          "09ca829cb470a3fad895804150fffb1b65657f34bd7444062fdaaca2e26102b5"
+        ],
+        "response": "[[-4,4,4],[-4,4,4],[-4,4,4]]",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 301,
+          "completion_tokens": 22,
+          "total_tokens": 323
+        }
+      },
+      "facets": {
+        "prompt": "<|im_start|>system\nReturn only a JSON array. Do not explain.<|im_end|>\n<|im_start|>user\nReduce bin count for online packing. Select the feasible bin with minimum weighted score. The score components in order are: residual capacity rank, creation order rank, item count rank. Propose three different weight vectors to compete with the default rule. Each integer weight is from -4 through 4 and can be negative. You may submit speculative rules. Reference notes:\nStatistical calibration metrics\u2014centered around the Expected Calibration Error (ECE) and its continuous, risk-adjusted, and rank-based variants\u2014quantify a machine learning model's reliability by mathematically evaluating the alignment between its predicted confidence and its actual empirical accuracy. By meas\nConfidence calibration techniques\u2014such as temperature scaling and its adaptive or non-linear variants\u2014mitigate machine learning overconfidence by mathematically transforming raw output scores (logits) into calibrated probability distributions. By applying learned scalars, auxiliary networks, or statistical wr<|im_end|>\n<|im_start|>assistant\n",
+        "sources": [
+          "e41b62ce9a6fa6e673bccdac07b06d396d13691e4b36931fe3693503cb39995f",
+          "43fe57805f1df344b51bef62edfb7e402bd2749939aef7e12bf22d56ea1a3897"
+        ],
+        "response": "[[-1,0,0],[-1,0,0],[-1,0,0]]",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 204,
+          "completion_tokens": 22,
+          "total_tokens": 226
+        }
+      }
+    }
+  }
+}
