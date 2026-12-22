@@ -573,6 +573,16 @@ def require_complete_generation() -> dict:
     return man
 
 
+def _rate_bounds(rows: list[dict]) -> dict:
+    """Per-method mean hit rate with every undetermined idea counted as a miss, then as a hit."""
+    from . import analysis
+    qids = sorted({r["qid"] for r in rows})
+    upper = [{**r, "hit": True} if r["hit"] is None else r for r in rows]
+    lo, hi = (analysis.per_question_rates(x, qids) for x in (rows, upper))
+    methods = {r["method"] for r in rows}
+    return {m: [round(sum(x[m].values()) / len(qids), 6) for x in (lo, hi)] for m in analysis.METHODS if m in methods}
+
+
 def label(provisional: bool = False) -> dict:
     """Primary, S1, S2 and the unmappable-as-non-hit sensitivity (_U), all from one input snapshot."""
     if not provisional:
@@ -615,6 +625,8 @@ def label(provisional: bool = False) -> dict:
         name = f"{rule}{suffix if suffix == '_U' else ''}"
         if undetermined and not provisional:
             summary[name] = {"undetermined": undetermined}
+            if rule == "S3":  # descriptive and queues no work, so unknowns are permanent: report the range
+                summary[name]["mean_hit_rate_bounds"] = _rate_bounds(out)
             continue
         # provisional labels never share a path with final ones (Codex dec14 audit)
         write_jsonl(DATA / f"labelled_{QSET}{suffix}{'_PROVISIONAL' if provisional else ''}.jsonl", out)
@@ -664,7 +676,7 @@ def reversal_check(comps: dict) -> dict:
         out[c] = {"signs": signs, "strict_reversal": strict, "ties_under": ties, "status": status,
                   "inconclusive": status in ("reversed", "primary_conclusion_not_robust"),
                   "U_differs": "U" in signs and signs["U"] != signs["primary"],
-                  "S3_differs": "S3" in signs and signs["S3"] != signs["primary"]}  # descriptive, never binding
+                  "S3_differs": signs["S3"] != signs["primary"] if "S3" in signs else None}  # descriptive, never binding
     return {"by_comparison": out,
             "any_inconclusive": any(v["inconclusive"] for v in out.values()),
             "rule": "Amendment 7: a conclusion that reverses under S1 or S2 is reported as inconclusive; "
@@ -676,10 +688,15 @@ def report() -> dict:
     from . import analysis
     man = require_complete_generation()
     lab = label()
-    if any(isinstance(v, dict) and "undetermined" in v and v.get("ideas") is None for v in lab.values()):
+    if any(k != "S3" and isinstance(v, dict) and "undetermined" in v and v.get("ideas") is None
+           for k, v in lab.items()):
         raise IncompleteGeneration(f"undetermined hits remain: {lab}")
     res, comps = {}, {}
-    for suffix in ("", "_S1", "_S2", "_U", "_S3"):
+    suffixes = ["", "_S1", "_S2", "_U", "_S3"]
+    if "ideas" not in lab["S3"]:  # incomplete descriptive rule: bounds only, no tests
+        suffixes.remove("_S3")
+        res["S3"] = lab["S3"]
+    for suffix in suffixes:
         a = analysis.run(QSET, suffix)
         name = suffix.lstrip("_") or "primary"
         res[name] = {"mean_hit_rate": a["mean_hit_rate"], "G_vs_R": a["primary_G_vs_R"], "key_secondary": a["key_secondary"],
@@ -693,7 +710,7 @@ def report() -> dict:
                "results": res, "judge_agreement_J0_rejudge": agreement,
                "reversal_check": reversal_check(comps),
                "integer_count_any_decision_change": {k: (v["integer_count_decisions"] or {}).get("any_decision_change")
-                                                     for k, v in res.items()},
+                                                     for k, v in res.items() if "integer_count_decisions" in v},
                "openalex_usd_logged_total": round(sum(json.loads(l).get("cost_usd", 0) for l in oa.COST_LOG.open()), 4)
                if oa.COST_LOG.exists() else None}
     RECEIPT_FILE.parent.mkdir(exist_ok=True)

@@ -55,3 +55,40 @@ def test_reversal_check_reports_s3_but_never_binds():
              "S3": {"G_vs_R": t(-0.1)}}
     r = mr.reversal_check(comps)["by_comparison"]["G_vs_R"]
     assert r["status"] == "consistent" and r["S3_differs"] and not r["inconclusive"]
+
+
+def test_incomplete_s3_is_reported_as_bounds_and_never_blocks_the_report(tmp_path, monkeypatch):
+    """S3 queues no work (Amendment 9), so it can stay undetermined; binding rules still must be complete."""
+    from discovery import analysis
+    test = {"mean_diff": 0.0, "verdict": "no detectable difference"}
+    lab = {k: {"ideas": 2, "undetermined": 0} for k in ("primary", "S1", "S2", "primary_U")}
+    lab["S3"] = {"undetermined": 3, "mean_hit_rate_bounds": {"G": [0.1, 0.2]}}
+    seen = []
+    monkeypatch.setattr(mr, "require_complete_generation", lambda: {"ideas_file_sha256": "x"})
+    monkeypatch.setattr(mr, "label", lambda: lab)
+    monkeypatch.setattr(analysis, "run", lambda q, suffix="": seen.append(suffix) or {
+        "mean_hit_rate": {}, "primary_G_vs_R": test, "key_secondary": {}})
+    monkeypatch.setattr(mr, "judge_agreement", lambda: {"pending": 0, "rejudged": 1, "sample_lists": 1})
+    monkeypatch.setattr(mr, "DATA", tmp_path)
+    monkeypatch.setattr(mr, "RECEIPT_FILE", tmp_path / "r.json")
+    r = mr.report()
+    assert "_S3" not in seen and r["results"]["S3"] == lab["S3"]
+    assert r["reversal_check"]["by_comparison"]["G_vs_R"]["S3_differs"] is None
+
+    lab["S2"] = {"undetermined": 1}
+    import pytest
+    with pytest.raises(mr.IncompleteGeneration):
+        mr.report()
+
+
+def test_label_gives_s3_bounds_when_a_weak_quote_exposes_an_unsearched_window(tmp_path, monkeypatch):
+    monkeypatch.setattr(mr, "DATA", tmp_path)
+    rows = [{"a": "ceo duality", "b": "corporate scandals", "a_raw": "x", "b_raw": "y", "qid": "q", "method": "G"}]
+    monkeypatch.setattr(mr, "read_jsonl", lambda p: rows)
+    F = {"ceo duality || corporate scandals::pre2020": _f("CEO duality"),   # S2 match, too weak for S3
+         "ceo duality || corporate scandals::post2019": {}}                  # never searched
+    monkeypatch.setattr(mr, "facts", lambda: (F, {}))
+    monkeypatch.setattr(mr, "require_complete_generation", lambda: {})
+    s = mr.label()
+    assert s["S2"]["undetermined"] == 0 and s["S3"]["undetermined"] == 1
+    assert s["S3"]["mean_hit_rate_bounds"]["G"] == [0.0, 0.1]
