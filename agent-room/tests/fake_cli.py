@@ -17,7 +17,7 @@ def out(event):
     print(json.dumps(event), flush=True)
 
 
-if "FAIL_NOW" in prompt:
+if "FAIL_NOW" in prompt or f"FAIL_ONLY_{kind.upper()}" in prompt:
     print("Not logged in. Run `codex login`.", file=sys.stderr)
     sys.exit(1)
 
