@@ -40,6 +40,7 @@ h3{margin:8px 0;font-size:14px}
   <div id="chat"></div>
   <form id="form">
     <textarea id="text" placeholder="Message the room, or describe a goal and press Plan. Ctrl+Enter sends."></textarea>
+    <div id="alert" role="alert" style="color:#c62828;font-weight:600"></div>
     <div class="row">
       <label>To <select id="to"><option value="all">both</option><option value="claude">Claude</option><option value="chatgpt">ChatGPT</option></select></label>
       <label>Rounds <input id="rounds" type="number" min="1" max="4" value="1" style="width:60px"></label>
@@ -66,8 +67,11 @@ let taskKey = "";
 function el(tag, cls, text){const e=document.createElement(tag); if(cls)e.className=cls; if(text!==undefined)e.textContent=text; return e;}
 async function get(path){const r=await fetch(path+(path.includes("?")?"&":"?")+"t="+encodeURIComponent(token)); if(!r.ok)throw new Error(r.status); return r.json();}
 async function post(path, body){
-  const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json","X-Token":token},body:JSON.stringify(body||{})});
-  if(!r.ok) $("status").textContent = r.status===409 ? "Not possible right now (busy or empty)." : "Request failed: "+r.status;
+  let r;
+  try{ r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json","X-Token":token},body:JSON.stringify(body||{})}); }
+  catch(e){ $("alert").textContent="Not sent: the room is not running. Start it in Terminal, then use the new link it prints."; return false; }
+  $("alert").textContent = r.ok ? "" : r.status===403 ? "Not sent: this tab is from an earlier run. Use the newest link printed in Terminal."
+    : r.status===409 ? "Not sent: an agent is still working, or there is nothing to do." : "Not sent: error "+r.status;
   return r.ok;
 }
 function bubble(who, text){
@@ -122,7 +126,9 @@ events.onmessage=ev=>{
   if(msg.type==="live"){state.live=msg.live; renderChat(); return;}
   state=msg; $("where").textContent=state.workspace; renderChat(); renderTasks(); renderFiles();
 };
-events.onerror=()=>{$("status").textContent="Disconnected. Check the server is running and use the link it printed.";};
+events.onopen=()=>{$("alert").textContent="";};
+events.onerror=()=>{if(events.readyState===EventSource.CLOSED) $("alert").textContent="This tab is from an earlier run. Use the newest link printed in Terminal.";
+  $("status").textContent="Disconnected. Check the server is running and use the link it printed.";};
 async function send(path){
   const text=$("text").value; if(!text.trim()) return;
   const body={text,to:$("to").value,rounds:Number($("rounds").value)||1,write:$("write").checked};
