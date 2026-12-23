@@ -9,9 +9,11 @@ import secrets
 import shutil
 import smtplib
 import subprocess
+import subprocess
 import webbrowser
 from pathlib import Path
 
+from .github import GitHubError, connect as connect_github
 from .mail import Mailer
 from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
@@ -77,6 +79,8 @@ def main(argv=None) -> None:
                         help="another website Claude's sandboxed commands may reach")
     parser.add_argument("--email", metavar="ADDRESS",
                         help="let Claude send from this Gmail address (asks for an app password)")
+    parser.add_argument("--github", action="store_true",
+                        help="let Claude clone repositories and open pull requests (uses your `gh` login)")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
@@ -96,6 +100,14 @@ def main(argv=None) -> None:
     # Kept outside the workspace so that agents cannot edit it.
     state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"
     room = Room(workspace, state, agents, missing, about=ROOT / "about-me.md")
+    if args.github:
+        try:
+            room.github = connect_github(room.workspace, room.state_path.parent / "github")
+            print("GitHub is on. Each clone and pull request needs your Allow.")
+        except (GitHubError, OSError, subprocess.SubprocessError) as exc:
+            print(f"warning: GitHub is off: {exc}")
+        for agent in agents.values():
+            agent.can_github = bool(room.github) and agent.uses_web
     if args.email:
         room.mailer = connect_email(args.email)
         for agent in agents.values():

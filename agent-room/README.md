@@ -88,7 +88,7 @@ them yourself outside the room.
 
 ## Web and Gmail
 
-Tick **Web and Gmail (asks first)**. Claude can then search the web, open pages and use your Gmail
+Tick **Web, Gmail, GitHub (asks first)**. Claude can then search the web, open pages and use your Gmail
 connector. Before **each** use, a card shows exactly what it wants to do; press **Allow** or **Deny**.
 Read the card: an email or web page can contain instructions meant to trick an agent.
 
@@ -107,10 +107,21 @@ recipients and the whole message. No attachments or bcc.
    <https://myaccount.google.com/apppasswords>.
 2. Start the room with your address and paste the app password when asked:
    `python3 -m agentroom --email you@gmail.com`
-3. Tick **Web and Gmail (asks first)**.
+3. Tick **Web, Gmail, GitHub (asks first)**.
 
 The password is kept in memory only. To stop for good, delete the app password in your Google account.
 **Sending through Gmail has not been tried with a real account.**
+
+### GitHub
+
+1. Install the GitHub CLI and sign in once: `brew install gh`, then `gh auth login`.
+2. Start the room with `python3 -m agentroom --github` and tick **Web, Gmail, GitHub (asks first)**.
+3. Ask, for example: `@claude clone yourname/yourrepo and fix the typo in the README`.
+
+Claude asks to copy the repository into `repos/` in the shared folder; the agents edit it there; Claude
+then asks to open a **draft pull request**, showing the full change. Exactly what you see is pushed, to a
+new branch. Nothing is merged. Changes under `.github/` are refused. Your login stays with the room.
+**Not yet tried against the real GitHub.**
 
 ## Telling them how you work
 

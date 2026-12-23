@@ -85,7 +85,7 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
 
         def do_POST(self):
             url = urlparse(self.path)
-            asking = url.path in ("/api/ask", "/api/send")  # the approval helper: its own secret, and it cannot answer
+            asking = url.path in ("/api/ask", "/api/send", "/api/github")  # the approval helper: its own secret, and it cannot answer
             secret = room.ask_secret
             allowed = (bool(secret) and hmac.compare_digest((self.headers.get("X-Ask") or "").encode(),
                        secret.encode())) if asking else self._authorised(self.headers.get("X-Token"))
@@ -103,6 +103,8 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                     return self._reply(200, {"path": saved})
                 body = json.loads(self.rfile.read(length) or b"{}")
                 path = url.path
+                if path == "/api/github":
+                    return self._reply(200, room.use_github(body))
                 if path == "/api/send":
                     return self._reply(200, room.send_email(body))
                 if asking:

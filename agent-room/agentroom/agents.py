@@ -226,6 +226,7 @@ class ClaudeAgent(Agent):
     runs_commands = True
     uses_web = True
     can_send = False
+    can_github = False
 
     def sandbox(self, cwd: str) -> dict:
         folder = Path(cwd).resolve()
@@ -264,6 +265,10 @@ class ClaudeAgent(Agent):
             if self.can_send:  # the room itself asks before sending, showing the whole message
                 server["env"]["ROOM_CAN_SEND"] = "1"
                 rules["allow"] = [*rules.get("allow", []), "mcp__room__send_email"]
+            if self.can_github:  # the room asks before each of these too
+                server["env"]["ROOM_CAN_GITHUB"] = "1"
+                rules["allow"] = [*rules.get("allow", []), "mcp__room__github_clone",
+                                  "mcp__room__github_open_pr"]
             cmd += ["--mcp-config", json.dumps({"mcpServers": {"room": server}}),
                     "--permission-prompt-tool", "mcp__room__approve"]
         else:

@@ -22,6 +22,19 @@ SEND = {"name": "send_email",
             "required": ["to", "subject", "body"]}}
 
 
+def _github(name: str, description: str, extra: dict) -> dict:
+    properties = {"repo": {"type": "string", "description": "owner/name"}, **extra}
+    return {"name": name, "description": description, "inputSchema": {
+        "type": "object", "properties": properties, "required": list(properties)}}
+
+
+GITHUB = [_github("github_clone", "Copy a GitHub repository into repos/ in the shared folder. "
+                  "The user must allow it.", {}),
+          _github("github_open_pr", "Push your edits under repos/ to a new branch and open a draft pull "
+                  "request. The user sees the changes and must allow it.",
+                  {"title": {"type": "string"}, "body": {"type": "string"}})]
+
+
 def room(path: str, body: dict) -> dict:
     """Ask the room something and wait for the answer."""
     url = os.environ["ROOM_ASK_URL"].rsplit("/", 1)[0] + "/" + path
@@ -56,10 +69,17 @@ def main() -> None:
             result = {"protocolVersion": params.get("protocolVersion", "2025-06-18"),
                       "capabilities": {"tools": {}}, "serverInfo": {"name": "room", "version": "1"}}
         elif method == "tools/list":
-            result = {"tools": [TOOL, SEND] if os.environ.get("ROOM_CAN_SEND") else [TOOL]}
+            tools = [TOOL, *([SEND] if os.environ.get("ROOM_CAN_SEND") else []),
+                     *(GITHUB if os.environ.get("ROOM_CAN_GITHUB") else [])]
+            result = {"tools": tools}
         elif method == "tools/call":
-            call = room("send", params.get("arguments") or {}) if params.get("name") == "send_email" else None
-            decision = call or ask(params.get("arguments") or {})
+            name, args = params.get("name"), params.get("arguments") or {}
+            if name == "send_email":
+                decision = room("send", args)
+            elif str(name).startswith("github_"):
+                decision = room("github", {**args, "action": name[len("github_"):]})
+            else:
+                decision = ask(args)
             result = {"content": [{"type": "text", "text": json.dumps(decision)}]}
         else:
             result = {}
