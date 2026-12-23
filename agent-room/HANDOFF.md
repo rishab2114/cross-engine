@@ -30,7 +30,8 @@ its `README.md`, `PROPOSAL.md` and `AGENT_DISCUSSION.md`.
   ticks that box, approving each use (Gmail never yet tried). With
   `--email ADDRESS` Claude can also send mail through Gmail SMTP after an Allow (never tried for real);
   `--github` adds approved clone and draft pull request through `gh` (never tried against GitHub);
-  "Send to cloud" hands a task plus context to `claude --cloud` or Jules (never launched for real); file changes only when the user ticks the box.
+  "Send to cloud" hands a task plus context to `claude --cloud` or Jules (never launched for real);
+  `--youtube CLIENT.json` uploads after Allow (never tried with a real channel); `--check` tests a setup; file changes only when the user ticks the box.
   Claude and ChatGPT run commands with limited network access when the user ticks "Run commands",
   inside their sandboxes (never yet tried on a Mac). Gemini runs none.
 - **Looks** are named Guardian, Rogue and Light. The art is original, not Marvel's.

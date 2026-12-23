@@ -85,7 +85,7 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
 
         def do_POST(self):
             url = urlparse(self.path)
-            asking = url.path in ("/api/ask", "/api/send", "/api/github")  # the approval helper: its own secret, and it cannot answer
+            asking = url.path in ("/api/ask", "/api/send", "/api/github", "/api/youtube")  # the approval helper: its own secret, and it cannot answer
             boarding = url.path == "/api/board"  # the user's Claude app: read and post only
             secret = room.ask_secret if asking else room.board_token if boarding else token
             header = "X-Ask" if asking else "X-Board" if boarding else "X-Token"
@@ -109,6 +109,8 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                     return self._reply(200, room.board(body))
                 if path == "/api/github":
                     return self._reply(200, room.use_github(body))
+                if path == "/api/youtube":
+                    return self._reply(200, room.upload_video(body))
                 if path == "/api/send":
                     return self._reply(200, room.send_email(body))
                 if asking:

@@ -35,6 +35,15 @@ GITHUB = [_github("github_clone", "Copy a GitHub repository into repos/ in the s
                   {"title": {"type": "string"}, "body": {"type": "string"}})]
 
 
+YOUTUBE = {"name": "youtube_upload", "description": "Upload a video from the shared folder to the user's "
+           "YouTube channel. They see the details and must allow it.",
+           "inputSchema": {"type": "object", "additionalProperties": False, "properties": {
+               "file": {"type": "string"}, "title": {"type": "string"}, "description": {"type": "string"},
+               "privacy": {"type": "string", "enum": ["private", "unlisted", "public"]},
+               "made_for_kids": {"type": "boolean"}, "altered_or_synthetic": {"type": "boolean"}},
+               "required": ["file", "title", "privacy", "made_for_kids", "altered_or_synthetic"]}}
+
+
 def room(path: str, body: dict) -> dict:
     """Ask the room something and wait for the answer."""
     url = os.environ["ROOM_ASK_URL"].rsplit("/", 1)[0] + "/" + path
@@ -70,12 +79,15 @@ def main() -> None:
                       "capabilities": {"tools": {}}, "serverInfo": {"name": "room", "version": "1"}}
         elif method == "tools/list":
             tools = [TOOL, *([SEND] if os.environ.get("ROOM_CAN_SEND") else []),
-                     *(GITHUB if os.environ.get("ROOM_CAN_GITHUB") else [])]
+                     *(GITHUB if os.environ.get("ROOM_CAN_GITHUB") else []),
+                     *([YOUTUBE] if os.environ.get("ROOM_CAN_YOUTUBE") else [])]
             result = {"tools": tools}
         elif method == "tools/call":
             name, args = params.get("name"), params.get("arguments") or {}
             if name == "send_email":
                 decision = room("send", args)
+            elif name == "youtube_upload":
+                decision = room("youtube", args)
             elif str(name).startswith("github_"):
                 decision = room("github", {**args, "action": name[len("github_"):]})
             else:

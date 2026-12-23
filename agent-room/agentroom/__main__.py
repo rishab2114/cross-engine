@@ -16,6 +16,7 @@ from pathlib import Path
 from .github import GitHubError, connect as connect_github
 from .board import write_link
 from .check import check
+from .youtube import YouTubeError, connect as connect_youtube
 from .mail import Mailer
 from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
@@ -85,6 +86,8 @@ def main(argv=None) -> None:
                         help="let Claude clone repositories and open pull requests (uses your `gh` login)")
     parser.add_argument("--connectors", action="store_true",
                         help="also load your claude.ai connectors (Gmail); many connectors overflow Claude")
+    parser.add_argument("--youtube", type=Path, metavar="CLIENT.json",
+                        help="let Claude upload videos (your Google 'Desktop app' client file)")
     parser.add_argument("--check", action="store_true",
                         help="test each agent and sandbox on this computer, then stop")
     args = parser.parse_args(argv)
@@ -118,6 +121,14 @@ def main(argv=None) -> None:
             print(f"warning: GitHub is off: {exc}")
         for agent in agents.values():
             agent.can_github = bool(room.github) and agent.uses_web
+    if args.youtube:
+        try:
+            room.youtube = connect_youtube(args.youtube)
+            print("YouTube is on. Each upload needs your Allow.")
+        except YouTubeError as exc:
+            print(f"warning: YouTube is off: {exc}")
+        for agent in agents.values():
+            agent.can_youtube = bool(room.youtube) and agent.uses_web
     if args.email:
         room.mailer = connect_email(args.email)
         for agent in agents.values():

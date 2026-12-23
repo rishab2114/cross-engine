@@ -99,7 +99,7 @@ Gemini's tool has no switch for its web search, so **Gemini can search the web w
 
 ## Web and Gmail
 
-Tick **Web, Gmail, GitHub (asks first)**. Claude can then search the web, open pages and use your Gmail
+Tick **Web, email, GitHub, YouTube (asks first)**. Claude can then search the web, open pages and use your Gmail
 connector. Before **each** use, a card shows exactly what it wants to do; press **Allow** or **Deny**.
 Read the card: an email or web page can contain instructions meant to trick an agent.
 
@@ -119,7 +119,7 @@ recipients and the whole message. No attachments or bcc.
    <https://myaccount.google.com/apppasswords>.
 2. Start the room with your address and paste the app password when asked:
    `python3 -m agentroom --email you@gmail.com`
-3. Tick **Web, Gmail, GitHub (asks first)**.
+3. Tick **Web, email, GitHub, YouTube (asks first)**.
 
 The password is kept in memory only. To stop for good, delete the app password in your Google account.
 **Sending through Gmail has not been tried with a real account.**
@@ -127,13 +127,25 @@ The password is kept in memory only. To stop for good, delete the app password i
 ### GitHub
 
 1. Install the GitHub CLI and sign in once: `brew install gh`, then `gh auth login`.
-2. Start the room with `python3 -m agentroom --github` and tick **Web, Gmail, GitHub (asks first)**.
+2. Start the room with `python3 -m agentroom --github` and tick **Web, email, GitHub, YouTube (asks first)**.
 3. Ask, for example: `@claude clone yourname/yourrepo and fix the typo in the README`.
 
 Claude asks to copy the repository into `repos/` in the shared folder; the agents edit it there; Claude
 then asks to open a **draft pull request**, showing the full change. Exactly what you see is pushed, to a
 new branch. Nothing is merged. Changes under `.github/` are refused. Your login stays with the room.
 **Not yet tried against the real GitHub.**
+
+### YouTube
+
+1. In [Google Cloud Console](https://console.cloud.google.com/): make a project, enable **YouTube Data API v3**,
+   set up the consent screen with yourself as a test user, and create an OAuth client of type **Desktop app**.
+   Download its JSON file.
+2. Start with `python3 -m agentroom --youtube ~/Downloads/client_secret_XXXX.json` and sign in in the browser.
+3. Tick **Web, email, GitHub, YouTube** and ask, for example: `@claude upload outputs/claude/short.mp4 as private`.
+
+The card shows the file, title, visibility and the made-for-kids and synthetic-media answers. Nothing is
+saved to disk, so you sign in again after each restart. Google may keep uploads from unverified projects
+private. **Not yet tried with a real channel.**
 
 ## Your Claude app as a team member
 
