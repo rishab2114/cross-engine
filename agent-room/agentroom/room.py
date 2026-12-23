@@ -127,10 +127,37 @@ class Room:
         real = path.resolve()
         return real.is_file() and real.is_relative_to(self.workspace)
 
+    def add_file(self, rel: str, data: bytes) -> str | None:
+        """Save a dropped file under uploads/. Never overwrites; None if the path is refused."""
+        parts = rel.split("/")
+        if len(rel) > 600 or "\\" in rel or "\0" in rel or any(
+                not p or p.startswith(".") or len(p.encode()) > 200 for p in parts):
+            return None
+        try:
+            folder = self.workspace
+            for part in ["uploads", *parts[:-1]]:
+                folder = folder / part
+                if folder.is_symlink():  # agents can write here: do not follow their links out
+                    return None
+                folder.mkdir(exist_ok=True)
+            name = Path(parts[-1])
+            for n in range(1, 1000):
+                target = folder / (name.name if n == 1 else f"{name.stem} ({n}){name.suffix}")
+                try:
+                    with open(target, "xb") as f:
+                        f.write(data)
+                except FileExistsError:
+                    continue
+                return target.relative_to(self.workspace).as_posix()
+        except OSError:
+            pass
+        return None
+
     def list_files(self) -> list[str]:
         out = []
         for root, dirs, files in os.walk(self.workspace):  # does not follow directory links
-            dirs[:] = sorted(d for d in dirs if not d.startswith("."))
+            # uploads first, so a large folder elsewhere cannot push them past the limit
+            dirs[:] = sorted((d for d in dirs if not d.startswith(".")), key=lambda d: (d != "uploads", d))
             for name in sorted(files):
                 path = Path(root) / name
                 if not name.startswith(".") and not path.is_symlink() and self._inside(path):

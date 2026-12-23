@@ -61,6 +61,13 @@ Options: `--workspace PATH`, `--port N`, `--claude-model NAME`, `--codex-model N
   list, then **Approve and start**. Nothing runs before you approve. Tasks run one at a time.
 - **Stop**: ends the current turn and any remaining tasks.
 
+## Adding your files
+
+Drag files or folders anywhere onto the page, or press **Add files** / **Add folder** on the right.
+They are **copied** into `uploads/` in the shared folder; your originals are not touched.
+Hidden files (such as `.env` and `.git`), `node_modules`, `venv` and `__pycache__` are left out.
+Limits per drop: 500 files, 25 MB each, 200 MB in total.
+
 ## Voice
 
 - **Mic button**: speak, then pause. The message sends itself, unless "Allow file changes" is

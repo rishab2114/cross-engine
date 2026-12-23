@@ -8,6 +8,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
+MAX_UPLOAD_BYTES = 25_000_000
 PAGE = Path(__file__).with_name("static") / "index.html"
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; "
        "connect-src 'self'; base-uri 'none'; frame-ancestors 'none'")
@@ -85,12 +86,19 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
         def do_POST(self):
             if not self._local() or not self._authorised(self.headers.get("X-Token")):
                 return self._reply(403, {"error": "forbidden"})
+            url = urlparse(self.path)
             try:
                 length = int(self.headers.get("Content-Length") or 0)
-                if not 0 <= length <= 100_000:
+                upload = url.path == "/api/upload"
+                if not 0 <= length <= (MAX_UPLOAD_BYTES if upload else 100_000):
                     return self._reply(413, {"error": "too large"})
+                if upload:
+                    saved = room.add_file(parse_qs(url.query).get("p", [""])[0], self.rfile.read(length))
+                    if saved is None:
+                        return self._reply(400, {"error": "cannot save that file"})
+                    return self._reply(200, {"path": saved})
                 body = json.loads(self.rfile.read(length) or b"{}")
-                path = urlparse(self.path).path
+                path = url.path
                 if path == "/api/chat":
                     ok = room.chat(str(body.get("text", "")), str(body.get("to", "all")),
                                    int(body.get("rounds", 1)), body.get("write") is True)
