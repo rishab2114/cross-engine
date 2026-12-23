@@ -2,14 +2,17 @@
 from __future__ import annotations
 
 import argparse
+import getpass
 import hashlib
 import os
 import secrets
 import shutil
+import smtplib
 import subprocess
 import webbrowser
 from pathlib import Path
 
+from .mail import Mailer
 from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
 from .server import make_server
@@ -23,6 +26,18 @@ def _output(cmd) -> str:
                               encoding="utf-8", errors="replace").stdout
     except (OSError, subprocess.TimeoutExpired):
         return ""
+
+
+def connect_email(address):
+    """Ask for the app password here, so it is never in a file, a variable or a command line."""
+    mailer = Mailer(address, getpass.getpass(f"Google app password for {address} (stays hidden): "))
+    try:
+        mailer.check()
+    except (OSError, smtplib.SMTPException) as exc:
+        print(f"warning: email sending is off, Gmail did not accept the sign-in: {exc}")
+        return None
+    print(f"Email sending is on for {address}. Each email needs your Allow.")
+    return mailer
 
 
 def find_agents(claude_model=None, codex_model=None, gemini_model=None):
@@ -60,6 +75,8 @@ def main(argv=None) -> None:
                         help="bill API keys from your environment instead of your subscriptions")
     parser.add_argument("--allow-domain", action="append", default=[], metavar="HOST",
                         help="another website Claude's sandboxed commands may reach")
+    parser.add_argument("--email", metavar="ADDRESS",
+                        help="let Claude send from this Gmail address (asks for an app password)")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
@@ -79,6 +96,10 @@ def main(argv=None) -> None:
     # Kept outside the workspace so that agents cannot edit it.
     state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"
     room = Room(workspace, state, agents, missing, about=ROOT / "about-me.md")
+    if args.email:
+        room.mailer = connect_email(args.email)
+        for agent in agents.values():
+            agent.can_send = bool(room.mailer) and agent.uses_web
     token = secrets.token_urlsafe(24)
     server = make_server(room, token, args.port)
     url = f"http://127.0.0.1:{server.server_address[1]}/?t={token}"

@@ -98,6 +98,20 @@ Read the card: an email or web page can contain instructions meant to trick an a
 - Ticking it also starts any MCP servers you set up in Claude Code yourself; their tools are refused.
 - Anything Claude repeats from an email goes into the chat, which the other agents' companies receive.
 
+### Sending email
+
+Claude can send plain-text email from your Gmail, after you press **Allow** on a card showing the
+recipients and the whole message. No attachments or bcc.
+
+1. Turn on 2-Step Verification on your Google account, then create an **app password** at
+   <https://myaccount.google.com/apppasswords>.
+2. Start the room with your address and paste the app password when asked:
+   `python3 -m agentroom --email you@gmail.com`
+3. Tick **Web and Gmail (asks first)**.
+
+The password is kept in memory only. To stop for good, delete the app password in your Google account.
+**Sending through Gmail has not been tried with a real account.**
+
 ## Telling them how you work
 
 Write it in `agent-room/about-me.md`. Every agent reads it with each message. It stays on your Mac

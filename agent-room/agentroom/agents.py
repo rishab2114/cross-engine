@@ -225,6 +225,7 @@ class ClaudeAgent(Agent):
     parse = staticmethod(parse_claude)
     runs_commands = True
     uses_web = True
+    can_send = False
 
     def sandbox(self, cwd: str) -> dict:
         folder = Path(cwd).resolve()
@@ -246,7 +247,7 @@ class ClaudeAgent(Agent):
         if commands:
             tools += ",Bash"
         if web:
-            tools += ",WebSearch,WebFetch"
+            tools += ",WebSearch,WebFetch,ToolSearch"
         cmd = self.exe + [
             "-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages",
             "--restricted", "--disable-slash-commands",
@@ -260,6 +261,9 @@ class ClaudeAgent(Agent):
             rules["ask"] = ["WebFetch", "WebSearch"]  # includes sites Claude would otherwise open freely
             server = {"command": sys.executable, "args": [str(Path(__file__).with_name("approve.py"))],
                       "env": {"ROOM_ASK_URL": url, "ROOM_ASK_SECRET": secret}}
+            if self.can_send:  # the room itself asks before sending, showing the whole message
+                server["env"]["ROOM_CAN_SEND"] = "1"
+                rules["allow"] = [*rules.get("allow", []), "mcp__room__send_email"]
             cmd += ["--mcp-config", json.dumps({"mcpServers": {"room": server}}),
                     "--permission-prompt-tool", "mcp__room__approve"]
         else:
