@@ -28,6 +28,9 @@ if os.path.exists("lose_session") and ("resume" in args or "--resume" in args):
     sys.exit(1)
 
 reply = f"{kind} says hello"
+if "SHOW_KEYS" in prompt:
+    reply = "keys:" + ",".join(sorted(k for k in os.environ if k.endswith(("_API_KEY", "_AUTH_TOKEN"))
+                                      and k.split("_")[0] in ("ANTHROPIC", "OPENAI", "CODEX")))
 marker = f"PLAN_FOR_{kind.upper()}:"
 if marker in prompt:
     reply = prompt.split(marker, 1)[1].split("END_PLAN", 1)[0]

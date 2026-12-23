@@ -28,6 +28,11 @@ python -m agentroom
 It opens your browser. If it doesn't, use the link it prints (the link holds a one-time key).
 On macOS or Linux the command may be `python3`. Ctrl+C quits.
 
+**Billing:** the room uses your signed-in Claude and ChatGPT plans. It hides `ANTHROPIC_API_KEY`,
+`ANTHROPIC_AUTH_TOKEN`, `OPENAI_API_KEY` and `CODEX_API_KEY` from the agents; `--use-api-keys`
+keeps them. If Claude says "Credit balance is too low", it is signed in with API billing: run
+`claude`, type `/logout`, then sign in again with your Claude subscription account.
+
 Options: `--workspace PATH`, `--port N`, `--claude-model NAME`, `--codex-model NAME`, `--no-browser`.
 
 ## Use

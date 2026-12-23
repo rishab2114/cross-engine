@@ -76,6 +76,8 @@ class Agent:
     label = ""
     joiner = ""  # put between separate text events
     parse = staticmethod(lambda event: [])
+    key_variables: tuple[str, ...] = ()  # would override the signed-in subscription
+    use_api_key = False
 
     def __init__(self, exe: list[str], model: str | None = None):
         self.exe, self.model = list(exe), model
@@ -87,9 +89,13 @@ class Agent:
         result = Result(session=session)
         warning = ""
         errors_file = tempfile.TemporaryFile()  # a pipe could fill up and stall the agent
+        env = dict(os.environ)
+        if not self.use_api_key:
+            for name in self.key_variables:
+                env.pop(name, None)
         try:
             proc = subprocess.Popen(
-                self.command(session, write, str(cwd)), cwd=cwd, stdin=subprocess.PIPE,
+                self.command(session, write, str(cwd)), cwd=cwd, env=env, stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE, stderr=errors_file, start_new_session=os.name != "nt")
         except OSError as exc:
             errors_file.close()
@@ -150,6 +156,7 @@ class Agent:
 
 class ClaudeAgent(Agent):
     name, label = "claude", "Claude"
+    key_variables = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
     parse = staticmethod(parse_claude)
 
     def command(self, session, write, cwd):
@@ -167,6 +174,7 @@ class ClaudeAgent(Agent):
 
 class CodexAgent(Agent):
     name, label, joiner = "chatgpt", "ChatGPT", "\n\n"
+    key_variables = ("OPENAI_API_KEY", "CODEX_API_KEY")
     parse = staticmethod(parse_codex)
 
     def command(self, session, write, cwd):

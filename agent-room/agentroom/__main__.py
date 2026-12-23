@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import secrets
 import shutil
 import subprocess
@@ -48,6 +49,8 @@ def main(argv=None) -> None:
     parser.add_argument("--claude-model")
     parser.add_argument("--codex-model")
     parser.add_argument("--no-browser", action="store_true")
+    parser.add_argument("--use-api-keys", action="store_true",
+                        help="bill API keys from your environment instead of your subscriptions")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model)
@@ -55,6 +58,12 @@ def main(argv=None) -> None:
         print(f"warning: {name} unavailable: {why}")
     if not agents:
         raise SystemExit("Neither agent is available.")
+    for agent in agents.values():
+        agent.use_api_key = args.use_api_keys
+        found = [name for name in agent.key_variables if os.environ.get(name)]
+        if found:
+            verb = "Using" if args.use_api_keys else "Ignoring"
+            print(f"{verb} {', '.join(found)} for {agent.label}.")
     workspace = args.workspace.resolve()
     # Kept outside the workspace so that agents cannot edit it.
     state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"

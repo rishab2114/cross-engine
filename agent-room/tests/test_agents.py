@@ -1,7 +1,9 @@
+import os
 import tempfile
 import threading
 import time
 import unittest
+from unittest import mock
 
 from agentroom.agents import parse_claude, parse_codex
 from tests.helpers import calls, fake_agents
@@ -71,6 +73,18 @@ class RunTests(unittest.TestCase):
         self.assertEqual((result.text, result.session, result.error), ("claude says hello", "claude-session-1", None))
         self.assertGreater(len([k for k, _ in seen if k == "text"]), 1)
         self.assertEqual(calls(self.tmp.name)[0]["prompt"], "hello ünïcode")
+
+    def test_api_keys_are_hidden_so_the_subscription_is_used(self):
+        keys = {"ANTHROPIC_API_KEY": "a", "ANTHROPIC_AUTH_TOKEN": "b", "OPENAI_API_KEY": "c", "CODEX_API_KEY": "d"}
+        with mock.patch.dict(os.environ, keys):
+            self.assertEqual(self.run_agent("claude", "SHOW_KEYS")[0].text, "keys:CODEX_API_KEY,OPENAI_API_KEY")
+            self.assertEqual(self.run_agent("chatgpt", "SHOW_KEYS")[0].text,
+                             "keys:ANTHROPIC_API_KEY,ANTHROPIC_AUTH_TOKEN")
+            agent = fake_agents()["claude"]
+            agent.use_api_key = True
+            result = agent.run("SHOW_KEYS", None, False, self.tmp.name, lambda *a: None, threading.Event())
+            self.assertIn("ANTHROPIC_API_KEY", result.text)
+            self.assertEqual(os.environ["ANTHROPIC_API_KEY"], "a")  # our own environment is untouched
 
     def test_non_zero_exit_reports_stderr(self):
         result, _ = self.run_agent("chatgpt", "FAIL_NOW")
