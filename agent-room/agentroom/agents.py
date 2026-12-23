@@ -227,6 +227,7 @@ class ClaudeAgent(Agent):
     uses_web = True
     can_send = False
     can_github = False
+    connectors = False  # claude.ai connectors can be large enough to overflow the prompt
 
     def sandbox(self, cwd: str) -> dict:
         folder = Path(cwd).resolve()
@@ -271,8 +272,8 @@ class ClaudeAgent(Agent):
                                   "mcp__room__github_open_pr"]
             cmd += ["--mcp-config", json.dumps({"mcpServers": {"room": server}}),
                     "--permission-prompt-tool", "mcp__room__approve"]
-        else:
-            cmd.append("--strict-mcp-config")  # no connectors at all
+        if not (web and self.connectors):
+            cmd.append("--strict-mcp-config")  # nothing but the room's own tools
         if rules:
             settings["permissions"] = rules
         if settings:

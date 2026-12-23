@@ -581,6 +581,7 @@ class Room:
             if result.error:
                 if session and re.search(r'no conversation found|no rollout found|conversation "[^"]*" not found|prompt is too long', result.error, re.I):
                     self.data["sessions"].pop(agent, None)  # lost session: start fresh next time
+                    self.data["seen"].pop(agent, None)  # and tell it the history again
                     self.data["seen"].pop(agent, None)
                 self._say("system", f"{NAMES[agent]} {'was stopped' if result.error == 'stopped' else 'failed: ' + result.error}")
                 return None

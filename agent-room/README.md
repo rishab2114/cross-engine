@@ -92,10 +92,11 @@ Tick **Web, Gmail, GitHub (asks first)**. Claude can then search the web, open p
 connector. Before **each** use, a card shows exactly what it wants to do; press **Allow** or **Deny**.
 Read the card: an email or web page can contain instructions meant to trick an agent.
 
+- Gmail reading and drafts need `--connectors` when you start the room. It loads **every** claude.ai
+  connector, which can fail with "Prompt is too long" if you have many.
 - Your Gmail must be connected on claude.ai, and Claude Code signed in with your claude.ai account.
   **Not yet tried with a real Gmail account.** Expect drafts rather than sending.
-- Other connectors are refused. So are all connectors when the box is unticked.
-- Ticking it also starts any MCP servers you set up in Claude Code yourself; their tools are refused.
+- Using another connector is refused.
 - Anything Claude repeats from an email goes into the chat, which the other agents' companies receive.
 
 ### Sending email

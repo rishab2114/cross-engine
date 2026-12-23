@@ -21,7 +21,9 @@ class CommandTests(unittest.TestCase):
         self.assertNotIn("--permission-prompt-tool", plain)
         self.assertNotIn("WebFetch", " ".join(plain))
         cmd = agent.command(None, False, "/tmp/ws", web=("http://127.0.0.1:1/api/ask", "s"))
-        self.assertNotIn("--strict-mcp-config", cmd)
+        self.assertIn("--strict-mcp-config", cmd)  # connectors are opt-in: they overflow the prompt
+        agent.connectors = True
+        self.assertNotIn("--strict-mcp-config", agent.command(None, False, "/tmp/ws", web=("u", "s")))
         self.assertIn("ToolSearch", cmd[cmd.index("--tools") + 1])  # or every connector fills the prompt
         self.assertEqual(cmd[cmd.index("--permission-prompt-tool") + 1], "mcp__room__approve")
         self.assertEqual(cmd[cmd.index("--permission-mode") + 1], "manual")

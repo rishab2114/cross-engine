@@ -82,6 +82,8 @@ def main(argv=None) -> None:
                         help="let Claude send from this Gmail address (asks for an app password)")
     parser.add_argument("--github", action="store_true",
                         help="let Claude clone repositories and open pull requests (uses your `gh` login)")
+    parser.add_argument("--connectors", action="store_true",
+                        help="also load your claude.ai connectors (Gmail); many connectors overflow Claude")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
@@ -91,6 +93,8 @@ def main(argv=None) -> None:
         raise SystemExit("No agent is available.")
     for agent in agents.values():
         agent.use_api_key = args.use_api_keys
+        if agent.uses_web:
+            agent.connectors = args.connectors
         if agent.runs_commands:
             agent.extra_domains = tuple(args.allow_domain)
         found = [name for name in agent.key_variables if os.environ.get(name)]
