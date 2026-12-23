@@ -167,6 +167,8 @@ kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-
 @media(max-width:760px){body{overflow:auto}.app{display:flex;flex-direction:column;height:auto;padding:8px}.center{height:82dvh;order:-1}.side{max-height:none}.tools .hint{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.busy .scan{transform:none}}
 
+#mic{padding:0 12px}
+#mic[aria-pressed=true]{background:var(--accent);color:var(--on-hud);animation:glow 1.2s ease-in-out infinite;--c:var(--hud)}
 /* heads-up display dressing */
 .panel{border-radius:6px 22px 6px 22px;position:relative}
 .panel::before,.panel::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--hud);pointer-events:none;z-index:1}
@@ -222,10 +224,14 @@ h2::before{content:"// "}
       <div id="alert" role="alert"></div>
       <div class="box">
         <textarea id="text" rows="1" aria-label="Message" placeholder="Message the room, or type @ to pick someone"></textarea>
+        <button type="button" id="mic" aria-pressed="false" aria-label="Talk" title="Talk instead of typing">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        </button>
         <button type="button" id="plan" title="Turn this text into a task list">Plan</button>
         <button id="send">Send ↑</button>
       </div>
       <div class="tools"><label><input id="write" type="checkbox"> Allow file changes</label>
+        <label><input id="speak" type="checkbox"> Read replies aloud</label>
         <span class="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span></div>
     </form>
   </main>
@@ -296,7 +302,7 @@ function renderChat(){
   const fresh=state.messages.slice(shown.length);
   if(fresh.length || first){
     chat.querySelector(".empty")?.remove();
-    for(const m of fresh) chat.insertBefore(message(m,!first&&same), liveNode);
+    for(const m of fresh){chat.insertBefore(message(m,!first&&same), liveNode); if(!first&&same) readAloud(m);}
     shown=keys;
   }
   renderLive();
@@ -391,6 +397,58 @@ async function send(path){
 }
 function grow(){const t=$("text"); t.style.height="auto"; t.style.height=Math.min(t.scrollHeight,180)+"px";}
 
+/* voice: replies are read by the computer's own voices */
+const synth=window.speechSynthesis;
+const hush=()=>synth&&synth.cancel();
+function readAloud(m){
+  if(!synth || !$("speak").checked || (m.who!=="claude"&&m.who!=="chatgpt")) return;
+  const plain=m.text.replace(/```[\s\S]*?(```|$)/g," (code on screen) ").replace(/https?:\/\/\S+/g," link ").replace(/[`*#_{}>|]/g,"");
+  const english=synth.getVoices().filter(v=>v.lang.startsWith("en") && v.localService);
+  const second=m.who==="chatgpt";
+  // short pieces: some browsers cut off a long utterance part-way
+  (NAMES[m.who]+" says. "+plain).match(/[^.!?\n]{1,200}[.!?]*/g)?.forEach(piece=>{
+    if(!piece.trim()) return;
+    const u=new SpeechSynthesisUtterance(piece.trim());
+    if(english.length) u.voice=english[second?1%english.length:0];
+    u.pitch=second?1.25:.85; u.rate=1.05; synth.speak(u);
+  });
+}
+$("speak").onchange=e=>{if(!e.target.checked) hush(); try{localStorage.setItem("speak",e.target.checked?"1":"");}catch(x){}};
+try{$("speak").checked=!!localStorage.getItem("speak");}catch(e){}
+if(!synth) $("speak").disabled=true;
+
+/* voice: the browser turns speech into text */
+const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+let ear=null;
+const listening=on=>$("mic").setAttribute("aria-pressed",String(on));
+function listen(){
+  if(ear){ear.stop(); return;}                              // second press: done talking
+  hush();                                                   // do not listen to ourselves
+  const before=$("text").value.trim();
+  let heard="", failed=false;
+  ear=new Recognition(); ear.lang=navigator.language||"en-US"; ear.interimResults=true; ear.continuous=false;
+  ear.onresult=e=>{
+    heard=Array.from(e.results,r=>r[0].transcript).join("");
+    $("text").value=(before?before+" ":"")+heard; grow();
+  };
+  ear.onerror=e=>{
+    failed=true;
+    if(e.error==="aborted"||e.error==="no-speech") return;
+    $("alert").textContent = e.error==="not-allowed"||e.error==="service-not-allowed"
+      ? "Cannot use the microphone. Allow it for this page, and turn on Dictation on your Mac."
+      : "Voice typing failed ("+e.error+"). Try Chrome or Safari.";
+  };
+  ear.onend=()=>{
+    ear=null; listening(false); $("text").focus();
+    // send by itself only when the agents cannot change files: speech is often misheard
+    if(heard.trim() && !failed && !$("write").checked) send("/api/chat");
+  };
+  $("alert").textContent=""; listening(true);
+  try{ear.start();}catch(e){ear=null; listening(false);}
+}
+$("mic").onclick=listen;
+if(!Recognition){$("mic").disabled=true; $("mic").title="This browser has no voice typing. Try Chrome or Safari.";}
+
 /* @ menu */
 let choice=0, options=[];
 function mentions(){
@@ -415,7 +473,7 @@ $("text").onkeydown=e=>{
 };
 $("form").onsubmit=e=>{e.preventDefault(); send("/api/chat");};
 $("plan").onclick=()=>send("/api/plan");
-$("stop").onclick=()=>post("/api/stop");
+$("stop").onclick=()=>{hush(); post("/api/stop");};
 $("jump").onclick=toEnd;
 chat.onscroll=()=>{if(atEnd()) $("jump").hidden=true;};
 

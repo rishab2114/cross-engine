@@ -45,6 +45,14 @@ Options: `--workspace PATH`, `--port N`, `--claude-model NAME`, `--codex-model N
   list, then **Approve and start**. Nothing runs before you approve. Tasks run one at a time.
 - **Stop**: ends the current turn and any remaining tasks.
 
+## Voice
+
+- **Mic button**: speak, then pause. The message sends itself, unless "Allow file changes" is
+  ticked; then it waits for you to check it and press Enter.
+- **Read replies aloud**: each agent gets its own voice, from your computer.
+- Voice typing uses your browser's speech service, which **may send the audio to the browser
+  maker** (Google for Chrome, Apple for Safari). Some browsers, such as Brave, do not offer it.
+
 ## The shared folder
 
 `workspace/` (not committed to git):
