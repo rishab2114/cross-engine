@@ -71,6 +71,18 @@ class RoomTests(RoomCase):
         self.go(self.room.chat("third", "claude"))
         self.assertIn("claude-session-1", calls(self.ws)[2]["args"])
 
+    def test_lost_session_starts_a_new_one(self):
+        for who in ("claude", "chatgpt"):
+            self.go(self.room.chat("remember-me", who))
+            (self.ws / "lose_session").touch()
+            self.go(self.room.chat("two", who))
+            self.go(self.room.chat("three", who))
+            (self.ws / "lose_session").unlink()
+            last = calls(self.ws)[-1]
+            self.assertFalse({"resume", "--resume"} & set(last["args"]), who)
+            self.assertIn("remember-me", last["prompt"])  # history is sent again
+            self.assertTrue(self.texts(who))
+
     def test_rounds_are_capped(self):
         self.go(self.room.chat("debate", "all", rounds=99))
         self.assertEqual(len(calls(self.ws)), 8)

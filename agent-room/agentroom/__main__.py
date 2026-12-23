@@ -1,0 +1,79 @@
+"""python -m agentroom"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import secrets
+import shutil
+import subprocess
+import webbrowser
+from pathlib import Path
+
+from .agents import ClaudeAgent, CodexAgent
+from .room import Room
+from .server import make_server
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def _output(cmd) -> str:
+    try:
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=30,
+                              encoding="utf-8", errors="replace").stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+
+
+def find_agents(claude_model=None, codex_model=None):
+    agents, missing = {}, {}
+    claude = shutil.which("claude")
+    if not claude:
+        missing["claude"] = "`claude` is not installed: npm install -g @anthropic-ai/claude-code"
+    elif "--restricted" not in _output([claude, "--help"]):
+        missing["claude"] = "this `claude` is too old (no --restricted flag): run `claude update`"
+    else:
+        agents["claude"] = ClaudeAgent([claude], claude_model)
+    codex = shutil.which("codex")
+    if not codex:
+        missing["chatgpt"] = "`codex` is not installed: npm install -g @openai/codex, then `codex login`"
+    else:
+        agents["chatgpt"] = CodexAgent([codex], codex_model)
+    return agents, missing
+
+
+def main(argv=None) -> None:
+    parser = argparse.ArgumentParser(prog="agentroom", description="Chat and work with Claude and ChatGPT locally.")
+    parser.add_argument("--workspace", type=Path, default=ROOT / "workspace", help="shared folder")
+    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--claude-model")
+    parser.add_argument("--codex-model")
+    parser.add_argument("--no-browser", action="store_true")
+    args = parser.parse_args(argv)
+
+    agents, missing = find_agents(args.claude_model, args.codex_model)
+    for name, why in missing.items():
+        print(f"warning: {name} unavailable: {why}")
+    if not agents:
+        raise SystemExit("Neither agent is available.")
+    workspace = args.workspace.resolve()
+    # Kept outside the workspace so that agents cannot edit it.
+    state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"
+    room = Room(workspace, state, agents, missing)
+    token = secrets.token_urlsafe(24)
+    server = make_server(room, token, args.port)
+    url = f"http://127.0.0.1:{server.server_address[1]}/?t={token}"
+    print(f"Shared folder: {workspace}\nOpen: {url}\nCtrl+C to quit.", flush=True)
+    if not args.no_browser:
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        room.stop()
+        room.wait(10)
+        server.server_close()
+
+
+if __name__ == "__main__":
+    main()

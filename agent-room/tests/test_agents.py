@@ -50,6 +50,9 @@ class CommandTests(unittest.TestCase):
         self.assertEqual(work[work.index("--sandbox") + 1], "workspace-write")
         self.assertEqual(work[-3:], ["resume", "abc", "-"])
         self.assertNotIn("--dangerously-bypass-approvals-and-sandbox", work)
+        # Codex leaves the temp folders writable unless told otherwise.
+        self.assertIn("sandbox_workspace_write.exclude_slash_tmp=true", work)
+        self.assertIn("sandbox_workspace_write.exclude_tmpdir_env_var=true", work)
 
 
 class RunTests(unittest.TestCase):

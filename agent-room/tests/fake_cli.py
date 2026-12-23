@@ -4,6 +4,7 @@ Behaviour is chosen by words in the prompt read from stdin. The arguments and
 prompt of every call are appended to fake_calls.jsonl in the working directory.
 """
 import json
+import os
 import sys
 import time
 
@@ -19,6 +20,11 @@ def out(event):
 
 if "FAIL_NOW" in prompt or f"FAIL_ONLY_{kind.upper()}" in prompt:
     print("Not logged in. Run `codex login`.", file=sys.stderr)
+    sys.exit(1)
+
+if os.path.exists("lose_session") and ("resume" in args or "--resume" in args):
+    print({"claude": "No conversation found with session ID: x",
+           "codex": "Error: thread/resume failed: no rollout found for thread id x"}[kind], file=sys.stderr)
     sys.exit(1)
 
 reply = f"{kind} says hello"

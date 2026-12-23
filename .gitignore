@@ -7,3 +7,7 @@ __pycache__/
 .pytest_cache/
 data/corpus.jsonl
 data/build.log
+
+# agent room: conversations and outputs stay local
+agent-room/workspace/
+agent-room/.state/

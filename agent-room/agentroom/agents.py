@@ -172,7 +172,9 @@ class CodexAgent(Agent):
     def command(self, session, write, cwd):
         cmd = self.exe + [
             "exec", "--json", "--skip-git-repo-check", "--ignore-user-config",
-            "--sandbox", "workspace-write" if write else "read-only", "-C", cwd]
+            "--sandbox", "workspace-write" if write else "read-only", "-C", cwd,
+            "-c", "sandbox_workspace_write.exclude_slash_tmp=true",
+            "-c", "sandbox_workspace_write.exclude_tmpdir_env_var=true"]
         if self.model:
             cmd += ["--model", self.model]
         if session:

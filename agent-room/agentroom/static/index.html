@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent room</title>
+<style>
+:root{color-scheme:light dark;--line:#8884;--claude:#c96442;--chatgpt:#10a37f;--user:#4a6cf7}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;font:15px/1.45 system-ui,sans-serif}
+main{flex:1;display:flex;flex-direction:column;min-width:0}
+header{padding:10px 16px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+header b{font-size:17px}
+#status{opacity:.7;font-size:13px}
+#chat{flex:1;overflow:auto;padding:16px}
+.msg{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin-bottom:14px}
+.msg .who{font-weight:600;font-size:13px}
+.msg .text{white-space:pre-wrap;overflow-wrap:anywhere}
+.claude{border-color:var(--claude)}.claude .who{color:var(--claude)}
+.chatgpt{border-color:var(--chatgpt)}.chatgpt .who{color:var(--chatgpt)}
+.user{border-color:var(--user)}.user .who{color:var(--user)}
+.system{opacity:.7;font-size:13px}
+form{border-top:1px solid var(--line);padding:10px 16px}
+textarea{width:100%;height:68px;resize:vertical;font:inherit;padding:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+button,select,input{font:inherit;padding:4px 10px}
+aside{width:330px;border-left:1px solid var(--line);overflow:auto;padding:12px}
+h3{margin:8px 0;font-size:14px}
+.task{border:1px solid var(--line);border-radius:6px;padding:8px;margin-bottom:8px}
+.task input,.task textarea{width:100%;height:auto}
+.task textarea{height:54px}
+#files a{display:block;cursor:pointer;font-size:13px;overflow-wrap:anywhere;text-decoration:underline}
+#viewer{white-space:pre-wrap;font:12px/1.4 ui-monospace,monospace;border:1px solid var(--line);padding:8px;max-height:45vh;overflow:auto}
+@media(max-width:760px){body{flex-direction:column;height:auto}main{height:80vh}aside{width:auto;border-left:0}}
+</style>
+</head>
+<body>
+<main>
+  <header><b>Agent room</b><span id="status">connecting…</span></header>
+  <div id="chat"></div>
+  <form id="form">
+    <textarea id="text" placeholder="Message the room, or describe a goal and press Plan. Ctrl+Enter sends."></textarea>
+    <div class="row">
+      <label>To <select id="to"><option value="all">both</option><option value="claude">Claude</option><option value="chatgpt">ChatGPT</option></select></label>
+      <label>Rounds <input id="rounds" type="number" min="1" max="4" value="1" style="width:60px"></label>
+      <label><input id="write" type="checkbox"> allow file changes</label>
+      <button id="send">Send</button>
+      <button id="plan" type="button">Plan</button>
+      <button id="stop" type="button">Stop</button>
+    </div>
+  </form>
+</main>
+<aside>
+  <h3>Tasks</h3><div id="tasks"></div>
+  <h3>Shared folder</h3><div id="where" style="font-size:12px;opacity:.7;overflow-wrap:anywhere"></div>
+  <div id="files"></div>
+  <pre id="viewer" hidden></pre>
+</aside>
+<script>
+const $ = id => document.getElementById(id);
+const token = new URLSearchParams(location.search).get("t") || "";
+const NAMES = {user:"You", claude:"Claude", chatgpt:"ChatGPT", system:"Room"};
+let state = {messages:[], tasks:[], live:{}, busy:false, agents:[], unavailable:{}};
+let taskKey = "";
+
+function el(tag, cls, text){const e=document.createElement(tag); if(cls)e.className=cls; if(text!==undefined)e.textContent=text; return e;}
+async function get(path){const r=await fetch(path+(path.includes("?")?"&":"?")+"t="+encodeURIComponent(token)); if(!r.ok)throw new Error(r.status); return r.json();}
+async function post(path, body){
+  const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json","X-Token":token},body:JSON.stringify(body||{})});
+  if(!r.ok) $("status").textContent = r.status===409 ? "Not possible right now (busy or empty)." : "Request failed: "+r.status;
+  return r.ok;
+}
+function bubble(who, text){
+  const d=el("div","msg "+who); d.append(el("div","who",NAMES[who]||who), el("div","text",text)); return d;
+}
+function renderChat(){
+  const chat=$("chat"), atEnd=chat.scrollHeight-chat.scrollTop-chat.clientHeight<80;
+  chat.replaceChildren(...state.messages.map(m=>bubble(m.who,m.text)));
+  const live=state.live;
+  if(live.who && live.who!=="done") chat.append(bubble(live.who, live.text || "working…"));
+  if(atEnd) chat.scrollTop=chat.scrollHeight;
+  const off=Object.entries(state.unavailable).map(([k,v])=>NAMES[k]+" unavailable: "+v);
+  $("status").textContent = state.busy
+    ? (NAMES[live.who]||"Agent")+" is working"+(live.activity?": "+live.activity:"…")
+    : (off.join(" · ") || "ready");
+  $("send").disabled=$("plan").disabled=state.busy; $("stop").disabled=!state.busy;
+}
+function renderTasks(){
+  const key=JSON.stringify(state.tasks); if(key===taskKey) return; taskKey=key;   // keep your edits
+  const box=$("tasks"); box.replaceChildren();
+  if(!state.tasks.length){box.append(el("div","","No tasks yet.")); return;}
+  const proposed=state.tasks.every(t=>t.status==="proposed");
+  const rows=state.tasks.map(t=>{
+    const card=el("div","task");
+    if(!proposed){card.append(el("b","",t.owner+" · "+t.status), el("div","",t.title)); box.append(card); return null;}
+    const title=el("input"); title.value=t.title;
+    const detail=el("textarea"); detail.value=t.detail;
+    const owner=el("select");
+    for(const a of state.agents){const o=el("option","",NAMES[a]); o.value=a; o.selected=a===t.owner; owner.append(o);}
+    const keep=el("input"); keep.type="checkbox"; keep.checked=true; keep.style.width="auto";
+    const label=el("label","",""); label.append(keep," include");
+    card.append(title,detail,owner,label); box.append(card);
+    return {title,detail,owner,keep};
+  });
+  if(proposed){
+    const go=el("button","","Approve and start");
+    go.type="button";
+    go.onclick=()=>post("/api/approve",{tasks:rows.filter(r=>r.keep.checked).map(r=>({title:r.title.value,detail:r.detail.value,owner:r.owner.value}))});
+    box.append(go);
+  }
+}
+async function renderFiles(){
+  try{
+    const files=await get("/api/files");
+    $("files").replaceChildren(...files.map(p=>{const a=el("a","",p); a.onclick=async()=>{
+      const v=$("viewer"); v.hidden=false; v.textContent=p+"\n\n"+(await get("/api/file?p="+encodeURIComponent(p))).text;}; return a;}));
+  }catch(e){}
+}
+const events=new EventSource("/api/events?t="+encodeURIComponent(token));
+events.onmessage=ev=>{
+  const msg=JSON.parse(ev.data);
+  if(msg.type==="live"){state.live=msg.live; renderChat(); return;}
+  state=msg; $("where").textContent=state.workspace; renderChat(); renderTasks(); renderFiles();
+};
+events.onerror=()=>{$("status").textContent="Disconnected. Check the server is running and use the link it printed.";};
+async function send(path){
+  const text=$("text").value; if(!text.trim()) return;
+  const body={text,to:$("to").value,rounds:Number($("rounds").value)||1,write:$("write").checked};
+  if(await post(path,body)) $("text").value="";
+}
+$("form").onsubmit=e=>{e.preventDefault(); send("/api/chat");};
+$("plan").onclick=()=>send("/api/plan");
+$("stop").onclick=()=>post("/api/stop");
+$("text").onkeydown=e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault(); if(!state.busy) send("/api/chat");}};
+</script>
+</body>
+</html>
