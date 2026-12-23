@@ -1,6 +1,7 @@
 """`python3 -m agentroom --check`: try the real tools on this computer and say what works."""
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import tempfile
@@ -37,7 +38,10 @@ def check(agents: dict, missing: dict, state: Path, out=print) -> int:
                     timer.cancel()
 
             reply = run("Reply with the single word OK.")
-            report(not reply.error, "answers", f"{(reply.error or '')[:300]}\n         Try: {LOGIN.get(name, '')}")
+            # A used-up plan is not a broken login: the tool's own message says when it resets.
+            advice = ("Nothing to fix: wait for your plan to reset." if re.search(
+                r"usage limit|rate limit|quota", reply.error or "", re.I) else f"Try: {LOGIN.get(name, '')}")
+            report(not reply.error, "answers", f"{(reply.error or '')[:300]}\n         {advice}")
             if reply.error or not agent.runs_commands:
                 continue
             reply = run("Run this exact command in your sandbox, then reply DONE: "
