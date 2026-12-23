@@ -5,7 +5,7 @@ a goal, do the tasks, and keep the results in one folder.
 
 ## Set up (once)
 
-You need Python 3.10+ and Node.js.
+You need Python 3.9+ and Node.js.
 
 ```bash
 npm install -g @openai/codex @anthropic-ai/claude-code
