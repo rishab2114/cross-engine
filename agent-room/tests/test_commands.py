@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from agentroom.agents import ClaudeAgent
+from agentroom.agents import ClaudeAgent, CodexAgent
 from tests.helpers import calls
 from tests.test_room import RoomCase
 
@@ -58,14 +58,47 @@ class CommandSettingsTests(unittest.TestCase):
                 self.agent.command(None, True, str(folder), commands=True)
 
 
+class CodexSandboxTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.ws = str(Path(tmp.name).resolve())
+        self.agent = CodexAgent(["codex"])
+
+    def test_off_by_default(self):
+        cmd = self.agent.command(None, True, self.ws)
+        self.assertIn("workspace-write", cmd)
+        self.assertNotIn("network", " ".join(cmd))
+
+    def test_profile_closes_home_and_limits_sites(self):
+        with mock.patch.dict(os.environ, {"ELEVENLABS_API_KEY": "el", "GH_TOKEN": "x"}):
+            text = " ".join(self.agent.command("sid", True, self.ws, commands=True))
+            env = self.agent.environment(self.ws, commands=True)
+        self.assertNotIn("--sandbox", text)  # it would replace the profile
+        self.assertIn('default_permissions="room"', text)
+        self.assertIn("features.network_proxy=true", text)
+        self.assertIn(f'"{Path.home()}"="deny"', text)
+        self.assertIn('"pypi.org"="allow"', text)
+        self.assertIn('"api.elevenlabs.io"="allow"', text)
+        self.assertNotIn('"*"', text)
+        self.assertEqual(env["ELEVENLABS_API_KEY"], "el")
+        self.assertNotIn("GH_TOKEN", env)
+        self.assertTrue(env["TMPDIR"].startswith(self.ws))
+        self.assertTrue(Path(env["TMPDIR"]).is_dir())
+
+    def test_refuses_the_home_folder(self):
+        with self.assertRaises(ValueError):
+            self.agent.command(None, True, str(Path.home()), commands=True)
+
+
 class CommandRoomTests(RoomCase):
-    def test_only_claude_gets_commands_and_it_is_told(self):
+    def test_claude_and_chatgpt_get_commands_and_are_told(self):
         self.go(self.room.chat("go", "all", commands=True))
         claude, codex = calls(self.ws)
         self.assertIn("--settings", claude["args"])
         self.assertIn("sandbox", claude["prompt"])
-        self.assertNotIn("--settings", codex["args"])
-        self.assertIn("workspace-write", codex["args"])  # commands imply file changes
+        self.assertIn('default_permissions="room"', codex["args"])
+        self.assertIn("sandbox", codex["prompt"])
 
     def test_tasks_can_run_commands(self):
         task = {"title": "render", "owner": "claude", "detail": "", "status": "proposed"}

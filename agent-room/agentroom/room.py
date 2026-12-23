@@ -27,7 +27,8 @@ NAMES = {"user": "User", "claude": "Claude", "chatgpt": "ChatGPT", "gemini": "Ge
 AGENT_IDS = ("claude", "chatgpt", "gemini")
 ABILITIES = {"claude": ("Claude can read and write files, and can run commands and install Python packages "
                        "if the user ticks 'Let Claude run commands'. "),
-             "chatgpt": "ChatGPT can also run commands, without network access. ",
+             "chatgpt": ("ChatGPT can run commands, without network access unless the user ticks the "
+                         "box that lets agents run commands. "),
              "gemini": "Gemini can read and write files but cannot run commands. "}
 
 

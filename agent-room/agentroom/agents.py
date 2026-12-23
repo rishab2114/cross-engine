@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -117,12 +118,34 @@ class Agent:
 
     runs_commands = False
     uses_web = False
+    extra_domains: tuple[str, ...] = ()
+
+    def domains(self) -> list[str]:
+        voice = ["api.elevenlabs.io"] if os.environ.get("ELEVENLABS_API_KEY") else []
+        return DOMAINS + voice + list(self.extra_domains)
+
+    def closed_folder(self, cwd: str) -> Path:
+        folder = Path(cwd).resolve()
+        if Path.home().resolve().is_relative_to(folder):
+            raise ValueError("commands are not allowed when the shared folder contains your home folder")
+        return folder
 
     def environment(self, cwd: str, commands: bool = False) -> dict[str, str]:
         env = dict(os.environ)
         if not self.use_api_key:
             for name in self.key_variables:
                 env.pop(name, None)
+        if commands:
+            # Commands can read variables, so pass on no secrets except the voice key.
+            for name in list(env):
+                if (SECRET_NAME.search(name) and name != "ELEVENLABS_API_KEY"
+                        and not name.startswith(("ANTHROPIC_", "CLAUDE_"))):
+                    del env[name]
+            cache = Path(cwd) / ".cache"  # the home folder is closed to commands
+            (cache / "tmp").mkdir(parents=True, exist_ok=True)
+            env.update(PIP_CACHE_DIR=f"{cache}/pip", HF_HOME=f"{cache}/huggingface",
+                       XDG_CACHE_HOME=str(cache), TMPDIR=f"{cache}/tmp",
+                       BASH_DEFAULT_TIMEOUT_MS="600000", BASH_MAX_TIMEOUT_MS="3600000")
         return env
 
     def run(self, prompt, session, write, cwd, emit, cancel: threading.Event, commands=False,
@@ -202,24 +225,6 @@ class ClaudeAgent(Agent):
     parse = staticmethod(parse_claude)
     runs_commands = True
     uses_web = True
-    extra_domains: tuple[str, ...] = ()
-
-    def domains(self) -> list[str]:
-        voice = ["api.elevenlabs.io"] if os.environ.get("ELEVENLABS_API_KEY") else []
-        return DOMAINS + voice + list(self.extra_domains)
-
-    def environment(self, cwd, commands=False):
-        env = super().environment(cwd)
-        if commands:
-            # Commands can read variables, so pass on no secrets except the voice key.
-            for name in list(env):
-                if (SECRET_NAME.search(name) and name != "ELEVENLABS_API_KEY"
-                        and not name.startswith(("ANTHROPIC_", "CLAUDE_"))):
-                    del env[name]
-            cache = str(Path(cwd) / ".cache")  # the home folder is closed to commands
-            env.update(PIP_CACHE_DIR=cache + "/pip", HF_HOME=cache + "/huggingface", XDG_CACHE_HOME=cache,
-                       BASH_DEFAULT_TIMEOUT_MS="600000", BASH_MAX_TIMEOUT_MS="3600000")
-        return env
 
     def sandbox(self, cwd: str) -> dict:
         folder = Path(cwd).resolve()
@@ -270,17 +275,45 @@ class ClaudeAgent(Agent):
         return cmd
 
 
+def _toml(value) -> str:
+    """An inline TOML value for Codex's -c option."""
+    if isinstance(value, dict):
+        return "{" + ",".join(f"{json.dumps(k)}={_toml(v)}" for k, v in value.items()) + "}"
+    return json.dumps(value)
+
+
 class CodexAgent(Agent):
     name, label, joiner = "chatgpt", "ChatGPT", "\n\n"
     key_variables = ("OPENAI_API_KEY", "CODEX_API_KEY")
     parse = staticmethod(parse_codex)
+    runs_commands = True
 
-    def command(self, session, write, cwd):
-        cmd = self.exe + [
-            "exec", "--json", "--skip-git-repo-check", "--ignore-user-config",
-            "--sandbox", "workspace-write" if write else "read-only", "-C", cwd,
-            "-c", "sandbox_workspace_write.exclude_slash_tmp=true",
-            "-c", "sandbox_workspace_write.exclude_tmpdir_env_var=true"]
+    def profile(self, cwd: str) -> list[str]:
+        """Permissions for running commands with a few sites reachable and the home folder closed."""
+        folder, home = self.closed_folder(cwd), Path.home()
+        files = {":root": "read", str(home): "deny", ":workspace_roots": {".": "write"}}
+        if Path("/Volumes").is_dir():
+            files["/Volumes"] = "deny"  # other disks on a Mac
+        program = shutil.which(self.exe[0])
+        if program:  # Codex must stay able to read itself if it was installed under the home folder
+            parts = Path(program).resolve().parts
+            if "node_modules" in parts and Path(program).resolve().is_relative_to(home.resolve()):
+                files[str(Path(*parts[:parts.index("node_modules") + 1]))] = "read"
+        network = {"enabled": True, "mode": "full", "domains": {d: "allow" for d in self.domains()}}
+        settings = ['default_permissions="room"', "features.network_proxy=true",
+                    f"permissions.room.filesystem={_toml(files)}",
+                    f"permissions.room.network={_toml(network)}",
+                    "shell_environment_policy.ignore_default_excludes=true"]  # secrets are removed already
+        return [part for setting in settings for part in ("-c", setting)]
+
+    def command(self, session, write, cwd, commands=False):
+        cmd = self.exe + ["exec", "--json", "--skip-git-repo-check", "--ignore-user-config", "-C", cwd]
+        if commands:
+            cmd += self.profile(cwd)  # --sandbox would override the profile
+        else:
+            cmd += ["--sandbox", "workspace-write" if write else "read-only",
+                    "-c", "sandbox_workspace_write.exclude_slash_tmp=true",
+                    "-c", "sandbox_workspace_write.exclude_tmpdir_env_var=true"]
         if self.model:
             cmd += ["--model", self.model]
         if session:

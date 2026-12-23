@@ -70,19 +70,19 @@ Limits per drop: 500 files, 25 MB each, 200 MB in total.
 
 ## Letting Claude do the work
 
-Tick **Let Claude run commands**. Claude can then run programs, install Python packages in the
-shared folder and render files. It does not ask each time. ChatGPT already runs commands (without
-internet); Gemini runs none.
+Tick **Run commands (Claude, ChatGPT)**. Both can then run programs, install Python packages in the
+shared folder and render files, without asking each time. Gemini runs none. (Without the box,
+"Allow file changes" still lets ChatGPT run commands, with no internet.)
 
-Claude's commands run in Claude Code's sandbox (macOS; Linux needs `bubblewrap` and `socat`):
+Their commands run in each tool's own sandbox (macOS; on Linux, Claude needs `bubblewrap` and `socat`):
 
 - They write only inside the shared folder. Your home folder is otherwise closed to them.
 - They reach only PyPI and Hugging Face. Add more with `--allow-domain example.com`.
 - They cannot install system software. Install tools such as `ffmpeg` yourself.
-- **ElevenLabs:** run `export ELEVENLABS_API_KEY="..."` in Terminal before starting the room. Claude
+- **ElevenLabs:** run `export ELEVENLABS_API_KEY="..."` in Terminal before starting the room. They
   can then use it, which spends your credits. Use a key with a credit limit.
 
-**Risk:** a hidden instruction in a file or download could make Claude run something you did not ask
+**Risk:** a hidden instruction in a file or download could make an agent run something you did not ask
 for. The sandbox limits the damage; it does not remove the risk. Check new scripts before you run
 them yourself outside the room.
 

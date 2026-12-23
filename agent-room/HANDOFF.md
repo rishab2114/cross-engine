@@ -28,8 +28,8 @@ its `README.md`, `PROPOSAL.md` and `AGENT_DISCUSSION.md`.
 - **Local only:** listens on 127.0.0.1, with a new secret token in the link at each start.
 - **Agents are restricted:** no connectors, except that Claude can use web and Gmail when the user
   ticks that box, approving each use (Gmail never yet tried); file changes only when the user ticks the box.
-  Claude runs commands only when the user ticks "Let Claude run commands", inside a sandbox
-  (never yet tried on a Mac). Gemini runs none. ChatGPT runs commands without network access.
+  Claude and ChatGPT run commands with limited network access when the user ticks "Run commands",
+  inside their sandboxes (never yet tried on a Mac). Gemini runs none.
 - **Looks** are named Guardian, Rogue and Light. The art is original, not Marvel's.
 
 ## Code

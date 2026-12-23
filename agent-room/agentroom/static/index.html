@@ -248,7 +248,7 @@ h2::before{content:"// "}
         <button id="send">Send ↑</button>
       </div>
       <div class="tools"><label><input id="write" type="checkbox"> Allow file changes</label>
-        <label title="Claude may run programs in a sandbox, to install packages and do the work"><input id="run" type="checkbox"> Let Claude run commands</label>
+        <label title="Claude and ChatGPT may run programs in a sandbox, to install packages and do the work"><input id="run" type="checkbox"> Run commands (Claude, ChatGPT)</label>
         <label title="Claude may search the web and use your Gmail. It asks you before each use."><input id="web" type="checkbox"> Web and Gmail (asks first)</label>
         <label><input id="speak" type="checkbox"> Read replies aloud</label>
         <span class="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span></div>
@@ -511,7 +511,7 @@ function renderAsks(){
 /* commands: off at every load; turning it on also allows file changes */
 $("run").onchange=()=>{
   if($("run").checked){
-    if(!confirm("Claude will run programs on this computer, inside a sandbox, without asking each time. A hidden instruction in a file or download could make it run something you did not ask for. Allow?")) $("run").checked=false;
+    if(!confirm("Claude and ChatGPT will run programs on this computer and reach a few websites, inside a sandbox, without asking each time. A hidden instruction in a file or download could make it run something you did not ask for. Allow?")) $("run").checked=false;
     else $("write").checked=true;
   }
 };
