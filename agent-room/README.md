@@ -86,6 +86,17 @@ Their commands run in each tool's own sandbox (macOS; on Linux, Claude needs `bu
 for. The sandbox limits the damage; it does not remove the risk. Check new scripts before you run
 them yourself outside the room.
 
+## Check your setup
+
+```bash
+python3 -m agentroom --check
+```
+
+It asks each agent a one-word question and has Claude and ChatGPT run a harmless command in their
+sandboxes, then says what works, what does not and how to fix it. It uses a little of your plans.
+
+Gemini's tool has no switch for its web search, so **Gemini can search the web without asking**.
+
 ## Web and Gmail
 
 Tick **Web, Gmail, GitHub (asks first)**. Claude can then search the web, open pages and use your Gmail
@@ -152,7 +163,8 @@ recent discussion. A card shows **all of it** before anything is sent.
 
 This does not copy the memory inside your chat apps. To bring that over, ask each app to "write down what
 you know about me and how I like to work" and paste the answers into `about-me.md`.
-**Neither cloud launch has been tried for real.**
+On a Mac a Terminal window opens to start the task, because `claude --cloud` needs one; elsewhere the
+room shows the command to run. **Neither cloud launch has been tried for real.**
 
 ## Telling them how you work
 

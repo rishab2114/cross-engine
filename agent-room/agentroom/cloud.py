@@ -1,9 +1,11 @@
 """Hand a task to a cloud agent, with the context it would otherwise not have."""
 from __future__ import annotations
 
-import os
+import shlex
 import subprocess
-import tempfile
+import sys
+import time
+from pathlib import Path
 
 from .github import REPO
 
@@ -27,24 +29,42 @@ def build_brief(task: str, about: str, tasks: list[dict], messages: list[dict], 
     return head
 
 
-def launch(target: str, repo: str, brief: str, run=subprocess.run) -> str:
-    """Start the cloud task and return what the tool printed."""
+def launch(target: str, repo: str, brief: str, folder: Path, run=subprocess.run,
+           platform: str = sys.platform) -> str:
+    """Write a script that starts the cloud task and open it in a terminal window.
+
+    `claude --cloud` only creates a session from a real terminal. `folder` must be outside
+    the shared folder, so that no agent can change what gets run.
+    """
     if not REPO.fullmatch(repo):
         raise ValueError("give the repository as owner/name")
-    env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
+    folder = Path(folder) / time.strftime("%Y%m%d-%H%M%S")
+    folder.mkdir(parents=True, exist_ok=True)
+    text = folder / "brief.txt"
+    text.write_text(brief, encoding="utf-8")
+    task = f'"$(cat {shlex.quote(str(text))})"'
+    lines = ["#!/bin/sh", "unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN"]
 
     def call(argv, cwd):
-        done = run(argv, cwd=cwd, env=env, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+        done = run(argv, cwd=cwd, stdin=subprocess.DEVNULL, capture_output=True, text=True,
                    errors="replace", timeout=300)
-        output = f"{done.stdout}\n{done.stderr}".strip()[-1500:]
         if done.returncode:
-            raise RuntimeError(output or f"{argv[0]} failed")
-        return output
+            raise RuntimeError(f"{done.stdout}\n{done.stderr}".strip()[-1500:] or f"{argv[0]} failed")
 
-    with tempfile.TemporaryDirectory() as tmp:
-        if target == "jules":
-            return call(["jules", "remote", "new", "--repo", repo, "--session", brief], tmp)
-        # Claude takes the repository from the folder. No files are checked out, so nothing
+    if target == "jules":
+        lines.append(f"jules remote new --repo {repo} --session {task}")
+    else:
+        # Claude takes the repository from the folder. Nothing is checked out, so nothing
         # in the repository (settings, hooks) can run here.
-        call(["gh", "repo", "clone", repo, "repo", "--", "--no-checkout", "--depth", "1"], tmp)
-        return call(["claude", "--cloud", brief], f"{tmp}/repo")
+        clone = folder / "repo"
+        call(["gh", "repo", "clone", repo, str(clone), "--", "--no-checkout", "--depth", "1"], folder)
+        call(["git", "sparse-checkout", "set", "--no-cone", "/.nothing"], clone)
+        call(["git", "checkout"], clone)
+        lines += [f"cd {shlex.quote(str(clone))} || exit 1", f"claude --cloud {task}"]
+    script = folder / "start.command"
+    script.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    script.chmod(0o700)
+    if platform == "darwin":
+        call(["open", str(script)], folder)
+        return "A Terminal window opened. Answer anything it asks; it prints the link to the cloud session."
+    return f"Run this in a terminal to start it:\nsh {shlex.quote(str(script))}"

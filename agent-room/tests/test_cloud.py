@@ -1,6 +1,7 @@
-import os
 import subprocess
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from agentroom import cloud
@@ -8,30 +9,43 @@ from tests.test_approvals import ApprovalTests as Base
 
 
 class CloudUnitTests(unittest.TestCase):
-    def run_launch(self, target, code=0):
-        calls = []
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name)
+        self.calls = []
 
+    def launch(self, target, platform="darwin", code=0, brief="Task: x"):
         def fake(argv, **kwargs):
-            calls.append((argv, kwargs))
-            return subprocess.CompletedProcess(argv, code, "https://example/session", "")
-        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "k"}):
-            out = cloud.launch(target, "me/app", "Task: x", run=fake)
-        return out, calls
+            self.calls.append(argv)
+            return subprocess.CompletedProcess(argv, code, "", "no access")
+        out = cloud.launch(target, "me/app", brief, self.folder, run=fake, platform=platform)
+        return out, next(self.folder.glob("*/start.command"))
 
-    def test_claude_gets_an_unchecked_out_clone_and_no_api_key(self):
-        out, calls = self.run_launch("claude")
-        self.assertIn("example/session", out)
-        self.assertIn("--no-checkout", calls[0][0])
-        self.assertEqual(calls[1][0], ["claude", "--cloud", "Task: x"])
-        self.assertNotIn("ANTHROPIC_API_KEY", calls[1][1]["env"])
+    def test_claude_opens_a_terminal_with_an_empty_clone(self):
+        out, script = self.launch("claude")
+        self.assertIn("Terminal", out)
+        self.assertIn("--no-checkout", self.calls[0])
+        self.assertEqual(self.calls[-1], ["open", str(script)])
+        self.assertIn('claude --cloud "$(cat ', script.read_text())
+        self.assertIn("unset ANTHROPIC_API_KEY", script.read_text())
 
-    def test_jules_and_failures(self):
-        _, calls = self.run_launch("jules")
-        self.assertEqual(calls[0][0][:5], ["jules", "remote", "new", "--repo", "me/app"])
+    def test_the_brief_is_data_not_shell(self):
+        brief = "Task: $(touch pwned) `touch pwned2` \"; rm -rf x"
+        _, script = self.launch("jules", platform="linux", brief=brief)
+        fake = self.folder / "jules"
+        fake.write_text('#!/bin/sh\nprintf %s "$6" > got.txt\n')
+        fake.chmod(0o700)
+        subprocess.run(["sh", str(script)], cwd=self.folder, check=True,
+                       env={"PATH": f"{self.folder}:/usr/bin:/bin"})
+        self.assertEqual((self.folder / "got.txt").read_text(), brief)
+        self.assertEqual(list(self.folder.glob("pwned*")), [])
+
+    def test_failures(self):
         with self.assertRaises(RuntimeError):
-            self.run_launch("jules", code=1)
+            self.launch("claude", code=1)
         with self.assertRaises(ValueError):
-            cloud.launch("claude", "--upload-pack=x", "t")
+            cloud.launch("claude", "--upload-pack=x", "t", self.folder)
 
     def test_brief_keeps_the_task_and_newest_talk(self):
         messages = [{"who": "user", "text": f"m{i} " + "x" * 1400} for i in range(30)]

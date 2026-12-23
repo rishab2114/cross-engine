@@ -259,6 +259,7 @@ h2::before{content:"// "}
         <label title="Claude and ChatGPT may run programs in a sandbox, to install packages and do the work"><input id="run" type="checkbox"> Run commands (Claude, ChatGPT)</label>
         <label title="Claude may search the web and use your Gmail. It asks you before each use."><input id="web" type="checkbox"> Web, Gmail, GitHub (asks first)</label>
         <label><input id="speak" type="checkbox"> Read replies aloud</label>
+        <label title="For plain chat: everyone answers at the same time. Untick so each reads the one before."><input id="together" type="checkbox" checked> Answer at once (faster)</label>
         <span class="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span></div>
     </form>
   </main>
@@ -486,7 +487,7 @@ async function send(path){
   const raw=$("text").value; if(!raw.trim() || sending || state.busy) return;
   const {to,text}=address(raw);
   sending=true;
-  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked,commands:$("run").checked,web:$("web").checked});
+  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked,commands:$("run").checked,web:$("web").checked,together:$("together").checked});
   sending=false;
   if(!ok) return;
   if($("text").value===raw){$("text").value=""; grow();}
@@ -574,7 +575,7 @@ function listen(){
     failed=true;
     if(e.error==="aborted"||e.error==="no-speech") return;
     $("alert").textContent = e.error==="not-allowed"||e.error==="service-not-allowed"
-      ? "Cannot use the microphone. Allow it for this page, and turn on Dictation on your Mac."
+      ? "Cannot use the microphone ("+e.error+"). Allow it for this page and turn on Dictation in System Settings > Keyboard. Or click the box and use Mac Dictation to type."
       : "Voice typing failed ("+e.error+"). Try Chrome or Safari.";
   };
   ear.onend=()=>{

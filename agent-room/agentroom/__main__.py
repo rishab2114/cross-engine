@@ -15,6 +15,7 @@ from pathlib import Path
 
 from .github import GitHubError, connect as connect_github
 from .board import write_link
+from .check import check
 from .mail import Mailer
 from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
@@ -84,6 +85,8 @@ def main(argv=None) -> None:
                         help="let Claude clone repositories and open pull requests (uses your `gh` login)")
     parser.add_argument("--connectors", action="store_true",
                         help="also load your claude.ai connectors (Gmail); many connectors overflow Claude")
+    parser.add_argument("--check", action="store_true",
+                        help="test each agent and sandbox on this computer, then stop")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
@@ -101,6 +104,8 @@ def main(argv=None) -> None:
         if found:
             verb = "Using" if args.use_api_keys else "Ignoring"
             print(f"{verb} {', '.join(found)} for {agent.label}.")
+    if args.check:
+        raise SystemExit(check(agents, missing, ROOT / ".state"))
     workspace = args.workspace.resolve()
     # Kept outside the workspace so that agents cannot edit it.
     state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"

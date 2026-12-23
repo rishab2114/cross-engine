@@ -118,7 +118,8 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                 elif path == "/api/chat":
                     ok = room.chat(str(body.get("text", "")), str(body.get("to", "all")),
                                    int(body.get("rounds", 1)), body.get("write") is True,
-                                   body.get("commands") is True, body.get("web") is True)
+                                   body.get("commands") is True, body.get("web") is True,
+                                   body.get("together") is True)
                 elif path == "/api/handoff":
                     ok = room.handoff(str(body.get("target", "")), str(body.get("repo", "")),
                                       str(body.get("task", "")))
