@@ -20,7 +20,7 @@ class ParsePlanTests(unittest.TestCase):
 
     def test_rejects_bad_plans(self):
         for text in ("no json here", "```json\n{broken\n```", '{"tasks": []}', '{"tasks": "x"}',
-                     '{"tasks": [{"title": "t", "owner": "gemini"}]}',
+                     '{"tasks": [{"title": "t", "owner": "grok"}]}',
                      '{"tasks": [{"title": "", "owner": "claude"}]}', "[1, 2]"):
             self.assertIsNone(parse_plan(text), text)
 

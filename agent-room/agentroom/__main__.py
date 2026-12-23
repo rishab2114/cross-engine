@@ -10,7 +10,7 @@ import subprocess
 import webbrowser
 from pathlib import Path
 
-from .agents import ClaudeAgent, CodexAgent
+from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
 from .server import make_server
 
@@ -25,7 +25,7 @@ def _output(cmd) -> str:
         return ""
 
 
-def find_agents(claude_model=None, codex_model=None):
+def find_agents(claude_model=None, codex_model=None, gemini_model=None):
     agents, missing = {}, {}
     claude = shutil.which("claude")
     if not claude:
@@ -39,25 +39,32 @@ def find_agents(claude_model=None, codex_model=None):
         missing["chatgpt"] = "`codex` is not installed: npm install -g @openai/codex, then `codex login`"
     else:
         agents["chatgpt"] = CodexAgent([codex], codex_model)
+    # Google's installer puts agy here without always adding it to PATH.
+    agy = shutil.which("agy") or shutil.which("agy", path=str(Path.home() / ".local" / "bin"))
+    if not agy:
+        missing["gemini"] = "`agy` (Antigravity CLI) is not installed: see the README"
+    else:
+        agents["gemini"] = GeminiAgent([agy], gemini_model)
     return agents, missing
 
 
 def main(argv=None) -> None:
-    parser = argparse.ArgumentParser(prog="agentroom", description="Chat and work with Claude and ChatGPT locally.")
+    parser = argparse.ArgumentParser(prog="agentroom", description="Chat and work with Claude, ChatGPT and Gemini locally.")
     parser.add_argument("--workspace", type=Path, default=ROOT / "workspace", help="shared folder")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--claude-model")
     parser.add_argument("--codex-model")
+    parser.add_argument("--gemini-model")
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--use-api-keys", action="store_true",
                         help="bill API keys from your environment instead of your subscriptions")
     args = parser.parse_args(argv)
 
-    agents, missing = find_agents(args.claude_model, args.codex_model)
+    agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
     for name, why in missing.items():
         print(f"warning: {name} unavailable: {why}")
     if not agents:
-        raise SystemExit("Neither agent is available.")
+        raise SystemExit("No agent is available.")
     for agent in agents.values():
         agent.use_api_key = args.use_api_keys
         found = [name for name in agent.key_variables if os.environ.get(name)]

@@ -10,6 +10,8 @@ import time
 
 kind, args = sys.argv[1], sys.argv[2:]
 prompt = sys.stdin.read()
+if kind == "agy":
+    prompt = json.loads(prompt)["message"]["content"]
 with open("fake_calls.jsonl", "a", encoding="utf-8") as f:
     f.write(json.dumps({"kind": kind, "args": args, "prompt": prompt}) + "\n")
 
@@ -22,9 +24,10 @@ if "FAIL_NOW" in prompt or f"FAIL_ONLY_{kind.upper()}" in prompt:
     print("Not logged in. Run `codex login`.", file=sys.stderr)
     sys.exit(1)
 
-if os.path.exists("lose_session") and ("resume" in args or "--resume" in args):
+if os.path.exists("lose_session") and {"resume", "--resume", "--conversation"} & set(args):
     print({"claude": "No conversation found with session ID: x",
-           "codex": "Error: thread/resume failed: no rollout found for thread id x"}[kind], file=sys.stderr)
+           "codex": "Error: thread/resume failed: no rollout found for thread id x",
+           "agy": 'error: conversation "x" not found'}[kind], file=sys.stderr)
     sys.exit(1)
 
 reply = f"{kind} says hello"
@@ -45,6 +48,14 @@ if kind == "claude":
         out({"type": "stream_event", "event": {"type": "content_block_delta",
              "delta": {"type": "text_delta", "text": reply[i:i + 5]}}})
     out({"type": "result", "subtype": "success", "is_error": False, "result": reply})
+elif kind == "agy":
+    cid = "agy-conversation-1"
+    out({"event": "init", "conversation_id": cid, "init": {"cwd": os.getcwd()}})
+    step = {"conversation_id": cid, "step_type": "agent_response"}
+    out({"event": "step_update", "step_update": {**step, "state": "ACTIVE", "text_delta": reply[:4]}})
+    if "SHORT_DELTAS" not in prompt:
+        out({"event": "step_update", "step_update": {**step, "state": "DONE", "text_delta": reply[4:]}})
+    out({"event": "result", "result": {"conversation_id": cid, "status": "SUCCESS", "response": reply}})
 else:
     out({"type": "thread.started", "thread_id": "codex-thread-1"})
     if "HANG" in prompt:

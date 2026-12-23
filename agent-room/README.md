@@ -1,6 +1,7 @@
 # Agent room
 
-A local page where you, ChatGPT (through Codex CLI) and Claude (through Claude Code) chat, split up
+A local page where you, ChatGPT (through Codex CLI), Claude (through Claude Code) and, if you
+want, Gemini (through Antigravity CLI) chat, split up
 a goal, do the tasks, and keep the results in one folder.
 
 ## Set up (once)
@@ -16,6 +17,21 @@ codex login
 ```
 
 Choose "Sign in with ChatGPT". For Claude, run `claude` once and sign in.
+
+### Gemini (optional)
+
+Google's older `gemini` command no longer accepts personal sign-ins, so the room uses its
+replacement, `agy`. On macOS or Linux:
+
+```bash
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+```
+
+```bash
+~/.local/bin/agy
+```
+
+Sign in with your Google account, then quit. Restart the room.
 
 ## Run
 
@@ -60,7 +76,7 @@ Options: `--workspace PATH`, `--port N`, `--claude-model NAME`, `--codex-model N
 | Path | Contents |
 |---|---|
 | `shared/` | files for everyone |
-| `outputs/claude/`, `outputs/chatgpt/` | each agent's work |
+| `outputs/claude/`, `outputs/chatgpt/`, `outputs/gemini/` | each agent's work |
 | `chat-log.md`, `tasks.md` | written by the room |
 
 To start a fresh conversation, delete `agent-room/.state/`. Files in the workspace stay.
@@ -72,14 +88,18 @@ To start a fresh conversation, delete `agent-room/.state/`. Files in the workspa
 - **ChatGPT** runs inside Codex's sandbox. It can run commands, without network access, and writes
   only in the workspace when file changes are allowed. **It can read files elsewhere on your
   computer**, and what it reads goes to OpenAI.
-- Both ignore your personal settings for these tools.
+- Claude and ChatGPT ignore your personal settings for these tools.
+- **Gemini** is told to run no commands, use no connectors or web, and write only in the workspace
+  when allowed. These are permission rules in `agy`, not a hard sandbox, and they are **untested
+  with a signed-in account**. Your own `agy` allow rules can widen what it reads or writes.
 - Keeping to their own output folder is an instruction to them, not something enforced.
 - Every turn uses your Claude and ChatGPT plan limits.
 
 ## Not yet tested
 
-Real ChatGPT replies (no sign-in was available where this was built; the real Codex program was run
-against a fake model server), macOS and Windows.
+Real ChatGPT replies from this build environment (the real Codex program was run against a fake
+model server), any real Gemini reply (`agy` 1.6.3 accepted the options, but was not signed in),
+macOS and Windows.
 
 ## Tests
 

@@ -60,6 +60,26 @@ def parse_codex(event: dict) -> list[tuple[str, str]]:
     return []
 
 
+def parse_gemini(event: dict) -> list[tuple[str, str]]:
+    """Antigravity CLI (`agy`) stream-json."""
+    kind = event.get("event")
+    if kind == "init":
+        return [("session", event.get("conversation_id", ""))]
+    if kind == "step_update":
+        step = event.get("step_update") or {}
+        if step.get("step_type") == "agent_response" and step.get("text_delta"):
+            return [("text", step["text_delta"])]
+        if step.get("step_type") == "tool" and step.get("state") != "DONE":
+            return [("activity", step.get("tool_name") or "using a tool")]
+    if kind == "result":
+        result = event.get("result") or {}
+        out = [("session", result["conversation_id"])] if result.get("conversation_id") else []
+        if result.get("status") != "SUCCESS":
+            return out + [("error", result.get("error") or result.get("status") or "failed")]
+        return out + [("final", result.get("response") or "")]
+    return []
+
+
 def _kill(proc: subprocess.Popen) -> None:
     """Kill the agent and anything it started."""
     try:
@@ -84,6 +104,9 @@ class Agent:
 
     def command(self, session: str | None, write: bool, cwd: str) -> list[str]:
         raise NotImplementedError
+
+    def stdin(self, prompt: str) -> str:
+        return prompt
 
     def run(self, prompt, session, write, cwd, emit, cancel: threading.Event) -> Result:
         result = Result(session=session)
@@ -111,7 +134,7 @@ class Agent:
 
         def feed():
             try:
-                proc.stdin.write(prompt.encode("utf-8"))
+                proc.stdin.write(self.stdin(prompt).encode("utf-8"))
                 proc.stdin.close()
             except OSError:
                 pass
@@ -132,6 +155,8 @@ class Agent:
                         result.error = value
                     elif kind == "warning":
                         warning = value
+                    elif kind == "final":
+                        result.text = value or result.text  # the complete answer
                     else:
                         if kind == "text":
                             if result.text:
@@ -188,3 +213,29 @@ class CodexAgent(Agent):
         if session:
             cmd += ["resume", session]
         return cmd + ["-"]
+
+
+class GeminiAgent(Agent):
+    name, label = "gemini", "Gemini"
+    parse = staticmethod(parse_gemini)
+    key_variables = ("AGY_ADC_AUTH",)  # would bill a Google Cloud project
+
+    def stdin(self, prompt):
+        return json.dumps({"event": "user", "message": {"content": prompt}}) + "\n"
+
+    def command(self, session, write, cwd):
+        # Deny rules beat allow rules. Writes outside the workspace would need an
+        # approval, which cannot be given in this mode, so they are refused.
+        deny = ["command(*)", "unsandboxed(*)", "mcp(*)", "read_url(*)", "execute_url(*)"]
+        if not write:
+            deny.append("write_file(*)")
+        settings = {"toolPermission": "request-review", "permissions": {"deny": deny}}
+        cmd = self.exe + [
+            "--input-format", "stream-json", "--output-format", "stream-json",
+            "--mode", "accept-edits" if write else "plan", "--sandbox", "--no-server",
+            "--add-dir", cwd, "--disable-slash-commands", "--settings", json.dumps(settings)]
+        if self.model:
+            cmd += ["--model", self.model]
+        if session:
+            cmd += ["--conversation", session]
+        return cmd

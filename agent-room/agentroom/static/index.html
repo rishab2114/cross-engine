@@ -7,18 +7,18 @@
 <style>
 :root{
   --bg:#02070d; --panel:#061422c4; --solid:#081a2bf0; --line:#38d9ff30; --ink:#e4f8ff; --dim:#8fb8c9;
-  --claude:#ffa45c; --chatgpt:#3df0b0; --user:#7fa8ff; --system:#8fb8c9; --danger:#ff8592;
+  --claude:#ffa45c; --chatgpt:#3df0b0; --gemini:#c39bff; --user:#7fa8ff; --system:#8fb8c9; --danger:#ff8592;
   --hud:#38d9ff; --hud-rgb:56,217,255; --on-hud:#021018;
   --accent:linear-gradient(120deg,#1fa8ff,#38d9ff 55%,#a6f4ff); --shadow:0 0 0 1px #38d9ff0d,0 0 36px #38d9ff14,0 18px 50px #0009;
 }
 :root[data-theme=rogue]{
   --bg:#0b0204; --panel:#1b070bc8; --solid:#22090df2; --line:#ff3b4e3d; --ink:#ffe9ea; --dim:#d0999f;
-  --hud:#ff3b4e; --hud-rgb:255,59,78; --on-hud:#1a0205; --user:#ff9aa4; --system:#d0999f; --danger:#ffb020;
+  --gemini:#c9a2ff; --hud:#ff3b4e; --hud-rgb:255,59,78; --on-hud:#1a0205; --user:#ff9aa4; --system:#d0999f; --danger:#ffb020;
   --accent:linear-gradient(120deg,#ff2d43,#ff6a3d 60%,#ffb38a); --shadow:0 0 0 1px #ff3b4e14,0 0 40px #ff3b4e21,0 18px 50px #000a;
 }
 :root[data-theme=light]{
   --bg:#e9f3f8; --panel:#ffffffde; --solid:#fff; --line:#0a5a7a2b; --ink:#0c2430; --dim:#3f6171;
-  --claude:#a8431b; --chatgpt:#076b50; --user:#2c4fc4; --system:#3f6171; --danger:#b71f38;
+  --claude:#a8431b; --chatgpt:#076b50; --gemini:#6b39c4; --user:#2c4fc4; --system:#3f6171; --danger:#b71f38;
   --hud:#0a7ea4; --hud-rgb:10,126,164; --on-hud:#fff; --accent:linear-gradient(120deg,#075e7d,#0a7ea4); --shadow:0 14px 40px #0a3a5a1c;
 }
 *{box-sizing:border-box}
@@ -53,7 +53,7 @@ button:disabled{opacity:.4;cursor:default}
 
 /* agent cards */
 .agent{--c:var(--dim);position:relative;display:grid;grid-template-columns:46px 1fr auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:18px;transition:border-color .3s,transform .25s,opacity .3s}
-.agent[data-agent=claude]{--c:var(--claude)} .agent[data-agent=chatgpt]{--c:var(--chatgpt)}
+.agent[data-agent=claude]{--c:var(--claude)} .agent[data-agent=chatgpt]{--c:var(--chatgpt)} .agent[data-agent=gemini]{--c:var(--gemini)}
 .agent.working{border-color:var(--c);transform:translateY(-2px)}
 .agent.off{opacity:.55}
 .orb{position:relative;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-weight:800;color:#0b0c18;background:var(--c)}
@@ -87,7 +87,7 @@ button:disabled{opacity:.4;cursor:default}
 @keyframes scan{0%{transform:scaleX(0);transform-origin:left}50%{transform:scaleX(1);transform-origin:left}51%{transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
 #chat{flex:1;overflow-y:auto;padding:20px;position:relative}
 .msg{--c:var(--system);display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;margin-bottom:18px;max-width:860px}
-.msg.claude{--c:var(--claude)} .msg.chatgpt{--c:var(--chatgpt)} .msg.user{--c:var(--user);margin-left:auto;grid-template-columns:minmax(0,1fr) 36px}
+.msg.claude{--c:var(--claude)} .msg.chatgpt{--c:var(--chatgpt)} .msg.gemini{--c:var(--gemini)} .msg.user{--c:var(--user);margin-left:auto;grid-template-columns:minmax(0,1fr) 36px}
 .msg.user .face{order:2} .msg.user .body{order:1;justify-self:end}
 .msg.new{animation:pop .45s cubic-bezier(.2,1.25,.4,1) both}
 .msg.new.user{animation-name:popUser}
@@ -190,7 +190,7 @@ h2::before{content:"// "}
 #boot p{margin:0;animation:rise .3s ease-out both}
 #boot p:nth-child(2){animation-delay:.3s} #boot p:nth-child(3){animation-delay:.6s}
 @keyframes bootout{to{opacity:0;visibility:hidden;transform:scale(1.08)}}
-@media(max-height:760px){#core{width:140px;height:140px}}
+@media(max-height:920px){#core{width:140px;height:140px}.agent{padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){#boot,.sweep{display:none}}
 </style>
 </head>
@@ -208,6 +208,9 @@ h2::before{content:"// "}
     <div class="agent" data-agent="chatgpt"><div class="orb" aria-hidden="true">G</div>
       <div><div class="name">ChatGPT</div><div class="state">connecting</div></div>
       <button type="button" class="switch" role="switch" aria-checked="true" aria-label="Send to ChatGPT"><span></span></button></div>
+    <div class="agent" data-agent="gemini"><div class="orb" aria-hidden="true">Ge</div>
+      <div><div class="name">Gemini</div><div class="state">connecting</div></div>
+      <button type="button" class="switch" role="switch" aria-checked="true" aria-label="Send to Gemini"><span></span></button></div>
     <div class="field"><h2 id="rl">Discussion rounds</h2><div class="seg" id="rounds" role="group" aria-labelledby="rl"></div></div>
     <div class="grow"></div>
     <div class="field"><h2 id="tl">Look</h2><div class="seg" id="theme" role="group" aria-labelledby="tl"></div></div>
@@ -249,11 +252,12 @@ h2::before{content:"// "}
 <script>
 const $ = id => document.getElementById(id);
 const token = new URLSearchParams(location.search).get("t") || "";
-const NAMES = {user:"You", claude:"Claude", chatgpt:"ChatGPT", system:"Room"};
-const FACES = {user:"You", claude:"C", chatgpt:"G", system:"i"};
+const NAMES = {user:"You", claude:"Claude", chatgpt:"ChatGPT", gemini:"Gemini", system:"Room"};
+const AGENTS = ["claude","chatgpt","gemini"];
+const FACES = {user:"You", claude:"C", chatgpt:"G", gemini:"Ge", system:"i"};
 let state = {messages:[], tasks:[], live:{}, busy:false, agents:[], unavailable:{}};
 let shown = [], first = true, liveNode = null, taskKey = "", fileKey = "", since = 0, sending = false, rounds = 1;
-const on = {claude:true, chatgpt:true};
+const on = {claude:true, chatgpt:true, gemini:true};
 
 function el(tag, cls, text){const e=document.createElement(tag); if(cls)e.className=cls; if(text!==undefined)e.textContent=text; return e;}
 async function get(path){const r=await fetch(path+(path.includes("?")?"&":"?")+"t="+encodeURIComponent(token)); if(!r.ok)throw new Error(r.status); return r.json();}
@@ -380,10 +384,10 @@ async function renderFiles(){
 
 /* who receives the message: a leading @name wins over the switches */
 function address(raw){
-  const m=raw.match(/^\s*@(claude|chatgpt|both)\b[ ,:]*/i);
-  if(m) return {to:m[1].toLowerCase()==="both"?"all":m[1].toLowerCase(), text:raw.slice(m[0].length)};
-  const picked=Object.keys(on).filter(a=>on[a]&&state.agents.includes(a));
-  return {to:picked.length===1?picked[0]:"all", text:raw};
+  const m=raw.match(/^\s*@(claude|chatgpt|gemini|all)\b[ ,:]*/i);
+  if(m) return {to:m[1].toLowerCase(), text:raw.slice(m[0].length)};
+  const picked=AGENTS.filter(a=>on[a]&&state.agents.includes(a));
+  return {to:picked.length && picked.length<state.agents.length?picked.join(","):"all", text:raw};
 }
 async function send(path){
   const raw=$("text").value; if(!raw.trim() || sending || state.busy) return;
@@ -401,16 +405,16 @@ function grow(){const t=$("text"); t.style.height="auto"; t.style.height=Math.mi
 const synth=window.speechSynthesis;
 const hush=()=>synth&&synth.cancel();
 function readAloud(m){
-  if(!synth || !$("speak").checked || (m.who!=="claude"&&m.who!=="chatgpt")) return;
+  if(!synth || !$("speak").checked || !AGENTS.includes(m.who)) return;
   const plain=m.text.replace(/```[\s\S]*?(```|$)/g," (code on screen) ").replace(/https?:\/\/\S+/g," link ").replace(/[`*#_{}>|]/g,"");
   const english=synth.getVoices().filter(v=>v.lang.startsWith("en") && v.localService);
-  const second=m.who==="chatgpt";
+  const nth=AGENTS.indexOf(m.who);
   // short pieces: some browsers cut off a long utterance part-way
   (NAMES[m.who]+" says. "+plain).match(/[^.!?\n]{1,200}[.!?]*/g)?.forEach(piece=>{
     if(!piece.trim()) return;
     const u=new SpeechSynthesisUtterance(piece.trim());
-    if(english.length) u.voice=english[second?1%english.length:0];
-    u.pitch=second?1.25:.85; u.rate=1.05; synth.speak(u);
+    if(english.length) u.voice=english[nth%english.length];
+    u.pitch=[.85,1.25,1.05][nth]; u.rate=1.05; synth.speak(u);
   });
 }
 $("speak").onchange=e=>{if(!e.target.checked) hush(); try{localStorage.setItem("speak",e.target.checked?"1":"");}catch(x){}};
@@ -453,7 +457,7 @@ if(!Recognition){$("mic").disabled=true; $("mic").title="This browser has no voi
 let choice=0, options=[];
 function mentions(){
   const m=$("text").value.match(/^@(\w*)$/);
-  options = m ? ["claude","chatgpt","both"].filter(n=>n.startsWith(m[1].toLowerCase())) : [];
+  options = m ? [...AGENTS,"all"].filter(n=>n.startsWith(m[1].toLowerCase())) : [];
   choice=Math.min(choice,Math.max(options.length-1,0));
   $("mentions").hidden=!options.length;
   $("mentions").replaceChildren(...options.map((n,i)=>{const b=el("button",i===choice?"sel":"","@"+n); b.type="button";
@@ -480,8 +484,8 @@ chat.onscroll=()=>{if(atEnd()) $("jump").hidden=true;};
 for(const card of document.querySelectorAll(".agent")){
   const a=card.dataset.agent;
   card.querySelector(".switch").onclick=()=>{
-    const other=a==="claude"?"chatgpt":"claude";
-    on[a]=!on[a]; if(!on[a]) on[other]=true;              // someone always listens
+    on[a]=!on[a];
+    if(!state.agents.some(x=>on[x])) for(const x of AGENTS) if(x!==a) on[x]=true;   // someone always listens
     renderStatus();
   };
 }
