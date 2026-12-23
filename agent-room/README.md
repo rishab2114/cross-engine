@@ -37,6 +37,8 @@ Options: `--workspace PATH`, `--port N`, `--claude-model NAME`, `--codex-model N
 
 ## Use
 
+- **Enter** sends, **Shift+Enter** adds a line. Type `@` to pick who gets a message.
+- Pick a look bottom left: **Guardian** (cyan), **Rogue** (red) or **Light**.
 - **Send**: talk to both agents or one. They reply in turn and see each other's messages.
   Set Rounds (up to 4) to let them discuss. Tick "allow file changes" to let them edit files.
 - **Plan**: type a goal and press Plan. Claude proposes tasks, ChatGPT reviews them. Edit the
