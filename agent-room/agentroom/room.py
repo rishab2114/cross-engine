@@ -31,7 +31,7 @@ def askable(tool: str) -> bool:
 NAMES = {"user": "User", "claude": "Claude", "chatgpt": "ChatGPT", "gemini": "Gemini", "claudeapp": "Claude app", "system": "Room"}
 AGENT_IDS = ("claude", "chatgpt", "gemini")
 ABILITIES = {"claude": ("Claude can read and write files, and can run commands and install Python packages "
-                       "if the user ticks 'Let Claude run commands'. "),
+                       "if the user ticks 'Run commands'. "),
              "chatgpt": ("ChatGPT can run commands, without network access unless the user ticks the "
                          "box that lets agents run commands. "),
              "gemini": "Gemini can read and write files but cannot run commands. "}
@@ -601,6 +601,10 @@ class Room:
                        "set, is in $ELEVENLABS_API_KEY: never print or save it, and say roughly how many "
                        "characters you will send before using it. Never install system software; ask the "
                        "user to.")
+        elif runner.runs_commands:
+            prompt += ("\n\nThis reply cannot run programs. If the request needs something made, rendered, "
+                       "installed or run, do not say it cannot be done: tell the user to tick 'Run commands' "
+                       "under the message box and send it again, and say in one line what you will then make.")
         try:  # outside the shared folder, so agents cannot change it
             about = self.about.read_text(encoding="utf-8")[:8000].strip()
         except (OSError, UnicodeError):
