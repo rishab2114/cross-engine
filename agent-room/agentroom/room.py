@@ -5,6 +5,7 @@ import json
 import os
 import secrets
 import smtplib
+import subprocess
 import queue
 import re
 import tempfile
@@ -12,7 +13,7 @@ import threading
 import time
 from pathlib import Path
 
-from . import mail
+from . import cloud, mail
 from .github import GitHubError
 
 MAX_ROUNDS = 4
@@ -197,6 +198,44 @@ class Room:
                 return f.read(MAX_FILE_BYTES).decode("utf-8", "replace")
         except (OSError, ValueError):
             return None
+
+    def handoff(self, target: str, repo: str, task: str) -> bool:
+        """Send a task and the room's context to a cloud agent, after the user has seen all of it."""
+        task, repo = task.strip(), repo.strip()
+        if (target not in cloud.TARGETS or not task or len(task) > 4000
+                or (target != "chatgpt" and not cloud.REPO.fullmatch(repo))):
+            return False
+        with self.lock:
+            if self.busy:
+                return False
+            try:
+                about = self.about.read_text(encoding="utf-8", errors="replace").strip()
+            except OSError:
+                about = ""
+            brief = cloud.build_brief(task, about, self.data["tasks"], self.data["messages"][-12:], NAMES)
+            self._say("user", f"Hand off to {cloud.TARGETS[target]}: {task}")
+
+            def job():
+                folder = self.workspace / "shared"
+                if not folder.resolve().is_relative_to(self.workspace):
+                    self._say("system", "The shared folder points outside the workspace.")
+                    return
+                name = f"handoff-{time.strftime('%Y%m%d-%H%M%S')}.md"
+                self._write(folder / name, brief)
+                if target == "chatgpt":
+                    self._say("system", f"Saved shared/{name}. Open it, copy it all, and paste it into ChatGPT.")
+                    return
+                card = f"To: {cloud.TARGETS[target]}\nRepository: {repo}\n\n{brief}"
+                if not self._wait_for_click("handoff", card):
+                    return
+                try:
+                    out = cloud.launch(target, repo, brief)
+                except (OSError, RuntimeError, ValueError, subprocess.TimeoutExpired) as exc:
+                    self._say("system", f"Hand off failed. The brief is in shared/{name}.\n\n{str(exc)[:1500]}")
+                    return
+                self._say("system", f"Handed off. The tool said:\n\n{out}")
+
+            return self._start(job)
 
     # ---- the board the user's Claude app connects to
 

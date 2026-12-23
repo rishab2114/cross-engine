@@ -139,6 +139,20 @@ For Claude Code instead: `claude mcp add --scope user agent-room -- python3 "$PW
 permission requests, and do not allow sending, sharing or deleting "always". What it posts is seen by the
 other agents' companies. **Not yet tried with the real desktop app.**
 
+## Send to cloud
+
+Open **Send to cloud** above the message box, pick an agent, give the GitHub repository, type the task in
+the message box and press the button. The cloud agent gets the task plus `about-me.md`, the plan and the
+recent discussion. A card shows **all of it** before anything is sent.
+
+- **Claude Code cloud:** needs `gh` signed in and Claude Code signed in with your claude.ai account.
+- **Jules:** once, `npm install -g @google/jules` then `jules login`, and connect the repository at jules.google.
+- **ChatGPT:** the room cannot start it. It saves the brief in `shared/` for you to paste.
+
+This does not copy the memory inside your chat apps. To bring that over, ask each app to "write down what
+you know about me and how I like to work" and paste the answers into `about-me.md`.
+**Neither cloud launch has been tried for real.**
+
 ## Telling them how you work
 
 Write it in `agent-room/about-me.md`. Every agent reads it with each message. It stays on your Mac
