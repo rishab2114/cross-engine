@@ -101,11 +101,12 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                 path = url.path
                 if path == "/api/chat":
                     ok = room.chat(str(body.get("text", "")), str(body.get("to", "all")),
-                                   int(body.get("rounds", 1)), body.get("write") is True)
+                                   int(body.get("rounds", 1)), body.get("write") is True,
+                                   body.get("commands") is True)
                 elif path == "/api/plan":
                     ok = room.plan(str(body.get("text", "")))
                 elif path == "/api/approve":
-                    ok = room.approve(body.get("tasks"))
+                    ok = room.approve(body.get("tasks"), body.get("commands") is True)
                 elif path == "/api/stop":
                     room.stop()
                     ok = True

@@ -3,11 +3,17 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import signal
 import subprocess
 import tempfile
 import threading
 from dataclasses import dataclass
+from pathlib import Path
+
+# Sites that sandboxed commands may reach: Python packages and model downloads.
+DOMAINS = ["pypi.org", "files.pythonhosted.org", "huggingface.co", "*.huggingface.co", "*.hf.co"]
+SECRET_NAME = re.compile(r"KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL", re.IGNORECASE)
 
 
 @dataclass
@@ -32,7 +38,7 @@ def parse_claude(event: dict) -> list[tuple[str, str]]:
         for block in (event.get("message") or {}).get("content") or []:
             if block.get("type") == "tool_use":
                 args = block.get("input") or {}
-                target = args.get("file_path") or args.get("pattern") or ""
+                target = args.get("command") or args.get("file_path") or args.get("pattern") or ""
                 out.append(("activity", f"{block.get('name')} {target}".strip()))
         return out
     if kind == "result" and event.get("is_error"):
@@ -108,19 +114,26 @@ class Agent:
     def stdin(self, prompt: str) -> str:
         return prompt
 
-    def run(self, prompt, session, write, cwd, emit, cancel: threading.Event) -> Result:
-        result = Result(session=session)
-        warning = ""
-        errors_file = tempfile.TemporaryFile()  # a pipe could fill up and stall the agent
+    runs_commands = False
+
+    def environment(self, cwd: str, commands: bool = False) -> dict[str, str]:
         env = dict(os.environ)
         if not self.use_api_key:
             for name in self.key_variables:
                 env.pop(name, None)
+        return env
+
+    def run(self, prompt, session, write, cwd, emit, cancel: threading.Event, commands=False) -> Result:
+        result = Result(session=session)
+        warning = ""
+        errors_file = tempfile.TemporaryFile()  # a pipe could fill up and stall the agent
         try:
+            extra = {"commands": True} if commands and self.runs_commands else {}
+            argv = self.command(session, write, str(cwd), **extra)
             proc = subprocess.Popen(
-                self.command(session, write, str(cwd)), cwd=cwd, env=env, stdin=subprocess.PIPE,
+                argv, cwd=cwd, env=self.environment(str(cwd), bool(extra)), stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE, stderr=errors_file, start_new_session=os.name != "nt")
-        except OSError as exc:
+        except (OSError, ValueError) as exc:
             errors_file.close()
             result.error = f"could not start {self.label}: {exc}"
             return result
@@ -183,13 +196,51 @@ class ClaudeAgent(Agent):
     name, label = "claude", "Claude"
     key_variables = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
     parse = staticmethod(parse_claude)
+    runs_commands = True
+    extra_domains: tuple[str, ...] = ()
 
-    def command(self, session, write, cwd):
+    def domains(self) -> list[str]:
+        voice = ["api.elevenlabs.io"] if os.environ.get("ELEVENLABS_API_KEY") else []
+        return DOMAINS + voice + list(self.extra_domains)
+
+    def environment(self, cwd, commands=False):
+        env = super().environment(cwd)
+        if commands:
+            # Commands can read variables, so pass on no secrets except the voice key.
+            for name in list(env):
+                if (SECRET_NAME.search(name) and name != "ELEVENLABS_API_KEY"
+                        and not name.startswith(("ANTHROPIC_", "CLAUDE_"))):
+                    del env[name]
+            cache = str(Path(cwd) / ".cache")  # the home folder is closed to commands
+            env.update(PIP_CACHE_DIR=cache + "/pip", HF_HOME=cache + "/huggingface", XDG_CACHE_HOME=cache,
+                       BASH_DEFAULT_TIMEOUT_MS="600000", BASH_MAX_TIMEOUT_MS="3600000")
+        return env
+
+    def sandbox(self, cwd: str) -> dict:
+        folder = Path(cwd).resolve()
+        if Path.home().resolve().is_relative_to(folder):
+            raise ValueError("commands are not allowed when the shared folder contains your home folder")
+        # Nothing can leave the sandbox, so commands need no approval (there is no one to ask).
+        return {"permissions": {"allow": ["Bash"]}, "sandbox": {
+            "enabled": True, "failIfUnavailable": True, "autoAllowBashIfSandboxed": True,
+            "allowUnsandboxedCommands": False,
+            "filesystem": {"denyRead": ["~/"], "allowRead": [str(folder)]},
+            "network": {"allowedDomains": self.domains(), "strictAllowlist": True},
+            "credentials": {"envVars": [{"name": n, "mode": "deny"} for n in
+                            ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN")]},
+        }}
+
+    def command(self, session, write, cwd, commands=False):
+        write = write or commands
         tools = "Read,Glob,Grep,Write,Edit" if write else "Read,Glob,Grep"
+        if commands:
+            tools += ",Bash"
         cmd = self.exe + [
             "-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages",
             "--restricted", "--strict-mcp-config", "--disable-slash-commands",
             "--permission-mode", "acceptEdits" if write else "dontAsk", "--tools", tools]
+        if commands:
+            cmd += ["--settings", json.dumps(self.sandbox(cwd))]
         if self.model:
             cmd += ["--model", self.model]
         if session:

@@ -58,6 +58,8 @@ def main(argv=None) -> None:
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--use-api-keys", action="store_true",
                         help="bill API keys from your environment instead of your subscriptions")
+    parser.add_argument("--allow-domain", action="append", default=[], metavar="HOST",
+                        help="another website Claude's sandboxed commands may reach")
     args = parser.parse_args(argv)
 
     agents, missing = find_agents(args.claude_model, args.codex_model, args.gemini_model)
@@ -67,6 +69,8 @@ def main(argv=None) -> None:
         raise SystemExit("No agent is available.")
     for agent in agents.values():
         agent.use_api_key = args.use_api_keys
+        if agent.runs_commands:
+            agent.extra_domains = tuple(args.allow_domain)
         found = [name for name in agent.key_variables if os.environ.get(name)]
         if found:
             verb = "Using" if args.use_api_keys else "Ignoring"
@@ -74,7 +78,7 @@ def main(argv=None) -> None:
     workspace = args.workspace.resolve()
     # Kept outside the workspace so that agents cannot edit it.
     state = ROOT / ".state" / f"{hashlib.sha1(str(workspace).encode()).hexdigest()[:12]}.json"
-    room = Room(workspace, state, agents, missing)
+    room = Room(workspace, state, agents, missing, about=ROOT / "about-me.md")
     token = secrets.token_urlsafe(24)
     server = make_server(room, token, args.port)
     url = f"http://127.0.0.1:{server.server_address[1]}/?t={token}"

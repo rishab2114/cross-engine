@@ -242,6 +242,7 @@ h2::before{content:"// "}
         <button id="send">Send ↑</button>
       </div>
       <div class="tools"><label><input id="write" type="checkbox"> Allow file changes</label>
+        <label title="Claude may run programs in a sandbox, to install packages and do the work"><input id="run" type="checkbox"> Let Claude run commands</label>
         <label><input id="speak" type="checkbox"> Read replies aloud</label>
         <span class="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span></div>
     </form>
@@ -382,7 +383,7 @@ function renderTasks(){
   });
   if(proposed){
     const go=el("button","","Approve and start ▶"); go.type="button";
-    go.onclick=()=>post("/api/approve",{tasks:rows.filter(r=>r.keep.checked).map(r=>({title:r.title.value,detail:r.detail.value,owner:r.owner.value}))});
+    go.onclick=()=>post("/api/approve",{commands:$("run").checked,tasks:rows.filter(r=>r.keep.checked).map(r=>({title:r.title.value,detail:r.detail.value,owner:r.owner.value}))});
     box.append(go);
   }
 }
@@ -470,13 +471,22 @@ async function send(path){
   const raw=$("text").value; if(!raw.trim() || sending || state.busy) return;
   const {to,text}=address(raw);
   sending=true;
-  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked});
+  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked,commands:$("run").checked});
   sending=false;
   if(!ok) return;
   if($("text").value===raw){$("text").value=""; grow();}
   const b=$("send"); b.classList.remove("fly"); void b.offsetWidth; b.classList.add("fly");
 }
 function grow(){const t=$("text"); t.style.height="auto"; t.style.height=Math.min(t.scrollHeight,180)+"px";}
+
+/* commands: off at every load; turning it on also allows file changes */
+$("run").onchange=()=>{
+  if($("run").checked){
+    if(!confirm("Claude will run programs on this computer, inside a sandbox, without asking each time. A hidden instruction in a file or download could make it run something you did not ask for. Allow?")) $("run").checked=false;
+    else $("write").checked=true;
+  }
+};
+$("write").addEventListener("change",()=>{if(!$("write").checked) $("run").checked=false;});
 
 /* voice: replies are read by the computer's own voices */
 const synth=window.speechSynthesis;

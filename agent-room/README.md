@@ -68,6 +68,29 @@ They are **copied** into `uploads/` in the shared folder; your originals are not
 Hidden files (such as `.env` and `.git`), `node_modules`, `venv` and `__pycache__` are left out.
 Limits per drop: 500 files, 25 MB each, 200 MB in total.
 
+## Letting Claude do the work
+
+Tick **Let Claude run commands**. Claude can then run programs, install Python packages in the
+shared folder and render files. It does not ask each time. ChatGPT already runs commands (without
+internet); Gemini runs none.
+
+Claude's commands run in Claude Code's sandbox (macOS; Linux needs `bubblewrap` and `socat`):
+
+- They write only inside the shared folder. Your home folder is otherwise closed to them.
+- They reach only PyPI and Hugging Face. Add more with `--allow-domain example.com`.
+- They cannot install system software. Install tools such as `ffmpeg` yourself.
+- **ElevenLabs:** run `export ELEVENLABS_API_KEY="..."` in Terminal before starting the room. Claude
+  can then use it, which spends your credits. Use a key with a credit limit.
+
+**Risk:** a hidden instruction in a file or download could make Claude run something you did not ask
+for. The sandbox limits the damage; it does not remove the risk. Check new scripts before you run
+them yourself outside the room.
+
+## Telling them how you work
+
+Write it in `agent-room/about-me.md`. Every agent reads it with each message. It stays on your Mac
+(git ignores it), but its text goes to the companies whose agents you use.
+
 ## Voice
 
 - **Mic button**: speak, then pause. The message sends itself, unless "Allow file changes" is
