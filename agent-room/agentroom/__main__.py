@@ -14,6 +14,7 @@ import webbrowser
 from pathlib import Path
 
 from .github import GitHubError, connect as connect_github
+from .board import write_link
 from .mail import Mailer
 from .agents import ClaudeAgent, CodexAgent, GeminiAgent
 from .room import Room
@@ -114,6 +115,8 @@ def main(argv=None) -> None:
             agent.can_send = bool(room.mailer) and agent.uses_web
     token = secrets.token_urlsafe(24)
     server = make_server(room, token, args.port)
+    room.board_token = secrets.token_urlsafe(24)
+    write_link(f"http://127.0.0.1:{server.server_address[1]}/api/board", room.board_token)
     url = f"http://127.0.0.1:{server.server_address[1]}/?t={token}"
     print(f"Shared folder: {workspace}\nOpen: {url}\nCtrl+C to quit.", flush=True)
     if not args.no_browser:

@@ -27,7 +27,7 @@ def askable(tool: str) -> bool:
     return tool in ("WebSearch", "WebFetch") or tool.startswith("mcp__claude_ai_Gmail__")
 
 
-NAMES = {"user": "User", "claude": "Claude", "chatgpt": "ChatGPT", "gemini": "Gemini", "system": "Room"}
+NAMES = {"user": "User", "claude": "Claude", "chatgpt": "ChatGPT", "gemini": "Gemini", "claudeapp": "Claude app", "system": "Room"}
 AGENT_IDS = ("claude", "chatgpt", "gemini")
 ABILITIES = {"claude": ("Claude can read and write files, and can run commands and install Python packages "
                        "if the user ticks 'Let Claude run commands'. "),
@@ -78,6 +78,7 @@ class Room:
         self.ask_secret = None  # lives for one turn
         self.mailer = None  # set when email sending is turned on
         self.github = None  # set when GitHub is turned on
+        self.board_token = None  # lets the user's Claude app read and post
         for rel in ["shared", *(f"outputs/{a}" for a in AGENT_IDS)]:
             (self.workspace / rel).mkdir(parents=True, exist_ok=True)
         self.lock = threading.RLock()
@@ -196,6 +197,48 @@ class Room:
                 return f.read(MAX_FILE_BYTES).decode("utf-8", "replace")
         except (OSError, ValueError):
             return None
+
+    # ---- the board the user's Claude app connects to
+
+    def board(self, request) -> dict:
+        if not isinstance(request, dict):
+            return {"ok": False, "why": "bad request"}
+        action, number = request.get("action"), request.get("number")
+        with self.lock:
+            tasks = self.data["tasks"]
+            task = tasks[number - 1] if type(number) is int and 0 < number <= len(tasks) else None
+            if action == "read":
+                return {"ok": True, "files": self.list_files(),
+                        "tasks": [{"number": i, **t} for i, t in enumerate(tasks, 1)],
+                        "messages": [{"from": NAMES[m["who"]], "text": m["text"][:4000]}
+                                     for m in self.data["messages"][-30:]]}
+            if action == "read_file":
+                text = self.read_file(str(request.get("path", "")))
+                return {"ok": False, "why": "no such file"} if text is None else {"ok": True, "text": text}
+            if action == "post":
+                text = str(request.get("text", "")).strip()
+                if not text:
+                    return {"ok": False, "why": "nothing to post"}
+                self._say("claudeapp", text)
+                return {"ok": True}
+            if action == "take_task":
+                if not task or task["status"] in ("doing", "done", "app"):
+                    return {"ok": False, "why": "no such task, or it is already taken"}
+                self._set_status(task, "app")
+                return {"ok": True, "task": task}
+            if action == "finish_task":
+                result = str(request.get("result", "")).strip()
+                if not task or task["status"] != "app" or not result:
+                    return {"ok": False, "why": "take the task first, and give a result"}
+                folder = self.workspace / "outputs" / "claude"
+                if not folder.resolve().is_relative_to(self.workspace):
+                    return {"ok": False, "why": "the outputs folder points outside the shared folder"}
+                folder.mkdir(parents=True, exist_ok=True)
+                self._write(folder / f"app-task-{number}.md", result)
+                self._set_status(task, "done")
+                self._say("claudeapp", f"Task {number} done: {task['title']}\n\n{result}")
+                return {"ok": True}
+        return {"ok": False, "why": "unknown action"}
 
     # ---- actions (each returns False if it cannot start)
 
@@ -387,12 +430,13 @@ class Room:
     def approve(self, raw_tasks, commands: bool = False, web: bool = False) -> bool:
         tasks = clean_tasks(raw_tasks)
         with self.lock:
-            proposed = self.data["tasks"] and all(t["status"] == "proposed" for t in self.data["tasks"])
+            proposed = any(t["status"] == "proposed" for t in self.data["tasks"])
+            taken = [t for t in self.data["tasks"] if t["status"] in ("app", "done")]
             if self.busy or not proposed or not tasks or any(t["owner"] not in self.agents for t in tasks):
                 return False
             for task in tasks:
                 task["status"] = "todo"
-            self.data["tasks"] = tasks
+            self.data["tasks"] = taken + tasks
             self._say("user", "Plan approved. Start the tasks.")
 
             def job():

@@ -123,6 +123,22 @@ then asks to open a **draft pull request**, showing the full change. Exactly wha
 new branch. Nothing is merged. Changes under `.github/` are refused. Your login stays with the room.
 **Not yet tried against the real GitHub.**
 
+## Your Claude app as a team member
+
+The room can act as a shared task board for the Claude desktop app, so that Claude works in its own
+chat, with its own memory and tools.
+
+1. Once: `python3 -m agentroom.board --install`, then quit the Claude app (Cmd+Q) and open it again.
+2. Start the room, discuss, and press **Plan**. Do not press Approve for the tasks the app should do.
+3. In the Claude app, type: `Read the Agent Room and do the Claude tasks.`
+4. Results appear in the room and in `outputs/claude/`. Press **Approve** to run the remaining tasks.
+
+For Claude Code instead: `claude mcp add --scope user agent-room -- python3 "$PWD/agentroom/board.py"`.
+
+**Care:** your Claude app has more power than the room's agents, and it reads what they wrote. Read its
+permission requests, and do not allow sending, sharing or deleting "always". What it posts is seen by the
+other agents' companies. **Not yet tried with the real desktop app.**
+
 ## Telling them how you work
 
 Write it in `agent-room/about-me.md`. Every agent reads it with each message. It stays on your Mac

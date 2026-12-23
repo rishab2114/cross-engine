@@ -86,15 +86,17 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
         def do_POST(self):
             url = urlparse(self.path)
             asking = url.path in ("/api/ask", "/api/send", "/api/github")  # the approval helper: its own secret, and it cannot answer
-            secret = room.ask_secret
-            allowed = (bool(secret) and hmac.compare_digest((self.headers.get("X-Ask") or "").encode(),
-                       secret.encode())) if asking else self._authorised(self.headers.get("X-Token"))
+            boarding = url.path == "/api/board"  # the user's Claude app: read and post only
+            secret = room.ask_secret if asking else room.board_token if boarding else token
+            header = "X-Ask" if asking else "X-Board" if boarding else "X-Token"
+            allowed = bool(secret) and hmac.compare_digest((self.headers.get(header) or "").encode(),
+                                                           secret.encode())
             if not self._local() or not allowed:
                 return self._reply(403, {"error": "forbidden"})
             try:
                 length = int(self.headers.get("Content-Length") or 0)
                 upload = url.path == "/api/upload"
-                if not 0 <= length <= (MAX_UPLOAD_BYTES if upload else 1_000_000 if asking else 100_000):
+                if not 0 <= length <= (MAX_UPLOAD_BYTES if upload else 1_000_000 if asking or boarding else 100_000):
                     return self._reply(413, {"error": "too large"})
                 if upload:
                     saved = room.add_file(parse_qs(url.query).get("p", [""])[0], self.rfile.read(length))
@@ -103,6 +105,8 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                     return self._reply(200, {"path": saved})
                 body = json.loads(self.rfile.read(length) or b"{}")
                 path = url.path
+                if boarding:
+                    return self._reply(200, room.board(body))
                 if path == "/api/github":
                     return self._reply(200, room.use_github(body))
                 if path == "/api/send":
