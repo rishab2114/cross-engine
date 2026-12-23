@@ -84,13 +84,17 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                 room.unsubscribe(events)
 
         def do_POST(self):
-            if not self._local() or not self._authorised(self.headers.get("X-Token")):
-                return self._reply(403, {"error": "forbidden"})
             url = urlparse(self.path)
+            asking = url.path == "/api/ask"  # the approval helper: its own secret, and it cannot answer
+            secret = room.ask_secret
+            allowed = (bool(secret) and hmac.compare_digest((self.headers.get("X-Ask") or "").encode(),
+                       secret.encode())) if asking else self._authorised(self.headers.get("X-Token"))
+            if not self._local() or not allowed:
+                return self._reply(403, {"error": "forbidden"})
             try:
                 length = int(self.headers.get("Content-Length") or 0)
                 upload = url.path == "/api/upload"
-                if not 0 <= length <= (MAX_UPLOAD_BYTES if upload else 100_000):
+                if not 0 <= length <= (MAX_UPLOAD_BYTES if upload else 1_000_000 if asking else 100_000):
                     return self._reply(413, {"error": "too large"})
                 if upload:
                     saved = room.add_file(parse_qs(url.query).get("p", [""])[0], self.rfile.read(length))
@@ -99,14 +103,18 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
                     return self._reply(200, {"path": saved})
                 body = json.loads(self.rfile.read(length) or b"{}")
                 path = url.path
-                if path == "/api/chat":
+                if asking:
+                    return self._reply(200, room.ask(str(body.get("tool", "")), body.get("input")))
+                if path == "/api/answer":
+                    ok = room.answer(body.get("id"), body.get("allow"))
+                elif path == "/api/chat":
                     ok = room.chat(str(body.get("text", "")), str(body.get("to", "all")),
                                    int(body.get("rounds", 1)), body.get("write") is True,
-                                   body.get("commands") is True)
+                                   body.get("commands") is True, body.get("web") is True)
                 elif path == "/api/plan":
                     ok = room.plan(str(body.get("text", "")))
                 elif path == "/api/approve":
-                    ok = room.approve(body.get("tasks"), body.get("commands") is True)
+                    ok = room.approve(body.get("tasks"), body.get("commands") is True, body.get("web") is True)
                 elif path == "/api/stop":
                     room.stop()
                     ok = True
@@ -118,4 +126,5 @@ def make_server(room, token: str, port: int) -> ThreadingHTTPServer:
 
     server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     server.daemon_threads = True
+    room.ask_url = f"http://127.0.0.1:{server.server_address[1]}/api/ask"
     return server

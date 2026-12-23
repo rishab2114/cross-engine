@@ -159,6 +159,11 @@ kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-
 .task textarea{height:60px;flex:none;resize:vertical}
 .adders{display:flex;gap:6px}
 .adders button{flex:1;min-height:36px;font-size:13px}
+#asks:not(:empty){margin-bottom:10px;display:flex;flex-direction:column;gap:8px;max-height:45vh;overflow:auto}
+.ask{border:2px solid var(--danger);border-radius:14px;padding:10px;background:var(--solid);display:flex;flex-direction:column;gap:8px}
+.ask pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:22vh;overflow:auto;font:12px/1.45 ui-monospace,monospace}
+.ask div{display:flex;gap:8px;justify-content:flex-end}
+.ask button{min-height:40px;padding:0 20px}
 #note{font-size:13px;color:var(--dim)}
 #note:not(:empty){margin-bottom:8px}
 #drop{position:fixed;inset:12px;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;border:2px dashed var(--hud);border-radius:22px;background:rgba(0,0,0,.78);color:#fff;font-size:22px;pointer-events:none}
@@ -231,6 +236,7 @@ h2::before{content:"// "}
     <div class="jumpwrap"><button type="button" id="jump" hidden>↓ New messages</button></div>
     <form id="form">
       <div id="mentions" hidden></div>
+      <div id="asks" role="alert"></div>
       <div id="alert" role="alert"></div>
       <div id="note" role="status"></div>
       <div class="box">
@@ -243,6 +249,7 @@ h2::before{content:"// "}
       </div>
       <div class="tools"><label><input id="write" type="checkbox"> Allow file changes</label>
         <label title="Claude may run programs in a sandbox, to install packages and do the work"><input id="run" type="checkbox"> Let Claude run commands</label>
+        <label title="Claude may search the web and use your Gmail. It asks you before each use."><input id="web" type="checkbox"> Web and Gmail (asks first)</label>
         <label><input id="speak" type="checkbox"> Read replies aloud</label>
         <span class="hint"><kbd>Enter</kbd> send · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span></div>
     </form>
@@ -383,7 +390,7 @@ function renderTasks(){
   });
   if(proposed){
     const go=el("button","","Approve and start ▶"); go.type="button";
-    go.onclick=()=>post("/api/approve",{commands:$("run").checked,tasks:rows.filter(r=>r.keep.checked).map(r=>({title:r.title.value,detail:r.detail.value,owner:r.owner.value}))});
+    go.onclick=()=>post("/api/approve",{web:$("web").checked,commands:$("run").checked,tasks:rows.filter(r=>r.keep.checked).map(r=>({title:r.title.value,detail:r.detail.value,owner:r.owner.value}))});
     box.append(go);
   }
 }
@@ -471,13 +478,35 @@ async function send(path){
   const raw=$("text").value; if(!raw.trim() || sending || state.busy) return;
   const {to,text}=address(raw);
   sending=true;
-  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked,commands:$("run").checked});
+  const ok=await post(path, path==="/api/plan" ? {text:raw} : {text,to,rounds,write:$("write").checked,commands:$("run").checked,web:$("web").checked});
   sending=false;
   if(!ok) return;
   if($("text").value===raw){$("text").value=""; grow();}
   const b=$("send"); b.classList.remove("fly"); void b.offsetWidth; b.classList.add("fly");
 }
 function grow(){const t=$("text"); t.style.height="auto"; t.style.height=Math.min(t.scrollHeight,180)+"px";}
+
+/* approvals: each card is one action Claude is waiting to take */
+function askTitle(tool){
+  if(tool==="WebFetch") return "Claude wants to open a web page";
+  if(tool==="WebSearch") return "Claude wants to search the web";
+  return "Claude wants to use Gmail: "+tool.split("__").pop().replace(/_/g," ");
+}
+let askKey="";
+function renderAsks(){
+  const asks=state.asks||[], key=asks.map(a=>a.id).join();
+  if(key===askKey) return; askKey=key;
+  $("asks").replaceChildren(...asks.map(a=>{
+    const card=el("div","ask"), row=el("div");
+    for(const [label,allow] of [["Deny",false],["Allow",true]]){
+      const b=el("button","",label); b.type="button";
+      b.onclick=()=>{row.querySelectorAll("button").forEach(x=>x.disabled=true); post("/api/answer",{id:a.id,allow});};
+      row.append(b);
+    }
+    card.append(el("strong","",askTitle(a.tool)), el("pre","",a.detail), row);
+    return card;
+  }));
+}
 
 /* commands: off at every load; turning it on also allows file changes */
 $("run").onchange=()=>{
@@ -594,7 +623,7 @@ events.onmessage=ev=>{
   if(msg.type==="live"){
     const stick=atEnd(); state.live=msg.live; renderStatus(); renderLive(); if(stick) toEnd(); return;
   }
-  state=msg; $("where").textContent=state.workspace; renderStatus(); renderChat(); renderTasks(); renderFiles(); first=false;
+  state=msg; $("where").textContent=state.workspace; renderStatus(); renderChat(); renderTasks(); renderAsks(); renderFiles(); first=false;
 };
 events.onopen=()=>{$("alert").textContent="";};
 events.onerror=()=>{

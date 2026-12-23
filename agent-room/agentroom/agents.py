@@ -6,6 +6,7 @@ import os
 import re
 import signal
 import subprocess
+import sys
 import tempfile
 import threading
 from dataclasses import dataclass
@@ -115,6 +116,7 @@ class Agent:
         return prompt
 
     runs_commands = False
+    uses_web = False
 
     def environment(self, cwd: str, commands: bool = False) -> dict[str, str]:
         env = dict(os.environ)
@@ -123,13 +125,15 @@ class Agent:
                 env.pop(name, None)
         return env
 
-    def run(self, prompt, session, write, cwd, emit, cancel: threading.Event, commands=False) -> Result:
+    def run(self, prompt, session, write, cwd, emit, cancel: threading.Event, commands=False,
+            web=None) -> Result:
         result = Result(session=session)
         warning = ""
         errors_file = tempfile.TemporaryFile()  # a pipe could fill up and stall the agent
         try:
             extra = {"commands": True} if commands and self.runs_commands else {}
-            argv = self.command(session, write, str(cwd), **extra)
+            more = dict(extra, web=web) if web and self.uses_web else extra
+            argv = self.command(session, write, str(cwd), **more)
             proc = subprocess.Popen(
                 argv, cwd=cwd, env=self.environment(str(cwd), bool(extra)), stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE, stderr=errors_file, start_new_session=os.name != "nt")
@@ -197,6 +201,7 @@ class ClaudeAgent(Agent):
     key_variables = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
     parse = staticmethod(parse_claude)
     runs_commands = True
+    uses_web = True
     extra_domains: tuple[str, ...] = ()
 
     def domains(self) -> list[str]:
@@ -221,7 +226,7 @@ class ClaudeAgent(Agent):
         if Path.home().resolve().is_relative_to(folder):
             raise ValueError("commands are not allowed when the shared folder contains your home folder")
         # Nothing can leave the sandbox, so commands need no approval (there is no one to ask).
-        return {"permissions": {"allow": ["Bash"]}, "sandbox": {
+        return {"sandbox": {
             "enabled": True, "failIfUnavailable": True, "autoAllowBashIfSandboxed": True,
             "allowUnsandboxedCommands": False,
             "filesystem": {"denyRead": ["~/"], "allowRead": [str(folder)]},
@@ -230,17 +235,34 @@ class ClaudeAgent(Agent):
                             ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN")]},
         }}
 
-    def command(self, session, write, cwd, commands=False):
+    def command(self, session, write, cwd, commands=False, web=None):
         write = write or commands
         tools = "Read,Glob,Grep,Write,Edit" if write else "Read,Glob,Grep"
         if commands:
             tools += ",Bash"
+        if web:
+            tools += ",WebSearch,WebFetch"
         cmd = self.exe + [
             "-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages",
-            "--restricted", "--strict-mcp-config", "--disable-slash-commands",
-            "--permission-mode", "acceptEdits" if write else "dontAsk", "--tools", tools]
+            "--restricted", "--disable-slash-commands",
+            "--permission-mode", "acceptEdits" if write else ("manual" if web else "dontAsk"), "--tools", tools]
+        settings, rules = {}, {}
         if commands:
-            cmd += ["--settings", json.dumps(self.sandbox(cwd))]
+            settings = self.sandbox(cwd)
+            rules["allow"] = ["Bash"]  # nothing can leave the sandbox, and there is no one else to ask
+        if web:
+            url, secret = web
+            rules["ask"] = ["WebFetch", "WebSearch"]  # includes sites Claude would otherwise open freely
+            server = {"command": sys.executable, "args": [str(Path(__file__).with_name("approve.py"))],
+                      "env": {"ROOM_ASK_URL": url, "ROOM_ASK_SECRET": secret}}
+            cmd += ["--mcp-config", json.dumps({"mcpServers": {"room": server}}),
+                    "--permission-prompt-tool", "mcp__room__approve"]
+        else:
+            cmd.append("--strict-mcp-config")  # no connectors at all
+        if rules:
+            settings["permissions"] = rules
+        if settings:
+            cmd += ["--settings", json.dumps(settings)]
         if self.model:
             cmd += ["--model", self.model]
         if session:

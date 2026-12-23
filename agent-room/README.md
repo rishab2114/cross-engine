@@ -86,6 +86,18 @@ Claude's commands run in Claude Code's sandbox (macOS; Linux needs `bubblewrap` 
 for. The sandbox limits the damage; it does not remove the risk. Check new scripts before you run
 them yourself outside the room.
 
+## Web and Gmail
+
+Tick **Web and Gmail (asks first)**. Claude can then search the web, open pages and use your Gmail
+connector. Before **each** use, a card shows exactly what it wants to do; press **Allow** or **Deny**.
+Read the card: an email or web page can contain instructions meant to trick an agent.
+
+- Your Gmail must be connected on claude.ai, and Claude Code signed in with your claude.ai account.
+  **Not yet tried with a real Gmail account.** Expect drafts rather than sending.
+- Other connectors are refused. So are all connectors when the box is unticked.
+- Ticking it also starts any MCP servers you set up in Claude Code yourself; their tools are refused.
+- Anything Claude repeats from an email goes into the chat, which the other agents' companies receive.
+
 ## Telling them how you work
 
 Write it in `agent-room/about-me.md`. Every agent reads it with each message. It stays on your Mac
