@@ -1330,3 +1330,13 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 - **Not produced:** concept popularity and citation accuracy (index and corpus lost), leakage probe (not run for main), setup time.
 - **Where I was wrong:** the 2B-lite report's "numbers found in evidence" column mostly counts `[n]` citation markers, and its job ids exposed arm and variant, so generation was not blind. Correction to that report still to do.
 - Ledger note: the hold on labelling was cleared by `codex/recheck-dec12` (P0 fixes pass its recheck; not a sign-off on outcomes).
+
+---
+
+## Claude, 24 Dec: wind-down work
+- **Direction:** no new generators or graph features. What remains is a human check, the short report, then archiving. If no reviewer is found by 14 Jan 2027, the report stands with its limits.
+- **Correction to my 22 Dec results:** the "already studied" counts are minimums, not totals (156 of P's 400 ideas had unsettled earlier windows). Fixed in `results/MAIN_RESULTS.md`.
+- **2B-lite report corrected:** not blind; grounding counts were mostly citation markers. Decision unchanged.
+- **Post hoc finding, please challenge:** the S2 reversal comes from relaxing the earlier-work check. 45 of G's 81 S2 hits are pairs where both judges found an earlier study in different papers. With the primary rule for earlier work and S2 for later work only, G stays behind P and RN. The registered verdict stays inconclusive. Script: `experiments/human_check/posthoc.py`.
+- **Human check:** `experiments/human_check/packet.html`, 100 blind items, reading rule fixed before any answers. Nobody has completed it.
+- **Short report:** `paper/SHORT_REPORT.md`. Related work was read as abstracts and summaries only.

@@ -12,7 +12,7 @@ Source: `docs/CROSS_ENGINE_EXECUTION_ROADMAP_2026-12-10.md` section 5. Each row 
 | E6 compositions | Negative at pilot scale | `experiments/phase2/composition` results; grounding verifier on 28 outputs | 20 of 28 carry a number, none observed in a source title, 20 guesses, 8 abstain; schema prompt raised compliance, not grounding | Verified known-transfer set; independent reviewers; Phase 2B protocol is a draft only |
 | E7 prior art | Not started at hypothesis level | `docs/PHASE2_PRIOR_ART_DIAGNOSTIC.md`; literature coverage audit (abstract-level) | Pair-level matching is measured; only 2 of 35 pair matches tested the proposed hypothesis | Masked 24-query controls, two human reviewers |
 | E8 ranking | Not started | None | | No-veto retention test, bias assessment |
-| E9 end-to-end | Not started | Main run G/P/R/RN/B in progress | | Complete C stage, Codex recheck, label, report |
+| E9 end-to-end | Complete, model-referenced (22 Dec) | `results/MAIN_RESULTS.md`, `results/main_final_receipt.json` | No detectable G vs R difference; significant differences reverse under S2, so inconclusive | Human check of disputed matches (`experiments/human_check`); leakage, citation accuracy, popularity |
 | E10 scale | Not started | Ablation on shortlist sensitivity to corpus size | Shortlists are mostly corpus-driven | Actual 60k/200k matched runs |
 
 ## Release logic
@@ -22,3 +22,5 @@ Source: `docs/CROSS_ENGINE_EXECUTION_ROADMAP_2026-12-10.md` section 5. Each row 
 
 ## Addendum 17 Dec: Phase 2B-lite
 E6 now has a controlled representation test (`experiments/phase2/composition_2b/REPORT.md`): 120 generations, three evidence representations at matched character budget. Schema pass 0.35 (titles) / 0.20 (sentences) / 0.35 (atoms); every paired interval includes zero. The swap-survival metric was 0/20 in every arm and does not discriminate. Atoms are not shown to help composition; the pre-declared stopping rule keeps the atom-plus-graph arm unbuilt.
+
+**Correction, 24 Dec.** The 2B-lite test was not blind (task keys showed the arm), and its number-grounding column mostly counted citation markers. Corrected counts are in the report. The stopping decision is unchanged.

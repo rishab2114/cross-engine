@@ -2,7 +2,7 @@
 
 A research discovery engine and a preregistered benchmark testing whether following connections across papers (graph paths) produces better research ideas than retrieval followed by AI brainstorming.
 
-**Status (22 Dec 2026):**
+**Status (24 Dec 2026): building has stopped. The remaining work is a human check and the [short report](paper/SHORT_REPORT.md).**
 - The pilot and original matcher validation (Amendment 4) are complete. No matcher passed the original validation.
 - The replacement judge and matcher, J0 + D, passed the v2 selection rules and the single frozen holdout v2 pass:
   - **Classification:** 43/47 precision and 43/43 recall against same-family model references.
@@ -11,6 +11,7 @@ A research discovery engine and a preregistered benchmark testing whether follow
 - **Main run (40 questions): complete. See [`results/MAIN_RESULTS.md`](results/MAIN_RESULTS.md).**
   - The primary test (graph paths vs retrieval + brainstorm) shows no detectable difference: 3.75% vs 2.75%, p = 0.43.
   - No method comparison holds up: every significant difference reverses under the stricter matching rule, so it is reported as inconclusive (Amendment 7).
+  - The reversal comes from how "already studied" is decided (post hoc). A blind [human check](experiments/human_check/README.md) of 100 disputed matches is ready; nobody has completed it yet.
   - All labels are model-judged. Three descriptive secondaries were not produced.
 - **Pilot correction (1 Dec):** hypothesis-level matching was re-judged after a text-attachment bug. 2 of 35 pair-level later matches test the proposed hypothesis, not 1 of 35. See [`results/MEASUREMENT_SENSITIVITY.md`](results/MEASUREMENT_SENSITIVITY.md).
 - **Phase 2 (parallel, development only; see [`docs/PHASE2_PARALLEL_REUSE_PLAN.md`](docs/PHASE2_PARALLEL_REUSE_PLAN.md)):**

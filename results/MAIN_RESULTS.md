@@ -31,14 +31,19 @@ The integer-count sensitivity changes no decision. Under S2, G beats P (p = 0.01
 ## Why the rules disagree
 A hit needs *no* earlier match, so the rule that decides "already studied" drives the result.
 
-| Ideas with an earlier match (of 400) | G | P | R | RN | B |
+| Ideas with an earlier match found (of 400; minimums) | G | P | R | RN | B |
 |---|---|---|---|---|---|
 | Primary | 339 | 200 | 360 | 242 | 354 |
 | S2 | 166 | 106 | 208 | 143 | 201 |
+| Earlier work not settled (primary) | 45 | 156 | 28 | 110 | 31 |
+
+**Corrected 24 Dec:** the first version gave these counts as totals. They are minimums. A pair with no later match cannot be a hit, so its earlier window was not always searched fully, and that happened most for P and RN.
 
 A stricter rule removes many earlier matches, which turns those ideas into hits. It helps most for the methods with the most earlier matches. So the ranking depends on how strictly "already studied" is defined, and this study cannot say which definition is right.
 
-One observation that does not depend on a method comparison: every G, P, RN and B pair had zero co-occurrence in the sampled corpus, yet under the primary rule between 50% (P) and 89% (B) of them had an earlier match in the wider literature. The corpus filter is a poor proxy for "not yet studied". This is exploratory.
+**Post hoc (24 Dec).** The reversal comes from relaxing the earlier-work check, not from stricter later matches. For 45 of G's 81 S2 hits, both judges had found an earlier study but cited different papers. If the primary rule is kept for earlier work and S2 is used only for later work, G stays behind P (−3.75 points, p = 0.004) and RN (−5.0, p = 0.001). This is exploratory and does not change the verdict. See `paper/SHORT_REPORT.md`.
+
+One observation that does not depend on a method comparison: every G, P, RN and B pair had zero co-occurrence in the sampled corpus, yet under the primary rule at least 50% (P) to 89% (B) of them had an earlier match in the wider literature. The corpus filter is a poor proxy for "not yet studied". This is exploratory.
 
 ## Measurement checks
 - 10% J0 re-judge: agreement 93.3%, κ 0.856 (374 of 374 lists). 22 lists went from no match to match on re-judging, 3 the other way.
