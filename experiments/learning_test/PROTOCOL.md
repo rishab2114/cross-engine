@@ -57,3 +57,4 @@ Top-10 hit rate within the two fields, hit rate for random picks, results by fie
   - Matched-popularity comparison against graph path: +0.003, interval −0.001 to +0.007. This part failed.
   - The gain also shrank from +29% on the anchors used to choose it, as expected after picking the best of five.
   - The locked first model and the scheduled 2015–2019 test are unchanged.
+- **29 Dec, order of the final test changed (owner asked for a new timeline and method).** Gate 2 needs no worldwide data, and failing either gate fails the test. So gate 2 is run first, once. If it fails, the test is closed as failed and gate 1 is not completed. If it passes, the gate 1 download continues as planned.

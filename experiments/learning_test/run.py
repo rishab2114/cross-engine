@@ -173,5 +173,22 @@ def test():
     print(json.dumps({k: v for k, v in out.items() if k != "per_anchor_gate1"}, indent=1))
 
 
+def gate2():
+    """Gate 2 of the registered test on its own (it needs no worldwide data). Runs once."""
+    if (H / "results_gate2.json").exists():
+        sys.exit("gate 2 has already been run once")
+    fz = json.loads((H / "frozen.json").read_text())
+    assert hashlib.sha256((RAW / "final.joblib").read_bytes()).hexdigest() == fz["model_sha256"]
+    X, yr, fl, names, kids = load(2019); t = m.Snapshot(X, yr, fl, names, 2014); assert len(t.vocab) == fz["vocab_2014"]
+    idx = {kids[v]: i for i, v in enumerate(t.vocab)}
+    rows = evaluate(t, future(X, yr, t, 2015, 2019), [idx[k] for k in fz["test_anchors"]], {"learned": joblib.load(RAW / "final.joblib")})
+    wr = [r for r in rows if r["win"]]; out = {"within_fields": means(rows), "vs": {}, "top10_within_fields_vs": {}}
+    for b in m.SIMPLE:
+        c = m.boot([r["win"]["learned"] - r["win"][b] for r in wr], SEED); c["pass"] = c["ci95"][0] > 0; out["vs"][b] = c
+        out["top10_within_fields_vs"][b] = m.boot([r["top10"]["learned"] - r["top10"][b] for r in rows], SEED)
+    out["pass"] = all(v["pass"] for v in out["vs"].values())
+    (H / "results_gate2.json").write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
-    {"dev": dev, "freeze": freeze, "world": world, "test": test}[sys.argv[1]]()
+    {"gate2": gate2, "dev": dev, "freeze": freeze, "world": world, "test": test}[sys.argv[1]]()
