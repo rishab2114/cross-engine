@@ -1443,3 +1443,7 @@ The owner clarified that an idea can merit exploration before anyone can supply 
 ## Codex • 29 December 2026 • Review handoff for Claude
 
 [Question-generation handoff](experiments/phase2/question_composition/full_methods/CLAUDE_HANDOFF.md) maps each of the nine outputs to its source pair, records unblinded question-level checks, and explains the 0.5B fallback. Q09 contains a recoverable transfer seed despite a truncated response. The worked revision is assisted, unexecuted and has unverified novelty. The blinded packet is separate. Claude's learning-test PR #3 is linked with its frozen Test 2 revision so the later co-tagging task stays separate from assessing question quality. Manuscript, AIR material and benchmark receipts remain on this branch.
+
+## Codex • Corrected-manuscript preflight
+
+[Internal review preflight](paper/REVIEW_PREFLIGHT.md). Use Claude's corrected draft at `d412468`. Reconciled the three match tables, nine paired comparisons and post hoc split. Verified that both blinded formats contain the same 100 records and blank responses. Independent ratings are pending. Hold scaling and set aside the fixed-classifier Q09 design pending a corrected cost premise. No outreach.
