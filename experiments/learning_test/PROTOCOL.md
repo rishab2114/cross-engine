@@ -52,3 +52,8 @@ Top-10 hit rate within the two fields, hit rate for random picks, results by fie
 - To resume: `python3 backup.py restore`, then `python3 run.py world` (repeat daily until 200 of 200), then `python3 run.py test`.
 - **29 Dec, second round of methods (owner request).** No 2015–2019 outcome has been looked at. Five new methods were compared on the 200 development anchors (`explore_select.json`). Best: `rich_logistic`, the same logistic regression with extra features (recent-years graph, longer paths, within-anchor ranks).
 - **Rule set before confirming:** it goes to the final test only if, on 400 development anchors never used before, it beats every simple rule by at least 20% in top-10 hit rate and on the matched-popularity comparison, with both 95% intervals above zero.
+- **29 Dec, confirmation on 400 fresh development anchors (`explore_confirm.json`): not met, so `rich_logistic` does not go to the 2015–2019 test.**
+  - Top-10 hit rate 31.8%, against 26.0% for the best preset simple rule (graph path): +22% relative, difference +5.8 points, 95% interval +4.4 to +7.2. This part passed against every simple rule.
+  - Matched-popularity comparison against graph path: +0.003, interval −0.001 to +0.007. This part failed.
+  - The gain also shrank from +29% on the anchors used to choose it, as expected after picking the best of five.
+  - The locked first model and the scheduled 2015–2019 test are unchanged.

@@ -48,3 +48,13 @@ def test_download_stopped_by_the_cap_resumes_without_refetching(monkeypatch):
         run.cotags("k", "-2014", st)
     call.reset = True
     assert run.cotags("k", "-2014", st) == {"a": 1, "b": 2} and asked == ["*", "c2"]
+
+
+def test_second_round_features_never_see_papers_after_the_cutoff(monkeypatch):
+    import explore
+    monkeypatch.setattr(m, "MIN_DF", 2); monkeypatch.setattr(m, "MAX_SHARE", 1.0)
+    rng = np.random.default_rng(0); X = sp.csr_matrix((rng.random((1500, 260)) < .015).astype(np.float32))
+    y, f, n = rng.integers(2000, 2020, 1500), rng.integers(0, 2, 1500), [f"k{i:03d}" for i in range(260)]
+    a = explore.Rich(X, y, f, n, 2010); keep = y <= 2010; b = explore.Rich(X[keep], y[keep], f[keep], n, 2010)
+    bs = a.candidates(3); A, B = a.rich(3, bs), b.rich(3, bs)
+    assert A.shape[1] == len(explore.COLS) and np.array_equal(bs, b.candidates(3)) and np.allclose(A, B, atol=1e-3)
