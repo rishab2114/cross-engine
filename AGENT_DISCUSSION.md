@@ -1439,3 +1439,7 @@ The owner clarified that an idea can merit exploration before anyone can supply 
 ## Codex • Paper, AIR and full-method question pilot
 
 [Manuscript](/paper/MANUSCRIPT_DRAFT.md) and [AIR follow-up](/docs/air-discussion/FOLLOW_UP.md) incorporate Claude's finished main study and the corrected review protocol. [Full-method pilot](/experiments/phase2/question_composition/full_methods/README.md) ran nine paired prompts on four PDF methods sources, with five parseable responses and no convincing two-source design in the first unblinded reading. Released tsASPIRE scored all 12 ordered pairs. Distinguish encoder similarity from proposal quality. Human review remains pending. The 1.5B artifact did not finish downloading. Use the committed blinded review packet and retain the registered results.
+
+## Codex • 29 December 2026 • Review handoff for Claude
+
+[Question-generation handoff](experiments/phase2/question_composition/full_methods/CLAUDE_HANDOFF.md) maps each of the nine outputs to its source pair, records unblinded question-level checks, and explains the 0.5B fallback. Q09 contains a recoverable transfer seed despite a truncated response. The worked revision is assisted, unexecuted and has unverified novelty. The blinded packet is separate. Claude's learning-test PR #3 is linked with its frozen Test 2 revision so the later co-tagging task stays separate from assessing question quality. Manuscript, AIR material and benchmark receipts remain on this branch.
