@@ -31,3 +31,20 @@ def test_matching_removes_popularity_and_metrics_work():
     p = m.matched_pairs(rec, hit, rng)
     assert hit[p[:, 0]].all() and not hit[p[:, 1]].any() and abs(m.win_rate(rec.astype(float), p) - .5) < .06
     assert m.top10(hit.astype(float), hit, rng) == 1 and m.boot([1, 1, 1], 0)["ci95"] == [1, 1]
+
+
+def test_download_stopped_by_the_cap_resumes_without_refetching(monkeypatch):
+    import fetch, run
+    asked = []
+
+    def call(p):
+        if len(asked) == 1 and not call.reset:
+            raise fetch.oa.BudgetExceeded("cap")
+        asked.append(p["cursor"])
+        return {"*": {"group_by": [{"key": "x/a", "count": 1}], "meta": {"next_cursor": "c2"}},
+                "c2": {"group_by": [{"key": "x/b", "count": 2}], "meta": {"next_cursor": None}}}[p["cursor"]]
+    call.reset = False; monkeypatch.setattr(fetch, "call", call); st = {"cursor": "*", "out": {}}
+    with pytest.raises(fetch.oa.BudgetExceeded):
+        run.cotags("k", "-2014", st)
+    call.reset = True
+    assert run.cotags("k", "-2014", st) == {"a": 1, "b": 2} and asked == ["*", "c2"]

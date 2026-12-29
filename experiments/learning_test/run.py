@@ -104,28 +104,40 @@ def freeze():
     (H / "frozen.json").write_text(json.dumps(rec, indent=1)); print({k: v for k, v in rec.items() if "anchors" not in k}, len(anc))
 
 
-def cotags(kid, window):
-    """Every keyword sharing any OpenAlex work with kid in the window, with counts."""
-    out, cur = {}, "*"
-    while cur:
-        d = fetch.call({"filter": f"keywords.id:{kid},publication_year:{window}", "group_by": "keywords.id", "per_page": 200, "cursor": cur})
-        for g in d["group_by"]:
-            out[g["key"].rsplit("/", 1)[-1]] = g["count"]
-        cur = d["meta"].get("next_cursor") if d["group_by"] else None
-    return out
+def cotags(kid, window, state=None):
+    """Every keyword sharing any OpenAlex work with kid in the window, with counts. `state` keeps finished pages,
+    so a download stopped by the daily cap resumes where it left off."""
+    state = {"cursor": "*", "out": {}} if state is None else state
+    while state["cursor"]:
+        d = fetch.call({"filter": f"keywords.id:{kid},publication_year:{window}", "group_by": "keywords.id", "per_page": 200, "cursor": state["cursor"]})
+        state["out"].update({g["key"].rsplit("/", 1)[-1]: g["count"] for g in d["group_by"]})
+        state["cursor"] = d["meta"].get("next_cursor") if d["group_by"] else None
+    return state["out"]
 
 
 def world():
-    f = H / "worldwide.json.gz"; done = json.load(gzip.open(f, "rt")) if f.exists() else {}
-    todo = [(k, w) for k in json.loads((H / "frozen.json").read_text())["gate1_anchors"] for w in ("-2014", "2015-2019") if f"{k}|{w}" not in done]
+    f, pf = H / "worldwide.json.gz", H / "worldwide_partial.json.gz"
+    read = lambda p: json.load(gzip.open(p, "rt")) if p.exists() else {}
+    done, part = read(f), read(pf)
+    todo = [f"{k}|{w}" for k in json.loads((H / "frozen.json").read_text())["gate1_anchors"] for w in ("-2014", "2015-2019") if f"{k}|{w}" not in done]
+    for k in todo:
+        part.setdefault(k, {"cursor": "*", "out": {}})
+
+    def job(k):
+        try:
+            cotags(*k.split("|"), part[k])
+        except fetch.oa.BudgetExceeded:
+            pass
     try:
         with ThreadPoolExecutor(10) as ex:
-            for (k, w), r in zip(todo, ex.map(lambda j: cotags(*j), todo)):
-                done[f"{k}|{w}"] = r
+            list(ex.map(job, todo))
     finally:
-        with gzip.open(f, "wt") as fh:
-            json.dump(done, fh)
-    print(len(done), "of 200 windows; spent today", round(fetch.oa.spent_today_usd(), 3))
+        done.update({k: part[k]["out"] for k in todo if part[k]["cursor"] is None})
+        part = {k: v for k, v in part.items() if v["cursor"] not in (None, "*")}
+        for p, d in ((f, done), (pf, part)):
+            with gzip.open(p, "wt") as fh:
+                json.dump(d, fh)
+    print(len(done), "of 200 windows;", len(part), "part-done; spent today", round(fetch.oa.spent_today_usd(), 3))
 
 
 def test():

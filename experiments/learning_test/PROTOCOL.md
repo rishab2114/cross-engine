@@ -45,3 +45,8 @@ Top-10 hit rate within the two fields, hit rate for random picks, results by fie
 - Similarity uses keywords, not abstracts, so it is not identical to Study 1's similarity measure.
 - Predicting future links is an established field. Passing would not be a new method in itself.
 - Cost: free OpenAlex allowance only, under the $0.90 daily cap.
+
+## Running log
+- **29 Dec:** all data downloaded ($0.40). Development chose logistic regression. Final model and test anchors frozen (`frozen.json`) before any 2015–2019 outcome was read.
+- **29 Dec:** the worldwide newness download reached the $0.90 daily cap with 50 of 200 windows saved. Only the download code changed after freezing, so that a stopped download keeps its finished pages. Models, metrics and pass marks are unchanged.
+- To resume: `python3 backup.py restore`, then `python3 run.py world` (repeat daily until 200 of 200), then `python3 run.py test`.
