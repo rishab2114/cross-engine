@@ -1,0 +1,32 @@
+{
+ "anchors": 200,
+ "random_top10": 0.004037968386383265,
+ "top10": {
+  "popularity": 0.1025,
+  "growing": 0.05199999999999999,
+  "similarity": 0.1425,
+  "path": 0.2555,
+  "shared": 0.23800000000000004,
+  "logistic": 0.2825,
+  "boost_small": 0.2795,
+  "boost_large": 0.272,
+  "shuffled": 0.03
+ },
+ "win": {
+  "popularity": 0.536223360175064,
+  "growing": 0.5451435963426026,
+  "similarity": 0.8859699936508315,
+  "path": 0.9129077677289068,
+  "shared": 0.892862151659989,
+  "logistic": 0.9127466351242373,
+  "boost_small": 0.9157724414278359,
+  "boost_large": 0.914838730640062,
+  "shuffled": 0.48696884740322083
+ },
+ "win_anchors": 199,
+ "vocab_2004": 6011,
+ "vocab_2009": 14418,
+ "train_rows": 210258,
+ "train_hits": 30258,
+ "chosen": "logistic"
+}
