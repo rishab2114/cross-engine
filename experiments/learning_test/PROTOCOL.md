@@ -1,0 +1,47 @@
+# Learning test: can a trained model pick future links better than simple rules?
+
+**Fixed on 29 December 2026, before the data was downloaded or any result was seen.** Separate from Study 1, whose data and verdict are not touched.
+
+## Question
+Study 1 used a fixed formula. If a model *learns* from which past links researchers went on to study, does it pick new links better than simple rules do?
+
+## Data
+- Every English OpenAlex article with an abstract, 2000–2019, in economics (field 20) and transport (subfield 3313): about 795,600 papers. Only id, year and keywords are used.
+- **Concepts:** keywords on at least 20 papers and at most 5% of papers up to the cut-off year.
+- **Candidate:** two concepts never tagged on the same paper in these fields up to the cut-off, where neither name contains the other.
+- **Later studied ("hit"):** at least 2 papers in the next five years carry both tags. This is co-tagging, not proof that the relationship was studied.
+
+## Time split
+| Stage | The model sees papers up to | It must predict |
+|---|---|---|
+| Development: train | 2004 | 2005–2009 |
+| Development: choose the model | 2009 | 2010–2014 |
+| Final: train | 2009 | 2010–2014 |
+| **Final: test, once** | **2014** | **2015–2019** |
+
+2020 onwards is not used. Starting concepts ("anchors") are split at random into separate train, development and test groups. Anchors have at least 50 papers in the latest five years.
+
+## Methods compared
+Each method ranks possible partners for an anchor.
+- **Learned:** logistic regression or gradient boosting on counts, growth, shared neighbours, path strength and similarity. The choice is made on development data only.
+- **Simple rules:** popularity (recent paper count), growing popularity, similarity (cosine of keyword co-occurrence vectors), graph path strength (2-hop, as in Study 1's G), and shared neighbours (Adamic-Adar).
+
+## Pass mark
+Both gates must be met against **every** simple rule.
+1. **New to everyone.** 100 test anchors. Remove any pair co-tagged on any OpenAlex work, in any field, up to 2014. Score the top 10 left: the share co-tagged on at least 2 works anywhere in 2015–2019. The learned model must be at least **20% better in relative terms**, and the 95% interval of the paired difference must be above zero.
+2. **Not just popularity.** Up to 300 test anchors. Pair each hit with a non-hit partner of nearly the same recent paper count. The learned model must put the hit first more often than every simple rule does, with the 95% interval of the difference above zero.
+
+Intervals: 10,000 bootstrap resamples over anchors, seed 20261229.
+
+## Stopping rule
+- **Either gate fails:** stop. No tuning and no second try on 2015–2019.
+- **Both pass:** the learned ranking is worth a further preregistered study. That would not show that the ideas are good.
+
+## Also reported
+Top-10 hit rate within the two fields, hit rate for random picks, results by field, and a shuffled-label check on development data (it should be near random).
+
+## Known limits
+- OpenAlex's keywords come from today's tagging system, applied to old papers, so some hindsight can leak in. It affects all methods.
+- Similarity uses keywords, not abstracts, so it is not identical to Study 1's similarity measure.
+- Predicting future links is an established field. Passing would not be a new method in itself.
+- Cost: free OpenAlex allowance only, under the $0.90 daily cap.

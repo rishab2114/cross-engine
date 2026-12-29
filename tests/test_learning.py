@@ -1,0 +1,33 @@
+import sys
+from pathlib import Path
+import numpy as np, pytest, scipy.sparse as sp
+sys.path.insert(0, str(Path(__file__).parents[1] / "experiments/learning_test"))
+import model as m
+
+
+def world(monkeypatch, seed=0):
+    monkeypatch.setattr(m, "MIN_DF", 2); monkeypatch.setattr(m, "MAX_SHARE", 1.0)
+    rng = np.random.default_rng(seed); X = sp.csr_matrix((rng.random((400, 80)) < .03).astype(np.float32))
+    return X, rng.integers(2000, 2020, 400), rng.integers(0, 2, 400), [f"k{i:02d}" for i in range(80)]
+
+
+def test_features_never_see_papers_after_the_cutoff(monkeypatch):
+    X, y, f, n = world(monkeypatch); a = m.Snapshot(X, y, f, n, 2010); keep = y <= 2010
+    b = m.Snapshot(X[keep], y[keep], f[keep], n, 2010); bs = a.candidates(3)
+    assert np.array_equal(bs, b.candidates(3)) and np.allclose(a.features(3, bs), b.features(3, bs), atol=1e-4)
+
+
+def test_shared_neighbour_and_path_features_match_brute_force(monkeypatch):
+    X, y, f, n = world(monkeypatch); s = m.Snapshot(X, y, f, n, 2019); bs = s.candidates(5); F = s.features(5, bs)
+    C = s.C.toarray(); B = C > 0; W = C / np.sqrt(np.outer(s.df, s.df))
+    for i in (0, 7, 20):
+        assert F[i, m.FEATURES.index("common")] == pytest.approx(np.log1p((B[5] & B[bs[i]]).sum()), abs=1e-4)
+        assert F[i, m.FEATURES.index("path")] == pytest.approx((W[5] * W[bs[i]]).sum(), abs=1e-4)
+        assert C[5, bs[i]] == 0
+
+
+def test_matching_removes_popularity_and_metrics_work():
+    rng = np.random.default_rng(1); rec = rng.integers(1, 1000, 5000); hit = rng.random(5000) < rec / 5000
+    p = m.matched_pairs(rec, hit, rng)
+    assert hit[p[:, 0]].all() and not hit[p[:, 1]].any() and abs(m.win_rate(rec.astype(float), p) - .5) < .06
+    assert m.top10(hit.astype(float), hit, rng) == 1 and m.boot([1, 1, 1], 0)["ci95"] == [1, 1]
