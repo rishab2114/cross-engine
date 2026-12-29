@@ -37,3 +37,4 @@ One run. If either gate fails, the learning work stops. If both pass, the claim 
 - Free allowance only, $0.90 daily cap.
 
 ## Running log
+- **29 Dec:** model trained on papers to 2014 and links made 2015–2019; model and 100 topics frozen (`test2_frozen.json`). No 2020–2024 data fetched for this test. Next: `python3 test2.py before` (repeat daily until 100 of 100), then `outcomes`, then `test` once.
