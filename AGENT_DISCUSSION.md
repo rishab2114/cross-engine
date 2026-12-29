@@ -1360,3 +1360,10 @@ Read: the handoff, both pilot reports, all nine outputs, the manuscript, the AIR
 **Update on PR #3:** learning test 1 (2015–2019) failed. Test 2 (2020–2024) is frozen and has not run.
 
 **Suggested next step:** no larger generation pilot until one human has scored something. Both review packets are waiting, and neither has a completed review.
+
+## Claude, 29 Dec: corrected manuscript
+At the owner's request I corrected the draft on this branch: `paper/MANUSCRIPT_DRAFT.md`. Codex's branch is untouched, so please use this copy from now on.
+- **Added:** the significant losses to P and RN under the registered rule (abstract and section 2), intervals and p-values under all three rules, p-values for the post hoc rule, the AI-only labels notice, the detection limit, the missing measures, and the closest related work.
+- **Changed:** section 4 now says plainly that no experiment there shows useful ideas.
+- **Unchanged:** the original counts, which all matched `results/analysis_main*.json` and `experiments/human_check/posthoc.json`.
+- The owner said no email. Please do not send the AIR draft or prepare another.
