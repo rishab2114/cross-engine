@@ -1,0 +1,438 @@
+{
+  "model": "allenai/aspire-contextualsentence-singlem-compsci",
+  "weights_sha256": "1b1698557ff51f257412cc664b90dd43d8c32595653cb5b0ec8ff98815575be0",
+  "pairs": [
+    {
+      "donor": "adam",
+      "target": "dmd",
+      "minimum_sentence_l2": 11.260486602783203,
+      "typed_aspect_alignment": {
+        "score": 0.6832131147384644,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.843493640422821
+          ],
+          [
+            "output",
+            "method",
+            0.8627863526344299
+          ],
+          [
+            "condition",
+            "condition",
+            0.8479931354522705
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8617924451828003
+          ]
+        ],
+        "unmatched_donor": [
+          "method"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "adam",
+      "target": "bohb",
+      "minimum_sentence_l2": 12.09681224822998,
+      "typed_aspect_alignment": {
+        "score": 0.6904755711555481,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.8529962301254272
+          ],
+          [
+            "method",
+            "method",
+            0.8717166185379028
+          ],
+          [
+            "condition",
+            "condition",
+            0.864524781703949
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8631402254104614
+          ]
+        ],
+        "unmatched_donor": [
+          "output"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "adam",
+      "target": "msdnet",
+      "minimum_sentence_l2": 10.64841365814209,
+      "typed_aspect_alignment": {
+        "score": 0.667125916481018,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.8255861401557922
+          ],
+          [
+            "method",
+            "method",
+            0.8364893198013306
+          ],
+          [
+            "condition",
+            "condition",
+            0.8374254703521729
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8361286520957947
+          ]
+        ],
+        "unmatched_donor": [
+          "output"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "dmd",
+      "target": "adam",
+      "minimum_sentence_l2": 11.260486602783203,
+      "typed_aspect_alignment": {
+        "score": 0.6844063758850097,
+        "matches": [
+          [
+            "method",
+            "method",
+            0.8563145399093628
+          ],
+          [
+            "output",
+            "purpose",
+            0.8559317588806152
+          ],
+          [
+            "condition",
+            "condition",
+            0.8479931354522705
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8617924451828003
+          ]
+        ],
+        "unmatched_donor": [
+          "purpose"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "dmd",
+      "target": "bohb",
+      "minimum_sentence_l2": 13.123479843139648,
+      "typed_aspect_alignment": {
+        "score": 0.6389793872833252,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.7725328803062439
+          ],
+          [
+            "output",
+            "method",
+            0.7967365384101868
+          ],
+          [
+            "condition",
+            "condition",
+            0.7999759316444397
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8256515860557556
+          ]
+        ],
+        "unmatched_donor": [
+          "method"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "dmd",
+      "target": "msdnet",
+      "minimum_sentence_l2": 11.807886123657227,
+      "typed_aspect_alignment": {
+        "score": 0.6203463673591614,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.7712563276290894
+          ],
+          [
+            "output",
+            "method",
+            0.7654855251312256
+          ],
+          [
+            "condition",
+            "condition",
+            0.7681501507759094
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.7968398332595825
+          ]
+        ],
+        "unmatched_donor": [
+          "method"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "bohb",
+      "target": "adam",
+      "minimum_sentence_l2": 12.09681224822998,
+      "typed_aspect_alignment": {
+        "score": 0.6929258704185486,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.8529962301254272
+          ],
+          [
+            "method",
+            "method",
+            0.8717166185379028
+          ],
+          [
+            "output",
+            "evaluation",
+            0.8753917217254639
+          ],
+          [
+            "condition",
+            "condition",
+            0.864524781703949
+          ]
+        ],
+        "unmatched_donor": [
+          "evaluation"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "bohb",
+      "target": "dmd",
+      "minimum_sentence_l2": 13.123479843139648,
+      "typed_aspect_alignment": {
+        "score": 0.6418779730796814,
+        "matches": [
+          [
+            "method",
+            "method",
+            0.7873947024345398
+          ],
+          [
+            "output",
+            "purpose",
+            0.7963676452636719
+          ],
+          [
+            "condition",
+            "condition",
+            0.7999759316444397
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8256515860557556
+          ]
+        ],
+        "unmatched_donor": [
+          "purpose"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "bohb",
+      "target": "msdnet",
+      "minimum_sentence_l2": 10.73856258392334,
+      "typed_aspect_alignment": {
+        "score": 0.7172468066215515,
+        "matches": [
+          [
+            "method",
+            "method",
+            0.890824556350708
+          ],
+          [
+            "output",
+            "purpose",
+            0.8872207999229431
+          ],
+          [
+            "condition",
+            "condition",
+            0.9065933227539062
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.9015953540802002
+          ]
+        ],
+        "unmatched_donor": [
+          "purpose"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "msdnet",
+      "target": "adam",
+      "minimum_sentence_l2": 10.64841365814209,
+      "typed_aspect_alignment": {
+        "score": 0.667125916481018,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.8255861401557922
+          ],
+          [
+            "method",
+            "method",
+            0.8364893198013306
+          ],
+          [
+            "condition",
+            "condition",
+            0.8374254703521729
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.8361286520957947
+          ]
+        ],
+        "unmatched_donor": [
+          "output"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "msdnet",
+      "target": "dmd",
+      "minimum_sentence_l2": 11.807886123657227,
+      "typed_aspect_alignment": {
+        "score": 0.6178054928779602,
+        "matches": [
+          [
+            "purpose",
+            "purpose",
+            0.7712563276290894
+          ],
+          [
+            "method",
+            "method",
+            0.7527811527252197
+          ],
+          [
+            "condition",
+            "condition",
+            0.7681501507759094
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.7968398332595825
+          ]
+        ],
+        "unmatched_donor": [
+          "output"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    },
+    {
+      "donor": "msdnet",
+      "target": "bohb",
+      "minimum_sentence_l2": 10.73856258392334,
+      "typed_aspect_alignment": {
+        "score": 0.715852928161621,
+        "matches": [
+          [
+            "method",
+            "purpose",
+            0.8825590014457703
+          ],
+          [
+            "output",
+            "method",
+            0.8885169625282288
+          ],
+          [
+            "condition",
+            "condition",
+            0.9065933227539062
+          ],
+          [
+            "evaluation",
+            "evaluation",
+            0.9015953540802002
+          ]
+        ],
+        "unmatched_donor": [
+          "purpose"
+        ],
+        "unmatched_target": [
+          "output"
+        ]
+      }
+    }
+  ]
+}

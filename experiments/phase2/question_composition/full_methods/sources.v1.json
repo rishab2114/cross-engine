@@ -1,0 +1,102 @@
+{
+  "adam": {
+    "url": "https://arxiv.org/abs/1412.6980",
+    "section": "2",
+    "pdf_sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+    "raw": "The algorithm updates exponential moving averages of the gradient (mt ) and the squared gradient (vt ) where the hyper-parameters β1 , β2 ∈ [0, 1) control the exponential decay rates of these moving averages. The moving averages themselves are estimates of the 1st moment (the mean) and the 2nd raw moment (the uncentered variance) of the gradient. However, these moving averages are initialized as (vectors of) 0’s, leading to moment estimates that are biased towards zero, especially during the initial timesteps, and especially when the decay rates are small (i.e. the βs are close to 1). The good news is that this initialization bias can be easily counteracted, resulting in bias-corrected estimates mb t and vbt . See section 3 for more details.",
+    "quote": [
+      {
+        "role": "method",
+        "quote": "The algorithm updates exponential moving averages of the gradient (mt ) and the squared gradient (vt ) where the hyper-parameters β1 , β2 ∈ [0, 1) control the exponential decay rates of these moving averages. The moving averages themselves are estimates of the 1st moment (the mean) and the 2nd raw moment (the uncentered variance) of the gradient."
+      },
+      {
+        "role": "condition",
+        "quote": "However, these moving averages are initialized as (vectors of) 0’s, leading to moment estimates that are biased towards zero, especially during the initial timesteps, and especially when the decay rates are small (i.e. the βs are close to 1)."
+      }
+    ],
+    "atom": {
+      "purpose": "Stabilize moment estimates for stochastic optimization.",
+      "method": "Maintain exponentially weighted means of gradients and squared gradients, with separate decay rates. Correct the bias from zero initialization.",
+      "output": "Bias-corrected estimates of gradient first and second raw moments.",
+      "condition": "Zero initialization affects the earliest estimates most, especially with slower decay.",
+      "evaluation": "The excerpt specifies bias correction and a minimization objective. It supplies no comparative result."
+    }
+  },
+  "dmd": {
+    "url": "https://arxiv.org/abs/1312.0041",
+    "section": "2.2",
+    "pdf_sha256": "f4534667931be4af32bac34db37c3ae56de0163b9c1c4e942ca6235e577b87a6",
+    "raw": "Definition 1 (Exact DMD). For a dataset given by (7), define the operator A , Y X +, (8) + where X is the pseudoinverse of X. The dynamic mode decomposition of the pair (X, Y ) is given by the eigendecomposition of A. That is, the DMD modes and eigenvalues are the eigenvectors and eigenvalues of A. Remark 1. The operator A in (8) is the least-squares/minimum-norm solution to the potentially over- or under-constrained problem AX = Y . That is, if there is an exact solution to AX = Y (which is always the case if the vectors xk are linearly independent), then the choice (8) minimizes kAkF , where kAkF = Tr(AA∗ )1/2 denotes the Frobenius norm. If there is no A that exactly satisfies AX = Y , then the choice (8) minimizes kAX − Y kF .",
+    "quote": [
+      {
+        "role": "method",
+        "quote": "where X is the pseudoinverse of X. The dynamic mode decomposition of the pair (X, Y ) is given by the eigendecomposition of A."
+      },
+      {
+        "role": "output",
+        "quote": "That is, the DMD modes and eigenvalues are the eigenvectors and eigenvalues of A."
+      }
+    ],
+    "atom": {
+      "purpose": "Estimate dynamic modes from pairs of observed states.",
+      "method": "Fit a linear state-transition operator A = Y times the pseudoinverse of X, then extract its eigenvectors and eigenvalues.",
+      "output": "Modes and associated eigenvalues. If AX = Y cannot be met exactly, A minimizes the residual Frobenius norm.",
+      "condition": "Paired state snapshots are represented as matrices X and Y. An exact linear solution may not exist.",
+      "evaluation": "Least-squares residual is the fitting objective. Forecast accuracy requires separate testing."
+    }
+  },
+  "bohb": {
+    "url": "https://arxiv.org/abs/1807.01774",
+    "section": "4.1",
+    "pdf_sha256": "4d5825788f6a68918816d5631c2a0ea4dc7ddcb5dda392c1dcad9e48c462dcff",
+    "raw": "BOHB relies on HB to determine how many configurations to evaluate with which budget, but it replaces the random selection of configurations at the beginning of each HB iteration by a model-based search. Once the desired number of configurations for the iteration is reached, the standard successive halving procedure is carried out using these configurations. We keep track of the performance of all function evaluations g(x, b) + \u000f of configurations x on all budgets b to use as a basis for our models in later iterations. We follow HB’s way of choosing the budgets and continue to use SH, but we replace the random sampling by a BO component to guide the search. We construct a model and use BO to select a new configuration, based on the configurations evaluated so far. In the remainder of this section, we will explain this procedure summarized by the pseudocode in Algorithm 2.",
+    "quote": [
+      {
+        "role": "method",
+        "quote": "Once the desired number of configurations for the iteration is reached, the standard successive halving procedure is carried out using these configurations."
+      },
+      {
+        "role": "input",
+        "quote": "We keep track of the performance of all function evaluations g(x, b) + \u000f of configurations x on all budgets b to use as a basis for our models in later iterations."
+      },
+      {
+        "role": "method",
+        "quote": "We follow HB’s way of choosing the budgets and continue to use SH, but we replace the random sampling by a BO component to guide the search."
+      }
+    ],
+    "atom": {
+      "purpose": "Search for useful hyperparameter configurations with limited evaluation resources.",
+      "method": "Use Hyperband to assign budgets and successive halving to advance candidates. Replace randomly selecting the initial configurations with a model fitted to past outcomes.",
+      "output": "A sequence of configurations evaluated at different budgets, providing observations for later search.",
+      "condition": "The method requires observed configuration performance at multiple budgets.",
+      "evaluation": "Measure performance at given evaluation budgets. Use each collected configuration outcome as search feedback."
+    }
+  },
+  "msdnet": {
+    "url": "https://arxiv.org/abs/1703.09844",
+    "section": "3 and 4",
+    "pdf_sha256": "3c49b1e096630c5f70cbb4914848fe204ed64ba69b5a58a5e2bacbd3b82a683a",
+    "raw": "The goal of an anytime learner is to minimize the expected loss under the budget distribution: L(f ) = E [L(f (x), B)]P (x,B) . Here, L(·) denotes a suitable loss function. As is common in the empirical risk minimization framework, the expectation under P (x, B) may be estimated by an average over samples from P (x, B). Budgeted batch classification. In the budgeted batch classification setting, the model needs to classify a set of examples Dtest = {x1 , . . . , xM } within a finite computational budget B > 0 that is known in advance. The learner aims to minimize the loss across all examples in Dtest within a cumulative cost bounded by B, which we denote by L(f (Dtest ), B) for some suitable loss function B L(·). It can potentially do so by spending less than M computation on classifying an “easy” example B whilst using more than M computation on classifying a “difficult” example.",
+    "quote": [
+      {
+        "role": "condition",
+        "quote": "The goal of an anytime learner is to minimize the expected loss under the budget distribution: L(f ) = E [L(f (x), B)]P (x,B) . Here, L(·) denotes a suitable loss function."
+      },
+      {
+        "role": "purpose",
+        "quote": "Budgeted batch classification. In the budgeted batch classification setting, the model needs to classify a set of examples Dtest = {x1 , . . . , xM } within a finite computational budget B > 0 that is known in advance. The learner aims to minimize the loss across all examples in Dtest"
+      },
+      {
+        "role": "evaluation",
+        "quote": "It can potentially do so by spending less than M computation on classifying an “easy” example B whilst using more than M computation on classifying a “difficult”"
+      }
+    ],
+    "atom": {
+      "purpose": "Predict under limited compute at test time.",
+      "method": "Treat anytime prediction and budgeted batch classification as different objectives. In the batch setting, allow unequal compute per example.",
+      "output": "Predictions under either per-example interruption budgets or one fixed budget across a batch.",
+      "condition": "The anytime objective averages over example-budget pairs. The batch budget is known in advance.",
+      "evaluation": "Expected prediction loss over example-budget pairs for anytime prediction. Aggregate loss at a fixed total cost for batches."
+    }
+  }
+}

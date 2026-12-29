@@ -1,0 +1,120 @@
+{
+  "adam": {
+    "arxiv": "1412.6980",
+    "section": "2",
+    "sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+    "layout": "-layout",
+    "start": "The algorithm updates exponential moving averages",
+    "end": "Note that the efficiency of algorithm 1",
+    "quotes": [
+      [
+        "method",
+        "The algorithm updates exponential moving averages",
+        "of the gradient."
+      ],
+      [
+        "condition",
+        "However, these moving averages",
+        "the βs are close to 1)."
+      ]
+    ],
+    "atom": {
+      "purpose": "Stabilize moment estimates for stochastic optimization.",
+      "method": "Maintain exponentially weighted means of gradients and squared gradients, with separate decay rates. Correct the bias from zero initialization.",
+      "output": "Bias-corrected estimates of gradient first and second raw moments.",
+      "condition": "Zero initialization affects the earliest estimates most, especially with slower decay.",
+      "evaluation": "The excerpt specifies bias correction and a minimization objective. It supplies no comparative result."
+    }
+  },
+  "dmd": {
+    "arxiv": "1312.0041",
+    "section": "2.2",
+    "sha256": "f4534667931be4af32bac34db37c3ae56de0163b9c1c4e942ca6235e577b87a6",
+    "layout": "-layout",
+    "start": "Definition 1 (Exact DMD).",
+    "end": "When n is large",
+    "quotes": [
+      [
+        "method",
+        "where X is the pseudoinverse of X.",
+        "given by the eigendecomposition of A."
+      ],
+      [
+        "output",
+        "That is, the DMD modes",
+        "eigenvalues of A."
+      ]
+    ],
+    "atom": {
+      "purpose": "Estimate dynamic modes from pairs of observed states.",
+      "method": "Fit a linear state-transition operator A = Y times the pseudoinverse of X, then extract its eigenvectors and eigenvalues.",
+      "output": "Modes and associated eigenvalues. If AX = Y cannot be met exactly, A minimizes the residual Frobenius norm.",
+      "condition": "Paired state snapshots are represented as matrices X and Y. An exact linear solution may not exist.",
+      "evaluation": "Least-squares residual is the fitting objective. Forecast accuracy requires separate testing."
+    }
+  },
+  "bohb": {
+    "arxiv": "1807.01774",
+    "section": "4.1",
+    "sha256": "4d5825788f6a68918816d5631c2a0ea4dc7ddcb5dda392c1dcad9e48c462dcff",
+    "layout": "-raw",
+    "start": "BOHB relies on HB to determine",
+    "end": "The BO part of BOHB closely resembles TPE",
+    "quotes": [
+      [
+        "method",
+        "Once the desired number",
+        "using these configurations."
+      ],
+      [
+        "input",
+        "We keep track of the performance",
+        "models in later iterations."
+      ],
+      [
+        "method",
+        "We follow HB",
+        "guide the search."
+      ]
+    ],
+    "atom": {
+      "purpose": "Search for useful hyperparameter configurations with limited evaluation resources.",
+      "method": "Use Hyperband to assign budgets and successive halving to advance candidates. Replace randomly selecting the initial configurations with a model fitted to past outcomes.",
+      "output": "A sequence of configurations evaluated at different budgets, providing observations for later search.",
+      "condition": "The method requires observed configuration performance at multiple budgets.",
+      "evaluation": "Measure performance at given evaluation budgets. Use each collected configuration outcome as search feedback."
+    }
+  },
+  "msdnet": {
+    "arxiv": "1703.09844",
+    "section": "3 and 4",
+    "sha256": "3c49b1e096630c5f70cbb4914848fe204ed64ba69b5a58a5e2bacbd3b82a683a",
+    "layout": "-layout",
+    "start": "The goal of an anytime learner",
+    "end": "Therefore, the budget B",
+    "quotes": [
+      [
+        "condition",
+        "The goal of an anytime learner",
+        "a suitable loss function."
+      ],
+      [
+        "purpose",
+        "Budgeted batch classification.",
+        "across all examples in Dtest"
+      ],
+      [
+        "evaluation",
+        "It can potentially do so",
+        "“difficult”"
+      ]
+    ],
+    "atom": {
+      "purpose": "Predict under limited compute at test time.",
+      "method": "Treat anytime prediction and budgeted batch classification as different objectives. In the batch setting, allow unequal compute per example.",
+      "output": "Predictions under either per-example interruption budgets or one fixed budget across a batch.",
+      "condition": "The anytime objective averages over example-budget pairs. The batch budget is known in advance.",
+      "evaluation": "Expected prediction loss over example-budget pairs for anytime prediction. Aggregate loss at a fixed total cost for batches."
+    }
+  }
+}

@@ -1,0 +1,300 @@
+[
+  {
+    "donor": "adam",
+    "target": "dmd",
+    "lexical": 0.05661385170722979,
+    "alignment": {
+      "score": 0.02,
+      "matches": [
+        [
+          "evaluation",
+          "evaluation",
+          0.1
+        ]
+      ],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition"
+      ]
+    }
+  },
+  {
+    "donor": "adam",
+    "target": "bohb",
+    "lexical": 0.04914731871829905,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "adam",
+    "target": "msdnet",
+    "lexical": 0.016878989451394443,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "dmd",
+    "target": "adam",
+    "lexical": 0.05661385170722979,
+    "alignment": {
+      "score": 0.02,
+      "matches": [
+        [
+          "evaluation",
+          "evaluation",
+          0.1
+        ]
+      ],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition"
+      ]
+    }
+  },
+  {
+    "donor": "dmd",
+    "target": "bohb",
+    "lexical": 0.016694514082354447,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "dmd",
+    "target": "msdnet",
+    "lexical": 0.08600261451922267,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "bohb",
+    "target": "adam",
+    "lexical": 0.04914731871829905,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "bohb",
+    "target": "dmd",
+    "lexical": 0.016694514082354447,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "bohb",
+    "target": "msdnet",
+    "lexical": 0.1194562186863106,
+    "alignment": {
+      "score": 0.048678086119913345,
+      "matches": [
+        [
+          "purpose",
+          "purpose",
+          0.1543033499620919
+        ],
+        [
+          "output",
+          "method",
+          0.0890870806374748
+        ]
+      ],
+      "unmatched_donor": [
+        "method",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "msdnet",
+    "target": "adam",
+    "lexical": 0.016878989451394443,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "msdnet",
+    "target": "dmd",
+    "lexical": 0.08600261451922267,
+    "alignment": {
+      "score": 0.0,
+      "matches": [],
+      "unmatched_donor": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "purpose",
+        "method",
+        "output",
+        "condition",
+        "evaluation"
+      ]
+    }
+  },
+  {
+    "donor": "msdnet",
+    "target": "bohb",
+    "lexical": 0.1194562186863106,
+    "alignment": {
+      "score": 0.04826843558798817,
+      "matches": [
+        [
+          "purpose",
+          "purpose",
+          0.1543033499620919
+        ],
+        [
+          "output",
+          "evaluation",
+          0.08703882797784893
+        ]
+      ],
+      "unmatched_donor": [
+        "method",
+        "condition",
+        "evaluation"
+      ],
+      "unmatched_target": [
+        "method",
+        "output",
+        "condition"
+      ]
+    }
+  }
+]
