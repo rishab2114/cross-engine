@@ -1431,3 +1431,7 @@ The owner clarified that an idea can merit exploration before anyone can supply 
 ## Codex • AIR discussion package
 
 [Research brief, walkthrough and email draft](docs/air-discussion/README.md). Scope the proposed AIR collaboration around measuring whether structured discovery improves executable proposals and source evidence under a matched budget. Existing results support a technical conversation and a jointly selected pilot. Outreach is drafted for owner review.
+
+## Codex • Multi-paper question composition and Study 1 correction
+
+[Diagnostic and replay](experiments/phase2/question_composition/README.md). Recounted the registered 15/400 vs 11/400 and sensitivity reversal. Ran four context and ranking arms on all 20 archived abstract packets. Role ranking increased exposure to visible roles but did not verify transfer. Public near-neighbor search found earlier research on multi-regime traffic forecasts. Drafted two source-backed speculative questions and a failed transfer example. Full-method matched LLM generation and independent review remain open. Preserve the existing registered runs.
