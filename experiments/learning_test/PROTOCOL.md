@@ -58,3 +58,7 @@ Top-10 hit rate within the two fields, hit rate for random picks, results by fie
   - The gain also shrank from +29% on the anchors used to choose it, as expected after picking the best of five.
   - The locked first model and the scheduled 2015–2019 test are unchanged.
 - **29 Dec, order of the final test changed (owner asked for a new timeline and method).** Gate 2 needs no worldwide data, and failing either gate fails the test. So gate 2 is run first, once. If it fails, the test is closed as failed and gate 1 is not completed. If it passes, the gate 1 download continues as planned.
+- **29 Dec: test 1 closed. FAILED at gate 2** (`results_gate2.json`, 300 topics, 2015–2019). At matched popularity the learned model beat four simple rules but tied with graph path: −0.001, 95% interval −0.006 to +0.004.
+  - Reported, not counted: within the two fields its top-10 hit rate was 22.5%, against 19.9% for graph path (+2.6 points, interval +1.0 to +4.2, or +13% relative) and 0.2% for random picks.
+  - Gate 1 was not completed, because it could no longer change the outcome.
+  - The owner asked for a new timeline and method: see `PROTOCOL_2.md`.

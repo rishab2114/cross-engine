@@ -58,3 +58,18 @@ def test_second_round_features_never_see_papers_after_the_cutoff(monkeypatch):
     a = explore.Rich(X, y, f, n, 2010); keep = y <= 2010; b = explore.Rich(X[keep], y[keep], f[keep], n, 2010)
     bs = a.candidates(3); A, B = a.rich(3, bs), b.rich(3, bs)
     assert A.shape[1] == len(explore.COLS) and np.array_equal(bs, b.candidates(3)) and np.allclose(A, B, atol=1e-3)
+
+
+def test_test2_picks_judging_and_batched_counts(monkeypatch):
+    import fetch, test2
+    p = test2.picks({"x": np.arange(30.)}, np.arange(30) != 29, np.arange(30) >= 25, np.zeros(30))
+    assert p["gate1"]["x"][0] == 28 and p["gate2"]["x"] == list(range(24, 14, -1))
+    names = lambda q: [f"{q}{i}" for i in range(10)]
+    L = {k: {g: {q: names(q) for q in test2.ALL} for g in ("gate1", "gate2")} | {"random": ["r"]} for k in ("a", "b", "c")}
+    O = {k: {n: (2 if q == "learned" and i < 6 or i < 5 else 1) for q in test2.ALL for i, n in enumerate(names(q))} | {"r": 0} for k in L}
+    r = test2.judge(L, O)
+    assert r["gate1"]["hit_rate"]["learned"] == pytest.approx(.6) and r["gate1"]["pass"] and r["PASS"] and r["random_rate"] == 0
+    O = {k: {n: (2 if q == "learned" and i < 10 or i < 9 else 1) for q in test2.ALL for i, n in enumerate(names(q))} | {"r": 0} for k in L}
+    r = test2.judge(L, O); assert not r["gate1"]["pass"] and r["gate2"]["pass"] and not r["PASS"]   # better, but under 20%
+    monkeypatch.setattr(fetch, "call", lambda q: {"group_by": [{"key": "x/p1", "count": 3}, {"key": "x/other", "count": 9}], "meta": {"next_cursor": None}})
+    assert test2.count_after("k", ["p1", "p2"]) == {"p1": 3, "p2": 0}
