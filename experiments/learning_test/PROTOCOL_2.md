@@ -38,3 +38,4 @@ One run. If either gate fails, the learning work stops. If both pass, the claim 
 
 ## Running log
 - **29 Dec:** model trained on papers to 2014 and links made 2015–2019; model and 100 topics frozen (`test2_frozen.json`). No 2020–2024 data fetched for this test. Next: `python3 test2.py before` (repeat daily until 100 of 100), then `outcomes`, then `test` once.
+- **30 Dec, 00:26 UTC:** the "before" download stopped with 8 of 100 topics done and 10 part-done, because OpenAlex's free day resets at 04:00 UTC, not midnight. Spending in that billing day reached about $0.99, above the project's $0.90 cap (free allowance, no money charged). The downloader now also follows OpenAlex's own remaining balance and stops at $0.90. Only download code changed. No 2020–2024 data fetched.

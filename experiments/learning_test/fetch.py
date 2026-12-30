@@ -10,6 +10,15 @@ RAW = ROOT / "data" / "raw" / "learning_test"
 LOCK = threading.Lock()
 
 
+def note_remaining(r):
+    """OpenAlex's free day resets at 04:00 UTC, not midnight, so the cost log alone can miss spending from the same
+    billing day. Its own remaining balance feeds check_budget, which stops at $0.90 of the $1 allowance."""
+    try:
+        oa._last_remaining_usd = float(r.headers["X-RateLimit-Remaining-USD"]); oa._last_remaining_day = oa._utc_day()
+    except (KeyError, ValueError):
+        pass
+
+
 def call(params):
     for i in range(7):
         with LOCK:
@@ -21,7 +30,10 @@ def call(params):
         if r.status_code == 200:
             with LOCK:
                 oa._log_cost("works", params, r.headers.get("X-RateLimit-Cost-USD"))
+                note_remaining(r)
             return r.json()
+        if r.status_code == 429 and "daily_budget" in r.text:
+            raise oa.BudgetExceeded(f"OpenAlex free allowance used up; resets in {r.headers.get('Retry-After')} s")
         if r.status_code not in (429, 500, 502, 503, 504):
             raise RuntimeError(f"{r.status_code} {r.text[:200]}")
         time.sleep(2 ** i)

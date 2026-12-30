@@ -73,3 +73,20 @@ def test_test2_picks_judging_and_batched_counts(monkeypatch):
     r = test2.judge(L, O); assert not r["gate1"]["pass"] and r["gate2"]["pass"] and not r["PASS"]   # better, but under 20%
     monkeypatch.setattr(fetch, "call", lambda q: {"group_by": [{"key": "x/p1", "count": 3}, {"key": "x/other", "count": 9}], "meta": {"next_cursor": None}})
     assert test2.count_after("k", ["p1", "p2"]) == {"p1": 3, "p2": 0}
+
+
+def test_download_stops_on_openalex_own_balance_and_on_an_empty_allowance(monkeypatch):
+    import fetch
+    class R:
+        def __init__(s, code, left, text=""):
+            s.status_code, s.headers, s.text = code, {"X-RateLimit-Remaining-USD": left, "X-RateLimit-Cost-USD": "0.0001", "Retry-After": "9"}, text
+        def json(s): return {"ok": 1}
+    monkeypatch.setattr(fetch.oa, "_log_cost", lambda *a: None); monkeypatch.setattr(fetch.oa, "spent_today_usd", lambda: 0.0)
+    monkeypatch.setattr(fetch.oa, "_last_remaining_usd", None); monkeypatch.setattr(fetch.oa, "_last_remaining_day", None)
+    seq = [R(200, "0.5"), R(200, "0.0999")]; monkeypatch.setattr(fetch.requests, "get", lambda *a, **k: seq.pop(0))
+    assert fetch.call({}) and fetch.call({})
+    with pytest.raises(fetch.oa.BudgetExceeded):
+        fetch.call({})                                   # $0.90 of the $1 allowance is gone, whatever our log says
+    fetch.oa._last_remaining_usd = None; seq.append(R(429, "0", '{"reason":"daily_budget"}'))
+    with pytest.raises(fetch.oa.BudgetExceeded):
+        fetch.call({})
