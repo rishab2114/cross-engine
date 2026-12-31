@@ -1,0 +1,37 @@
+{
+ "anchors": 200,
+ "random_top10": 0.004037968386383265,
+ "top10": {
+  "popularity": 0.1025,
+  "growing": 0.05199999999999999,
+  "similarity": 0.1425,
+  "path": 0.2555,
+  "shared": 0.23800000000000004,
+  "first_model": 0.2825,
+  "spread_rule": 0.2645,
+  "recent_path_rule": 0.253,
+  "rich_logistic": 0.33,
+  "rich_boost": 0.314,
+  "rank_hit": 0.317,
+  "rank_count": 0.316,
+  "blend": 0.32349999999999995
+ },
+ "win": {
+  "popularity": 0.536223360175064,
+  "growing": 0.5451435963426026,
+  "similarity": 0.8859699936508315,
+  "path": 0.9129077677289068,
+  "shared": 0.892862151659989,
+  "first_model": 0.9127466351242373,
+  "spread_rule": 0.9124387269146439,
+  "recent_path_rule": 0.902246073726664,
+  "rich_logistic": 0.917269782360374,
+  "rich_boost": 0.9174322207001043,
+  "rank_hit": 0.8857856333613371,
+  "rank_count": 0.8915766067816722,
+  "blend": 0.909409320506923
+ },
+ "win_anchors": 199,
+ "available_dev_anchors": 733,
+ "chosen": "rich_logistic"
+}
