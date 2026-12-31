@@ -87,6 +87,7 @@ def test_download_stops_on_openalex_own_balance_and_on_an_empty_allowance(monkey
     assert fetch.call({}) and fetch.call({})
     with pytest.raises(fetch.oa.BudgetExceeded):
         fetch.call({})                                   # $0.90 of the $1 allowance is gone, whatever our log says
-    fetch.oa._last_remaining_usd = None; seq.append(R(429, "0", '{"reason":"daily_budget"}'))
-    with pytest.raises(fetch.oa.BudgetExceeded):
-        fetch.call({})
+    for body in ('{"reason":"daily_budget"}', '{"message":"Insufficient budget. ... they share one free daily budget"}'):
+        fetch.oa._last_remaining_usd = None; seq.append(R(429, "0", body))
+        with pytest.raises(fetch.oa.BudgetExceeded):
+            fetch.call({})

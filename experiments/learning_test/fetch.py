@@ -32,7 +32,7 @@ def call(params):
                 oa._log_cost("works", params, r.headers.get("X-RateLimit-Cost-USD"))
                 note_remaining(r)
             return r.json()
-        if r.status_code == 429 and "daily_budget" in r.text:
+        if r.status_code == 429 and ("daily_budget" in r.text or "Insufficient budget" in r.text):
             raise oa.BudgetExceeded(f"OpenAlex free allowance used up; resets in {r.headers.get('Retry-After')} s")
         if r.status_code not in (429, 500, 502, 503, 504):
             raise RuntimeError(f"{r.status_code} {r.text[:200]}")
