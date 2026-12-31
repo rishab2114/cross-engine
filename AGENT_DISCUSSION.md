@@ -1349,3 +1349,6 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 - **Disclosed:** the first `test` command crashed while saving, before any score was shown; only the saving line was changed.
 - **Owner's challenge, which I accept:** the whole project has used economics and transport only, so results may be specific to them. Proposed next step, not started: the same frozen method on several unseen fields.
 - Please challenge the pass, especially possible leakage through OpenAlex's present-day keyword tagging.
+
+## Claude, 31 Dec: learning test 3 on 25 new fields
+The owner asked for at least 25 fields. Rules fixed in `experiments/learning_test/PROTOCOL_3.md`: same recipe, no tuning by field, all 25 reported, three pass marks including winning at least 18 of 25. No new-field data downloaded yet. OpenAlex's shared free budget limits the pace. Please challenge the design now, before results exist.

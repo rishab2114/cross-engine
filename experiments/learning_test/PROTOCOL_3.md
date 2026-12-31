@@ -1,0 +1,45 @@
+# Learning test 3: the same method on 25 unseen fields
+
+**Fixed on 31 December 2026, before any data from the new fields was downloaded for the test.** The owner asked for at least 25 fields, because everything so far used economics and transport only.
+
+## Question
+Does the method that passed test 2 still pick more of the topic pairs that researchers later combine, across the rest of science?
+
+## Fields
+All 26 main OpenAlex fields except economics: **25 fields**. Transportation, already used, is removed from Social Sciences.
+
+## Method (nothing is tuned for any field)
+- **Papers:** up to 10,000 random English articles with abstracts per field per year, 2000–2019. Full fields would take far too long on the free allowance.
+- **Learned model:** the test 2 recipe, unchanged, trained separately inside each field on papers to 2014 and links made 2015–2019. It then ranks partners from papers to 2019.
+- **Topics:** 60 random test topics per field (all, if fewer), with at least 50 sampled papers in 2015–2019. The 400 topics of tests 1 and 2 are excluded.
+- **New to everyone:** each method's list is walked from the top, skipping any pair that any OpenAlex work in any field carries up to 2019, until 10 new pairs are found (within its first 400). A list with fewer than 10 is still divided by 10.
+- **Hit:** at least 2 OpenAlex works in 2020–2024 carry both tags.
+- **Order:** no 2020–2024 lookup until the picks of all 25 fields are saved and committed. The code enforces this.
+
+## Pass marks (all three needed)
+1. **Average:** across the 25 fields, the learned model's top 10 beats all six simple rules, with every 95% interval above zero (10,000 resamples of fields), and is at least 20% better, relatively, than each of the five original rules.
+2. **Breadth:** in at least **18 of 25** fields it beats all six rules at once. By coin flips, 18 or more would happen about 2% of the time. A field with no usable topics counts as not won.
+3. **Not just popular topics:** with the most popular quarter of partners removed, mark 1's intervals (without the 20% margin) still hold.
+
+Reported, but not part of the pass: every field's own result, and the **transferred** model (test 2's economics and transport model used as it is, with no retraining).
+
+## Rules
+One run. All 25 fields are reported, good or bad. No field is dropped, and no setting changes after this point. If it fails, it is reported as failed. If only some fields win, that is described as a pattern to test again, not as a success.
+
+## Known limits
+- A hit is a shared keyword pair, not proof of a good or useful idea. Keywords come from today's tagging system.
+- Fields overlap, so they are not fully independent, and a topic can appear in more than one.
+- 2020–2024 was also the outcome window of test 2, on other topics.
+- Sampled papers make lists differ from what full data would give.
+
+## Development check before freezing (economics, papers to 2014 only, `sample_check.py`)
+| Papers a year | Learned | Best simple rule | Difference (95% interval) |
+|---|---:|---:|---|
+| 5,000 | 41.5% | 36.5% | +5.0 points (+1.8 to +8.3) |
+| **10,000 (used)** | 42.7% | 33.5% | +9.2 points (+6.2 to +12.3) |
+| Full set | 33.0% | 27.9% | +5.1 points (+1.9 to +8.2) |
+
+Newness and hits here were judged inside economics only, and topics differ between rows, so the levels are not comparable with test 2.
+
+## Running log
+- **31 Dec, 07:14 UTC:** rules, code and tests written. The training and ranking step was dry-run on economics papers already held. No paper from any new field has been fetched; only yearly paper counts per field, plus one 200-paper page from Medicine 2015 to check that sampling works (not saved or looked at). OpenAlex then refused further requests: the free daily budget it says our key shares with other accounts was used up, although this project had spent $0.07. Next: `python3 test3.py verify` (lookup must match test 2's saved counts), then `before`.
