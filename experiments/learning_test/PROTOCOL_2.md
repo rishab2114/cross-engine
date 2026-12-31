@@ -41,3 +41,35 @@ One run. If either gate fails, the learning work stops. If both pass, the claim 
 - **30 Dec, 00:26 UTC:** the "before" download stopped with 8 of 100 topics done and 10 part-done, because OpenAlex's free day resets at 04:00 UTC, not midnight. Spending in that billing day reached about $0.99, above the project's $0.90 cap (free allowance, no money charged). The downloader now also follows OpenAlex's own remaining balance and stops at $0.90. Only download code changed. No 2020–2024 data fetched.
 - **30 Dec, 04:25 UTC:** 96 of 100 topics done, 4 part-done; stopped at the $0.90 cap.
 - **31 Dec, 04:18 UTC:** no progress. OpenAlex refused every request, saying this key is one of several free accounts used by one client that share one free daily budget, used up until 06:49 UTC. No other key or route was used to get round this; the run waits for that reset. Saved data is unchanged. The downloader now stops at once on this message instead of retrying. No 2020–2024 data fetched.
+- **31 Dec, 07:03 UTC:** all 100 topics complete up to 2019 (shared allowance had reset). Every method's top 10 was locked and pushed (`0054331`) before any 2020–2024 lookup. Outcomes then fetched for all 100 topics (`aee500d`).
+- **31 Dec, 07:06 UTC:** the first `test` command crashed while saving, because numpy booleans cannot be written to JSON. No score was shown or saved. Only the saving line was changed; scoring code, seed and data are the same, and the command was run again.
+
+## Result: PASSED (both marks)
+
+Share of each method's top 10 that researchers went on to combine in 2020–2024 (100 topics, 1,000 picks per method):
+
+| Method | Top 10 | Top 10, popular quarter removed |
+|---|---:|---:|
+| **Learned model** | **20.8%** | **9.6%** |
+| Spread | 16.0% | 5.2% |
+| Shared neighbours | 15.5% | 4.5% |
+| Graph path | 12.2% | 6.3% |
+| Popularity | 7.6% | 0.8% |
+| Similarity | 6.5% | 6.2% |
+| Growing | 5.5% | 2.0% |
+
+Random new pairs: 0.8%.
+
+- **Mark 1:** beats all six. Closest is spread: +4.8 points (95% interval +1.8 to +7.9). Smallest relative gain over the five original rules is +34%, over shared neighbours (20% needed).
+- **Mark 2:** beats all six. Closest is graph path: +3.3 points (95% interval +1.5 to +5.2).
+
+**Checked with separate code:** same hit counts; similar intervals from a different random seed; sign-flip p of 0.003 or lower for every comparison; no pick was already linked before 2020; no topic shared with test 1; model file and picks unchanged since they were locked; the loader reads papers up to 2019 only.
+
+**What this shows:** the trained model lists later-combined topic pairs better than these simple rules, for these two fields and these years.
+
+**What it does not show**
+- That the ideas are good, new in substance, or useful. A hit means only that two or more papers carry both keywords. Some hits are weak as ideas, such as a topic paired with a country.
+- That it is usually right: about 4 in 5 picks were not combined by this measure, and 20 of 100 topics had no hit.
+- That test 1 is overturned. Test 1 stays failed on its own, different measure.
+- That it works outside economics and transport. **The owner raised this on 31 December: the whole project has looked at two fields only, so neither its failures nor this pass can be assumed to hold elsewhere.** The next fair check is the same frozen method on fields it has never seen.
+- Keywords come from today's tagging system, which may carry some later knowledge into earlier papers.

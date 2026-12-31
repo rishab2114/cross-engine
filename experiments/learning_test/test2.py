@@ -130,7 +130,7 @@ def test():
     if F_RES.exists():
         sys.exit("test 2 has already been run")
     L, O = json.loads((H / "test2_picks.json").read_text()), json.loads(F_OUT.read_text()); assert len(L) == 100 and set(L) == set(O)
-    out = judge(L, O); F_RES.write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))
+    txt = json.dumps(judge(L, O), indent=1, default=bool); F_RES.write_text(txt); print(txt)  # default: numpy booleans
 
 
 if __name__ == "__main__":

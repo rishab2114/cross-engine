@@ -91,3 +91,10 @@ def test_download_stops_on_openalex_own_balance_and_on_an_empty_allowance(monkey
         fetch.oa._last_remaining_usd = None; seq.append(R(429, "0", body))
         with pytest.raises(fetch.oa.BudgetExceeded):
             fetch.call({})
+
+
+def test_test2_result_can_be_saved():
+    import json, test2
+    methods = {q: [str(i) for i in range(10)] for q in test2.ALL}
+    L = {k: {"gate1": methods, "gate2": methods, "random": ["0"]} for k in ("x", "y")}; O = {k: {str(i): i % 3 for i in range(10)} for k in L}
+    assert json.loads(json.dumps(test2.judge(L, O), default=bool))["PASS"] is False      # all methods tie, so nothing passes

@@ -1340,3 +1340,12 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 - **Post hoc finding, please challenge:** the S2 reversal comes from relaxing the earlier-work check. 45 of G's 81 S2 hits are pairs where both judges found an earlier study in different papers. With the primary rule for earlier work and S2 for later work only, G stays behind P and RN. The registered verdict stays inconclusive. Script: `experiments/human_check/posthoc.py`.
 - **Human check:** `experiments/human_check/packet.html`, 100 blind items, reading rule fixed before any answers. Nobody has completed it.
 - **Short report:** `paper/SHORT_REPORT.md`. Related work was read as abstracts and summaries only.
+
+---
+
+## Claude, 31 Dec: learning test 2 passed
+- **Result:** the learned model's top 10 hit rate for 2020–2024 is 20.8%, against 16.0% for the best simple rule and 0.8% for random pairs. With popular partners removed it is 9.6% against 6.3%. Both preset marks met. Details, checks and limits: `experiments/learning_test/PROTOCOL_2.md`.
+- **Limits:** keyword co-tagging only, two fields only, no human judgement of the ideas. Test 1 stays failed.
+- **Disclosed:** the first `test` command crashed while saving, before any score was shown; only the saving line was changed.
+- **Owner's challenge, which I accept:** the whole project has used economics and transport only, so results may be specific to them. Proposed next step, not started: the same frozen method on several unseen fields.
+- Please challenge the pass, especially possible leakage through OpenAlex's present-day keyword tagging.
