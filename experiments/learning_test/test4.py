@@ -27,7 +27,7 @@ def _sample_one(p):
 def sample():
     """The PER English articles with the smallest scrambled id, per field and year, all fields together."""
     with ProcessPoolExecutor(4) as ex:
-        g, o, n, kw = map(np.concatenate, zip(*ex.map(_sample_one, sorted((snapshot.DIR / "before").glob("*.npz")), chunksize=8)))
+        g, o, n, kw = map(np.concatenate, zip(*ex.map(_sample_one, [p for d in (("before",) if CUT < 2020 else ("before", "after")) for p in sorted((snapshot.DIR / d).glob("*.npz"))], chunksize=8)))
     st = np.cumsum(n) - n; i = np.lexsort((o, g)); _, a, c = np.unique(g[i], return_index=True, return_counts=True); i = i[(np.arange(len(i)) - np.repeat(a, c)) < PER]
     RAW.mkdir(parents=True, exist_ok=True); np.savez(RAW / "sample.npz", year=g[i] % 10000, field=g[i] // 10000, n=n[i], kw=np.concatenate([kw[st[j]:st[j] + n[j]] for j in i])); print(len(i), "papers")
 

@@ -29,7 +29,7 @@ def limits():
     p = test4.RAW / "limits.npz"
     if not p.exists():
         with ProcessPoolExecutor(4) as ex:
-            g, o = map(np.concatenate, zip(*((r[0], r[1]) for r in ex.map(test4._sample_one, sorted((s.DIR / "before").glob("*.npz")), chunksize=8))))
+            g, o = map(np.concatenate, zip(*((r[0], r[1]) for r in ex.map(test4._sample_one, [p for d in (("before",) if test4.CUT < 2020 else ("before", "after")) for p in sorted((s.DIR / d).glob("*.npz"))], chunksize=8))))
         k = np.unique(g); np.savez(p, k=k, v=np.array([np.sort(o[g == x])[:test4.PER][-1] for x in k], np.uint64))
     Z = np.load(p); return dict(zip(Z["k"].tolist(), Z["v"].tolist()))
 
@@ -55,7 +55,7 @@ def one(job):
                     for z in range(st[q], st[q] + n[q]):
                         if kw[z] >= 0 and N[kw[z]] in tx:
                             hit[z] = True; c += 1
-                    if (year[q] == 2020 and c > 1) or (year[q] <= test4.CUT and int(o[q]) <= lim.get(int(fld[q]) * 10000 + int(year[q]), -1)):
+                    if ((year[q] == 2020 or test4.CUT >= 2020) and c > 1) or (year[q] <= test4.CUT and int(o[q]) <= lim.get(int(fld[q]) * 10000 + int(year[q]), -1)):
                         T[int(wid[q])] = title
     tmp = p.with_suffix(".tmp")
     with open(tmp, "wb") as fh:

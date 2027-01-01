@@ -24,3 +24,31 @@ Same three marks as tests 5 and 6, intervals above zero, resampling topics: the 
 This is the third try at mark 2, with a changed method.
 
 ## Running log
+### Final result, 1 January 2027: PASS (three of three marks)
+970 fresh 2020 papers, scored once. `test7/final.json`
+
+| | Real partner beats similar random ones (chance 50%) | Top 10 combined by at least 2 works in 2016–2020 |
+|---|---:|---:|
+| Current engine G (200 cases) | 50.8% | – |
+| Shared neighbours, tags | 78.1% | 20.9% |
+| Shared neighbours, titles | 84.9% | 20.2% |
+| Learned method L alone | 85.1% | **29.3%** |
+| **Merged** | **86.5%** | 27.2% |
+
+1. Beats the current engine: **yes**, +37.3 points (35.1 to 39.4).
+2. Beats all 12 simple rules at picking the real partner: **yes**. The closest is shared neighbours on titles, +1.6 (1.0 to 2.1).
+3. Beats all 12 simple rules on the top 10: **yes**. The closest is shared neighbours on tags, +6.3 (5.0 to 7.6).
+
+Against L alone: +1.4 (0.8 to 2.0) at picking the partner, and **−2.1 (−3.4 to −0.9) on the top 10**. The merge is the better all-rounder, not better at everything.
+
+**Limits**
+- The gain over the simple title rule at picking the partner is real but small.
+- About 73% of the top-10 ideas were not combined by 2 works within five years. The exact partner is in the top 100 of about 39,000 in 14.1% of cases.
+- This was the third try at mark 2. The method changed between tries and each used fresh cases, and the interval is well above zero, but it is still a third try.
+- These cases were picked in the same draw as test 6's. Topics from groups 7–9 had been used in test 5 at the 2008 cut-off; their papers and pairs were left out.
+- As before: modern tag vocabulary, no abstracts, and "combined later" does not mean "good idea".
+
+**Recheck** (`merged.py redraw`): see the line below.
+- title_shared first draw 84.9 | new draw 85.3 | top 10 20.2
+- 
+- [exited with code 0]

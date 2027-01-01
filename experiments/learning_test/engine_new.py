@@ -15,7 +15,7 @@ SEED, OUT, RULES = 20270103, ec.OUT, ["popularity", "growing", "similarity", "pa
 
 def _title_rows(a):
     p, T, col = a; Z = np.load(p); n = Z["n"].astype(np.int64); r = np.repeat(np.arange(len(n)), n); y = Z["year"]; kw = Z["kw"]
-    k = Z["hit"] & (y[r] <= T) & (y[r] >= test4.LO); k &= col[kw] >= 0; c = np.bincount(r[k], minlength=len(n)); k &= c[r] > 1; u, rr = np.unique(r[k], return_inverse=True); return rr, col[kw[k]], y[u]
+    k = Z["hit"] & (y[r] <= (min(T, 2008) if titles.NEW and p.parent == titles.OUT else T)) & (y[r] >= test4.LO); k &= col[kw] >= 0; c = np.bincount(r[k], minlength=len(n)); k &= c[r] > 1; u, rr = np.unique(r[k], return_inverse=True); return rr, col[kw[k]], y[u]
 
 
 class Worlds:
