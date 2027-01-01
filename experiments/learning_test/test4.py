@@ -3,7 +3,7 @@ python3 test4.py sample    one corpus of all 26 fields, papers of 1989-2008
 python3 test4.py dev       development: stand in 2003, links first appearing in 2008. Reads nothing after 2008
 python3 test4.py before    train and score with papers to 2008; save top lists and a fingerprint of every score
 python3 test4.py test      once, after the picks are committed: read 2009-2024 and judge"""
-import gzip, hashlib, json, subprocess, sys
+import gzip, hashlib, json, os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import joblib, numpy as np, scipy.sparse as sp
@@ -11,13 +11,14 @@ from joblib import Parallel, delayed
 H = Path(__file__).parent; sys.path.insert(0, str(H))
 import explore, model as m, run, snapshot, test3
 SEED, PER, TRAIN, TEST = 20270101, 1500, 1000, 600
-SIX = test3.SIX; ALL = SIX + ["learned"]; RAW, OUT = snapshot.DIR.parent / "learning_test4", H / "test4"
+CUT = int(os.environ.get("LT_CUTOFF", 2008)); LO = CUT - 19      # 2008 (tests 4 and 5) unless test 6 sets 2015; always a 20-year window
+SIX = test3.SIX; ALL = SIX + ["learned"]; RAW, OUT = snapshot.DIR.parent / ("learning_test4" if CUT == 2008 else f"learning_test4_{CUT}"), H / "test4"
 DOMAIN = {**dict.fromkeys((11, 13, 24, 28, 30), "life"), **dict.fromkeys((12, 14, 18, 20, 32, 33), "social"),
           **dict.fromkeys((15, 16, 17, 19, 21, 22, 23, 25, 26, 31), "physical"), **dict.fromkeys((27, 29, 34, 35, 36), "health")}
 
 
 def _sample_one(p):
-    Z = np.load(p); y, f, n = Z["year"], Z["field"], Z["n"].astype(np.int64); g = np.where((f > 0) & (y >= 1989) & (y <= 2008) & (n > 1), f.astype(int) * 10000 + y, 0)
+    Z = np.load(p); y, f, n = Z["year"], Z["field"], Z["n"].astype(np.int64); g = np.where((f > 0) & (y >= LO) & (y <= CUT) & (n > 1), f.astype(int) * 10000 + y, 0)
     i = np.flatnonzero(g); o = test3.order(Z["wid"][i] + 4); i, o = i[np.argsort(o)], np.sort(o); s = np.argsort(g[i], kind="stable"); i, o = i[s], o[s]
     _, st, c = np.unique(g[i], return_index=True, return_counts=True); k = (np.arange(len(i)) - np.repeat(st, c)) < PER; i, o = i[k], o[k]
     st = np.cumsum(n) - n; kw = Z["kw"]; return g[i], o, n[i], np.concatenate([kw[st[j]:st[j] + n[j]] for j in i]) if len(i) else np.zeros(0, np.int32)

@@ -10,14 +10,14 @@ H = Path(__file__).parent; sys.path[:0] = [str(H), str(H.parents[1] / "src")]
 import run, snapshot as s, test3, test4, titles
 from discovery.engine import Engine
 from discovery.methods import candidates as cand
-RAW, OUT, PER, SEED = s.DIR.parent / "learning_test5", H / "test5", 600, 20270102
+RAW, OUT, PER, SEED = s.DIR.parent / ("learning_test5" if test4.CUT == 2008 else "learning_test6"), H / ("test5" if test4.CUT == 2008 else "test6"), 600, 20270102
 Q = "What new, testable relationships could help explain outcomes or improve methods in research on {}?"
 
 
 def docs(T, years=14):
     """PER sampled English articles per field and year, T-13..T, all 26 fields."""
     ids, names, _ = s.vocab(); D = collections.defaultdict(list)
-    for p in sorted(titles.OUT.glob("*.npz")):
+    for p in titles.paths():
         Z = np.load(p); tw = Z["tw"]
         if not len(tw):
             continue
@@ -74,11 +74,11 @@ def count(pairs, spans, folders):
     return [x[inv] for x in tot]
 
 
-def cases(year=2020, T=2008):
+def cases(year=2020, T=test4.CUT):
     """One case per paper: topic A from the paper's own field, partner B from another field, both named in the title."""
     e = load(T); g = e.graph; ids, names, _ = s.vocab(); no = _first(names); home = {no[c]: int(g.home_field(c)) for c in e.concepts if c in no and g.df[c] >= 20}; del e
     with ProcessPoolExecutor(4) as ex:
-        out = [x for r in ex.map(_pairs, [(p, home, year) for p in sorted(titles.OUT.glob("*.npz"))], chunksize=16) for x in r]
+        out = [x for r in ex.map(_pairs, [(p, home, year) for p in titles.paths()], chunksize=16) for x in r]
     topics = sorted({c[3] for c in out}); print(len(out), "title pairs,", len(topics), "topics", flush=True); n, = count([(c[3], c[4]) for c in out], [(0, year - 1)], ("before",))
     out = [c for c, k in zip(out, n) if k == 0]; random.Random(SEED).shuffle(out); seen, per, C = set(), collections.Counter(), []
     for w, t, f, a, b in out:
@@ -105,7 +105,7 @@ def one(c):
     return {**{k: c[k] for k in ("paper", "title", "a", "b", "field", "b_field")}, **out, "b_in_pool": b in pool, "random": rnd, "win": {k: w(sb[k], sr[k]) for k in sb}, "percentile": {k: float(np.mean([w(sb[k], x[k]) for x in S])) for k in sb}}
 
 
-def check(groups=(7,), n=200, T=2008, name="check"):
+def check(groups=(7,), n=200, T=test4.CUT, name="check"):
     global E; C = [c for c in test3.load_json(OUT / "cases.json.gz") if c["group"] in groups][:n]; t = time.time()
     E = load(T); gc.freeze()
     with ProcessPoolExecutor(4, mp_context=multiprocessing.get_context("fork")) as ex:
@@ -121,4 +121,4 @@ def check(groups=(7,), n=200, T=2008, name="check"):
 
 
 if __name__ == "__main__":
-    {"build": lambda: build(int(sys.argv[2])), "cases": cases, "check": check, "final": lambda: check((8, 9), 10**6, 2008, "final_engine")}[sys.argv[1]]()
+    {"build": lambda: build(int(sys.argv[2])), "cases": cases, "check": check, "final": lambda: check(*(((8, 9), 10**6) if test4.CUT == 2008 else (range(5), 400)), test4.CUT, "final_engine")}[sys.argv[1]]()

@@ -10,12 +10,12 @@ import joblib
 from joblib import Parallel, delayed
 H = Path(__file__).parent; sys.path[:0] = [str(H), str(H.parents[1] / "src")]
 import engine_check as ec, explore, model as m, run, snapshot as s, test3, test4, titles
-SEED, OUT, RULES = 20270103, H / "test5", ["popularity", "growing", "similarity", "path", "shared", "spread"]
+SEED, OUT, RULES = 20270103, ec.OUT, ["popularity", "growing", "similarity", "path", "shared", "spread"]
 
 
 def _title_rows(a):
     p, T, col = a; Z = np.load(p); n = Z["n"].astype(np.int64); r = np.repeat(np.arange(len(n)), n); y = Z["year"]; kw = Z["kw"]
-    k = Z["hit"] & (y[r] <= T); k &= col[kw] >= 0; c = np.bincount(r[k], minlength=len(n)); k &= c[r] > 1; u, rr = np.unique(r[k], return_inverse=True); return rr, col[kw[k]], y[u]
+    k = Z["hit"] & (y[r] <= T) & (y[r] >= test4.LO); k &= col[kw] >= 0; c = np.bincount(r[k], minlength=len(n)); k &= c[r] > 1; u, rr = np.unique(r[k], return_inverse=True); return rr, col[kw[k]], y[u]
 
 
 class Worlds:
@@ -23,7 +23,7 @@ class Worlds:
     def __init__(self, T):
         self.w = w = test4.World(T); col = np.full(len(s.vocab()[0]) + 1, -1, np.int32); col[w.num] = np.arange(len(w.num)); R, C, Y, n = [], [], [], 0
         with ProcessPoolExecutor(4) as ex:
-            for r, c, y in ex.map(_title_rows, [(p, T, col) for p in sorted(titles.OUT.glob("*.npz"))], chunksize=16):
+            for r, c, y in ex.map(_title_rows, [(p, T, col) for p in titles.paths()], chunksize=16):
                 R.append(r + n); C.append(c); Y.append(y); n += len(y)
         V = len(w.num); R.append(np.arange(V) + n); C.append(np.arange(V)); Y.append(np.full(V, T)); y = np.concatenate(Y); assert y.max() <= T      # one blank paper per concept keeps every concept defined
         X = sp.csr_matrix((np.ones(sum(map(len, R)), np.float32), (np.concatenate(R), np.concatenate(C))), (n + V, V)); old = m.MIN_DF, m.MAX_SHARE; m.MIN_DF, m.MAX_SHARE = 1, 1.0
@@ -90,7 +90,7 @@ def summary(R):
 def find_cases(w, year, groups, cap=2, limit=400):
     names, ids = s.vocab()[1], s.vocab()[0]; home = dict(zip(w.num.tolist(), w.home.tolist()))
     with ProcessPoolExecutor(4) as ex:
-        out = [x for r in ex.map(ec._pairs, [(p, home, year) for p in sorted(titles.OUT.glob("*.npz"))], chunksize=16) for x in r]
+        out = [x for r in ex.map(ec._pairs, [(p, home, year) for p in titles.paths()], chunksize=16) for x in r]
     out = [x for x in out if run.group(ids[x[3]]) in groups]; n, = ec.count([(x[3], x[4]) for x in out], [(0, year - 1)], ("before",)); out = [x for x, k in zip(out, n) if k == 0]
     random.Random(SEED).shuffle(out); seen, per, C = set(), collections.Counter(), []
     for wid, t, f, a, b in out:
@@ -118,21 +118,22 @@ def cluster(d, topic, seed=1):
 
 
 def final():
-    """Once: papers to 2008, the reserved 2020 cases (groups 8 and 9)."""
+    """Once per cut-off, on reserved 2020 cases. Test 5: papers to 2008, groups 8 and 9. Test 6: papers to 2015, groups 0 to 4."""
+    T = test4.CUT; test_groups, train_groups = ((8, 9), range(7)) if T == 2008 else (range(5), range(5, 10))
     F_ = OUT / "final_rows.json.gz"; assert not F_.exists(), "already run"; t = time.time(); tick = lambda x: print(x, round(time.time() - t), "s", flush=True)
-    no = ec._first(s.vocab()[1]); C = [{**c, "ai": no[c["a"]], "bi": no[c["b"]]} for c in test3.load_json(OUT / "cases.json.gz") if c["group"] in (8, 9)]
-    W0 = Worlds(2003); tr = W0.w.topics(range(7), 700, 1); W1 = Worlds(2008); tick(f"{len(C)} cases, {len(W1.w.num)} concepts, {W1.title_papers} title papers")
-    B = test4.bands(np.r_[W0.w.num[tr], sorted({c["ai"] for c in C})], [(0, 2003), (2004, 2008)]); F, y, wt = train_rows(W0, tr, B[0], B[1]); tick(f"training rows {len(y)}, hits {int(y.sum())}")
-    M = fit(F, y, wt, ["titles_logistic", "both_logistic"]); joblib.dump(M, ec.RAW / "model2008.joblib"); del F, W0
-    later, = test4.bands(sorted({c["ai"] for c in C}), [(2009, 2020)], ("before", "after")); R = evaluate(W1, M, C, s.Rows(sorted(B[0]), B[0].M + B[1].M), later); test3.save_json(F_, [{**c, **r} for c, r in zip(C, R)]); tick("scored")
+    no = ec._first(s.vocab()[1]); C = [{**c, "ai": no[c["a"]], "bi": no[c["b"]]} for c in test3.load_json(OUT / "cases.json.gz") if c["group"] in test_groups]
+    W0 = Worlds(T - 5); tr = W0.w.topics(train_groups, 700, 1); W1 = Worlds(T); tick(f"{len(C)} cases, {len(tr)} training topics, {len(W1.w.num)} concepts, {W1.title_papers} title papers")
+    B = test4.bands(np.r_[W0.w.num[tr], sorted({c["ai"] for c in C})], [(0, T - 5), (T - 4, T)]); F, y, wt = train_rows(W0, tr, B[0], B[1]); tick(f"training rows {len(y)}, hits {int(y.sum())}")
+    M = fit(F, y, wt, ["titles_logistic", "both_logistic"]); joblib.dump(M, ec.RAW / f"model{T}.joblib"); del F, W0
+    later, = test4.bands(sorted({c["ai"] for c in C}), [(T + 1, 2020)], ("before", "after")); R = evaluate(W1, M, C, s.Rows(sorted(B[0]), B[0].M + B[1].M), later); test3.save_json(F_, [{**c, **r} for c, r in zip(C, R)]); tick("scored")
 
 
 def judge():
     """Needs final_rows and final_engine_rows (the unchanged engine on the same cases)."""
-    R = test3.load_json(OUT / "final_rows.json.gz"); G = {r["paper"]: r for r in test3.load_json(OUT / "final_engine_rows.json.gz")}; assert set(G) == {r["paper"] for r in R}; top = np.array([r["ai"] for r in R])
+    R = test3.load_json(OUT / "final_rows.json.gz"); G = {r["paper"]: r for r in test3.load_json(OUT / "final_engine_rows.json.gz")}; assert set(G) <= {r["paper"] for r in R}; E = np.array([r["paper"] in G for r in R]); top = np.array([r["ai"] for r in R])
     win = lambda k: np.array([r["win"][k] if r["reachable"] else 0.5 for r in R]); fwd = lambda k: np.array([r["top10"][k] if "top10" in r else 0.0 for r in R]); ok = lambda c: c["ci95"][0] > 0
-    rules = [p + q for p in ("", "title_") for q in RULES]; L, T = "both_logistic", "titles_logistic"; out = {"summary": summary(R), "engine_win": {k: float(np.mean([G[r["paper"]]["win"][k] for r in R])) for k in ("G", "G_without_pool", "P")}}
-    out["vs_engine"] = {k: cluster(win(L) - np.array([G[r["paper"]]["win"][k] for r in R]), top) for k in ("G", "G_without_pool", "P")}
+    rules = [p + q for p in ("", "title_") for q in RULES]; L, T = "both_logistic", "titles_logistic"; out = {"summary": summary(R), "engine_win": {k: float(np.mean([G[r["paper"]]["win"][k] for r in R if r["paper"] in G])) for k in ("G", "G_without_pool", "P")}}
+    out["vs_engine"] = {k: cluster(win(L)[E] - np.array([G[r["paper"]]["win"][k] for r in R if r["paper"] in G]), top[E]) for k in ("G", "G_without_pool", "P")}
     out["reverse_vs"], out["forward_vs"] = ({q: cluster(f(L) - f(q), top) for q in rules} for f in (win, fwd)); out["titles_only_win_vs_chance"] = cluster(win(T) - 0.5, top)
     out["titles_only_vs"] = {n: {q: cluster(f(T) - f(q), top) for q in rules if q.startswith("title_")} for n, f in (("reverse", win), ("forward", fwd))}
     out["mark1_beats_engine"], out["mark2_reverse"], out["mark3_forward"] = ok(out["vs_engine"]["G"]), all(map(ok, out["reverse_vs"].values())), all(map(ok, out["forward_vs"].values()))

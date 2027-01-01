@@ -7,7 +7,12 @@ from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).parent))
 import snapshot as s, test3, test4
-OUT = s.DIR / "titles"
+OUT, NEW = s.DIR / "titles", test4.CUT != 2008
+MORE = s.DIR / f"titles_2009_{test4.CUT}"        # a later cut-off only adds the missing years
+
+
+def paths():
+    return sorted(OUT.glob("*.npz")) + (sorted(MORE.glob("*.npz")) if NEW else [])
 
 
 def norm(t):
@@ -21,7 +26,7 @@ def names():
 
 
 def limits():
-    p = s.DIR.parent / "learning_test4" / "limits.npz"
+    p = test4.RAW / "limits.npz"
     if not p.exists():
         with ProcessPoolExecutor(4) as ex:
             g, o = map(np.concatenate, zip(*((r[0], r[1]) for r in ex.map(test4._sample_one, sorted((s.DIR / "before").glob("*.npz")), chunksize=8))))
@@ -31,12 +36,12 @@ def limits():
 
 def one(job):
     import pyarrow.compute as pc, pyarrow.parquet as pq
-    i, f, lim = job; p = OUT / f"{i:05d}.npz"
+    i, f, lim = job; p = (MORE if NEW else OUT) / f"{i:05d}.npz"
     if p.exists():
         return 0
     wid, year, fld, n, kw = [], [], [], [], []
     for d in ("before", "after"):
-        Z = np.load(s.DIR / d / f"{i:05d}.npz"); y, c = Z["year"], Z["n"].astype(np.int64); k = (Z["field"] > 0) & (c > 1) & (((y >= 1989) & (y <= 2008)) | (y == 2020))
+        Z = np.load(s.DIR / d / f"{i:05d}.npz"); y, c = Z["year"], Z["n"].astype(np.int64); k = (Z["field"] > 0) & (c > 1) & (((y >= 2009) & (y <= test4.CUT)) if NEW else (((y >= 1989) & (y <= 2008)) | (y == 2020)))
         wid.append(Z["wid"][k]); year.append(y[k]); fld.append(Z["field"][k]); n.append(c[k]); kw.append(Z["kw"][np.repeat(k, c)])
     wid, year, fld, n, kw = map(np.concatenate, (wid, year, fld, n, kw)); st = np.cumsum(n) - n; order = np.argsort(wid); sw = wid[order]; hit = np.zeros(len(kw), bool); T = {}; N = names()
     if len(wid):
@@ -50,7 +55,7 @@ def one(job):
                     for z in range(st[q], st[q] + n[q]):
                         if kw[z] >= 0 and N[kw[z]] in tx:
                             hit[z] = True; c += 1
-                    if (year[q] == 2020 and c > 1) or (year[q] <= 2008 and int(o[q]) <= lim.get(int(fld[q]) * 10000 + int(year[q]), -1)):
+                    if (year[q] == 2020 and c > 1) or (year[q] <= test4.CUT and int(o[q]) <= lim.get(int(fld[q]) * 10000 + int(year[q]), -1)):
                         T[int(wid[q])] = title
     tmp = p.with_suffix(".tmp")
     with open(tmp, "wb") as fh:
@@ -59,7 +64,7 @@ def one(job):
 
 
 if __name__ == "__main__":
-    OUT.mkdir(exist_ok=True); lim = limits(); names(); t = time.time(); F = s.files("works")["files"]
+    (MORE if NEW else OUT).mkdir(exist_ok=True); lim = limits(); names(); t = time.time(); F = s.files("works")["files"]
     jobs = sorted(((i, f, lim) for i, f in enumerate(F)), key=lambda j: -j[1]["meta"]["content_length"])
     if len(sys.argv) > 1:
         jobs = jobs[:int(sys.argv[1])]
