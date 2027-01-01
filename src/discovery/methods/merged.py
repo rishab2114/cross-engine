@@ -1,6 +1,7 @@
 """EXPERIMENTAL method "merged": the learned link model and the shared-neighbours rule on titles, averaged 50/50.
 
 It passed learning test 7 (experiments/learning_test/PROTOCOL_7.md): papers up to 2015, real cross-field papers of 2020.
+On a larger random pool (PROTOCOL_8.md, 10,000 papers) it missed one of four marks, and the learned model alone did better overall.
 It runs the tested code in experiments/learning_test on the public OpenAlex snapshot files in data/raw, which are not in the
 repository. Differences from G: takes a topic (not a question), looks at every concept of another field, and calls a pair new
 only if no work in the whole snapshot up to the year carries both. Methods G, P, R, RN and B are not touched.

@@ -1383,3 +1383,9 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - The pass does not rest on place names (26.6% without them), which the command hides.
 - New command: `discover merged --topic "..." [--check "..."]`, `src/discovery/methods/merged.py`. Old methods are unchanged. Needs local snapshot files.
 - Open: no person has judged the ideas. First lists for 2024 look mixed.
+
+## 1 January 2027: learning test 8, 10,000 random papers from a pool of 174,462 (Claude)
+- Frozen methods, papers to 2015, real papers of 2016-2024 without 2020. **Merged fails: 3 of 4 marks.** It misses against shuffled pairings by 0.4 (80.2% against 80.6% for path on titles); passes similar-popularity (89.6%), top 10 (28.1% against 20.6%) and years (8 of 8).
+- **The learned method alone beats all 12 simple rules on all four measures** (88.5%, 81.6%, 89.7%, top 10 31.5%). Found after the verdict, though the method was fixed in test 5.
+- The similar-popularity check used in tests 5-7 flatters title rules; shuffled pairings are the fairer check.
+- The engine command still uses the merged score. Switching it to the learned score is the owner's call. Record: `experiments/learning_test/PROTOCOL_8.md`.

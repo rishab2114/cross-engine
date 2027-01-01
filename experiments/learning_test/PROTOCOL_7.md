@@ -67,3 +67,5 @@ For some topics the top of the list is countries ("congestion + Japan"). That is
 - Linking topics that are place names are not used in the evidence path: two subjects studied in one city are not connected by that.
 - Built for papers up to 2024 on 1 January 2027. **First look at two topics ("air pollution", "traffic congestion"): the lists are mixed.** Some entries look worth a question (traffic congestion and autism spectrum disorder, through social interaction). Others look like coincidence (air pollution and goats, through respiratory diseases). This is one reader's impression, not a measurement, and the 2024 version itself is untested: its future has not happened yet.
 - "Never combined" means no work in the snapshot carries both tags. A connection described in other words, or missed by the tagging, can still exist.
+
+**Later finding (test 8, 10,000 papers):** the merge is not the better choice overall. The learned method alone does better against shuffled papers and on the top 10. See `PROTOCOL_8.md`.
