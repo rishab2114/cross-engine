@@ -136,3 +136,12 @@ def test_test4_counts_by_year_band_and_judges_both_ways(tmp_path, monkeypatch):
     r = t4.judge(w, {0: (bs, sc, np.zeros(n - 1))}, {0: gap + born}, {0: gap}, {0: born})
     assert r["forward"]["mean"]["learned"] == 0.7 and r["forward"]["mean"]["path"] == 0 and r["births"] == 3
     assert r["reverse"]["mean"]["learned"] == 1 and r["reverse"]["mean"]["path"] == 0
+
+
+def test_engine_check_counts_only_the_asked_pairs(tmp_path, monkeypatch):
+    import numpy as np, snapshot as s, engine_check as c
+    d = tmp_path / "before"; d.mkdir(); works = [[0, 1], [0, 1, 2], [], [0, 2, -1], [1, 0]]; yr = [2003, 2008, 2008, 2012, 2019]
+    np.savez(d / "0.npz", kw=np.array(sum(works, []), np.int32), n=np.array([len(w) for w in works], np.uint16), year=np.array(yr, np.int16))
+    monkeypatch.setattr(s, "DIR", tmp_path); monkeypatch.setattr(s, "vocab", lambda: (["a", "b", "c"],) * 3)
+    A, B = c.count([(0, 1), (2, 0), (1, 2), (0, 1)], [(0, 2008), (2009, 2019)], ("before",))
+    assert A.tolist() == [2, 1, 1, 2] and B.tolist() == [1, 1, 0, 1]

@@ -2,7 +2,7 @@
 python3 engine_check.py build 2008   the unchanged Engine class on sampled papers of the 14 years up to the cut-off (original titles; no abstracts)
 python3 engine_check.py cases        real 2020 papers whose own title names two topics of different fields, never on one work up to 2019
 python3 engine_check.py check        the unchanged G and P methods on the check cases"""
-import collections, json, pickle, random, sys, time
+import collections, gc, json, multiprocessing, pickle, random, sys, time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import numpy as np
@@ -44,25 +44,50 @@ def _first(names):
     c = collections.Counter(names); return {n: i for i, n in enumerate(names) if c[n] == 1}
 
 
+def _pairs(a):
+    p, home, year = a; names = s.vocab()[1]; Z = np.load(p); tw, n, kw, hit, wid, fld = Z["tw"], Z["n"].astype(np.int64), Z["kw"], Z["hit"], Z["wid"], Z["field"]; st = np.cumsum(n) - n; out = []
+    tt = dict(zip(tw.tolist(), Z["tt"].tobytes().decode().split("\n"))) if len(tw) else {}
+    for i in np.flatnonzero((Z["year"] == year) & np.isin(wid, tw)):
+        q = slice(st[i], st[i] + n[i]); k = [x for x in kw[q][hit[q]].tolist() if x in home]; f = int(fld[i])
+        out += [(int(wid[i]), tt[int(wid[i])], f, a, b) for a in k for b in k if home[a] == f != home[b] and names[a] not in names[b] and names[b] not in names[a]]
+    return out
+
+
+def _count_one(a):
+    p, codes, tops, V, spans = a; Z = np.load(p); y, kw, n = Z["year"], Z["kw"], Z["n"].astype(np.int64); st = np.cumsum(n) - n; w_all = np.repeat(np.arange(len(n)), n)
+    is_top = np.zeros(V + 1, bool); is_top[tops] = True; out = np.zeros((len(spans), len(codes)), np.int32); H = np.flatnonzero(is_top[kw])
+    for h in np.array_split(H, len(H) // 300_000 + 1):
+        if len(h):
+            w = w_all[h]; ln = n[w]; o = kw[np.repeat(st[w] - np.r_[0, np.cumsum(ln)[:-1]], ln) + np.arange(ln.sum())]; c = np.repeat(kw[h].astype(np.int64), ln) * V + o; c[o < 0] = -1
+            k = np.searchsorted(codes, c); k[k == len(codes)] = 0; ok = codes[k] == c; k, yy = k[ok], y[np.repeat(w, ln)[ok]]
+            for s_, (lo, hi) in enumerate(spans):
+                out[s_] += np.bincount(k[(yy >= lo) & (yy <= hi)], minlength=len(codes)).astype(np.int32)
+    return out
+
+
+def count(pairs, spans, folders):
+    """Works in the whole snapshot carrying both tags of each pair, per year span. Only the given pairs are counted."""
+    V = len(s.vocab()[0]); c = np.array([a * V + b for a, b in pairs], np.int64); u, inv = np.unique(c, return_inverse=True); tops = np.unique(u // V); tot = 0
+    with ProcessPoolExecutor(4) as ex:
+        for r in ex.map(_count_one, [(p, u, tops, V, spans) for d in folders for p in sorted((s.DIR / d).glob("*.npz"))], chunksize=8):
+            tot = tot + r
+    return [x[inv] for x in tot]
+
+
 def cases(year=2020, T=2008):
     """One case per paper: topic A from the paper's own field, partner B from another field, both named in the title."""
-    e = load(T); g = e.graph; ids, names, _ = s.vocab(); no = _first(names); home = {no[c]: int(g.home_field(c)) for c in e.concepts if c in no and g.df[c] >= 20}; out = []
-    for p in sorted(titles.OUT.glob("*.npz")):
-        Z = np.load(p); tt = dict(zip(Z["tw"].tolist(), Z["tt"].tobytes().decode().split("\n"))) if len(Z["tw"]) else {}; n = Z["n"].astype(np.int64); st = np.cumsum(n) - n
-        for i in np.flatnonzero((Z["year"] == year) & np.isin(Z["wid"], Z["tw"])):
-            k = [int(x) for x, h in zip(Z["kw"][st[i]:st[i] + n[i]], Z["hit"][st[i]:st[i] + n[i]]) if h and int(x) in home]; f = int(Z["field"][i])
-            out += [(int(Z["wid"][i]), tt[int(Z["wid"][i])], f, a, b) for a in k for b in k if home[a] == f != home[b] and names[a] not in names[b] and names[b] not in names[a]]
-    topics = sorted({c[3] for c in out}); print(len(out), "title pairs,", len(topics), "topics", flush=True); old, = test4.bands(topics, [(0, year - 1)], ("before",))
-    rows = {a: old[a] for a in topics}; out = [c for c in out if rows[c[3]][c[4]] == 0]; random.Random(SEED).shuffle(out); seen, per, C = set(), collections.Counter(), []
+    e = load(T); g = e.graph; ids, names, _ = s.vocab(); no = _first(names); home = {no[c]: int(g.home_field(c)) for c in e.concepts if c in no and g.df[c] >= 20}; del e
+    with ProcessPoolExecutor(4) as ex:
+        out = [x for r in ex.map(_pairs, [(p, home, year) for p in sorted(titles.OUT.glob("*.npz"))], chunksize=16) for x in r]
+    topics = sorted({c[3] for c in out}); print(len(out), "title pairs,", len(topics), "topics", flush=True); n, = count([(c[3], c[4]) for c in out], [(0, year - 1)], ("before",))
+    out = [c for c, k in zip(out, n) if k == 0]; random.Random(SEED).shuffle(out); seen, per, C = set(), collections.Counter(), []
     for w, t, f, a, b in out:
         if w not in seen and (a, b) not in seen and (b, a) not in seen and per[a] < 2:
             seen |= {w, (a, b)}; per[a] += 1; C.append({"paper": f"W{w}", "title": t, "field": f, "a": names[a], "b": names[b], "b_field": home[b], "group": run.group(ids[a])})
     test3.save_json(OUT / "cases.json.gz", C); print(len(C), "cases", collections.Counter(c["group"] for c in C))
 
 
-E = None
-def _init(T):
-    global E; E = load(T)
+E = None        # loaded once in the parent; workers share it by fork
 
 
 def one(c):
@@ -81,13 +106,14 @@ def one(c):
 
 
 def check(groups=(7,), n=200, T=2008, name="check"):
-    C = [c for c in test3.load_json(OUT / "cases.json.gz") if c["group"] in groups][:n]; t = time.time()
-    with ProcessPoolExecutor(4, initializer=_init, initargs=(T,)) as ex:
+    global E; C = [c for c in test3.load_json(OUT / "cases.json.gz") if c["group"] in groups][:n]; t = time.time()
+    E = load(T); gc.freeze()
+    with ProcessPoolExecutor(4, mp_context=multiprocessing.get_context("fork")) as ex:
         R = list(ex.map(one, C))
     print(len(R), "cases", round(time.time() - t), "s"); _, names, _ = s.vocab(); no = _first(names)
-    P = {m: [x for r in R for x in r[m]["pairs"]] for m in "GP"}; B = test4.bands({no[x[0]] for v in P.values() for x in v}, [(0, 2008), (2009, 2020)], ("before", "after")); r = {"cases": len(R), "b_in_engine_pool": float(np.mean([x["b_in_pool"] for x in R]))}
+    P = {m: [x for r in R for x in r[m]["pairs"]] for m in "GP"}; r = {"cases": len(R), "b_in_engine_pool": float(np.mean([x["b_in_pool"] for x in R]))}
     for m, v in P.items():
-        kn, hit = np.array([B[0][no[a]][no[b]] > 0 for a, b in v]), np.array([B[1][no[a]][no[b]] >= 2 for a, b in v])
+        n0, n1 = count([(no[a], no[b]) for a, b in v], [(0, T), (T + 1, 2020)], ("before", "after")); kn, hit = n0 > 0, n1 >= 2
         r[m] = {"found_exact_link": int(sum(x[m]["exact"] for x in R)), "used_b_anywhere": int(sum(x[m]["b_used"] for x in R)), "pairs_suggested": len(v), "already_linked_by_2008": float(kn.mean()), "new_and_combined_by_2020": float((hit & ~kn).mean())}
     for k in ("win", "percentile"):
         M = {q: np.array([x[k][q] for x in R]) for q in R[0][k]}; r[k] = {q: {"mean": float(v.mean()), "median": float(np.median(v)), "ci95": test4.m.boot(v, 1)["ci95"]} for q, v in M.items()}
