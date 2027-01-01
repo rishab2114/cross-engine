@@ -145,3 +145,9 @@ def test_engine_check_counts_only_the_asked_pairs(tmp_path, monkeypatch):
     monkeypatch.setattr(s, "DIR", tmp_path); monkeypatch.setattr(s, "vocab", lambda: (["a", "b", "c"],) * 3)
     A, B = c.count([(0, 1), (2, 0), (1, 2), (0, 1)], [(0, 2008), (2009, 2019)], ("before",))
     assert A.tolist() == [2, 1, 1, 2] and B.tolist() == [1, 1, 0, 1]
+
+
+def test_merged_score_rewards_agreement():
+    import numpy as np, merged as g
+    S = {g.L: np.array([0.9, 0.8, 0.1, 0.2]), g.R: np.array([0.0, 5.0, 6.0, 0.0])}
+    assert int(np.argmax(g.merge(S, 0.5))) == 1 and int(np.argmax(g.merge(S, 1.0))) == 0 and int(np.argmax(g.merge(S, 0.0))) == 2

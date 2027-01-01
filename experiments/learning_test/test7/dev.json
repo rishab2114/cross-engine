@@ -1,0 +1,124 @@
+{
+ "cases": 500,
+ "reachable": 493,
+ "partners": 39064.0,
+ "popularity": {
+  "win": 0.50485,
+  "percentile": 0.890107695770609,
+  "top100": 0.032,
+  "top1000": 0.194,
+  "forward_top10": 0.042
+ },
+ "growing": {
+  "win": 0.48175,
+  "percentile": 0.8401319252634192,
+  "top100": 0.034,
+  "top1000": 0.172,
+  "forward_top10": 0.058800000000000005
+ },
+ "similarity": {
+  "win": 0.6604,
+  "percentile": 0.6526236136824568,
+  "top100": 0.014,
+  "top1000": 0.104,
+  "forward_top10": 0.10540000000000001
+ },
+ "path": {
+  "win": 0.79415,
+  "percentile": 0.8567818619917589,
+  "top100": 0.032,
+  "top1000": 0.232,
+  "forward_top10": 0.1258
+ },
+ "shared": {
+  "win": 0.79825,
+  "percentile": 0.8939936441201003,
+  "top100": 0.088,
+  "top1000": 0.388,
+  "forward_top10": 0.1948
+ },
+ "spread": {
+  "win": 0.7888,
+  "percentile": 0.8851075818397528,
+  "top100": 0.062,
+  "top1000": 0.348,
+  "forward_top10": 0.15619999999999998
+ },
+ "title_popularity": {
+  "win": 0.7193999999999999,
+  "percentile": 0.8854476956162447,
+  "top100": 0.048,
+  "top1000": 0.296,
+  "forward_top10": 0.06080000000000001
+ },
+ "title_growing": {
+  "win": 0.7102,
+  "percentile": 0.8780571412939059,
+  "top100": 0.048,
+  "top1000": 0.27,
+  "forward_top10": 0.0726
+ },
+ "title_similarity": {
+  "win": 0.6582,
+  "percentile": 0.6558705324141895,
+  "top100": 0.008,
+  "top1000": 0.126,
+  "forward_top10": 0.10160000000000002
+ },
+ "title_path": {
+  "win": 0.85525,
+  "percentile": 0.898944862571,
+  "top100": 0.066,
+  "top1000": 0.358,
+  "forward_top10": 0.11
+ },
+ "title_shared": {
+  "win": 0.86145,
+  "percentile": 0.924980965684606,
+  "top100": 0.144,
+  "top1000": 0.528,
+  "forward_top10": 0.1952
+ },
+ "title_spread": {
+  "win": 0.85725,
+  "percentile": 0.9208173530608215,
+  "top100": 0.106,
+  "top1000": 0.48,
+  "forward_top10": 0.164
+ },
+ "both_logistic": {
+  "win": 0.8581,
+  "percentile": 0.9216086712866917,
+  "top100": 0.112,
+  "top1000": 0.436,
+  "forward_top10": 0.2812
+ },
+ "merged_0.25": {
+  "win": 0.873,
+  "percentile": 0.93402233427361,
+  "top100": 0.164,
+  "top1000": 0.528,
+  "forward_top10": 0.246
+ },
+ "merged_0.5": {
+  "win": 0.875,
+  "percentile": 0.9353677835268656,
+  "top100": 0.156,
+  "top1000": 0.522,
+  "forward_top10": 0.2554
+ },
+ "merged_0.75": {
+  "win": 0.8704,
+  "percentile": 0.9320717477577661,
+  "top100": 0.148,
+  "top1000": 0.516,
+  "forward_top10": 0.2682
+ },
+ "merged_rrf": {
+  "win": 0.8749000000000001,
+  "percentile": 0.9356773005985087,
+  "top100": 0.162,
+  "top1000": 0.506,
+  "forward_top10": 0.257
+ }
+}
