@@ -121,4 +121,4 @@ def check(groups=(7,), n=200, T=2008, name="check"):
 
 
 if __name__ == "__main__":
-    {"build": lambda: build(int(sys.argv[2])), "cases": cases, "check": check}[sys.argv[1]]()
+    {"build": lambda: build(int(sys.argv[2])), "cases": cases, "check": check, "final": lambda: check((8, 9), 10**6, 2008, "final_engine")}[sys.argv[1]]()
