@@ -1,0 +1,335 @@
+{
+ "topics": 756,
+ "both_logistic": {
+  "places_in_top10": 0.06005291005291005,
+  "top10_hits": 0.29034391534391535,
+  "top10_hits_without_places": 0.2902116402116402,
+  "most_repeated_without_places": [
+   [
+    "graphene oxide",
+    33
+   ],
+   [
+    "silver nanoparticles",
+    32
+   ],
+   [
+    "ionic liquids",
+    31
+   ],
+   [
+    "prevalence",
+    30
+   ],
+   [
+    "microrna",
+    28
+   ],
+   [
+    "simultaneous determination",
+    27
+   ],
+   [
+    "graphene",
+    26
+   ],
+   [
+    "growth performance",
+    23
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": -0.023677248677248675,
+   "ci95": [
+    -0.034656084656084656,
+    -0.012566137566137565
+   ]
+  }
+ },
+ "title_shared": {
+  "places_in_top10": 0.13505291005291004,
+  "top10_hits": 0.19880952380952382,
+  "top10_hits_without_places": 0.19603174603174606,
+  "most_repeated_without_places": [
+   [
+    "women",
+    102
+   ],
+   [
+    "children",
+    96
+   ],
+   [
+    "breast cancer",
+    86
+   ],
+   [
+    "rats",
+    84
+   ],
+   [
+    "prevalence",
+    62
+   ],
+   [
+    "dogs",
+    56
+   ],
+   [
+    "mice",
+    55
+   ],
+   [
+    "rabbits",
+    53
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": 0.07050264550264551,
+   "ci95": [
+    0.06097883597883598,
+    0.07962962962962963
+   ]
+  }
+ },
+ "shared": {
+  "places_in_top10": 0.023809523809523808,
+  "top10_hits": 0.20423280423280424,
+  "top10_hits_without_places": 0.20277777777777778,
+  "most_repeated_without_places": [
+   [
+    "horses",
+    124
+   ],
+   [
+    "periodontitis",
+    77
+   ],
+   [
+    "animal welfare",
+    71
+   ],
+   [
+    "periodontal disease",
+    69
+   ],
+   [
+    "dental caries",
+    58
+   ],
+   [
+    "brucellosis",
+    57
+   ],
+   [
+    "docosahexaenoic acid",
+    56
+   ],
+   [
+    "omega-3 fatty acids",
+    54
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": 0.06375661375661376,
+   "ci95": [
+    0.05171957671957672,
+    0.07566137566137567
+   ]
+  }
+ },
+ "title_path": {
+  "places_in_top10": 0.021825396825396824,
+  "top10_hits": 0.1134920634920635,
+  "top10_hits_without_places": 0.11137566137566139,
+  "most_repeated_without_places": [
+   [
+    "new species",
+    21
+   ],
+   [
+    "simultaneous estimation",
+    17
+   ],
+   [
+    "simultaneous determination",
+    15
+   ],
+   [
+    "human plasma",
+    11
+   ],
+   [
+    "first record",
+    10
+   ],
+   [
+    "developmental coordination disorder",
+    9
+   ],
+   [
+    "vascular smooth muscle cells",
+    9
+   ],
+   [
+    "growth performance",
+    9
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": 0.15515873015873016,
+   "ci95": [
+    0.14246031746031745,
+    0.16825396825396827
+   ]
+  }
+ },
+ "spread": {
+  "places_in_top10": 0.014153439153439152,
+  "top10_hits": 0.1701058201058201,
+  "top10_hits_without_places": 0.16997354497354497,
+  "most_repeated_without_places": [
+   [
+    "horses",
+    111
+   ],
+   [
+    "periodontitis",
+    70
+   ],
+   [
+    "animal welfare",
+    69
+   ],
+   [
+    "brucellosis",
+    61
+   ],
+   [
+    "docosahexaenoic acid",
+    53
+   ],
+   [
+    "hepatoprotection",
+    53
+   ],
+   [
+    "dental caries",
+    51
+   ],
+   [
+    "omega-3 fatty acids",
+    49
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": 0.09656084656084656,
+   "ci95": [
+    0.0835978835978836,
+    0.10965608465608465
+   ]
+  }
+ },
+ "title_spread": {
+  "places_in_top10": 0.06018518518518518,
+  "top10_hits": 0.16917989417989418,
+  "top10_hits_without_places": 0.1626984126984127,
+  "most_repeated_without_places": [
+   [
+    "prevalence",
+    121
+   ],
+   [
+    "new species",
+    109
+   ],
+   [
+    "children",
+    86
+   ],
+   [
+    "rats",
+    85
+   ],
+   [
+    "simultaneous determination",
+    80
+   ],
+   [
+    "breast cancer",
+    67
+   ],
+   [
+    "women",
+    62
+   ],
+   [
+    "rice",
+    54
+   ]
+  ],
+  "merged_minus_this_without_places": {
+   "diff": 0.10383597883597884,
+   "ci95": [
+    0.09378306878306879,
+    0.11402116402116401
+   ]
+  }
+ },
+ "merged": {
+  "places_in_top10": 0.11891534391534392,
+  "top10_hits": 0.2687830687830688,
+  "top10_hits_without_places": 0.2665343915343915,
+  "most_repeated_without_places": [
+   [
+    "prevalence",
+    64
+   ],
+   [
+    "simultaneous determination",
+    51
+   ],
+   [
+    "horses",
+    47
+   ],
+   [
+    "cats",
+    39
+   ],
+   [
+    "graphene",
+    38
+   ],
+   [
+    "ionic liquids",
+    37
+   ],
+   [
+    "curcumin",
+    36
+   ],
+   [
+    "graphene oxide",
+    35
+   ]
+  ]
+ },
+ "pairs_without_places": 845,
+ "win_without_places": {
+  "both_logistic": 0.8504142011834318,
+  "title_shared": 0.8451775147928994,
+  "shared": 0.7865976331360947,
+  "title_path": 0.8436094674556212,
+  "spread": 0.772396449704142,
+  "title_spread": 0.844792899408284,
+  "merged": 0.8626627218934911
+ },
+ "merged_minus_title_rule_win": {
+  "diff": 0.017485207100591718,
+  "ci95": [
+   0.01141998993871765,
+   0.02346385542168675
+  ]
+ }
+}

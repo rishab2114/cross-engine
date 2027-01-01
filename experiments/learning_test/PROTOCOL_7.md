@@ -48,7 +48,18 @@ Against L alone: +1.4 (0.8 to 2.0) at picking the partner, and **−2.1 (−3.4 
 - These cases were picked in the same draw as test 6's. Topics from groups 7–9 had been used in test 5 at the 2008 cut-off; their papers and pairs were left out.
 - As before: modern tag vocabulary, no abstracts, and "combined later" does not mean "good idea".
 
-**Recheck** (`merged.py redraw`): see the line below.
+**Recheck** (`merged.py redraw`, new random partners, top 10 recounted): same conclusion.
+- merged first draw 86.5 | new draw 86.9 | top 10 27.2
+- both_logistic first draw 85.1 | new draw 85.4 | top 10 29.3
 - title_shared first draw 84.9 | new draw 85.3 | top 10 20.2
-- 
-- [exited with code 0]
+
+### Side check: place names (`places_check.py`, `test7/places_check.json`; after the verdict, not a mark)
+For some topics the top of the list is countries ("congestion + Japan"). That is a study setting, not an idea, yet it counts as a hit when papers combine them.
+- Places fill 11.9% of the merged top 10 on average (L 6.0%, title rule 13.5%).
+- With places removed the merged top 10 still holds: 26.7% against 26.9% (756 topics that are not places). It stays ahead of all five simple rules checked, the closest by 6.4 points (5.2 to 7.6).
+- Pairs without a place on either side (845): the real partner wins 86.3% against 84.5% for the title rule, +1.7 (1.1 to 2.3).
+- So the pass does not rest on place names. The engine command hides them by default.
+- Other very general partners remain common ("prevalence", "graphene", "cats"). Nothing filters those.
+
+### In the engine (experimental)
+`discover merged --topic "..."` (`src/discovery/methods/merged.py`). Methods G, P, R, RN and B are unchanged. On six test 7 cases the command gives the same place to the real partner as the test did. It needs the snapshot files, which are not in the repository.

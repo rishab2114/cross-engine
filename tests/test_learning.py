@@ -151,3 +151,17 @@ def test_merged_score_rewards_agreement():
     import numpy as np, merged as g
     S = {g.L: np.array([0.9, 0.8, 0.1, 0.2]), g.R: np.array([0.0, 5.0, 6.0, 0.0])}
     assert int(np.argmax(g.merge(S, 0.5))) == 1 and int(np.argmax(g.merge(S, 1.0))) == 0 and int(np.argmax(g.merge(S, 0.0))) == 2
+
+
+def test_place_names_are_recognised():
+    from places import is_place
+    assert all(map(is_place, ["japan", "new york city", "sub-saharan africa", "Turkey energy policy", "indo-gangetic plain"]))
+    assert not any(map(is_place, ["graphene", "moral hazard", "oral mucositis", "congestion pricing", "guinea pigs", "children"]))
+
+
+def test_merged_command_finds_topics_and_suggests_close_ones():
+    import pytest
+    from discovery.methods import merged
+    assert merged.find_topic(["congestion", "air quality"], " Air Quality ") == 1
+    with pytest.raises(SystemExit, match="air quality"):
+        merged.find_topic(["congestion", "air quality"], "air qualty")

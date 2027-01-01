@@ -2,6 +2,7 @@
 
     discover guided  --question "..." [--fields economics transport] [--method G|P|R|RN|B]
     discover explore --concepts "Congestion pricing" "Air quality" [--fields ...]
+    discover merged  --topic "congestion pricing" [--check "air quality"] [--year 2024] [--build]   (experimental)
     discover export  --ideas results/shortlist.json --out shortlist.md
 
 Without ANTHROPIC_API_KEY the LLM writing step is saved as a job file (the
@@ -88,8 +89,17 @@ def main() -> None:
     x = sub.add_parser("explore"); x.add_argument("--concepts", nargs="+", required=True)
     x.add_argument("--fields", nargs="*"); x.add_argument("--out", default="results/shortlist.json")
     ex = sub.add_parser("export"); ex.add_argument("--ideas", required=True); ex.add_argument("--out", required=True)
+    mg = sub.add_parser("merged", help="experimental: cross-field ideas for one topic (learning test 7)")
+    mg.add_argument("--topic", required=True); mg.add_argument("--check", help="judge one partner topic instead of listing ideas")
+    mg.add_argument("--year", type=int, default=2024); mg.add_argument("-n", type=int, default=10); mg.add_argument("--places", action="store_true", help="also list countries, regions and cities")
+    mg.add_argument("--build", action="store_true", help="build the saved state first")
+    mg.add_argument("--out", default="results/shortlist.json")
     a = ap.parse_args()
 
+    if a.cmd == "merged":
+        from .methods import merged
+        merged.main(a)
+        return
     if a.cmd == "export":
         export(json.loads(Path(a.ideas).read_text()), Path(a.out))
         return
