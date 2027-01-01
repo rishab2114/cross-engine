@@ -43,3 +43,17 @@ Newness and hits here were judged inside economics only, and topics differ betwe
 
 ## Running log
 - **31 Dec, 07:14 UTC:** rules, code and tests written. The training and ranking step was dry-run on economics papers already held. No paper from any new field has been fetched; only yearly paper counts per field, plus one 200-paper page from Medicine 2015 to check that sampling works (not saved or looked at). OpenAlex then refused further requests: the free daily budget it says our key shares with other accounts was used up, although this project had spent $0.07. Next: `python3 test3.py verify` (lookup must match test 2's saved counts), then `before`.
+- **1 Jan, 07:00 UTC:** OpenAlex's API refused again, 11 minutes after its reset. This key's own use that day was $0.0001; the budget shared with other accounts was gone.
+
+## Amendment 1 (1 January 2027, before any new-field data was extracted or seen)
+**Data source changes from the API to OpenAlex's free public snapshot** (release of 14 October 2026). OpenAlex publishes it for anyone to download, with no account or key, under CC0. Only the needed columns are read, about 5% of the files. One file was read to test the code; only its field totals were looked at.
+
+What this changes:
+- **Abstract condition dropped.** The snapshot has no small "has abstract" column, and reading the abstracts would mean hundreds of GB. Papers are random English articles, with or without an abstract. OpenAlex's expansion corpus is left out, as in the API.
+- **Sampling:** the 10,000 papers are those with the smallest fixed scramble of their id, per field and year.
+- **Newness and hits** are counted over every work in the snapshot, in any field. 2020–2024 works are extracted in a separate pass, which the code allows only after all 25 fields' picks are committed.
+- **Extra check before use:** links up to 2019 for test 2's 100 topics must agree with the API counts saved then, at least 95% in both directions. If not, the run stops.
+- 2024 may be slightly less complete in an October 2026 release than in the live API. This affects every method equally.
+
+Unchanged: fields, topics, method, sample size, hit rule, pass marks, one final run.
+

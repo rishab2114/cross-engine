@@ -100,15 +100,10 @@ def test_test2_result_can_be_saved():
     assert json.loads(json.dumps(test2.judge(L, O), default=bool))["PASS"] is False      # all methods tie, so nothing passes
 
 
-def test_test3_walks_past_linked_pairs_and_needs_breadth(monkeypatch):
+def test_test3_walks_past_linked_pairs_and_needs_breadth():
     import test3 as t3
-    asked = []
-    def fake(k, ps, window):
-        assert window == "-2019"; asked.append(ps); return {p: int(int(p) < 15) for p in ps}      # partners 0-14 already linked
-    monkeypatch.setattr(t3, "links", fake); known = {}; lst = [str(i) for i in range(60)]
-    got = t3.newness(("k", {"gate1|path": lst, "random": lst[::-1], "short": lst[:18]}), known)
+    lst = [str(i) for i in range(60)]; got = t3.choose({"gate1|path": lst, "random": lst[::-1], "short": lst[:18]}, {p: int(int(p) < 15) for p in lst})   # 0-14 already linked
     assert got["gate1|path"] == [str(i) for i in range(15, 25)] and len(got["random"]) == 20 and got["short"] == ["15", "16", "17"]
-    n = len(asked); t3.newness(("k", {"gate1|path": lst}), known); assert len(asked) == n                 # finished checks are kept
     def world(won):
         P, O = {}, {}
         for i, f in enumerate(t3.FIELDS):
@@ -119,9 +114,10 @@ def test_test3_walks_past_linked_pairs_and_needs_breadth(monkeypatch):
     assert world(18)["PASS"] and not world(17)["PASS"] and world(17)["mark1_average"]["pass"] and len(t3.FIELDS) == 25
 
 
-def test_test3_lookup_counts_works_per_partner(monkeypatch):
-    import test3 as t3
-    w = lambda i, *ks: {"id": i, "keywords": [{"id": "https://openalex.org/keywords/" + k} for k in ks]}
-    pages = [{"meta": {"count": 3, "next_cursor": "b"}, "results": [w("1", "k", "a"), w("2", "k", "a", "b", "z")]}, {"meta": {"count": 3, "next_cursor": "c"}, "results": [w("3", "k", "b", "a")]}]
-    monkeypatch.setattr(t3.fetch, "call", lambda p: pages.pop(0))
-    assert t3.links("k", ["a", "b", "c"], "2020-2024") == {"a": 3, "b": 2, "c": 0} and not pages
+def test_snapshot_cotags_count_shared_works(tmp_path, monkeypatch):
+    import numpy as np, snapshot as s
+    d = tmp_path / "before"; d.mkdir(); works = [[0, 1], [2], [], [0, 1, 3, -1], [1, 3]]
+    np.savez(d / "0.npz", kw=np.array(sum(works, []), np.int32), n=np.array([len(w) for w in works], np.uint16))
+    monkeypatch.setattr(s, "DIR", tmp_path); monkeypatch.setattr(s, "vocab", lambda: (["a", "b", "c", "d"],) * 3)
+    C = s.cotags("before", [0, 3], workers=1)
+    assert C[0].tolist() == [2, 2, 0, 1] and C[3].tolist() == [1, 2, 0, 2]

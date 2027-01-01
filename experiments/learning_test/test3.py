@@ -1,14 +1,14 @@
-"""Learning test 3 (PROTOCOL_3.md): the same method on 25 unseen fields.
-python3 test3.py verify    check the lookup against test 2's saved counts, before anything else
-python3 test3.py before    per field: sample papers <= 2019, train, rank, drop already-linked pairs, save picks. Repeat daily.
-python3 test3.py outcomes  only once all 25 fields' picks are saved and committed. Repeat until complete.
+"""Learning test 3 (PROTOCOL_3.md, amendment 1): the same method on 25 unseen fields, read from OpenAlex's free public snapshot.
+python3 test3.py extract   papers to 2019 only
+python3 test3.py verify    the lookup must agree with test 2's saved counts up to 2019
+python3 test3.py before    sample each field, train, rank, drop already-linked pairs, save picks
+python3 test3.py outcomes  only once all 25 fields' picks are committed: extract 2020-2024 and count
 python3 test3.py test      once"""
-import gzip, hashlib, json, subprocess, sys, time
-from concurrent.futures import ThreadPoolExecutor
+import gzip, json, subprocess, sys
 from pathlib import Path
 import joblib, numpy as np, scipy.sparse as sp
 H = Path(__file__).parent; sys.path.insert(0, str(H))
-import explore, fetch, model as m, run
+import explore, fetch, model as m, run, snapshot
 SEED, PER_YEAR, TOPICS, DEPTH, STEP = 20261231, 10_000, 60, 400, 20
 SIX = m.SIMPLE + ["spread"]; ALL = SIX + ["learned", "transferred"]; NEED = 18
 FIELDS = {11: "Agricultural and Biological Sciences", 12: "Arts and Humanities", 13: "Biochemistry, Genetics and Molecular Biology",
@@ -31,24 +31,33 @@ def save_json(p, d):
     t.replace(p)
 
 
-def sample(f, y):
-    """Up to 10,000 random English articles with abstracts from field f in year y, keywords only."""
-    assert y <= 2019
-    p = RAW / f"{f}_{y}.gz"
-    if p.exists():
+def order(wid):
+    """Fixed pseudo-random order of works (splitmix64 of the id and the seed); a sample is the first 10,000."""
+    with np.errstate(over="ignore"):
+        z = wid.astype(np.uint64) + np.uint64(SEED) * np.uint64(0x9E3779B97F4A7C15)
+        z = (z ^ (z >> np.uint64(30))) * np.uint64(0xBF58476D1CE4E5B9); z = (z ^ (z >> np.uint64(27))) * np.uint64(0x94D049BB133111EB)
+        return z ^ (z >> np.uint64(31))
+
+
+def samples():
+    """Up to 10,000 random English articles per field and year, 2000-2019, as keyword lists."""
+    if (RAW / "done").exists():
         return
-    flt = f"primary_topic.field.id:{f},publication_year:{y},{fetch.corpus.BASE_FILTER}" + (",primary_topic.subfield.id:!3313" if f == 33 else "")
-    rows, page, want = {}, 1, None
-    while want is None or (page - 1) * 200 < want:
-        d = fetch.call({"filter": flt, "sample": PER_YEAR, "seed": SEED, "per_page": 200, "page": page, "select": "id,keywords"}); want = d["meta"]["count"]; page += 1
-        for w in d["results"]:
-            rows[w["id"]] = "\x1e".join(sorted({k["id"].rsplit("/", 1)[-1] + "\x1f" + k["display_name"].lower() for k in w["keywords"] or []}))
-    if len(rows) < 0.98 * want:
-        raise RuntimeError(f"{f} {y}: got {len(rows)} of {want}")
-    RAW.mkdir(parents=True, exist_ok=True); t = p.with_suffix(".tmp")
-    with gzip.open(t, "wt") as fh:
-        fh.writelines(rows[i] + "\n" for i in sorted(rows))
-    t.replace(p)
+    ids, names, _ = snapshot.vocab(); keep = {}
+    for p in sorted((snapshot.DIR / "before").glob("*.npz")):
+        Z = np.load(p); y, f, n, kw = Z["year"], Z["field"], Z["n"].astype(np.int64), Z["kw"]; st = np.r_[0, np.cumsum(n)]; assert not len(y) or y.max() <= 2019
+        o = order(Z["wid"]); g = np.where((f > 0) & (y >= 2000), f.astype(int) * 10000 + y, 0)
+        for c in np.unique(g[g > 0]):
+            if c // 10000 in FIELDS:
+                q = np.flatnonzero(g == c); q = q[np.argsort(o[q])[:PER_YEAR]]
+                keep[c] = sorted(keep.get(c, []) + [(int(o[i]), kw[st[i]:st[i + 1]].tobytes()) for i in q])[:PER_YEAR]
+    RAW.mkdir(parents=True, exist_ok=True)
+    for f in FIELDS:
+        for y in range(2000, 2020):
+            with gzip.open(RAW / f"{f}_{y}.gz", "wt") as fh:
+                for _, b in keep.get(f * 10000 + y, []):
+                    fh.write("\x1e".join(ids[k] + "\x1f" + names[k] for k in np.frombuffer(b, np.int32) if k >= 0) + "\n")
+    (RAW / "done").write_text("")
 
 
 def load(f):
@@ -86,31 +95,16 @@ def rank(f):
     return {"field": FIELDS[f], "papers": len(yr), "train_rows": len(y), "train_hits": int((y >= 2).sum()), "vocab": len(t.vocab), "topics": T}
 
 
-def links(k, partners, window):
-    """Works in the window, any field, carrying k and each partner. Lists the works that carry k and any partner, and counts."""
-    got = dict.fromkeys(partners, 0)
-    for i in range(0, len(partners), 100):
-        ps, cur, seen, want = partners[i:i + 100], "*", set(), None
-        while cur:
-            d = fetch.call({"filter": f"keywords.id:{k},keywords.id:{'|'.join(ps)},publication_year:{window}", "per_page": 200, "cursor": cur, "select": "id,keywords"})
-            want = d["meta"]["count"] if want is None else want
-            for w in d["results"]:
-                if w["id"] not in seen:
-                    seen.add(w["id"])
-                    for p in {x["id"].rsplit("/", 1)[-1] for x in w["keywords"]} & set(ps):
-                        got[p] += 1
-            cur = d["meta"].get("next_cursor") if d["results"] and len(seen) < want else None
-        if len(seen) < 0.99 * want:
-            raise RuntimeError(f"{k}: got {len(seen)} of {want} works")
-    return got
-
-
 def verify():
-    """Before any new field is fetched: the lookup must reproduce test 2's saved 2020-2024 counts (made with a different query)."""
-    O = json.loads((H / "test2_outcomes.json").read_text()); c0 = fetch.oa.spent_today_usd(); bad = n = 0
-    for k in list(O)[:6]:
-        g = links(k, sorted(O[k]), "2020-2024"); n += len(g); bad += sum(g[p] != O[k][p] for p in g)
-    print(n, "pairs compared,", bad, "differ; cost", round(fetch.oa.spent_today_usd() - c0, 4))
+    """Agreement with test 2's saved worldwide counts to 2019 (live API, other query). Fixed bar: 95% both ways."""
+    B = json.load(gzip.open(H / "test2_before.json.gz", "rt")); ids = snapshot.vocab()[0]; no = {k: i for i, k in enumerate(ids)}
+    C = snapshot.cotags("before", [no[k] for k in B if k in no]); a = b = both = same = 0
+    for k, d in B.items():
+        row = C[no[k]] if k in no else np.zeros(len(ids), int); s = {ids[i] for i in np.flatnonzero(row)} - {k}; w = set(d) - {k}; a += len(w); b += len(s); both += len(w & s)
+        same += sum(int(row[no[x]]) == d[x] for x in w & s)
+    r = {"topics": len(B), "topics_missing": sum(k not in no for k in B), "api_links_found": both / a, "snapshot_links_in_api": both / b, "equal_counts": same / both}
+    r["pass"] = min(r["api_links_found"], r["snapshot_links_in_api"]) >= 0.95
+    OUT.mkdir(exist_ok=True); (OUT / "verify.json").write_text(json.dumps(r, indent=1)); print(r)
 
 
 def first_new(lst, known, n=10):
@@ -126,38 +120,25 @@ def first_new(lst, known, n=10):
     return out, ask
 
 
-def newness(topic, known):
-    """Check partners against all OpenAlex works to 2019 until every list has its 10 new ones. `known` keeps finished checks."""
-    k, L = topic
-    while True:
-        ask = sorted({p for q, v in L.items() for p in first_new(v, known, 20 if q == "random" else 10)[1]})
-        if not ask:
-            return {q: first_new(v, known, 20 if q == "random" else 10)[0] for q, v in L.items()}
-        known.update(links(k, ask, "-2019"))
+def choose(L, known):
+    return {q: first_new(v, known, 20 if q == "random" else 10)[0] for q, v in L.items()}
 
 
 def before():
-    for f in sorted(FIELDS, key=lambda f: hashlib.sha256(f"{SEED}:{f}".encode()).hexdigest()):
-        fin, tmp = OUT / f"{f}_picks.json.gz", OUT / f"{f}_part.json.gz"
-        if fin.exists():
-            continue
-        R = load_json(tmp)
-        try:
-            if R is None:
-                with ThreadPoolExecutor(8) as ex:
-                    list(ex.map(lambda y: sample(f, y), range(2000, 2020)))
-                R = rank(f); R["known"] = {k: {} for k in R["topics"]}; save_json(tmp, R)
-            try:
-                with ThreadPoolExecutor(8) as ex:
-                    P = list(ex.map(lambda k: newness((k, R["topics"][k]["lists"]), R["known"][k]), R["topics"]))
-            finally:
-                save_json(tmp, R)
-        except fetch.oa.BudgetExceeded as e:
-            print("stopped:", e); break
-        T = {k: {"name": t["name"], "picks": p, "labels": {x: t["labels"][x] for v in p.values() for x in v}} for (k, t), p in zip(R["topics"].items(), P)}
-        save_json(fin, {**{k: v for k, v in R.items() if k not in ("topics", "known")}, "topics": T}); tmp.unlink()
-        print(f, FIELDS[f], "topics", len(T), "short lists", sum(len(v) < 10 for t in T.values() for v in t["picks"].values()), "spent", round(fetch.oa.spent_today_usd(), 3), flush=True)
-    print(len(list(OUT.glob("*_picks.json.gz"))), "of 25 fields locked; spent today", round(fetch.oa.spent_today_usd(), 3))
+    assert json.loads((OUT / "verify.json").read_text())["pass"]; samples(); ids = snapshot.vocab()[0]; no = {k: i for i, k in enumerate(ids)}; R = {}
+    for f in FIELDS:
+        p = RAW / f"{f}_ranked.json.gz"
+        if not p.exists():
+            save_json(p, rank(f))
+        R[f] = load_json(p); print(f, FIELDS[f], {k: v for k, v in R[f].items() if k not in ("topics", "field")}, "topics", len(R[f]["topics"]), flush=True)
+    C = snapshot.cotags("before", {no[k] for r in R.values() for k in r["topics"]})
+    for f, r in R.items():
+        T = {}
+        for k, t in r["topics"].items():
+            row = C[no[k]]; pk = choose(t["lists"], {x: int(row[no[x]]) for v in t["lists"].values() for x in v})
+            T[k] = {"name": t["name"], "picks": pk, "labels": {x: t["labels"][x] for v in pk.values() for x in v}}
+        save_json(OUT / f"{f}_picks.json.gz", {**{k: v for k, v in r.items() if k != "topics"}, "topics": T})
+        print(f, "lists short of 10:", sum(len(v) < 10 for t in T.values() for v in t["picks"].values()))
 
 
 def locked():
@@ -167,21 +148,14 @@ def locked():
 
 def outcomes():
     P = locked(); dirty = subprocess.run(["git", "status", "--porcelain", "--", str(OUT)], capture_output=True, text=True, cwd=H).stdout
-    assert "_picks" not in dirty, "commit every field's picks first"
-    F = OUT / "outcomes.json.gz"; O = load_json(F) or {}; todo = [(f, k) for f in P for k in P[f]["topics"] if f"{f}|{k}" not in O]
-
-    def job(x):
-        f, k = x
-        try:
-            O[f"{f}|{k}"] = links(k, sorted({p for v in P[f]["topics"][k]["picks"].values() for p in v}), "2020-2024")
-        except fetch.oa.BudgetExceeded:
-            pass
-    try:
-        with ThreadPoolExecutor(8) as ex:
-            list(ex.map(job, todo))
-    finally:
-        save_json(F, O)
-    print(len(O), "topics done,", len(todo) - sum(f"{f}|{k}" in O for f, k in todo), "left; spent today", round(fetch.oa.spent_today_usd(), 3))
+    assert not dirty, "commit every field's picks first"
+    snapshot.extract("after", 2020, 2024); ids = snapshot.vocab()[0]; no = {k: i for i, k in enumerate(ids)}
+    C = snapshot.cotags("after", {no[k] for r in P.values() for k in r["topics"]})
+    O = {}
+    for f, r in P.items():
+        for k, t in r["topics"].items():
+            row = C[no[k]]; O[f"{f}|{k}"] = {p: int(row[no[p]]) for p in sorted({p for v in t["picks"].values() for p in v})}
+    save_json(OUT / "outcomes.json.gz", O); print(len(O), "topics done")
 
 
 def judge(P, O):
@@ -212,4 +186,4 @@ def test():
 
 
 if __name__ == "__main__":
-    {"verify": verify, "before": before, "outcomes": outcomes, "test": test}[sys.argv[1]]()
+    {"extract": lambda: snapshot.extract("before", 0, 2019), "verify": verify, "before": before, "outcomes": outcomes, "test": test}[sys.argv[1]]()
