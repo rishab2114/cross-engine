@@ -32,3 +32,4 @@ Stand in 2003, links born in 2008, 300 topics, one set-up tried. Forward: learne
 - Topics share partners, so the intervals may be somewhat too narrow.
 
 ## Running log
+- **1 Jan, before reading any later paper:** the rules (`04d20fd`) were pushed first, then the model was trained and the picks saved. Only **416** unused topics met the conditions, not 600, so all 416 are used. Each has about 37,600 possible partners.
