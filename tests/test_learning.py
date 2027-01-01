@@ -121,3 +121,18 @@ def test_snapshot_cotags_count_shared_works(tmp_path, monkeypatch):
     monkeypatch.setattr(s, "DIR", tmp_path); monkeypatch.setattr(s, "vocab", lambda: (["a", "b", "c", "d"],) * 3)
     C = s.cotags("before", [0, 3], workers=1)
     assert C[0].tolist() == [2, 2, 0, 1] and C[3].tolist() == [1, 2, 0, 2]
+
+
+def test_test4_counts_by_year_band_and_judges_both_ways(tmp_path, monkeypatch):
+    import numpy as np, types, snapshot as s, test4 as t4
+    d = tmp_path / "before"; d.mkdir(); works = [[0, 1], [0, 1, 2], [], [0, 2, -1], [0, 1]]; yr = [2003, 2008, 2008, 2020, 2021]
+    np.savez(d / "0.npz", kw=np.array(sum(works, []), np.int32), n=np.array([len(w) for w in works], np.uint16), year=np.array(yr, np.int16))
+    monkeypatch.setattr(s, "DIR", tmp_path); monkeypatch.setattr(s, "vocab", lambda: (["a", "b", "c"],) * 3)
+    A, B = t4.bands([0, 2], [(0, 2008), (2009, 2020)])
+    assert A[0].tolist() == [2, 2, 1] and B[0].tolist() == [1, 0, 1] and A[2].tolist() == [1, 1, 1] and B[2].tolist() == [1, 0, 1]
+    n = 60; num = np.arange(n); gap, born = np.zeros(n, int), np.zeros(n, int); born[1:4] = 2; gap[4:8] = 2
+    w = types.SimpleNamespace(num=num, home=np.array([11] + [12] * (n - 1)), domain=np.array(["life"] + ["social"] * (n - 1)), s=types.SimpleNamespace(rec=np.full(n, 5)))
+    bs = np.arange(1, n); sc = np.zeros((7, n - 1), np.float32); sc[:6] = np.arange(n - 1); sc[6] = -np.arange(n - 1)   # learned ranks 1,2,3,... first; the rules rank them last
+    r = t4.judge(w, {0: (bs, sc, np.zeros(n - 1))}, {0: gap + born}, {0: gap}, {0: born})
+    assert r["forward"]["mean"]["learned"] == 0.7 and r["forward"]["mean"]["path"] == 0 and r["births"] == 3
+    assert r["reverse"]["mean"]["learned"] == 1 and r["reverse"]["mean"]["path"] == 0
