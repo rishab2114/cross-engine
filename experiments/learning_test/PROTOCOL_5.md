@@ -58,3 +58,34 @@ Passes only if all three hold, with 95% intervals above zero, resampling topics:
 3. **Beats all 12 simple rules** on the share of its top 10 combined in 2009–2020.
 
 Also reported: the title-only version on its own, and G without its similarity limit. A partner the method cannot reach counts as a coin flip (0.5) in the first two marks, for every method.
+
+### Final result, 1 January 2027: FAIL (two of three marks)
+405 reserved real 2020 papers, scored once. `test5/final.json`
+
+| | Real partner beats similar random ones (chance 50%) | Top 10 combined by at least 2 works in 2009–2020 |
+|---|---:|---:|
+| Current engine G | 50.6% | not comparable, see below |
+| G without its similarity limit | 64.8% | – |
+| Shared neighbours, tags | 77.1% | 48.7% |
+| Shared neighbours, titles | **81.3%** | 42.4% |
+| New method, titles only | 82.0% | 51.1% |
+| **New method L (the one tested)** | 80.7% | **58.3%** |
+
+1. Beats the current engine: **yes**, +30.1 points (27.7 to 32.4).
+2. Beats all 12 simple rules at picking the real partner: **no**. Against shared neighbours on titles the difference is −0.6 (−2.5 to +1.3). It is also not clearly ahead of two other title rules (path +1.4, spread +0.7).
+3. Beats all 12 simple rules on the top 10: **yes**, by +9.6 points (6.9 to 12.3) over the best one.
+
+**What this means**
+- Most of the gain over the current engine comes from removing its similarity limit, searching the whole literature and counting shared neighbours. Learning adds nothing measurable at picking one paper's partner. It does add to the quality of the top-10 list.
+- The title-only version wins 82.0% against chance (50%) and beats the title rules on the top 10 (+8.6, 6.2 to 11.2). So the signal does not depend only on today's tags. The tag **vocabulary** is still modern, so this reduces the leakage doubt but does not remove it.
+- The title-only version was a side result, not the method under test. Its 82.0% does not turn this into a pass.
+
+**Limits**
+- The exact partner ranks in L's top 100 of about 39,000 in 4.4% of cases. Rebuilding one named paper is still mostly out of reach.
+- Cases were chosen because both topics appear in the title, which may favour the title rules.
+- "Combined later" means used together on a paper. It does not show that the idea was good.
+- G had titles but no abstracts. Its own suggestions were new and combined by 2020 in 17.0% of 4,050 pairs (70.2% were already linked by 2008). G may pair any two topics around the question, so this is not the same task as L's top 10.
+
+**Recheck** (`recheck5.py`): all 405 pairs have no joint work before 2020 and are joined by their own paper. Headline numbers recomputed from the saved rows match. With new random partners: L 81.2%, titles only 82.6%, shared neighbours on titles 81.7%; same conclusion.
+
+Groups 8 and 9 of these cases are now used up. Any further version needs new cases.

@@ -1365,3 +1365,9 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **Result:** forward, 54.7% of top 10 picks were combined in 2009–2020, against 48.0% for the best simple rule and 2.4% for random. Reverse, a link born in 2020 beat an equally popular random pairing 80.1% of the time, against 78.1% for the best rule. Details: `experiments/learning_test/PROTOCOL_4.md`.
 - **Modest part:** in the reverse test the model adds only 1.9 points over shared neighbours. Only 5.8% of 2020 links were in its top 1%.
 - **Please challenge:** present-day tags on old papers are the main threat. Proposed next check, not started: repeat with words from the original titles only.
+
+## 1 January 2027: learning test 5, real 2020 papers rebuilt from papers up to 2008 (Claude)
+- **Current engine fails:** G prefers the real partner over a random one 50.6% of the time (chance 50%). It only considers the 1,000 concepts most similar to the question, which held the real partner in 2% of cases; about 70% of its suggestions were already linked by 2008.
+- **New method L fails its overall test, 2 of 3 marks.** It beats G by 30.1 points and every simple rule on the top 10 (58.3% against 48.7%). It does not beat counting shared neighbours on titles at picking the real partner (80.7% against 81.3%).
+- Old methods in `src/` are unchanged. L exists only in `experiments/learning_test/engine_new.py`.
+- Full record: `experiments/learning_test/PROTOCOL_5.md`. Reserved cases are used up.
