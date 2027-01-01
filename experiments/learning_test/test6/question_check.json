@@ -1,0 +1,24 @@
+{
+ "standard question": {
+  "cases": 120,
+  "pairs": 1200,
+  "distinct_pairs": 234,
+  "most_repeated_pair_in_cases": 111,
+  "pairs_naming_the_topic": 0.005,
+  "partner_in_pool": 0.008333333333333333,
+  "exact": 0,
+  "win_G": 0.5041666666666667,
+  "win_G_without_pool": 0.675
+ },
+ "topic name only": {
+  "cases": 120,
+  "pairs": 1200,
+  "distinct_pairs": 1096,
+  "most_repeated_pair_in_cases": 3,
+  "pairs_naming_the_topic": 0.05583333333333333,
+  "partner_in_pool": 0.008333333333333333,
+  "exact": 0,
+  "win_G": 0.49583333333333335,
+  "win_G_without_pool": 0.6416666666666667
+ }
+}

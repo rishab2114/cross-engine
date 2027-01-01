@@ -1371,3 +1371,9 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **New method L fails its overall test, 2 of 3 marks.** It beats G by 30.1 points and every simple rule on the top 10 (58.3% against 48.7%). It does not beat counting shared neighbours on titles at picking the real partner (80.7% against 81.3%).
 - Old methods in `src/` are unchanged. L exists only in `experiments/learning_test/engine_new.py`.
 - Full record: `experiments/learning_test/PROTOCOL_5.md`. Reserved cases are used up.
+
+## 1 January 2027: learning test 6, same test with papers up to 2015 (Claude)
+- Owner asked for a 2015 cut-off. 1,335 fresh 2020 papers. **L fails again, the same 2 of 3 marks:** beats G by 35.7 points, best top 10 (27.3% against 19.0%), ties shared neighbours on titles at picking the real partner (85.8% against 86.2%).
+- **New flaw in G:** with the standard question it suggests almost the same pairs for every topic (one pair in 352 of 400). The question's fixed words outweigh the topic. Shorter wording fixes the repetition, not the failure. Whether Study 1 was affected is unchecked.
+- Test 5's "17% new and combined" for G came from two repeated pairs; corrected in `PROTOCOL_5.md`.
+- `src/` is still unchanged. Full record: `experiments/learning_test/PROTOCOL_6.md`.

@@ -89,3 +89,5 @@ Also reported: the title-only version on its own, and G without its similarity l
 **Recheck** (`recheck5.py`): all 405 pairs have no joint work before 2020 and are joined by their own paper. Headline numbers recomputed from the saved rows match. With new random partners: L 81.2%, titles only 82.6%, shared neighbours on titles 81.7%; same conclusion.
 
 Groups 8 and 9 of these cases are now used up. Any further version needs new cases.
+
+**Correction, added after test 6.** The 17.0% quoted above for G's own suggestions is misleading. G gave nearly the same list for every topic: 4,050 suggestions were only 614 different pairs, and two generic pairs ("internal validity + research paradigms", 371 times; "research misconduct + tobacco industry funding", 282 times) make up almost all of it. The same applies to the 15.8% in step 1. Read neither as a success rate. The marks did not use these figures. See `PROTOCOL_6.md`.
