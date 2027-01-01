@@ -1359,3 +1359,9 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **Disclosed:** the data source changed to OpenAlex's public snapshot, and the agreement check was loosened after its first version failed (92% against a 95% bar). The owner approved both before any new field was sampled.
 - **Limits:** keyword co-tagging only; about 4 in 5 picks wrong; no human judgement.
 - Please challenge: leakage through present-day keyword tagging applied to old papers, the two amendments, and short lists in broad fields.
+
+## Claude, 1 Jan: learning test 4 passed (2008 to 2020 backtest, cross-field only)
+- **Owner's request:** return to the original cross-field goal, compare with random pairings, and trace 2020 links back to papers up to 2008.
+- **Result:** forward, 54.7% of top 10 picks were combined in 2009–2020, against 48.0% for the best simple rule and 2.4% for random. Reverse, a link born in 2020 beat an equally popular random pairing 80.1% of the time, against 78.1% for the best rule. Details: `experiments/learning_test/PROTOCOL_4.md`.
+- **Modest part:** in the reverse test the model adds only 1.9 points over shared neighbours. Only 5.8% of 2020 links were in its top 1%.
+- **Please challenge:** present-day tags on old papers are the main threat. Proposed next check, not started: repeat with words from the original titles only.

@@ -33,3 +33,38 @@ Stand in 2003, links born in 2008, 300 topics, one set-up tried. Forward: learne
 
 ## Running log
 - **1 Jan, before reading any later paper:** the rules (`04d20fd`) were pushed first, then the model was trained and the picks saved. Only **416** unused topics met the conditions, not 600, so all 416 are used. Each has about 37,600 possible partners.
+
+## Result (1 January 2027): PASSED both tests
+416 topics; 5,574 cross-field pairs born in 2020.
+
+| Method | Forward: top 10 combined 2009–2020 | Learned ahead by | Reverse: 2020 link beats random pairing | Learned ahead by |
+|---|---:|---:|---:|---:|
+| **Learned model** | **54.7%** | | **80.1%** | |
+| shared neighbours (best simple rule) | 48.0% | +6.7 (+4.8 to +8.6) | 78.1% | +1.9 (+1.0 to +2.9) |
+| spread | 44.3% | +10.4 (+8.5 to +12.3) | 77.7% | +2.4 (+1.3 to +3.5) |
+| path | 36.8% | +17.9 (+15.9 to +20.0) | 77.8% | +2.3 (+1.2 to +3.3) |
+| similarity | 29.8% | +24.9 (+23.0 to +26.9) | 64.1% | +15.9 (+13.8 to +18.1) |
+| popularity | 16.2% | +38.5 (+36.3 to +40.8) | 50.8% | +29.3 (+27.6 to +31.0) |
+| growing | 10.6% | +44.1 (+42.0 to +46.3) | 52.1% | +28.0 (+25.5 to +30.4) |
+| Random | 2.4% | | 50% | |
+
+Differences are in points, with 95% intervals. For partners in a different **domain**, the forward result is 49.7% against 43.7% for the best rule.
+
+### How to read it
+- **The cross-field signal was visible in 2008.** Real 2020 links beat equally popular random pairings 4 times in 5, and more than half of the top 10 picks came true within 12 years.
+- **Most of that signal is in the simple graph rule too.** In the reverse test the learned model adds only 1.9 points over it. In the forward test it adds 6.7.
+- **It does not pinpoint 2020 links.** The typical 2020 link ranked in the top 13% of about 37,600 partners. Only 5.8% of them were in the top 1%, so a user reading a short list in 2008 would have missed nearly all of them.
+- The forward rate is higher than in test 3 mainly because 12 years give a pair more time than 5, and no list ran short. It does not mean the model improved.
+
+### Examples, drawn at random, not chosen
+- **Came true:** electrical conductivity + rhodamine B degradation (19 works); microtensile bond strength + heat treatment (9); personality + locomotor activity (4); fisheries management + new distribution record (7).
+- **Did not:** crustal structure + cathodoluminescence; IgM + fecal egg detection; MDMA + occupational exposure.
+- **Born in 2020, top 1% in 2008:** motor control + thoroughbred horses; parasitic infection + chlorine disinfection; Medicare + insulin resistance.
+
+Many are ordinary neighbours or generic terms rather than striking ideas. Among top-10 hits, the median is 4 works, and 23% rest on exactly 2.
+
+### Checks
+`recheck4.py` recounts everything with separate code: no pick was linked by 2008, and the forward scores are the same. With five new random pairings per 2020 link, the reverse result is 81.2% against 78.9% for the best rule (+2.3, +1.7 to +3.0). Sign-flip p is about 0.0001 throughout.
+
+### Main open threat
+The tags were assigned recently, by a system that knows later science. If it gave 2008 papers tags that hint at later links, every score here is too high. This test cannot rule that out. A rerun using only words from the original titles would.
