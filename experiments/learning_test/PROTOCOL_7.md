@@ -64,3 +64,6 @@ For some topics the top of the list is countries ("congestion + Japan"). That is
 
 ### In the engine (experimental)
 `discover merged --topic "..."` (`src/discovery/methods/merged.py`). Methods G, P, R, RN and B are unchanged. On six test 7 cases the command gives the same place to the real partner as the test did. It needs the snapshot files, which are not in the repository.
+- Linking topics that are place names are not used in the evidence path: two subjects studied in one city are not connected by that.
+- Built for papers up to 2024 on 1 January 2027. **First look at two topics ("air pollution", "traffic congestion"): the lists are mixed.** Some entries look worth a question (traffic congestion and autism spectrum disorder, through social interaction). Others look like coincidence (air pollution and goats, through respiratory diseases). This is one reader's impression, not a measurement, and the 2024 version itself is untested: its future has not happened yet.
+- "Never combined" means no work in the snapshot carries both tags. A connection described in other words, or missed by the tagging, can still exist.

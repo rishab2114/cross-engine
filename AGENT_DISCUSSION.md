@@ -1377,3 +1377,9 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **New flaw in G:** with the standard question it suggests almost the same pairs for every topic (one pair in 352 of 400). The question's fixed words outweigh the topic. Shorter wording fixes the repetition, not the failure. Whether Study 1 was affected is unchecked.
 - Test 5's "17% new and combined" for G came from two repeated pairs; corrected in `PROTOCOL_5.md`.
 - `src/` is still unchanged. Full record: `experiments/learning_test/PROTOCOL_6.md`.
+
+## 1 January 2027: learning test 7, merged method passes and is in the engine as experimental (Claude)
+- **Merged = 50/50 average of the learned method's rank and the shared-neighbours-on-titles rank.** 970 fresh 2020 papers, cut-off 2015: passes all three marks. Real partner wins 86.5% (title rule 84.9%, G 50.8%); top 10 27.2% (best rule 20.9%). It loses 2.1 points to the learned method alone on the top 10. Third try at mark 2.
+- The pass does not rest on place names (26.6% without them), which the command hides.
+- New command: `discover merged --topic "..." [--check "..."]`, `src/discovery/methods/merged.py`. Old methods are unchanged. Needs local snapshot files.
+- Open: no person has judged the ideas. First lists for 2024 look mixed.

@@ -79,9 +79,12 @@ def rank(state: dict, topic: int):
     return bs[o], v[o], S[g.L][o], S[g.R][o], old
 
 
-def bridge(W, a: int, b: int) -> int | None:
-    """The middle topic that ties a and b together best, by the strength of both links in paper titles."""
+def bridge(W, a: int, b: int, skip=None) -> int | None:
+    """The middle topic that ties a and b together best, by the strength of both links in paper titles.
+    Topics marked in `skip` (place names) are not used: two subjects studied in one city are not connected by that."""
     x = W.t.W[a].multiply(W.t.W[b]).tocsr()
+    if skip is not None:
+        x.data[skip[x.indices]] = 0; x.eliminate_zeros()
     return int(x.indices[np.argmax(x.data)]) if x.nnz else None
 
 
@@ -93,9 +96,10 @@ def main(a) -> None:
         raise SystemExit(f"no saved state for {a.year}: run again with --build (needs the snapshot files, see experiments/learning_test)")
     st = joblib.load(state_path(a.year)); W = st["worlds"]; V = _lab(a.year)[2].vocab()[1]; names = [V[i] for i in W.w.num]
     t = find_topic(names, a.topic); bs, v, _, _, old = rank(st, t)
+    from places import is_place
+    place = np.array([is_place(n) for n in names])
     if not (a.places or a.check):      # "X + Japan" is a study setting, not an idea; hiding places does not change test 7's result (places_check.py)
-        from places import is_place
-        k = np.array([not is_place(names[b]) for b in bs]); bs, v = bs[k], v[k]
+        k = ~place[bs]; bs, v = bs[k], v[k]
     N = len(bs); print(f"EXPERIMENTAL. Topic: {names[t]}. {N:,} topics of other fields never combined with it up to {a.year}{'' if a.places or a.check else ', place names hidden'}.")
     if a.check:
         b = find_topic(names, a.check); j = np.flatnonzero(bs == b)
@@ -104,7 +108,7 @@ def main(a) -> None:
         pick = [int(j[0])]
     else:
         pick = list(range(min(a.n, N)))
-    mids = [bridge(W, t, bs[i]) for i in pick]; num = W.w.num; key = lambda x, y: (int(num[x]), int(num[y])); ev = evidence(a.year, [q for i, m in zip(pick, mids) if m is not None for q in (key(t, m), key(m, bs[i]))]) if any(m is not None for m in mids) else {}
+    mids = [bridge(W, t, bs[i], place) for i in pick]; num = W.w.num; key = lambda x, y: (int(num[x]), int(num[y])); ev = evidence(a.year, [q for i, m in zip(pick, mids) if m is not None for q in (key(t, m), key(m, bs[i]))]) if any(m is not None for m in mids) else {}
     ideas = []
     for i, m in zip(pick, mids):
         c = {"a": names[t], "b": names[bs[i]], "method": "merged (experimental)", "place": i + 1, "of": N, "score": float(v[i])}

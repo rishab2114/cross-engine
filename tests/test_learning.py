@@ -165,3 +165,11 @@ def test_merged_command_finds_topics_and_suggests_close_ones():
     assert merged.find_topic(["congestion", "air quality"], " Air Quality ") == 1
     with pytest.raises(SystemExit, match="air quality"):
         merged.find_topic(["congestion", "air quality"], "air qualty")
+
+
+def test_bridge_skips_place_names():
+    import numpy as np, scipy.sparse as sp
+    from types import SimpleNamespace as N
+    from discovery.methods import merged
+    M = np.zeros((4, 4)); M[0, 2] = M[1, 2] = 0.9; M[0, 3] = M[1, 3] = 0.1; W = N(t=N(W=sp.csr_matrix(M)))      # 2 is a place, 3 is not
+    assert merged.bridge(W, 0, 1) == 2 and merged.bridge(W, 0, 1, np.array([0, 0, 1, 0], bool)) == 3
