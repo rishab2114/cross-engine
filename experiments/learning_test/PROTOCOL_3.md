@@ -57,3 +57,17 @@ What this changes:
 
 Unchanged: fields, topics, method, sample size, hit rule, pass marks, one final run.
 
+- **1 Jan, 07:25 UTC: the amendment 1 check FAILED and the run stopped.** Agreement with the API counts was 92.0% and 92.8%; the bar was 95%. Nothing has been sampled, trained, ranked or looked up for any new field. No 2020–2024 data has been extracted.
+- **Diagnosis (`verify_diagnosis.py`):** the two sources are about ten weeks apart, and nearly all disagreement is on pairs linked by a single paper.
+
+| Works linking the pair, by the API | Pairs | Also linked in the snapshot |
+|---|---:|---:|
+| 1 | 1,107,343 | 87.2% |
+| 2 | 284,022 | 97.8% |
+| 3–5 | 246,842 | 99.6% |
+| 6–20 | 163,503 | 99.9% |
+| 21 or more | 62,087 | 99.97% |
+
+  The reverse direction looks the same (88.4%, 97.6%, 99.6%, 99.9%, 99.9%). Totals are close: 10.25 million against 10.41 million. Of test 2's 9,038 picks, all new by the API, 601 (6.6%) already have a link in the snapshot.
+- **Proposed amendment 2, waiting for the owner's decision:** judge agreement on pairs with at least 2 works, the same threshold as a hit, and keep everything else. This would be a change made after seeing the check fail, and must be reported as one.
+- **Process note:** amendment 1 changed frozen rules on Claude's own judgement and was disclosed afterwards. It should have been put to the owner first.
