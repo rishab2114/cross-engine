@@ -55,11 +55,12 @@ Against L alone: +1.4 (0.8 to 2.0) at picking the partner, and **−2.1 (−3.4 
 
 ### Side check: place names (`places_check.py`, `test7/places_check.json`; after the verdict, not a mark)
 For some topics the top of the list is countries ("congestion + Japan"). That is a study setting, not an idea, yet it counts as a hit when papers combine them.
-- Places fill 11.9% of the merged top 10 on average (L 6.0%, title rule 13.5%).
-- With places removed the merged top 10 still holds: 26.7% against 26.9% (756 topics that are not places). It stays ahead of all five simple rules checked, the closest by 6.4 points (5.2 to 7.6).
-- Pairs without a place on either side (845): the real partner wins 86.3% against 84.5% for the title rule, +1.7 (1.1 to 2.3).
+- Places fill 11.6% of the merged top 10 on average (L 5.5%, title rule 13.4%).
+- With places removed the merged top 10 still holds: 26.6% against 26.9% (760 topics that are not places). It stays ahead of all five simple rules checked, the closest by 6.3 points (5.1 to 7.5).
+- Pairs without a place on either side (853): the real partner wins 86.3% against 84.5% for the title rule, +1.8 (1.2 to 2.4).
 - So the pass does not rest on place names. The engine command hides them by default.
 - Other very general partners remain common ("prevalence", "graphene", "cats"). Nothing filters those.
+- The place list is a simple word list. It also hides topics named after a nationality or language ("french literature"), and `--places` shows everything.
 
 ### In the engine (experimental)
 `discover merged --topic "..."` (`src/discovery/methods/merged.py`). Methods G, P, R, RN and B are unchanged. On six test 7 cases the command gives the same place to the real partner as the test did. It needs the snapshot files, which are not in the repository.

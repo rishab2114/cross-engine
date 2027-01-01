@@ -1,9 +1,9 @@
 {
- "topics": 756,
+ "topics": 760,
  "both_logistic": {
-  "places_in_top10": 0.06005291005291005,
-  "top10_hits": 0.29034391534391535,
-  "top10_hits_without_places": 0.2902116402116402,
+  "places_in_top10": 0.05486842105263158,
+  "top10_hits": 0.2906578947368421,
+  "top10_hits_without_places": 0.2893421052631579,
   "most_repeated_without_places": [
    [
     "graphene oxide",
@@ -23,7 +23,7 @@
    ],
    [
     "microrna",
-    28
+    29
    ],
    [
     "simultaneous determination",
@@ -39,17 +39,17 @@
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": -0.023677248677248675,
+   "diff": -0.023026315789473683,
    "ci95": [
-    -0.034656084656084656,
-    -0.012566137566137565
+    -0.034210526315789476,
+    -0.012105263157894735
    ]
   }
  },
  "title_shared": {
-  "places_in_top10": 0.13505291005291004,
-  "top10_hits": 0.19880952380952382,
-  "top10_hits_without_places": 0.19603174603174606,
+  "places_in_top10": 0.13407894736842105,
+  "top10_hits": 0.19894736842105265,
+  "top10_hits_without_places": 0.19657894736842105,
   "most_repeated_without_places": [
    [
     "women",
@@ -73,33 +73,33 @@
    ],
    [
     "dogs",
-    56
+    57
    ],
    [
     "mice",
-    55
+    56
    ],
    [
     "rabbits",
-    53
+    54
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": 0.07050264550264551,
+   "diff": 0.06973684210526315,
    "ci95": [
-    0.06097883597883598,
-    0.07962962962962963
+    0.06013157894736842,
+    0.07907894736842104
    ]
   }
  },
  "shared": {
-  "places_in_top10": 0.023809523809523808,
-  "top10_hits": 0.20423280423280424,
-  "top10_hits_without_places": 0.20277777777777778,
+  "places_in_top10": 0.015263157894736845,
+  "top10_hits": 0.20394736842105263,
+  "top10_hits_without_places": 0.20289473684210524,
   "most_repeated_without_places": [
    [
     "horses",
-    124
+    126
    ],
    [
     "periodontitis",
@@ -114,34 +114,34 @@
     69
    ],
    [
-    "dental caries",
-    58
-   ],
-   [
     "brucellosis",
     57
    ],
    [
     "docosahexaenoic acid",
-    56
+    57
+   ],
+   [
+    "dental caries",
+    57
    ],
    [
     "omega-3 fatty acids",
-    54
+    56
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": 0.06375661375661376,
+   "diff": 0.06342105263157895,
    "ci95": [
-    0.05171957671957672,
-    0.07566137566137567
+    0.05105263157894736,
+    0.075
    ]
   }
  },
  "title_path": {
-  "places_in_top10": 0.021825396825396824,
-  "top10_hits": 0.1134920634920635,
-  "top10_hits_without_places": 0.11137566137566139,
+  "places_in_top10": 0.019210526315789473,
+  "top10_hits": 0.11381578947368422,
+  "top10_hits_without_places": 0.1118421052631579,
   "most_repeated_without_places": [
    [
     "new species",
@@ -160,12 +160,12 @@
     11
    ],
    [
-    "first record",
+    "developmental coordination disorder",
     10
    ],
    [
-    "developmental coordination disorder",
-    9
+    "first record",
+    10
    ],
    [
     "vascular smooth muscle cells",
@@ -177,21 +177,21 @@
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": 0.15515873015873016,
+   "diff": 0.15447368421052632,
    "ci95": [
-    0.14246031746031745,
-    0.16825396825396827
+    0.14144736842105263,
+    0.16671052631578948
    ]
   }
  },
  "spread": {
-  "places_in_top10": 0.014153439153439152,
-  "top10_hits": 0.1701058201058201,
-  "top10_hits_without_places": 0.16997354497354497,
+  "places_in_top10": 0.006710526315789474,
+  "top10_hits": 0.1698684210526316,
+  "top10_hits_without_places": 0.17026315789473684,
   "most_repeated_without_places": [
    [
     "horses",
-    111
+    112
    ],
    [
     "periodontitis",
@@ -203,7 +203,7 @@
    ],
    [
     "brucellosis",
-    61
+    62
    ],
    [
     "docosahexaenoic acid",
@@ -211,7 +211,7 @@
    ],
    [
     "hepatoprotection",
-    53
+    52
    ],
    [
     "dental caries",
@@ -219,21 +219,21 @@
    ],
    [
     "omega-3 fatty acids",
-    49
+    50
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": 0.09656084656084656,
+   "diff": 0.09605263157894736,
    "ci95": [
-    0.0835978835978836,
-    0.10965608465608465
+    0.08289473684210526,
+    0.10868421052631579
    ]
   }
  },
  "title_spread": {
-  "places_in_top10": 0.06018518518518518,
-  "top10_hits": 0.16917989417989418,
-  "top10_hits_without_places": 0.1626984126984127,
+  "places_in_top10": 0.05907894736842106,
+  "top10_hits": 0.16947368421052633,
+  "top10_hits_without_places": 0.16342105263157894,
   "most_repeated_without_places": [
    [
     "prevalence",
@@ -241,7 +241,7 @@
    ],
    [
     "new species",
-    109
+    110
    ],
    [
     "children",
@@ -253,7 +253,7 @@
    ],
    [
     "simultaneous determination",
-    80
+    79
    ],
    [
     "breast cancer",
@@ -269,17 +269,17 @@
    ]
   ],
   "merged_minus_this_without_places": {
-   "diff": 0.10383597883597884,
+   "diff": 0.10289473684210526,
    "ci95": [
-    0.09378306878306879,
-    0.11402116402116401
+    0.09236842105263156,
+    0.11289473684210526
    ]
   }
  },
  "merged": {
-  "places_in_top10": 0.11891534391534392,
-  "top10_hits": 0.2687830687830688,
-  "top10_hits_without_places": 0.2665343915343915,
+  "places_in_top10": 0.11605263157894737,
+  "top10_hits": 0.26894736842105266,
+  "top10_hits_without_places": 0.26631578947368423,
   "most_repeated_without_places": [
    [
     "prevalence",
@@ -287,11 +287,11 @@
    ],
    [
     "simultaneous determination",
-    51
+    50
    ],
    [
     "horses",
-    47
+    48
    ],
    [
     "cats",
@@ -302,34 +302,34 @@
     38
    ],
    [
+    "curcumin",
+    37
+   ],
+   [
     "ionic liquids",
     37
    ],
    [
-    "curcumin",
+    "microrna",
     36
-   ],
-   [
-    "graphene oxide",
-    35
    ]
   ]
  },
- "pairs_without_places": 845,
+ "pairs_without_places": 853,
  "win_without_places": {
-  "both_logistic": 0.8504142011834318,
-  "title_shared": 0.8451775147928994,
-  "shared": 0.7865976331360947,
-  "title_path": 0.8436094674556212,
-  "spread": 0.772396449704142,
-  "title_spread": 0.844792899408284,
-  "merged": 0.8626627218934911
+  "both_logistic": 0.8509378663540444,
+  "title_shared": 0.8448124267291911,
+  "shared": 0.7877198124267292,
+  "title_path": 0.8433177022274327,
+  "spread": 0.7733587338804221,
+  "title_spread": 0.8441383352872215,
+  "merged": 0.8628370457209847
  },
  "merged_minus_title_rule_win": {
-  "diff": 0.017485207100591718,
+  "diff": 0.01802461899179367,
   "ci95": [
-   0.01141998993871765,
-   0.02346385542168675
+   0.012056696875687035,
+   0.02423849900358653
   ]
  }
 }

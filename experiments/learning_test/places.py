@@ -18,7 +18,8 @@ def _words():
         if not n:
             continue
         (many if " " in n else one).add(n)
-    return frozenset(one - {"center", "east", "west", "north", "south", "central", "general", "knox", "marigot", "guinea", "jersey", "chad", "nelson", "troll", "male", "nome", "vincennes", "reunion", "man"}), frozenset(many)
+    return frozenset(one - {"center", "east", "west", "north", "south", "central", "general", "knox", "marigot", "guinea", "jersey", "chad", "nelson", "troll", "male", "nome", "vincennes", "reunion", "man",
+                            "oral", "wake", "davis", "darwin", "easter", "christmas", "stanley", "anchorage", "phoenix", "palmer", "regina", "canary", "niger", "java"}), frozenset(many)
 
 
 def is_place(name):
