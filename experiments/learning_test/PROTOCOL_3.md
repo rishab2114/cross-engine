@@ -78,3 +78,5 @@ The owner was shown the failed check and the table above, and chose to continue.
 - **Known effect:** about 1 in 8 single-paper links differ between the sources, so "new to everyone" means new in this snapshot. This applies equally to every method.
 - Nothing else changes.
 
+- **1 Jan, 09:50 UTC: corrected check passed** (99.0% and 98.9%). All 25 fields were sampled, trained and ranked, and their picks locked. 60 topics in every field: 1,500 in total, 1,382 different ones, none used in tests 1 or 2.
+- **Noted before any 2020–2024 data was read:** in broad fields, many lists have fewer than 10 new pairs within their first 400, because nearly everything near the top is already linked somewhere. Out of 1,500 topics, short main lists: learned 429, transferred 414, path 383, spread 353, shared 329, similarity 203, popularity 12, growing 0. The fixed rule still divides by 10, so missing picks count as misses, and the learned model is hit most often. The rule stays as it is.
