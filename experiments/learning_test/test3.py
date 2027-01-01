@@ -1,4 +1,4 @@
-"""Learning test 3 (PROTOCOL_3.md, amendment 1): the same method on 25 unseen fields, read from OpenAlex's free public snapshot.
+"""Learning test 3 (PROTOCOL_3.md, amendments 1 and 2): the same method on 25 unseen fields, read from OpenAlex's free public snapshot.
 python3 test3.py extract   papers to 2019 only
 python3 test3.py verify    the lookup must agree with test 2's saved counts up to 2019
 python3 test3.py before    sample each field, train, rank, drop already-linked pairs, save picks
@@ -96,14 +96,20 @@ def rank(f):
 
 
 def verify():
-    """Agreement with test 2's saved worldwide counts to 2019 (live API, other query). Fixed bar: 95% both ways."""
+    """Agreement with test 2's saved worldwide counts to 2019 (live API), amendment 2: of pairs with at least 2 works in one source,
+    the share linked at all in the other. Fixed bar: 95% both ways. Amendment 1's check on all pairs failed (verify_amendment1.json)."""
     B = json.load(gzip.open(H / "test2_before.json.gz", "rt")); ids = snapshot.vocab()[0]; no = {k: i for i, k in enumerate(ids)}
-    C = snapshot.cotags("before", [no[k] for k in B if k in no]); a = b = both = same = 0
+    C = snapshot.cotags("before", [no[k] for k in B if k in no]); a = af = b = bf = 0
     for k, d in B.items():
-        row = C[no[k]] if k in no else np.zeros(len(ids), int); s = {ids[i] for i in np.flatnonzero(row)} - {k}; w = set(d) - {k}; a += len(w); b += len(s); both += len(w & s)
-        same += sum(int(row[no[x]]) == d[x] for x in w & s)
-    r = {"topics": len(B), "topics_missing": sum(k not in no for k in B), "api_links_found": both / a, "snapshot_links_in_api": both / b, "equal_counts": same / both}
-    r["pass"] = min(r["api_links_found"], r["snapshot_links_in_api"]) >= 0.95
+        row = C[no[k]] if k in no else np.zeros(len(ids), int)
+        for x, n in d.items():
+            if x != k and n >= 2:
+                a += 1; af += x in no and row[no[x]] > 0
+        for i in np.flatnonzero(row >= 2):
+            if ids[i] != k:
+                b += 1; bf += ids[i] in d
+    r = {"topics": len(B), "api_pairs_2plus": a, "found_in_snapshot": float(af / a), "snapshot_pairs_2plus": b, "found_in_api": float(bf / b)}
+    r["pass"] = min(r["found_in_snapshot"], r["found_in_api"]) >= 0.95
     OUT.mkdir(exist_ok=True); (OUT / "verify.json").write_text(json.dumps(r, indent=1)); print(r)
 
 

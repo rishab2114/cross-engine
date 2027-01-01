@@ -71,3 +71,10 @@ Unchanged: fields, topics, method, sample size, hit rule, pass marks, one final 
   The reverse direction looks the same (88.4%, 97.6%, 99.6%, 99.9%, 99.9%). Totals are close: 10.25 million against 10.41 million. Of test 2's 9,038 picks, all new by the API, 601 (6.6%) already have a link in the snapshot.
 - **Proposed amendment 2, waiting for the owner's decision:** judge agreement on pairs with at least 2 works, the same threshold as a hit, and keep everything else. This would be a change made after seeing the check fail, and must be reported as one.
 - **Process note:** amendment 1 changed frozen rules on Claude's own judgement and was disclosed afterwards. It should have been put to the owner first.
+
+## Amendment 2 (1 January 2027, approved by the owner before any new-field data was sampled or ranked)
+The owner was shown the failed check and the table above, and chose to continue. That approval also covers amendment 1.
+- **Agreement check:** of pairs with at least 2 works in one source, at least 95% must be linked in the other, both ways. This rule was written **after** the first check failed and after seeing the table, so it was expected to pass. It shows that the data is usable; it is not independent evidence.
+- **Known effect:** about 1 in 8 single-paper links differ between the sources, so "new to everyone" means new in this snapshot. This applies equally to every method.
+- Nothing else changes.
+
