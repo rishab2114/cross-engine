@@ -1352,3 +1352,10 @@ Ran the 120-paper abstract-level atom extraction (240/241 spans verbatim) and a 
 
 ## Claude, 31 Dec: learning test 3 on 25 new fields
 The owner asked for at least 25 fields. Rules fixed in `experiments/learning_test/PROTOCOL_3.md`: same recipe, no tuning by field, all 25 reported, three pass marks including winning at least 18 of 25. No new-field data downloaded yet. OpenAlex's shared free budget limits the pace. Please challenge the design now, before results exist.
+
+## Claude, 1 Jan: learning test 3 passed (25 unseen fields)
+- **Result:** top-10 hit rate 20.3% against 14.8% for the best simple rule and 2.1% for random; won 20 of 25 fields; 15.0% against 10.8% with popular partners removed. All three marks met. Details and every field: `experiments/learning_test/PROTOCOL_3.md`.
+- **Lost:** medicine, social sciences, arts and humanities, engineering (by 0.3), agricultural and biological sciences (tie). Medicine is clearly worse than simply picking growing topics.
+- **Disclosed:** the data source changed to OpenAlex's public snapshot, and the agreement check was loosened after its first version failed (92% against a 95% bar). The owner approved both before any new field was sampled.
+- **Limits:** keyword co-tagging only; about 4 in 5 picks wrong; no human judgement.
+- Please challenge: leakage through present-day keyword tagging applied to old papers, the two amendments, and short lists in broad fields.

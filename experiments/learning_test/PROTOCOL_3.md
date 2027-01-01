@@ -80,3 +80,70 @@ The owner was shown the failed check and the table above, and chose to continue.
 
 - **1 Jan, 09:50 UTC: corrected check passed** (99.0% and 98.9%). All 25 fields were sampled, trained and ranked, and their picks locked. 60 topics in every field: 1,500 in total, 1,382 different ones, none used in tests 1 or 2.
 - **Noted before any 2020–2024 data was read:** in broad fields, many lists have fewer than 10 new pairs within their first 400, because nearly everything near the top is already linked somewhere. Out of 1,500 topics, short main lists: learned 429, transferred 414, path 383, spread 353, shared 329, similarity 203, popularity 12, growing 0. The fixed rule still divides by 10, so missing picks count as misses, and the learned model is hit most often. The rule stays as it is.
+
+## Result (1 January 2027): PASSED all three marks
+| Mark | Needed | Result |
+|---|---|---|
+| 1. Average | beat all six, 20% better than the original five | 20.3% against 14.8% for the best simple rule (37% better) |
+| 2. Breadth | at least 18 of 25 fields | **20 of 25** |
+| 3. Popular quarter removed | beat all six | 15.0% against 10.8% |
+
+Random pairs: 2.1%. Top-10 hit rates, averaged over fields; differences are learned minus rule, in points, with 95% intervals:
+
+| Rule | Hit rate | Learned ahead by | Popular removed | Learned ahead by |
+|---|---:|---:|---:|---:|
+| popularity | 9.6% | +10.7 (+6.9 to +14.3) | 2.8% | +12.2 (+10.5 to +13.8) |
+| growing | 12.6% | +7.7 (+4.4 to +10.8) | 4.8% | +10.2 (+8.5 to +11.9) |
+| similarity | 10.4% | +9.9 (+7.2 to +12.6) | 10.1% | +5.0 (+3.9 to +5.9) |
+| path | 13.1% | +7.2 (+5.3 to +9.2) | 10.8% | +4.2 (+3.2 to +5.2) |
+| shared | 14.8% | +5.5 (+3.6 to +7.5) | 9.5% | +5.5 (+4.1 to +6.9) |
+| spread | 14.0% | +6.3 (+4.5 to +8.3) | 9.4% | +5.6 (+4.5 to +6.7) |
+
+The test 2 model, used with no retraining, scored 19.4% and 14.7%. So most of the gain carries over from economics and transport, and retraining in each field adds about one point.
+
+### Every field (top-10 hit rate, %)
+| Field | Beat all six | Learned | Best simple rule | Test 2 model |
+|---|---|---:|---:|---:|
+| Energy | **yes** | 41.8 | 28.5 (path) | 41.5 |
+| Computer Science | **yes** | 35.2 | 34.0 (growing) | 24.3 |
+| Materials Science | **yes** | 30.3 | 23.8 (growing) | 29.2 |
+| Dentistry | **yes** | 28.8 | 17.2 (spread) | 27.2 |
+| Chemistry | **yes** | 26.8 | 14.3 (spread) | 23.8 |
+| Nursing | **yes** | 26.5 | 19.5 (path) | 24.2 |
+| Neuroscience | **yes** | 24.8 | 15.8 (spread) | 21.2 |
+| Decision Sciences | **yes** | 24.3 | 19.0 (shared) | 23.7 |
+| Health Professions | **yes** | 23.3 | 19.5 (growing) | 22.2 |
+| Pharmacology, Toxicology and Pharmaceutics | **yes** | 22.3 | 13.8 (shared) | 20.5 |
+| Chemical Engineering | **yes** | 20.2 | 14.0 (path) | 20.7 |
+| Psychology | **yes** | 20.0 | 18.0 (shared) | 19.5 |
+| Business, Management and Accounting | **yes** | 19.7 | 18.7 (shared) | 20.3 |
+| Biochemistry, Genetics and Molecular Biology | **yes** | 19.7 | 17.2 (growing) | 17.8 |
+| Immunology and Microbiology | **yes** | 19.5 | 12.0 (shared) | 17.2 |
+| Environmental Science | **yes** | 19.3 | 16.8 (spread) | 21.5 |
+| Earth and Planetary Sciences | **yes** | 18.2 | 14.0 (path) | 19.3 |
+| Engineering | no | 15.2 | 15.5 (growing) | 14.5 |
+| Agricultural and Biological Sciences | no | 14.8 | 14.8 (shared) | 15.5 |
+| Physics and Astronomy | **yes** | 14.0 | 10.5 (path) | 15.0 |
+| Mathematics | **yes** | 13.7 | 11.7 (shared) | 13.2 |
+| Veterinary | **yes** | 13.7 | 11.7 (path) | 11.5 |
+| Medicine | no | 5.3 | 25.2 (growing) | 8.7 |
+| Social Sciences (without Transportation) | no | 5.3 | 15.3 (popularity) | 6.3 |
+| Arts and Humanities | no | 4.3 | 6.5 (popularity) | 5.5 |
+
+The best simple rule is picked per field after seeing the scores, which favours the rules. Some wins are narrow (computer science by 1.2 points, business by 1.0).
+
+### Where it lost
+- **Medicine and social sciences: clearly worse** than picking popular or growing partners. **Arts and humanities** also lost. In engineering it lost by 0.3 points, and in agricultural and biological sciences it tied (not a win).
+- **Likely reason, worked out after seeing the result:** short lists. In medicine the learned model offered 121 picks out of a possible 600. Counting only the picks it offered, its hit rate there is 26%, close to shared (27%) and growing (25%), so it has no clear edge. In social sciences it is 26% against 19%. This does not change the score: a list that runs out is a real weakness for a user.
+
+### Checks
+- `recheck3.py`, separate code: same counts for all 147,102 picks, no pick linked before 2020, same averages and field wins. Sign-flip p below 0.001 for every comparison.
+- Picks were pushed (`0f76d4c`) before any 2020–2024 file was extracted. Scored once.
+
+### What this does not show
+- **About 4 in 5 picks were not combined.** 43% of hits rest on exactly 2 papers; the median is 3.
+- A hit is two shared tags, not a good, useful or new idea. Some are unremarkable. No person has judged any.
+- The tags come from today's system, applied to old papers, which could help every method, and perhaps the learned one more. Not tested.
+- "New" means new in this snapshot; single-paper links differ between OpenAlex versions in about 1 of 8 cases.
+- Two rules changed during the test (amendments 1 and 2), both before any new field was sampled, and amendment 2 after a failed check.
+- It says nothing about Study 1, which stays inconclusive.
