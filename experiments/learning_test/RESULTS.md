@@ -38,3 +38,23 @@ Can a method learn from old papers which topics researchers will combine next? R
 - Most top ideas were not combined: about 7 in 10 in test 8.
 
 Charts are drawn from the saved result files: `python3 charts.py`. Raw downloads and trained models from tests 4 to 9 are too large for the repository; the code rebuilds them.
+
+## Decision log
+
+### 2 January 2027 · Forecast range and scale
+
+The owner approved the full programme below. Prioritise measuring how many years ahead the learned method reliably predicts first links between topics before developing another model. Test 8's learned-only advantage was exploratory. Freeze that recipe and preregister the evaluation rules before scoring Test 10.
+
+| Test | Approved work | Status at decision |
+|---|---|---|
+| 9 | Check all 18 Science4Cast comparisons. Reconcile the published preferential attachment formula with ours and document the maximum AUC gap of 0.030. | Scores complete, formula audit open |
+| 10 | Forecast 1, 2, 3, 5, 7, 10, 15 and 20 years ahead from multiple historical cutoff years with full follow-up. Treat 20 years as exploratory. | Planned first |
+| 11 | Scale from the 10,000-case reference to random samples of 50,000, 100,000, 500,000 and 1 million eligible paper cases. Record any shortfalls. | Planned |
+| 12 | Estimate ranges separately for AI, mathematics, physics, materials science, economics, engineering and other eligible fields. | Planned |
+| 13 | Compare with preferential attachment, common neighbours, Adamic–Adar, resource allocation, Node2Vec, GraphSAGE, temporal graph networks, boosted trees, scientific text embeddings and Science4Cast leaders where comparable. Match historical inputs and tuning budgets. | Planned |
+| 14 | Confirm the selected range once on an independent historical holdout reserved before development. | Planned |
+| 15 | Timestamp and freeze prospective predictions, scoring rules and evaluation dates before outcomes occur. | Planned |
+
+Measure whether a first link occurs by each horizon separately from how accurately we predict its year. Track ROC AUC, precision–recall AUC, top-10 and top-100 hits, exact partner rank and margins over the strongest eligible baseline. Audit leakage from modern tags and account for repeated topics, overlapping papers and forecast windows in uncertainty estimates.
+
+Before scoring, specify the primary metric, minimum useful gain, multiplicity correction and consistency required across cutoff years. Report the horizon with the largest reliable gain, the consecutive tested horizons meeting the reliability criteria, and the furthest horizon actually evaluated. Show failures and gaps. No reliable year range has yet been established.
