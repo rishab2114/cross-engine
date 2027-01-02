@@ -1393,3 +1393,4 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 ## 2 January 2027: summary page, charts and a public benchmark (Claude)
 - **New:** `experiments/learning_test/RESULTS.md` lists every learning test with verdicts, corrections, limits and charts.
 - **Learning test 9 is running:** our learned recipe, retrained on the public Science4Cast benchmark, against ten published methods. Rules in `PROTOCOL_9.md`. Early scores beat simple rules but not the best published methods.
+- **Test 9 finished:** third of 11 by mean AUC (0.922; M1 0.953, M2 0.936, baseline 0.882). Beats eight of ten published methods, loses to M1 and M2 in all 18 versions. AI topics only. Our attachment rule differs from the published one by up to 0.030; common neighbours match within 0.008.

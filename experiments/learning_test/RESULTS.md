@@ -11,16 +11,19 @@ Can a method learn from old papers which topics researchers will combine next? R
 | 6 | Same, from 2015 | **Failed**, 2 of 3 marks | Current engine 50.0%; learned 85.8%, title rule 86.2% | [6](PROTOCOL_6.md) |
 | 7 | Learned and title rule merged | Passed | Merged 86.5% vs 84.9% | [7](PROTOCOL_7.md) |
 | 8 | 10,000 random papers from 174,462 | **Merged failed**, 3 of 4 marks | Learned alone beat all 12 simple rules on all 4 measures (seen after the verdict) | [8](PROTOCOL_8.md) |
-| 9 | Public benchmark, others' published scores | **Running** | See its log | [9](PROTOCOL_9.md) |
+| 9 | Public benchmark (Science4Cast), ten published methods | **Third of 11** | Mean AUC 0.922; best published 0.953 and 0.936; baseline 0.882 | [9](PROTOCOL_9.md) |
 
 ![Top 10 by test](charts/1_top10_by_test.png)
 
 ![Picking the real partner, test 8](charts/2_real_partner_test8.png)
 
+![Public benchmark](charts/3_public_benchmark.png)
+
 ## What we found
 - Learning helps most with the **top 10 list**: clearly ahead of every simple rule in tests 2 to 8.
 - At picking **one exact partner** the lead over the best rule is small, about 1 point in test 8.
 - The **old engine method (G) is at chance** on real 2020 papers. With the standard question it suggests almost the same pairs for every topic.
+- On a public benchmark our method **beats eight of ten published methods but loses to the top two every time**.
 - Merging is not better overall than the learned method alone.
 
 ## Mistakes found and corrected

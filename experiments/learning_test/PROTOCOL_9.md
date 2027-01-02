@@ -17,3 +17,16 @@ Owner's request, 2 January 2027: "Compare normal benchmark".
 ## Running log
 - **2 Jan:** before scoring, our common-neighbours score was compared with the published one on the six 5-year versions: largest gap 0.005. The setup matches.
 - **2 Jan, partial, four of 18 versions (5 years ahead):** learned 0.8324, 0.9142, 0.8464, 0.9571. Better than our simple rules, but below the strongest published methods. The other versions are still running; no verdict yet.
+
+### Final result, 2 January 2027: third of 11, not the best
+Learned (our entry), all 18 versions, `test9/final.json`. Mean AUC **0.922**: M1 0.953, M2 0.936, **ours 0.922**, M3 0.918, M4A 0.910, M4B 0.904, M6 baseline 0.882, M7B 0.847, M8 0.808, M7A 0.746 (M5 reports only 13 versions). Mean place by version: 3.8.
+
+- **Beats eight of ten** by the rule above: M3 (13 of 18), M4A (14), M4B (18), M5 (13 of 13), M6 (18), M7A (17), M7B (14), M8 (18).
+- **Loses to M1 and M2 in all 18 versions.** So it is not "the best" and not state of the art.
+- The lead over M3 is small: 0.004 on average.
+- By years ahead it is weakest at 5 years, where M3 is about level.
+- Not the entry: merged 0.918. Boosted trees 0.885, unstable on the 3-paper versions, where training examples are few.
+
+**Validity check.** Our common neighbours match the published scores within 0.008 in all 18 versions. Our attachment rule differs by up to 0.030. The published M4A formula was not checked line by line, so it may not be the same rule. Common neighbours is the firmer check.
+
+**Limits.** AI topics only, so this does not test links across fields. Published scores were copied, not rerun. This is our recipe retrained, not the engine's stored model. M1 and M2 were built for this benchmark; ours was not tuned on it.
