@@ -173,3 +173,13 @@ def test_bridge_skips_place_names():
     from discovery.methods import merged
     M = np.zeros((4, 4)); M[0, 2] = M[1, 2] = 0.9; M[0, 3] = M[1, 3] = 0.1; W = N(t=N(W=sp.csr_matrix(M)))      # 2 is a place, 3 is not
     assert merged.bridge(W, 0, 1) == 2 and merged.bridge(W, 0, 1, np.array([0, 0, 1, 0], bool)) == 3
+
+
+def test_learned_is_its_own_command_and_merged_still_works(monkeypatch):
+    import sys
+    from discovery import cli
+    from discovery.methods import merged
+    seen = []; monkeypatch.setattr(merged, "main", lambda a: seen.append((a.cmd, a.method, a.topic, a.year)))
+    for c in ("learned", "merged"):
+        monkeypatch.setattr(sys, "argv", ["discover", c, "--topic", "x"]); cli.main()
+    assert seen == [("learned", "learned", "x", 2024), ("merged", "merged", "x", 2024)]

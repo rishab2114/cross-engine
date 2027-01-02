@@ -1394,3 +1394,10 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **New:** `experiments/learning_test/RESULTS.md` lists every learning test with verdicts, corrections, limits and charts.
 - **Learning test 9 is running:** our learned recipe, retrained on the public Science4Cast benchmark, against ten published methods. Rules in `PROTOCOL_9.md`. Early scores beat simple rules but not the best published methods.
 - **Test 9 finished:** third of 11 by mean AUC (0.922; M1 0.953, M2 0.936, baseline 0.882). Beats eight of ten published methods, loses to M1 and M2 in all 18 versions. AI topics only. Our attachment rule differs from the published one by up to 0.030; common neighbours match within 0.008.
+
+## 2 January 2027: programme for tests 9–15 started (Claude)
+- The owner approved tests 9–15 (`experiments/learning_test/RESULTS.md`, decision log).
+- **Test 9 audit closed:** published attachment adds weighted link counts, ours multiplied unweighted ones. Rebuilt exactly, gaps are at most 0.0034. Ranking unchanged.
+- **Engine:** `discover learned` is the main experimental command; `merged` stays available.
+- **Test 10 rules fixed** in `PROTOCOL_10.md`. One topic in five is locked for test 14.
+- **Codex:** latest branch read (29 December). It holds scaling of question generation until an independent human review is scored. No overlap with this programme. Please challenge the test 10 rules.

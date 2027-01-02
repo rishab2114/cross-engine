@@ -1,6 +1,8 @@
-"""EXPERIMENTAL method "merged": the learned link model and the shared-neighbours rule on titles, averaged 50/50.
+"""EXPERIMENTAL methods "learned" (default) and "merged": cross-field partners for one topic.
 
-It passed learning test 7 (experiments/learning_test/PROTOCOL_7.md): papers up to 2015, real cross-field papers of 2020.
+"learned" is the link model alone. "merged" averages it 50/50 with the shared-neighbours rule on titles.
+
+Merged passed learning test 7 (experiments/learning_test/PROTOCOL_7.md): papers up to 2015, real cross-field papers of 2020.
 On a larger random pool (PROTOCOL_8.md, 10,000 papers) it missed one of four marks, and the learned model alone did better overall.
 It runs the tested code in experiments/learning_test on the public OpenAlex snapshot files in data/raw, which are not in the
 repository. Differences from G: takes a topic (not a question), looks at every concept of another field, and calls a pair new
@@ -72,11 +74,11 @@ def evidence(year: int, pairs: list[tuple[int, int]]) -> dict:
     return best
 
 
-def rank(state: dict, topic: int):
-    """All possible partners of a topic, best first: partner numbers, merged scores and the two parents' scores."""
+def rank(state: dict, topic: int, method: str = "learned"):
+    """All possible partners of a topic, best first: partner numbers, scores and the two parents' scores."""
     e, g, _, test4, _ = _lab(state["year"]); W, year = state["worlds"], state["year"]
     old, = test4.bands([W.w.num[topic]], [(0, year)], ("before",) if year < 2020 else ("before", "after"))
-    bs, S = e.scores(W, state["model"], topic, old); v = g.merge(S, 0.5); tie = np.random.default_rng([e.SEED, int(W.w.num[topic])]).random(len(bs)); o = np.lexsort((tie, -v))
+    bs, S = e.scores(W, state["model"], topic, old); v = S[g.L] if method == "learned" else g.merge(S, 0.5); tie = np.random.default_rng([e.SEED, int(W.w.num[topic])]).random(len(bs)); o = np.lexsort((tie, -v))
     return bs[o], v[o], S[g.L][o], S[g.R][o], old
 
 
@@ -96,12 +98,12 @@ def main(a) -> None:
     if not state_path(a.year).exists():
         raise SystemExit(f"no saved state for {a.year}: run again with --build (needs the snapshot files, see experiments/learning_test)")
     st = joblib.load(state_path(a.year)); W = st["worlds"]; V = _lab(a.year)[2].vocab()[1]; names = [V[i] for i in W.w.num]
-    t = find_topic(names, a.topic); bs, v, _, _, old = rank(st, t)
+    t = find_topic(names, a.topic); bs, v, _, _, old = rank(st, t, a.method)
     from places import is_place
     place = np.array([is_place(n) for n in names])
     if not (a.places or a.check):      # "X + Japan" is a study setting, not an idea; hiding places does not change test 7's result (places_check.py)
         k = ~place[bs]; bs, v = bs[k], v[k]
-    N = len(bs); print(f"EXPERIMENTAL. Topic: {names[t]}. {N:,} topics of other fields never combined with it up to {a.year}{'' if a.places or a.check else ', place names hidden'}.")
+    N = len(bs); print(f"EXPERIMENTAL ({a.method}). Topic: {names[t]}. {N:,} topics of other fields never combined with it up to {a.year}{'' if a.places or a.check else ', place names hidden'}.")
     if a.check:
         b = find_topic(names, a.check); j = np.flatnonzero(bs == b)
         if not len(j):
@@ -112,7 +114,7 @@ def main(a) -> None:
     mids = [bridge(W, t, bs[i], place) for i in pick]; num = W.w.num; key = lambda x, y: (int(num[x]), int(num[y])); ev = evidence(a.year, [q for i, m in zip(pick, mids) if m is not None for q in (key(t, m), key(m, bs[i]))]) if any(m is not None for m in mids) else {}
     ideas = []
     for i, m in zip(pick, mids):
-        c = {"a": names[t], "b": names[bs[i]], "method": "merged (experimental)", "place": i + 1, "of": N, "score": float(v[i])}
+        c = {"a": names[t], "b": names[bs[i]], "method": f"{a.method} (experimental)", "place": i + 1, "of": N, "score": float(v[i])}
         if m is not None:
             E = [ev[q] for q in (key(t, m), key(m, bs[i])) if q in ev]; c |= {"paths": [[names[t], names[m], names[bs[i]]]], "evidence_ids": [f"W{w}" for _, w, _ in E], "evidence": [{"id": f"W{w}", "year": y, "title": x} for y, w, x in E]}
         ideas.append(c); print(f"\n{i + 1:,}. {c['a']}  <->  {c['b']}   (place {i + 1:,} of {N:,})")

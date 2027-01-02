@@ -47,8 +47,8 @@ The owner approved the full programme below. Prioritise measuring how many years
 
 | Test | Approved work | Status at decision |
 |---|---|---|
-| 9 | Check all 18 Science4Cast comparisons. Reconcile the published preferential attachment formula with ours and document the maximum AUC gap of 0.030. | Scores complete, formula audit open |
-| 10 | Forecast 1, 2, 3, 5, 7, 10, 15 and 20 years ahead from multiple historical cutoff years with full follow-up. Treat 20 years as exploratory. | Planned first |
+| 9 | Check all 18 Science4Cast comparisons. Reconcile the published preferential attachment formula with ours and document the maximum AUC gap of 0.030. | **Complete.** Published formula adds counts, ours multiplied them; rebuilt exactly, the gap is 0.0034 |
+| 10 | Forecast 1, 2, 3, 5, 7, 10, 15 and 20 years ahead from multiple historical cutoff years with full follow-up. Treat 20 years as exploratory. | **Running**, rules in [10](PROTOCOL_10.md) |
 | 11 | Scale from the 10,000-case reference to random samples of 50,000, 100,000, 500,000 and 1 million eligible paper cases. Record any shortfalls. | Planned |
 | 12 | Estimate ranges separately for AI, mathematics, physics, materials science, economics, engineering and other eligible fields. | Planned |
 | 13 | Compare with preferential attachment, common neighbours, Adamic–Adar, resource allocation, Node2Vec, GraphSAGE, temporal graph networks, boosted trees, scientific text embeddings and Science4Cast leaders where comparable. Match historical inputs and tuning budgets. | Planned |
@@ -58,3 +58,7 @@ The owner approved the full programme below. Prioritise measuring how many years
 Measure whether a first link occurs by each horizon separately from how accurately we predict its year. Track ROC AUC, precision–recall AUC, top-10 and top-100 hits, exact partner rank and margins over the strongest eligible baseline. Audit leakage from modern tags and account for repeated topics, overlapping papers and forecast windows in uncertainty estimates.
 
 Before scoring, specify the primary metric, minimum useful gain, multiplicity correction and consistency required across cutoff years. Report the horizon with the largest reliable gain, the consecutive tested horizons meeting the reliability criteria, and the furthest horizon actually evaluated. Show failures and gaps. No reliable year range has yet been established.
+
+### 2 January 2027 · Engine command
+
+The owner asked for the switch. `discover learned` is now the main command and `discover merged` keeps the older score. First look at its 2024 list for "traffic congestion": ChatGPT, COVID-19 vaccination, metaverse. These are likely future links, not insightful ideas.

@@ -30,3 +30,6 @@ Learned (our entry), all 18 versions, `test9/final.json`. Mean AUC **0.922**: M1
 **Validity check.** Our common neighbours match the published scores within 0.008 in all 18 versions. Our attachment rule differs by up to 0.030. The published M4A formula was not checked line by line, so it may not be the same rule. Common neighbours is the firmer check.
 
 **Limits.** AI topics only, so this does not test links across fields. Published scores were copied, not rerun. This is our recipe retrained, not the engine's stored model. M1 and M2 were built for this benchmark; ours was not tuned on it.
+
+### Formula audit, 2 January 2027: gap explained and closed
+The published code (`all_models/M4`) was read. **M4A adds** the two topics' link counts with repeats; ours multiplied counts without repeats, a different rule. M4B also weights shared neighbours by repeats. Rebuilt exactly (`audit9.py`, `test9/audit.json`): largest gap 0.0034 for M4A and 0.0012 for M4B, over all 18 versions. Our learned method beats the rebuilt M4A in 14 of 18 and M4B in 18 of 18, as before. The ranking does not change.
