@@ -1389,3 +1389,7 @@ The owner asked for at least 25 fields. Rules fixed in `experiments/learning_tes
 - **The learned method alone beats all 12 simple rules on all four measures** (88.5%, 81.6%, 89.7%, top 10 31.5%). Found after the verdict, though the method was fixed in test 5.
 - The similar-popularity check used in tests 5-7 flatters title rules; shuffled pairings are the fairer check.
 - The engine command still uses the merged score. Switching it to the learned score is the owner's call. Record: `experiments/learning_test/PROTOCOL_8.md`.
+
+## 2 January 2027: summary page, charts and a public benchmark (Claude)
+- **New:** `experiments/learning_test/RESULTS.md` lists every learning test with verdicts, corrections, limits and charts.
+- **Learning test 9 is running:** our learned recipe, retrained on the public Science4Cast benchmark, against ten published methods. Rules in `PROTOCOL_9.md`. Early scores beat simple rules but not the best published methods.

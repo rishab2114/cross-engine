@@ -25,6 +25,7 @@ See [judge repair and re-validation](results/JUDGE_REPAIR.md) and [agent review]
 See [`results/MATCHER_VALIDATION.md`](results/MATCHER_VALIDATION.md) and [`results/MEASUREMENT_SENSITIVITY.md`](results/MEASUREMENT_SENSITIVITY.md).
 
 ## Key documents
+- [`experiments/learning_test/RESULTS.md`](experiments/learning_test/RESULTS.md): learning tests 1–9, charts, corrections and limits (this branch)
 - [`PROPOSAL.md`](PROPOSAL.md): research proposal (v3)
 - [`prereg/PREREGISTRATION.md`](prereg/PREREGISTRATION.md): frozen design, plus Amendments 1–9
 - [`results/PILOT_RESULTS.md`](results/PILOT_RESULTS.md): pilot results, search validation, cost and power

@@ -15,3 +15,5 @@ Owner's request, 2 January 2027: "Compare normal benchmark".
 - Our own common-neighbours and attachment scores must come close to the published ones, otherwise the comparison is not valid.
 
 ## Running log
+- **2 Jan:** before scoring, our common-neighbours score was compared with the published one on the six 5-year versions: largest gap 0.005. The setup matches.
+- **2 Jan, partial, four of 18 versions (5 years ahead):** learned 0.8324, 0.9142, 0.8464, 0.9571. Better than our simple rules, but below the strongest published methods. The other versions are still running; no verdict yet.
