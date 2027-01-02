@@ -62,3 +62,20 @@ Before scoring, specify the primary metric, minimum useful gain, multiplicity co
 ### 2 January 2027 · Engine command
 
 The owner asked for the switch. `discover learned` is now the main command and `discover merged` keeps the older score. First look at its 2024 list for "traffic congestion": ChatGPT, COVID-19 vaccination, metaverse. These are likely future links, not insightful ideas.
+
+### 2 January 2027 · Does learning narrow the choices?
+
+The owner asked whether learning limits the choices or teaches how to make connections. Checked on top 10 lists for 200 random topics as of 2024 (`narrow_check.py`, no outcomes used):
+
+| Method | Different partners among 2,000 picks | Share taken by the 20 commonest partners |
+|---|---:|---:|
+| **Learned** | 779 | **35%** |
+| Merged | 1,016 | 13% |
+| Shared neighbours | 1,035 | 10% |
+| Path | 1,792 | 4% |
+| Similarity | 1,730 | 3% |
+| Random | 1,958 | 2% |
+
+**It narrows them.** COVID-19 vaccines is in the top 10 of 60 of the 200 topics, ChatGPT in 39. The method is rewarded for what becomes common, so it favours fast-growing partners. Nothing is removed from the full list, but a person reading the top 10 sees the same trends again and again. It learns which pairs tend to get linked, not why two topics belong together. A high score in tests 2–10 must not be read as learning to make connections.
+
+2024 is an extreme year for this because of COVID-19 and ChatGPT. Earlier years were not checked.
