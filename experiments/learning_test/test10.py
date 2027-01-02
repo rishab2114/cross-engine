@@ -73,8 +73,8 @@ def judge():
     Z = {c: dict(np.load(OUT / f"final_{c}.npz")) for c in CUTS}; A = 0.05 / 7; o = {}
     for met, gain in (("top10", 0.10), ("auc_window", 0.005), ("top10_two", None), ("top100", None), ("auc", None), ("pr", None), ("place", None)):
         for h in HOR:
-            m, lo, hi, by = pooled(Z, met, h, A); b = int(np.argmin(m[1:]) if met == "place" else np.argmax(m[1:])); strong = {c: float(v[1:].min() if met == "place" else v[1:].max()) for c, v in by.items()}; r = {"learned": float(m[0]), "best_rule": RULES[b], "best": float(m[1 + b]), "lower": float(lo[b]), "upper": float(hi[b]), "beats_all": bool((lo > 0).all()), "cutoffs": {c: [float(v[0]), strong[c]] for c, v in by.items()}, "rules": dict(zip(RULES, m[1:].tolist()))}
-            r["every_cutoff"] = all(a > b_ for a, b_ in r["cutoffs"].values())
+            m, lo, hi, by = pooled(Z, met, h, A); b = int(np.argmin(m[1:]) if met == "place" else np.argmax(m[1:])); strong = {c: float(v[1:].min() if met == "place" else v[1:].max()) for c, v in by.items()}; r = {"learned": float(m[0]), "best_rule": RULES[b], "best": float(m[1 + b]), "lower": float(lo[b]), "upper": float(hi[b]), "beats_all": bool((hi < 0).all() if met == "place" else (lo > 0).all()), "cutoffs": {c: [float(v[0]), strong[c]] for c, v in by.items()}, "rules": dict(zip(RULES, m[1:].tolist()))}
+            r["every_cutoff"] = all((a < b_) if met == "place" else (a > b_) for a, b_ in r["cutoffs"].values())
             if gain:
                 r["gain_ok"] = bool(r["learned"] >= r["best"] * (1 + gain) if met == "top10" else r["learned"] - r["best"] >= gain); r["reliable"] = bool(r["beats_all"] and r["every_cutoff"] and r["gain_ok"])
             o.setdefault(met, {})[h] = r

@@ -175,11 +175,24 @@ def test_bridge_skips_place_names():
     assert merged.bridge(W, 0, 1) == 2 and merged.bridge(W, 0, 1, np.array([0, 0, 1, 0], bool)) == 3
 
 
-def test_learned_is_its_own_command_and_merged_still_works(monkeypatch):
+def test_learned_command_uses_the_half_score_and_older_scores_still_work(monkeypatch):
     import sys
     from discovery import cli
     from discovery.methods import merged
-    seen = []; monkeypatch.setattr(merged, "main", lambda a: seen.append((a.cmd, a.method, a.topic, a.year)))
-    for c in ("learned", "merged"):
-        monkeypatch.setattr(sys, "argv", ["discover", c, "--topic", "x"]); cli.main()
-    assert seen == [("learned", "learned", "x", 2024), ("merged", "merged", "x", 2024)]
+    seen = []; monkeypatch.setattr(merged, "main", lambda a: seen.append((a.cmd, a.method)))
+    for c in (["learned"], ["learned", "--trends"], ["merged"]):
+        monkeypatch.setattr(sys, "argv", ["discover", *c, "--topic", "x"]); cli.main()
+    assert seen == [("learned", "learned_half"), ("learned", "learned"), ("merged", "merged")]
+
+
+def test_year_spans_may_not_overlap():
+    import pytest, test4
+    with pytest.raises(AssertionError, match="overlap"):
+        test4.bands([1], [(0, 5), (6, 9), (6, 9)])
+
+
+def test_a_partner_that_suits_every_topic_earns_no_extra_hits():
+    import numpy as np, fit_score
+    Y = np.zeros((40, 60), int); Y[:, :10] = 1; Y[np.arange(40), 20 + np.arange(40)] = 1; trend = np.tile(-np.arange(60.0), (40, 1)); own = trend.copy(); own[np.arange(40), 20 + np.arange(40)] = 9
+    a, b = fit_score.measure(trend, Y), fit_score.measure(own, Y)
+    assert a["hit"].mean() == 1 and abs(a["extra"].mean()) < 1e-9 and b["extra"].mean() > 0.09 and abs(a["top20"] - 1) < 1e-9

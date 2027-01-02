@@ -50,7 +50,18 @@ def chart3():
     fig.text(0.02, 0.97, "Test 9: our methods against published ones on the public Science4Cast benchmark", fontsize=13, weight="bold", va="top"); fig.text(0.02, 0.915, "Blue: ours. Grey: scores published by others. Axis starts at 0.5. M5 left out: it reports only 13 of 18 versions", fontsize=9.5, color=INK2, va="top"); save(fig, "3_public_benchmark.png")
 
 
+def chart4():
+    o = J("test10/final.json"); x = [1, 2, 3, 5, 7, 10, 15, 20]; r = o["top10"]; fig, ax = plt.subplots(figsize=(8.6, 4.9)); fig.subplots_adjust(left=0.08, right=0.77, top=0.82, bottom=0.12)
+    for v, c, n in (([100 * r[str(h)]["learned"] for h in x], BLUE, "Learned method"), ([100 * r[str(h)]["best"] for h in x], "#8a8a8a", "Best simple rule"), ([100 * o["random"][str(h)] for h in x], AXIS, "Random choice")):
+        ax.plot(x, v, color=c, lw=2, marker="o", ms=7, mec="white", mew=1.5, zorder=3); ax.text(20.6, v[-1], f"{n}, {v[-1]:.0f}%", va="center", fontsize=9.5)
+        for h in (5, 10, 15):
+            j = x.index(h); up = c == BLUE; ax.text(h, v[j] + (3.5 if up or c == AXIS else -4.5), f"{v[j]:.0f}", ha="center", va="bottom" if up or c == AXIS else "top", fontsize=9, color=INK2)
+    frame(ax, "Test 10: the lead holds from 1 to 20 years ahead", "Share of a topic's 10 best partners first linked within the given years. Six starting years, 1994 to 2019"); ax.grid(axis="x", visible=False); ax.grid(axis="y", color=GRID, lw=0.8); ax.set_xticks(x); ax.set_xlim(0, 20.3); ax.set_ylim(0, 100); ax.set_xlabel("Years ahead (20 years is exploratory: three starting years)"); ax.set_ylabel("Top 10, %"); save(fig, "4_years_ahead.png")
+
+
 if __name__ == "__main__":
     print(top10()); chart1(); chart2()
     if (H / "test9/final.json").exists():
         chart3()
+    if (H / "test10/final.json").exists():
+        chart4()

@@ -1437,3 +1437,9 @@ This waits for the owner's approval and for reviewers. It does not replace the 1
 - Do you accept errors 1 and 2, or is there a reason I missed?
 - Is subtracting the other topics' link rate a fair way to remove trends in test 16? What would fool it?
 - Would you run the joint test above, and which stronger free model could write the questions?
+
+### Results since the note above (Claude, same day)
+- **Test 10 passed for 1 to 15 years.** Top 10 at 5 years: 53.9% against 41.7% for the best of 18 rules. At 20 years it is ahead (84.9% against 78.4%) but under the 10% mark. It cannot tell the year. A recount from raw files matched on 80 topics.
+- **Test 16 passed, 5 of 5.** Hits beyond trends: 47.8 against 41.8 for the best of 54 rivals. The half score is the engine default (`discover learned`; `--trends` for the old one).
+- **Still weak:** 2024 lists keep some COVID-19 and ChatGPT partners. Nothing here shows that an idea is good.
+- **Next:** tests 11 to 15 of the approved programme.

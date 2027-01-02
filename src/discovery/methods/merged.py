@@ -1,6 +1,7 @@
-"""EXPERIMENTAL methods "learned" (default) and "merged": cross-field partners for one topic.
+"""EXPERIMENTAL methods "learned_half" (default), "learned" and "merged": cross-field partners for one topic.
 
-"learned" is the link model alone. "merged" averages it 50/50 with the shared-neighbours rule on titles.
+"learned" is the link model alone. "learned_half" takes off half of what a partner scores with topics in general, so partners
+that suit every topic drop (learning test 16, PROTOCOL_16.md). "merged" averages "learned" 50/50 with the shared-neighbours rule on titles.
 
 Merged passed learning test 7 (experiments/learning_test/PROTOCOL_7.md): papers up to 2015, real cross-field papers of 2020.
 On a larger random pool (PROTOCOL_8.md, 10,000 papers) it missed one of four marks, and the learned model alone did better overall.
@@ -74,11 +75,29 @@ def evidence(year: int, pairs: list[tuple[int, int]]) -> dict:
     return best
 
 
-def rank(state: dict, topic: int, method: str = "learned"):
+def _z(x):
+    return (x - x.mean()) / (x.std() + 1e-6)
+
+
+def usual(state: dict, n: int = 300) -> np.ndarray:
+    """What each partner usually scores: its average standardised score over n random topics. Worked out once, then read from a file.
+    The file is tied to the saved model, so a rebuilt model never uses an old one."""
+    e, g, _, test4, _ = _lab(state["year"]); W, year, M = state["worlds"], state["year"], state["model"][g.L]; p = state_path(year); f = p.with_name(f"usual_{year}.npz"); stamp = p.stat().st_mtime_ns
+    if f.exists():
+        Z = np.load(f)
+        if int(Z["stamp"]) == stamp:
+            return Z["usual"]
+    print("working out what each partner usually scores (once, a few minutes)", file=sys.stderr); w = W.w; ref = w.topics(range(10), n, 77); old, = test4.bands(w.num[ref], [(0, year)], ("before",) if year < 2020 else ("before", "after")); s, c = np.zeros(len(w.num)), np.zeros(len(w.num))
+    for a in ref:
+        bs = w.partners(a, old[w.num[a]]); s[bs] += _z(M.decision_function(W.feats(a, bs))); c[bs] += 1
+    u = s / np.maximum(c, 1); np.savez(f, usual=u, stamp=stamp); return u
+
+
+def rank(state: dict, topic: int, method: str = "learned_half"):
     """All possible partners of a topic, best first: partner numbers, scores and the two parents' scores."""
     e, g, _, test4, _ = _lab(state["year"]); W, year = state["worlds"], state["year"]
     old, = test4.bands([W.w.num[topic]], [(0, year)], ("before",) if year < 2020 else ("before", "after"))
-    bs, S = e.scores(W, state["model"], topic, old); v = S[g.L] if method == "learned" else g.merge(S, 0.5); tie = np.random.default_rng([e.SEED, int(W.w.num[topic])]).random(len(bs)); o = np.lexsort((tie, -v))
+    bs, S = e.scores(W, state["model"], topic, old); v = S[g.L] if method == "learned" else g.merge(S, 0.5) if method == "merged" else _z(state["model"][g.L].decision_function(W.feats(topic, bs))) - 0.5 * usual(state)[bs]; tie = np.random.default_rng([e.SEED, int(W.w.num[topic])]).random(len(bs)); o = np.lexsort((tie, -v))
     return bs[o], v[o], S[g.L][o], S[g.R][o], old
 
 

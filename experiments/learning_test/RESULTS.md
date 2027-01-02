@@ -12,6 +12,8 @@ Can a method learn from old papers which topics researchers will combine next? R
 | 7 | Learned and title rule merged | Passed | Merged 86.5% vs 84.9% | [7](PROTOCOL_7.md) |
 | 8 | 10,000 random papers from 174,462 | **Merged failed**, 3 of 4 marks | Learned alone beat all 12 simple rules on all 4 measures (seen after the verdict) | [8](PROTOCOL_8.md) |
 | 9 | Public benchmark (Science4Cast), ten published methods | **Third of 11** | Mean AUC 0.922; best published 0.953 and 0.936; baseline 0.882 | [9](PROTOCOL_9.md) |
+| 10 | How many years ahead? 1 to 20 years from six starting years | **Passed, 1 to 15 years** | 5 years: 53.9% vs 41.7%. Ahead at 20 years too, but below the 10% mark | [10](PROTOCOL_10.md) |
+| 16 | Does it fit this topic, or only name trends? | **Passed**, 5 of 5 marks | Hits beyond trends: 47.8 vs 41.8 for the best of 54 rivals. A half-corrected score halves the repeats | [16](PROTOCOL_16.md) |
 
 ![Top 10 by test](charts/1_top10_by_test.png)
 
@@ -19,17 +21,23 @@ Can a method learn from old papers which topics researchers will combine next? R
 
 ![Public benchmark](charts/3_public_benchmark.png)
 
+![Years ahead](charts/4_years_ahead.png)
+
 ## What we found
+- **The lead over simple rules is reliable from 1 to 15 years ahead**, largest at 5 years. It cannot say in which year a link will come.
+- **Most hits are specific to the topic**, not just trends (test 16). It still does not explain why two topics belong together.
 - Learning helps most with the **top 10 list**: clearly ahead of every simple rule in tests 2 to 8.
 - At picking **one exact partner** the lead over the best rule is small, about 1 point in test 8.
 - The **old engine method (G) is at chance** on real 2020 papers. With the standard question it suggests almost the same pairs for every topic.
 - On a public benchmark our method **beats eight of ten published methods but loses to the top two every time**.
+- The 2024 lists still repeat trends such as COVID-19 and ChatGPT, less than before.
 - Merging is not better overall than the learned method alone.
 
 ## Mistakes found and corrected
 - Test 5's "17% new and combined" for G came from two repeated pairs.
 - "Mostly place names" was overstated: 11.6% of the merged top 10.
 - Tests 5–7 matched partners on tag popularity only, which flattered title rules. Test 8 added a fairer check.
+- "It mostly names trends" (2 January) went too far; test 16 shows most hits are specific.
 - "Merged is the best all-rounder" (test 7) did not hold up in test 8.
 
 ## Limits
@@ -48,7 +56,7 @@ The owner approved the full programme below. Prioritise measuring how many years
 | Test | Approved work | Status at decision |
 |---|---|---|
 | 9 | Check all 18 Science4Cast comparisons. Reconcile the published preferential attachment formula with ours and document the maximum AUC gap of 0.030. | **Complete.** Published formula adds counts, ours multiplied them; rebuilt exactly, the gap is 0.0034 |
-| 10 | Forecast 1, 2, 3, 5, 7, 10, 15 and 20 years ahead from multiple historical cutoff years with full follow-up. Treat 20 years as exploratory. | **Running**, rules in [10](PROTOCOL_10.md) |
+| 10 | Forecast 1, 2, 3, 5, 7, 10, 15 and 20 years ahead from multiple historical cutoff years with full follow-up. Treat 20 years as exploratory. | **Complete.** Reliable from 1 to 15 years; 20 years is exploratory |
 | 11 | Scale from the 10,000-case reference to random samples of 50,000, 100,000, 500,000 and 1 million eligible paper cases. Record any shortfalls. | Planned |
 | 12 | Estimate ranges separately for AI, mathematics, physics, materials science, economics, engineering and other eligible fields. | Planned |
 | 13 | Compare with preferential attachment, common neighbours, Adamic–Adar, resource allocation, Node2Vec, GraphSAGE, temporal graph networks, boosted trees, scientific text embeddings and Science4Cast leaders where comparable. Match historical inputs and tuning budgets. | Planned |
@@ -83,3 +91,5 @@ The owner asked whether learning limits the choices or teaches how to make conne
 ### 2 January 2027 · Correction to "does learning narrow the choices?"
 
 The numbers above stand, but the conclusion went too far. It said the method learns which pairs get linked and hinted that it mostly names trends. On a fairer exam where trends earn nothing (practice run, 1994), 42.0 of its 47.5 hits remain, against 30.5 for the best simple rule. The 20 commonest partners took 9% of places in 1994, not the 35% seen in 2024, which COVID-19 and ChatGPT inflate. Whether this holds on unseen topics is [test 16](PROTOCOL_16.md).
+
+**Result of test 16:** passed on unseen topics. In the 2024 lists, the 20 commonest partners now take 10% of places instead of 35%, with 1,487 different partners in 2,000 picks instead of 779. `discover learned` uses this score.

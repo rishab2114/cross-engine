@@ -89,8 +89,10 @@ def main() -> None:
     x = sub.add_parser("explore"); x.add_argument("--concepts", nargs="+", required=True)
     x.add_argument("--fields", nargs="*"); x.add_argument("--out", default="results/shortlist.json")
     ex = sub.add_parser("export"); ex.add_argument("--ideas", required=True); ex.add_argument("--out", required=True)
-    for name, about in (("learned", "experimental: cross-field ideas for one topic, learned model (learning test 8)"), ("merged", "the same with the older 50/50 score (learning test 7)")):
-        mg = sub.add_parser(name, help=about); mg.set_defaults(method=name)
+    for name, about in (("learned", "experimental: cross-field ideas for one topic, learned model (learning tests 10 and 16)"), ("merged", "the same with the older 50/50 score (learning test 7)")):
+        mg = sub.add_parser(name, help=about); mg.set_defaults(method="learned_half" if name == "learned" else name)
+        if name == "learned":
+            mg.add_argument("--trends", dest="method", action="store_const", const="learned", help="the score before test 16: more hits, but the same trending partners come back for many topics")
         mg.add_argument("--topic", required=True); mg.add_argument("--check", help="judge one partner topic instead of listing ideas")
         mg.add_argument("--year", type=int, default=2024); mg.add_argument("-n", type=int, default=10); mg.add_argument("--places", action="store_true", help="also list countries, regions and cities")
         mg.add_argument("--build", action="store_true", help="build the saved state first")

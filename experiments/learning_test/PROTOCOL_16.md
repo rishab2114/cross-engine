@@ -30,3 +30,15 @@ Fit to a topic is still measured by later tags on papers. It does not show that 
 
 ## Running log
 - Bug found in practice: the same years were requested twice, so every method scored zero. Fixed; the counter now refuses overlapping years. Test 10 never used overlapping years.
+- **2 January 2027, scored once on 2,400 unseen topic tests. All five marks passed.** `test16/final.json`
+
+| Mean of 2004, 2009, 2014, 2019 | Extra hits | Hits | Right topic | Top-20 share |
+|---|---:|---:|---:|---:|
+| Learned (frozen) | **47.8** | 56.4 | 84.4 | 8.3% |
+| **Learned, half** | 46.3 | 51.8 | 82.4 | **4.0%** |
+| Best of 54 rivals (common neighbours, half corrected) | 41.8 | 47.2 | 79.5 | 4.2% |
+
+- **A passed.** Ahead of all 54 rivals at every cut-off; 14% above the best. Closest lower limit +4.9 points.
+- **B passed.** Keeps 96.9% of the extra hits (95.5 to 98.3) with half the repeats. The repeat mark was met narrowly: 3.98% against a limit of 4.14%. The price is 4.6 points of ordinary hits and 2 points on "right topic".
+- **Engine:** `discover learned` now uses the half score. `--trends` gives the older one.
+- **Not solved:** the 2024 lists still contain COVID-19 and ChatGPT partners, only fewer (see `test8/narrow_check.json`).
