@@ -70,6 +70,7 @@ def _bands_one(a):
 
 def bands(topics, spans, folders=("before",)):
     """One lookup per year span: topic number -> works shared with every keyword, over every work in any field."""
+    assert all(a[1] < b[0] for a, b in zip(sorted(spans), sorted(spans)[1:])), "year spans must not overlap: each work is counted in one span only"
     V = len(snapshot.vocab()[0]); topics = np.array(sorted(set(map(int, topics)))); N = len(topics); M = [sp.csr_matrix((N, V), dtype=np.int32) for _ in spans]; buf = []
     def flush():
         c, n = map(np.concatenate, zip(*buf)); t = c // V

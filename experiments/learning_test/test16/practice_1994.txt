@@ -1,0 +1,47 @@
+1994 practice topics 600 training comparisons 104260 5 s
+learned                    extra hits 41.98 | hits 47.50 | right topic for partner 86.06 | different partners 52% | top-20 share 9%
+learned_half               extra hits 40.24 | hits 43.92 | right topic for partner 84.26 | different partners 67% | top-20 share 4%
+learned_centred            extra hits 34.15 | hits 36.53 | right topic for partner 84.26 | different partners 75% | top-20 share 2%
+fit_raw                    extra hits 30.41 | hits 35.93 | right topic for partner 86.63 | different partners 38% | top-20 share 15%
+fit_centred                extra hits 33.04 | hits 35.32 | right topic for partner 85.26 | different partners 74% | top-20 share 2%
+both_centred               extra hits 34.10 | hits 36.42 | right topic for partner 84.88 | different partners 74% | top-20 share 2%
+both_half                  extra hits 36.97 | hits 39.82 | right topic for partner 84.88 | different partners 72% | top-20 share 3%
+popularity                 extra hits 1.36 | hits 8.25 | right topic for partner 50.00 | different partners 1% | top-20 share 84%
+popularity_centred         extra hits 9.61 | hits 15.47 | right topic for partner 61.59 | different partners 4% | top-20 share 44%
+attachment                 extra hits 4.06 | hits 12.02 | right topic for partner 50.00 | different partners 3% | top-20 share 64%
+attachment_centred         extra hits 9.38 | hits 14.08 | right topic for partner 56.70 | different partners 6% | top-20 share 48%
+growing                    extra hits 0.32 | hits 7.52 | right topic for partner 50.00 | different partners 0% | top-20 share 100%
+growing_centred            extra hits 11.92 | hits 18.00 | right topic for partner 62.06 | different partners 4% | top-20 share 47%
+similarity                 extra hits 25.05 | hits 26.75 | right topic for partner 72.69 | different partners 73% | top-20 share 2%
+similarity_centred         extra hits 25.17 | hits 26.85 | right topic for partner 71.83 | different partners 74% | top-20 share 2%
+path                       extra hits 27.26 | hits 29.27 | right topic for partner 82.86 | different partners 77% | top-20 share 2%
+path_centred               extra hits 27.19 | hits 29.15 | right topic for partner 80.65 | different partners 78% | top-20 share 2%
+common                     extra hits 27.07 | hits 33.12 | right topic for partner 82.71 | different partners 25% | top-20 share 14%
+common_centred             extra hits 29.29 | hits 31.52 | right topic for partner 82.02 | different partners 61% | top-20 share 3%
+adamic_adar                extra hits 27.37 | hits 33.28 | right topic for partner 83.08 | different partners 26% | top-20 share 13%
+adamic_adar_centred        extra hits 30.53 | hits 35.48 | right topic for partner 81.76 | different partners 35% | top-20 share 8%
+resource                   extra hits 28.39 | hits 33.58 | right topic for partner 83.00 | different partners 36% | top-20 share 10%
+resource_centred           extra hits 30.49 | hits 34.93 | right topic for partner 80.89 | different partners 45% | top-20 share 7%
+spread                     extra hits 26.24 | hits 30.77 | right topic for partner 82.56 | different partners 36% | top-20 share 13%
+spread_centred             extra hits 28.58 | hits 32.23 | right topic for partner 80.58 | different partners 50% | top-20 share 7%
+title_popularity           extra hits 3.30 | hits 11.62 | right topic for partner 50.00 | different partners 2% | top-20 share 70%
+title_popularity_centred   extra hits 11.57 | hits 18.12 | right topic for partner 58.06 | different partners 5% | top-20 share 39%
+title_attachment           extra hits 3.75 | hits 11.38 | right topic for partner 50.00 | different partners 3% | top-20 share 63%
+title_attachment_centred   extra hits 9.66 | hits 16.40 | right topic for partner 57.39 | different partners 8% | top-20 share 40%
+title_growing              extra hits 1.48 | hits 11.90 | right topic for partner 50.00 | different partners 1% | top-20 share 99%
+title_growing_centred      extra hits 13.06 | hits 19.82 | right topic for partner 58.74 | different partners 3% | top-20 share 46%
+title_similarity           extra hits 19.54 | hits 21.27 | right topic for partner 67.91 | different partners 71% | top-20 share 3%
+title_similarity_centred   extra hits 19.97 | hits 21.67 | right topic for partner 67.86 | different partners 72% | top-20 share 3%
+title_path                 extra hits 17.27 | hits 19.42 | right topic for partner 73.77 | different partners 84% | top-20 share 2%
+title_path_centred         extra hits 17.22 | hits 19.32 | right topic for partner 72.26 | different partners 84% | top-20 share 2%
+title_common               extra hits 24.00 | hits 30.25 | right topic for partner 72.93 | different partners 21% | top-20 share 16%
+title_common_centred       extra hits 27.24 | hits 30.37 | right topic for partner 73.02 | different partners 55% | top-20 share 4%
+title_adamic_adar          extra hits 24.37 | hits 30.52 | right topic for partner 73.22 | different partners 23% | top-20 share 15%
+title_adamic_adar_centred  extra hits 27.04 | hits 32.30 | right topic for partner 71.81 | different partners 31% | top-20 share 8%
+title_resource             extra hits 22.96 | hits 28.10 | right topic for partner 73.24 | different partners 44% | top-20 share 10%
+title_resource_centred     extra hits 23.92 | hits 28.52 | right topic for partner 71.05 | different partners 53% | top-20 share 6%
+title_spread               extra hits 21.83 | hits 26.72 | right topic for partner 73.03 | different partners 43% | top-20 share 12%
+title_spread_centred       extra hits 23.35 | hits 27.73 | right topic for partner 69.63 | different partners 51% | top-20 share 7%
+performance measurement | learned: ['telecommunications', 'risk assessment', 'japan', '1990s', 'object-oriented programming'] | new: ['medicare', 'telecommunications', 'libraries', 'market concentration', 'object-oriented programming']
+diagnostic criteria | learned: ['tnf-α', 'interleukin-6', 'fluvoxamine', 'nursing home residents', 'soluble interleukin-2 receptor'] | new: ['phenelzine', 'antidepressant efficacy', 'purulent meningitis', 'fluvoxamine', 'panoramic radiography']
+γδ t cells | learned: ['fk506', 'tacrolimus', 'microglia', 'myasthenia gravis', 'cell proliferation'] | new: ['fk506', 'myasthenia gravis', 'hematopoietic progenitor cells', 'microglia', 'tacrolimus']

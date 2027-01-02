@@ -79,3 +79,7 @@ The owner asked whether learning limits the choices or teaches how to make conne
 **It narrows them.** COVID-19 vaccines is in the top 10 of 60 of the 200 topics, ChatGPT in 39. The method is rewarded for what becomes common, so it favours fast-growing partners. Nothing is removed from the full list, but a person reading the top 10 sees the same trends again and again. It learns which pairs tend to get linked, not why two topics belong together. A high score in tests 2–10 must not be read as learning to make connections.
 
 2024 is an extreme year for this because of COVID-19 and ChatGPT. Earlier years were not checked.
+
+### 2 January 2027 · Correction to "does learning narrow the choices?"
+
+The numbers above stand, but the conclusion went too far. It said the method learns which pairs get linked and hinted that it mostly names trends. On a fairer exam where trends earn nothing (practice run, 1994), 42.0 of its 47.5 hits remain, against 30.5 for the best simple rule. The 20 commonest partners took 9% of places in 1994, not the 35% seen in 2024, which COVID-19 and ChatGPT inflate. Whether this holds on unseen topics is [test 16](PROTOCOL_16.md).
